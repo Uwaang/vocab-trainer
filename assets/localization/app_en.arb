@@ -1,0 +1,33 @@
+{
+  "@@x---GENERAL": 0,
+  "appName": "Flutter Template",
+  "generalEmptyStateTitle": "Sorry, nothing is here right now",
+  "generalEmptyStateBody": "Please, try to come back later...",
+  "generalEmptyStateRetryButton": "Retry",
+  "generalErrorStateRetryButton": "Retry",
+  "generalDateToday": "Today",
+  "generalDateTomorrow": "Tomorrow",
+
+  "@@x---CUSTOM_EXCEPTION": 0,
+  "customExceptionGeneralMessage": "Sorry! Something went wrong",
+  "customExceptionGeneralDetails": "Please, try again later.",
+  "customExceptionUnauthenticatedMessage": "You are not authorized to view this page",
+  "customExceptionNotFoundMessage": "Page you are looking for does not exist",
+  "customExceptionInternetConnectionMessage": "Sorry! No internet connection",
+  "customExceptionInternetConnectionDetails": "Please, try again later.",
+  "customExceptionPageNotFoundMessage": "404 Page not found",
+  "customExceptionPageNotFoundDetails": "Please, check if provided url is correct.",
+  
+  "@@x---VALIDATOR_EXCEPTION": 0,
+  "validatorExceptionFullNameIsEmpty": "Full name is required",
+  "validatorExceptionFullNameTooShort": "Name must have at least 3 characters",
+  "validatorExceptionFullNameTooLong": "Max. number of 28 characters reached",
+  "validatorExceptionFullNameIsInvalid": "Invalid name",
+
+  "@@x---HOME": 0,
+  "featureHomepageTitle": "Flutter Template",
+  "featureHomepageOpenDebugTools": "Open debug tools",
+  
+  "@@x---DEBUG_TOOLS": 0,
+  "featureDebugToolsUserDetailPageTitle": "Detail page"
+}

@@ -1,0 +1,1 @@
+../../.agents/templates/techspec.md

@@ -1,0 +1,208 @@
+name: Platform Builds
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**/*.md'
+      - '.agents/**'
+      - '.claude/**'
+      - '.github/workflows/docs/**'
+  pull_request:
+    paths-ignore:
+      - '**/*.md'
+      - '.agents/**'
+      - '.claude/**'
+      - '.github/workflows/docs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: platform-builds-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  COCOAPODS_DISABLE_STATS: 'true'
+
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: .fvmrc
+          cache: true
+      - run: python3 -m unittest discover -s tool -p 'test_*.py'
+      - run: flutter pub get
+      - run: dart run tool/create_ci_env.dart
+      - run: dart format --output=none --set-exit-if-changed lib test integration_test tool
+      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+      - run: dart run build_runner build --delete-conflicting-outputs
+      - run: git diff --exit-code
+      - run: flutter analyze
+      - run: flutter test
+
+  build:
+    name: Build ${{ matrix.target }}
+    needs: quality
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - target: web-js
+            os: ubuntu-24.04
+          - target: web-wasm
+            os: ubuntu-24.04
+          - target: linux
+            os: ubuntu-24.04
+          - target: windows
+            os: windows-2022
+          - target: android
+            os: ubuntu-24.04
+          - target: macos
+            os: macos-15
+          - target: ios
+            # device_info_plus >= 12.4 uses NSProcessInfo.iOSAppOnVision (Xcode 26 SDK).
+            os: macos-26
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Linux desktop dependencies
+        if: matrix.target == 'linux'
+        run: sudo apt-get update && sudo apt-get install -y clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev
+      - uses: actions/setup-java@v4
+        if: matrix.target == 'android'
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version-file: .fvmrc
+          cache: true
+      - run: flutter pub get
+      - run: dart run tool/create_ci_env.dart
+      - name: Android synthetic configuration
+        if: matrix.target == 'android'
+        run: |
+          python3 tool/prepare_native_ci.py android
+          # Use the repository's Gradle defaults on GitHub-hosted runners.
+          # CT102's former 3 GiB single-worker limits do not apply here.
+      - name: Android resource snapshot before build
+        if: matrix.target == 'android'
+        run: |
+          echo "CPU cores: $(nproc)"
+          free -h
+          for f in /sys/fs/cgroup/memory.max /sys/fs/cgroup/memory.events; do
+            if [ -r "$f" ]; then echo "=== $f ==="; cat "$f"; fi
+          done
+      - name: Apple synthetic configuration
+        if: matrix.target == 'macos' || matrix.target == 'ios'
+        run: python3 tool/prepare_native_ci.py apple
+      - name: Re-resolve stale macOS CocoaPods lock for compile-only CI
+        if: matrix.target == 'macos'
+        run: |
+          # The committed lockfile pins Firebase 12.13 while current FlutterFire
+          # plugins require 12.14. Keep production resolution unchanged here;
+          # regenerate and commit the macOS lock on a macOS host separately.
+          rm -f macos/Podfile.lock
+      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+      - run: dart run build_runner build --delete-conflicting-outputs
+      - name: Build and stage runtime files
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -euo pipefail
+          mkdir -p ci-artifacts
+          case "$TARGET" in
+            web-js)
+              flutter build web --release -t lib/main_production.dart
+              tar -czf ci-artifacts/web-js.tar.gz -C build/web .
+              ;;
+            web-wasm)
+              flutter build web --wasm --release -t lib/main_production.dart
+              tar -czf ci-artifacts/web-wasm.tar.gz -C build/web .
+              ;;
+            linux)
+              flutter build linux --release -t lib/main_production.dart
+              tar -czf ci-artifacts/linux.tar.gz -C build/linux/x64/release/bundle .
+              ;;
+            windows)
+              flutter build windows --release -t lib/main_production.dart
+              python tool/package_windows_ci.py
+              ;;
+            android)
+              flutter build appbundle --profile -t lib/main_production.dart --flavor production
+              cp build/app/outputs/bundle/productionProfile/*.aab ci-artifacts/
+              # AABs cannot be sideloaded directly. Provide an independently
+              # installable, synthetic/debug-signed profile APK for manual checks.
+              flutter build apk --profile -t lib/main_production.dart --flavor production
+              cp build/app/outputs/flutter-apk/app-production-profile.apk ci-artifacts/
+              ;;
+            macos)
+              flutter build macos --release -t lib/main_production.dart
+              (cd build/macos/Build/Products/Release && tar -czf "$GITHUB_WORKSPACE/ci-artifacts/macos.tar.gz" ./*.app)
+              ;;
+            ios)
+              flutter build ios --release --no-codesign --flavor production -t lib/main_production.dart
+              (cd build/ios/iphoneos && tar -czf "$GITHUB_WORKSPACE/ci-artifacts/ios-unsigned.tar.gz" ./*.app)
+              ;;
+          esac
+      - name: Android resource snapshot after build (including failure)
+        if: ${{ always() && matrix.target == 'android' }}
+        run: |
+          free -h
+          for f in /sys/fs/cgroup/memory.current /sys/fs/cgroup/memory.events; do
+            if [ -r "$f" ]; then echo "=== $f ==="; cat "$f"; fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compile-only-${{ matrix.target }}
+          path: ci-artifacts/*
+          if-no-files-found: error
+          retention-days: 7
+
+  artifact-guide:
+    name: Artifact download guide
+    if: always()
+    needs: [quality, build]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Document download formats and restrictions
+        env:
+          QUALITY_RESULT: ${{ needs.quality.result }}
+          BUILD_RESULT: ${{ needs.build.result }}
+        run: |
+          {
+            echo "## Flutter template artifacts"
+            echo
+            echo "Source commit: \`${GITHUB_SHA}\`"
+            echo
+            echo "Quality: **${QUALITY_RESULT}** · platform matrix: **${BUILD_RESULT}**"
+            echo
+            echo "Open the [Artifacts section](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}#artifacts) to download outputs from successful jobs."
+            echo
+            echo "| Target | Artifact name | Contents | Intended use |"
+            echo "| --- | --- | --- | --- |"
+            echo '| Android | \`compile-only-android\` | \`*.aab\`, \`app-production-profile.apk\` | Profile APK may be sideloaded for manual checks; synthetic signing, not a Play Store release |'
+            echo '| Windows | \`compile-only-windows\` | \`windows.zip\` | Extract the whole archive and run its executable; not an installer |'
+            echo '| Linux | \`compile-only-linux\` | \`linux.tar.gz\` | Unpack with the runtime bundle; not a .deb/AppImage |'
+            echo '| Web JS / WASM | \`compile-only-web-js\` / \`compile-only-web-wasm\` | Web bundles | Use GitHub Pages for interactive mock-only previews |'
+            echo '| macOS | \`compile-only-macos\` | \`macos.tar.gz\` | Unsigned app bundle, not notarized |'
+            echo '| iOS | \`compile-only-ios\` | \`ios-unsigned.tar.gz\` | Unsigned device build; cannot be installed directly |'
+            echo
+            echo '**Limitations:** Public CI uses placeholder environment data; artifacts contain no live Supabase OAuth credentials, are not store-signed, and are kept for 7 days. Builds alone are not runtime QA.'
+          } >> "${GITHUB_STEP_SUMMARY}"

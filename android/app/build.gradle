@@ -1,0 +1,175 @@
+plugins {
+    id "com.android.application"
+    id "dev.flutter.flutter-gradle-plugin"
+
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty('flutter.versionCode')
+if (flutterVersionCode == null) {
+    flutterVersionCode = '1'
+}
+
+def flutterVersionName = localProperties.getProperty('flutter.versionName')
+if (flutterVersionName == null) {
+    flutterVersionName = '1.0'
+}
+
+def minAndroidSdkVersion = 24
+def compileAndroidSdkVersion = 36
+def targetAndroidSdkVersion = 36
+
+// Initialize a new Properties() object called keystoreProperties.
+def debugKeystoreProperties = new Properties()
+debugKeystoreProperties.load(new FileInputStream(rootProject.file("extras/keystores/debug.properties")))
+
+// Release signing is optional so local builds and gradle sync work without a
+// private key. Priority: ANDROID_RELEASE_* environment variables (CI secrets),
+// then the gitignored extras/keystores/release.properties. With neither,
+// release builds fail at signing instead of falling back to the public debug key.
+def releaseKeystoreProperties = new Properties()
+def releaseKeystorePropertiesFile = rootProject.file("extras/keystores/release.properties")
+if (releaseKeystorePropertiesFile.exists()) {
+    releaseKeystoreProperties.load(new FileInputStream(releaseKeystorePropertiesFile))
+}
+def releaseKeystoreFileFromEnv = System.getenv("ANDROID_RELEASE_KEYSTORE_FILE")
+
+android {
+    compileSdkVersion compileAndroidSdkVersion
+    ndkVersion flutter.ndkVersion
+    flavorDimensions "env"
+    namespace "com.example.fluttertemplate"
+
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+        // Profile smoke builds share production's launcher assets, not its signing.
+        productionProfile {
+            res.srcDirs += 'src/productionRelease/res'
+        }
+    }
+
+    signingConfigs {
+        debug {
+            keyAlias debugKeystoreProperties['keyAlias']
+            keyPassword debugKeystoreProperties['keyPassword']
+            storeFile file(debugKeystoreProperties['storeFile'])
+            storePassword debugKeystoreProperties['storePassword']
+        }
+        release {
+            if (releaseKeystoreFileFromEnv) {
+                storeFile file(releaseKeystoreFileFromEnv)
+                storePassword System.getenv("ANDROID_RELEASE_STORE_PASSWORD")
+                keyAlias System.getenv("ANDROID_RELEASE_KEY_ALIAS")
+                keyPassword System.getenv("ANDROID_RELEASE_KEY_PASSWORD")
+            } else if (releaseKeystoreProperties['storeFile']) {
+                keyAlias releaseKeystoreProperties['keyAlias']
+                keyPassword releaseKeystoreProperties['keyPassword']
+                storeFile file(releaseKeystoreProperties['storeFile'])
+                storePassword releaseKeystoreProperties['storePassword']
+            }
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.example.fluttertemplate"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://docs.flutter.dev/deployment/android#reviewing-the-gradle-build-configuration.
+        minSdkVersion minAndroidSdkVersion
+        targetSdkVersion targetAndroidSdkVersion
+        versionCode flutterVersionCode.toInteger()
+        versionName flutterVersionName
+        multiDexEnabled true
+        testInstrumentationRunner "pl.leancode.patrol.PatrolJUnitRunner"
+        testInstrumentationRunnerArguments clearPackageData: "true"
+    }
+
+    productFlavors {
+        develop {
+            dimension "env"
+            applicationIdSuffix ".develop"
+            versionNameSuffix "-develop"
+            flutter.target = "lib/main_develop.dart"
+        }
+        staging {
+            dimension "env"
+            applicationIdSuffix ".staging"
+            versionNameSuffix "-staging"
+            flutter.target = "lib/main_staging.dart"
+        }
+        production {
+            dimension "env"
+            flutter.target = "lib/main_production.dart"
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+
+            // Comment this when testing dynamic links.
+            applicationIdSuffix = ".debug"
+        }
+        profile {
+            signingConfig signingConfigs.debug
+
+            // Profile builds are debuggable. Flutter 3.44 copies this setting
+            // into Android plugin library profile variants, and minifying those
+            // libraries can remove GeneratedPluginRegistrant entry points.
+            // Keep release shrinking enabled in the separate release build type.
+            minifyEnabled false
+            shrinkResources false
+
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        release {
+            signingConfig signingConfigs.release
+
+            minifyEnabled true
+            shrinkResources true
+
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+           
+            ndk {
+                debugSymbolLevel 'FULL'
+            }
+
+
+        }
+    }
+
+    testOptions {
+        execution "ANDROIDX_TEST_ORCHESTRATOR"
+    }
+}
+
+flutter {
+    source '../..'
+}
+
+dependencies {
+    implementation 'com.google.android.material:material:1.13.0-alpha12'
+    androidTestUtil "androidx.test:orchestrator:1.5.1"
+    coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.1.5'
+}
+
