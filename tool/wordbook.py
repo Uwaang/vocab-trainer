@@ -1,6 +1,6 @@
 """Wordbook data pipeline: plan generation batches, validate them, build the app asset.
 
-The rules for writing batch files are in docs/WORDBOOK_DATA.md.
+The rules for writing batch files are in docs/PROJECT_GUIDELINES.md, section "Wordbook Data".
 
     python3 tool/wordbook.py plan  [--size 40]   # list words that still need generating
     python3 tool/wordbook.py check FILE ...      # validate generated batch files

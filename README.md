@@ -40,12 +40,11 @@ The app exposes example Home, Events, Profile and Debug Tools screens. Productio
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | AI agent working rules and documentation ownership |
 | [Project overview](docs/PROJECT_OVERVIEW.md) | Repository map, startup and feature inventory |
-| [Project guidelines](docs/PROJECT_GUIDELINES.md) | Implementation conventions and test practices |
+| [Project guidelines](docs/PROJECT_GUIDELINES.md) | Implementation conventions, test practices and wordbook data rules |
 | [Project setup](docs/PROJECT_SETUP.md) | App icons, splash, rebranding and signing setup |
 | [CI and publication](docs/CI.md) | GitHub-hosted builds, conditional runtime QA and public/private boundaries |
 | [Runtime QA](docs/QA.md) | Web and Android optional smoke checks, live-test boundaries |
 | [Supabase-first setup](docs/SUPABASE_FIRST.md) | Public configuration, Auth sessions, OAuth boundaries and one-time evidence |
-| [Wordbook data](docs/WORDBOOK_DATA.md) | Vocabulary sources and license, batch format, sentence-writing rules and build pipeline |
 
 Documentation belongs under `docs/` except these two root entrypoints (`README.md` and `AGENTS.md`). Tool-required files such as `.agents/skills/**/SKILL.md` are exceptions. Prefer revising the existing canonical guide over adding a separate README near a feature.
 
