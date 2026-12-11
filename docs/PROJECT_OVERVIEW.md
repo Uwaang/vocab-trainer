@@ -34,7 +34,8 @@ The Debug Tools page includes local widgets, dialogs, typography, theme colors a
 - `lib/common/`: reusable UI pieces, exceptions, extensions, auth use cases and validators.
 - `lib/features/`: screens and their Riverpod state.
 - `project_setup/`: app identity, icon and splash customizer.
-- `tool/`: non-secret CI fixtures and native packaging helpers.
+- `tool/`: non-secret CI fixtures, native packaging helpers and the wordbook data pipeline (`wordbook.py`, sources and generated batches under `tool/wordbook/`).
+- `assets/data/wordbooks/`: built vocabulary data shipped with the app; see [Wordbook data](WORDBOOK_DATA.md).
 - `qa/` and `test/`: mock/runtime and unit/widget tests.
 - `.github/workflows/`: quality, 7-target compile CI, JS/WASM runtime smoke and mock-only Pages previews.
 
@@ -54,4 +55,4 @@ Real Supabase OAuth E2E was validated for Google on a local Flutter Web QA build
 
 Keep the original STRV license and attribution in `LICENSE` and `README.md`. Compatibility with obsolete STRV packages, APIs, Firebase tooling, notification scaffolds and distribution files is not a project goal.
 
-For details, see [CI](CI.md), [QA](QA.md), [Supabase setup](SUPABASE_FIRST.md), and [Project setup](PROJECT_SETUP.md).
+For details, see [CI](CI.md), [QA](QA.md), [Supabase setup](SUPABASE_FIRST.md), [Project setup](PROJECT_SETUP.md), and [Wordbook data](WORDBOOK_DATA.md).
