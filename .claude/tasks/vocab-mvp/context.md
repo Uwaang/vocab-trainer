@@ -33,3 +33,32 @@ Android, web (품질 보장); iOS, macOS, Windows, Linux (CI 빌드 유지)
 ## Open Questions
 - 데이터 재생성에도 유지되는 안정적 의미·예문 ID 방식 (techspec에서 결정)
 - 디버그 도구 화면을 개발 빌드에만 남길지 (techspec에서 결정)
+
+## Technical Decisions (from techspec)
+
+### Key Architectural Decisions
+- State model: 기능별 `@riverpod` AsyncNotifier + Freezed 상태(학습 세션은 intro/question/feedback/summary 단계 유니온) + `EventNotifier` 일회성 이벤트
+- Learning engine: `lib/core/learning/` 순수 Dart(학습일 04:00, 채점·근접 오답, FSRS 래퍼 날 단위·학습 단계 없음, 일일 계획, 세션 큐·형제 미루기, 예문 선택, 경험치·연속 학습일·리그·배지 멱등 정산)
+- Data sources: 단어북은 `assets/data/wordbooks/nawl.json`을 rootBundle로 읽어 keepAlive 캐시; 학습 데이터는 sembast(IO 파일 / 웹 IndexedDB) 스토어 meta·card_states·review_logs(추가 전용)·daily_plans·badges; 테마는 기존 SharedPreferences
+- Content IDs: 의미 `{lemma}:{key}`, 예문 `{senseId}:{sha1(en)[:10]}` — 배치에 의미 `key` 필수(일요일 생성 전 파이프라인 변경)
+- Navigation: Landing(온보딩 여부만) → Onboarding | Root 탭(Home, Wordbook, Stats, Settings); 전체 화면 StudySession; WordDetail(lemma); Attribution; DebugTools는 develop·staging만; Authentication 라우트 유지·흐름 분리; events·event_detail·profile 제거; RootPage 세션 확인과 deepLinkBuilder 리다이렉트 제거
+- Localization: 단일 로캘 ko(app_ko.arb 템플릿으로 전환)
+
+### Files to Create
+- core/learning/{study_day,answer_grader,fsrs_scheduler,daily_planner,queue_builder,example_picker,rewards}.dart
+- core/tts/tts_service.dart (+ flutter/noop 구현)
+- core/database/app_database.dart (+ _io/_web), core/database/learning_stores.dart
+- common/data/entity/wordbook/*.dart, common/data/entity/learning/*.dart
+- common/data/enum/{review_rating,question_kind,league_tier,badge_id,speech_rate}.dart
+- common/usecase/wordbook/load_wordbook_use_case.dart
+- common/usecase/learning/{submit_answer,ensure_daily_plan,settle_day,build_session,export_backup,import_backup,reset_learning,update_settings,complete_onboarding}_use_case.dart
+- common/provider/{learning_settings,today_summary,gamification,tts}_provider.dart
+- features/{onboarding,study_session,wordbook,word_detail,stats,settings,settings/attribution}/ (page, page_content, state, event)
+- features/home/* 재작성, features/root/root_page.dart 탭 교체, features/landing/landing_page.dart 단순화
+
+### New Packages Needed
+- fsrs ^2.0.1 — FSRS 스케줄러(MIT, 순수 Dart, 웹 포함)
+- sembast ^3.10.2, sembast_web ^2.4.7 — 로컬 DB(IO 파일, 웹 IndexedDB)
+- flutter_tts ^4.2.5 — 예문 듣기(Linux 미지원 → Noop)
+- file_picker — 백업 내보내기/가져오기
+- uuid ^4.7.0 — 프로필·학습 로그 ID
