@@ -62,3 +62,11 @@ Android, web (품질 보장); iOS, macOS, Windows, Linux (CI 빌드 유지)
 - flutter_tts ^4.2.5 — 예문 듣기(Linux 미지원 → Noop)
 - file_picker — 백업 내보내기/가져오기
 - uuid ^4.7.0 — 프로필·학습 로그 ID
+
+## Tasks (from tasks breakdown)
+
+### Task Count and Phases
+13 tasks across 4 phases: Pipeline Prerequisite (1), Foundation (5), Core Implementation (5), Integration + Docs (2)
+
+### Dependency Shape
+Phase 0 (Task 0, pipeline) runs independently; Foundation tasks 1→2→{3‖4}→5 must all complete before Core tasks; Core tasks 6→{7‖8‖9‖10} run in parallel after Task 6 (navigation skeleton); Integration Tasks 11→12 require Tasks 7 and 10 respectively.
