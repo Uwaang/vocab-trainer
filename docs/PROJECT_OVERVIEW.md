@@ -1,13 +1,14 @@
-# Flutter Template — Project Overview
+# Vocab Trainer — Project Overview
 
-This document reflects the current GitHub `main` architecture. The template is a lean starting point rather than an STRV-compatible application.
+This document reflects the current architecture. The app is a local-first English vocabulary trainer (NAWL academic words, Korean UI) built on a lean Flutter template derived from STRV.
 
 ## Stack and scope
 - Flutter SDK pinned in `.fvmrc`; Android, iOS, Web JS/WASM, Linux, Windows and macOS compile targets.
 - Material 3 with shared color and type themes, Flutter's native widgets and reusable example components.
-- Riverpod with code generation, Freezed, AutoRoute, and SharedPreferences for simple local UI state.
+- Riverpod with code generation, Freezed, AutoRoute, SharedPreferences for simple local UI state, and sembast (IndexedDB on Web) for learning records.
+- Learning engine: FSRS scheduling (`fsrs`), optional text-to-speech (`flutter_tts`) and JSON backup files (`file_picker`). Everything works offline and without an account.
 - Optional Supabase Auth using a public project URL and publishable key. Google/Apple use Supabase OAuth; native/desktop callbacks need independent real-device verification.
-- No bundled REST API/backend, profile database/CRUD, push/local notification service, threat detection, external analytics or store release pipeline. An opt-in tag workflow can publish a signed Android APK to GitHub Releases for Obtainium.
+- No bundled REST API/backend, server database/CRUD, push/local notification service, threat detection, external analytics or store release pipeline. An opt-in tag workflow can publish a signed Android APK to GitHub Releases for Obtainium.
 
 ## Starting the app
 Entry points `lib/main_develop.dart`, `lib/main_staging.dart`, and `lib/main_production.dart` call `setupApp`:
@@ -19,19 +20,25 @@ Entry points `lib/main_develop.dart`, `lib/main_staging.dart`, and `lib/main_pro
 Neither secret keys nor real Supabase credentials are injected by public CI. `tool/create_ci_env.dart` writes only empty placeholders for mock builds.
 
 ## Main screens and routes
-- `LandingRoute`: checks restored Supabase session and routes to authentication or the tab shell.
-- `AuthenticationRoute`: Google, Apple and anonymous sign-in with configured Supabase, or Mock Sign In without configuration.
-- `RootRoute`: adaptive Home, Events and Profile tabs.
-- `EventDetailRoute` and `DebugToolsRoute`: illustrative navigation and Material 3 component examples.
+- `LandingRoute`: loads the wordbook and learning settings, then opens onboarding on first launch or the tab shell.
+- `OnboardingRoute`: picks the start band of the wordbook.
+- `RootRoute`: adaptive tabs — Home (daily goal ring, streak, weekly league), Wordbook (band filter, search, learning status), Stats (14-day chart, accuracy, league history, badges) and Settings (study options, theme, backup/import/reset, attribution).
+- `StudySessionRoute`: full-screen session — new-sense intro, blank-fill or meaning question, feedback with retype after a wrong answer, end-of-session retries and a summary.
+- `WordDetailRoute` (`lemma`): senses, card state, recall probability and an example per sense.
+- `AttributionRoute`: wordbook source and license (CC BY-SA 4.0) and open-source licenses.
+- `AuthenticationRoute`: kept for future sign-in and sync; not reachable from the MVP flow.
+- `DebugToolsRoute`: Material 3 component examples, linked from Settings in develop and staging only.
 
 The Debug Tools page includes local widgets, dialogs, typography, theme colors and layout diagnostics. It does not request notification permissions or call remote placeholder endpoints.
 
 ## Repository map
 - `lib/app/`: app initialization, platform setup, theme and routing.
 - `lib/core/supabase/`: auth/client initialization and callback URL handling.
-- `lib/core/database/`: SharedPreferences-backed local UI cache.
+- `lib/core/database/`: SharedPreferences-backed local UI cache and the sembast learning store (`LearningStore`: profile, settings, card states, review logs, daily plans, gamification, badges).
+- `lib/core/learning/`: pure learning logic — study day (04:00 boundary), answer grading, FSRS wrapper, daily plan and session queue, example rotation, word status and rewards.
+- `lib/core/tts/`: text-to-speech service with a silent fallback.
 - `lib/core/riverpod/`: event and async state helpers.
-- `lib/common/`: reusable UI pieces, exceptions, extensions, auth use cases and validators.
+- `lib/common/`: reusable UI pieces, exceptions, extensions, entities, learning providers and use cases, auth use cases and validators.
 - `lib/features/`: screens and their Riverpod state.
 - `project_setup/`: app identity, icon and splash customizer.
 - `tool/`: non-secret CI fixtures, native packaging helpers and the wordbook data pipeline (`wordbook.py`, sources and generated batches under `tool/wordbook/`).

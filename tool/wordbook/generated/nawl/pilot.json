@@ -3,7 +3,7 @@
     "lemma": "absorb", "pos": "verb",
     "senses": [
       {
-        "ko": "흡수하다", "gloss": "to take in a liquid, gas, heat, or other substance",
+        "key": "take-in", "ko": "흡수하다", "gloss": "to take in a liquid, gas, heat, or other substance",
         "examples": [
           {"en": "Plants absorb water and nutrients through their roots.", "answer": "absorb", "ko": "식물은 뿌리를 통해 물과 영양분을 흡수한다.", "ko_hl": "흡수한다"},
           {"en": "Dark surfaces absorb more heat than light-colored ones.", "answer": "absorb", "ko": "어두운 표면은 밝은 색 표면보다 열을 더 많이 흡수한다.", "ko_hl": "흡수한다"},
@@ -14,7 +14,7 @@
         ]
       },
       {
-        "ko": "(정보·지식을) 받아들이다, 이해하다", "gloss": "to take in and understand information or ideas",
+        "key": "understand", "ko": "(정보·지식을) 받아들이다, 이해하다", "gloss": "to take in and understand information or ideas",
         "examples": [
           {"en": "It took me a while to absorb all the information in the lecture.", "answer": "absorb", "ko": "강의의 모든 정보를 받아들이는 데 시간이 좀 걸렸다.", "ko_hl": "받아들이는"},
           {"en": "Children absorb new languages remarkably quickly.", "answer": "absorb", "ko": "아이들은 새로운 언어를 놀라울 만큼 빨리 습득한다.", "ko_hl": "습득한다"},
@@ -30,7 +30,7 @@
     "lemma": "accumulate", "pos": "verb",
     "senses": [
       {
-        "ko": "쌓이다, 축적하다, 모으다", "gloss": "to gradually gather or increase in amount over time",
+        "key": "build-up", "ko": "쌓이다, 축적하다, 모으다", "gloss": "to gradually gather or increase in amount over time",
         "examples": [
           {"en": "Dust had accumulated on the old bookshelves.", "answer": "accumulated", "ko": "오래된 책장에 먼지가 쌓여 있었다.", "ko_hl": "쌓여 있었다"},
           {"en": "Over millions of years, layers of sediment accumulated at the bottom of the lake.", "answer": "accumulated", "ko": "수백만 년에 걸쳐 호수 바닥에 퇴적물 층이 쌓였다.", "ko_hl": "쌓였다"},
@@ -46,7 +46,7 @@
     "lemma": "acute", "pos": "adjective",
     "senses": [
       {
-        "ko": "(상황이) 심각한, (병이) 급성의", "gloss": "very serious or severe; (of an illness) developing suddenly",
+        "key": "severe", "ko": "(상황이) 심각한, (병이) 급성의", "gloss": "very serious or severe; (of an illness) developing suddenly",
         "examples": [
           {"en": "There is an acute shortage of clean water in the region.", "answer": "acute", "ko": "그 지역에는 깨끗한 물이 심각하게 부족하다.", "ko_hl": "심각하게"},
           {"en": "The patient was admitted with acute pain in the abdomen.", "answer": "acute", "ko": "환자는 복부의 급성 통증으로 입원했다.", "ko_hl": "급성"},
@@ -57,7 +57,7 @@
         ]
       },
       {
-        "ko": "(감각·지각이) 예민한, 날카로운", "gloss": "(of senses or perception) highly sensitive or sharp",
+        "key": "sharp", "ko": "(감각·지각이) 예민한, 날카로운", "gloss": "(of senses or perception) highly sensitive or sharp",
         "examples": [
           {"en": "Dogs have an acute sense of smell.", "answer": "acute", "ko": "개는 예민한 후각을 가지고 있다.", "ko_hl": "예민한"},
           {"en": "Owls rely on their acute hearing to hunt at night.", "answer": "acute", "ko": "올빼미는 예민한 청각에 의존해 밤에 사냥한다.", "ko_hl": "예민한"},
@@ -73,7 +73,7 @@
     "lemma": "adverse", "pos": "adjective",
     "senses": [
       {
-        "ko": "불리한, 부정적인, 해로운", "gloss": "having a harmful or unfavorable effect",
+        "key": "harmful", "ko": "불리한, 부정적인, 해로운", "gloss": "having a harmful or unfavorable effect",
         "examples": [
           {"en": "Doctors must report any adverse reactions to the new medication.", "answer": "adverse", "ko": "의사들은 신약에 대한 모든 이상 반응을 보고해야 한다.", "ko_hl": "이상"},
           {"en": "Adverse weather conditions delayed the launch.", "answer": "Adverse", "ko": "좋지 않은 기상 조건 때문에 발사가 지연되었다.", "ko_hl": "좋지 않은"},
@@ -89,7 +89,7 @@
     "lemma": "allocate", "pos": "verb",
     "senses": [
       {
-        "ko": "할당하다, 배분하다, 배정하다", "gloss": "to give or set aside something for a particular purpose or person",
+        "key": "assign", "ko": "할당하다, 배분하다, 배정하다", "gloss": "to give or set aside something for a particular purpose or person",
         "examples": [
           {"en": "The government allocated more funds to public education this year.", "answer": "allocated", "ko": "정부는 올해 공교육에 더 많은 자금을 배정했다.", "ko_hl": "배정했다"},
           {"en": "Each student is allocated a locker at the start of the semester.", "answer": "allocated", "ko": "학생들은 학기 초에 각자 사물함을 하나씩 배정받는다.", "ko_hl": "배정받는다"},
@@ -105,7 +105,7 @@
     "lemma": "arbitrary", "pos": "adjective",
     "senses": [
       {
-        "ko": "임의적인, 자의적인, 제멋대로인", "gloss": "based on random choice or personal whim rather than reason",
+        "key": "random-choice", "ko": "임의적인, 자의적인, 제멋대로인", "gloss": "based on random choice or personal whim rather than reason",
         "examples": [
           {"en": "The choice of starting point is arbitrary; any point on the circle will work.", "answer": "arbitrary", "ko": "시작점은 임의로 정해도 된다. 원 위의 어느 점이든 상관없다.", "ko_hl": "임의로"},
           {"en": "Critics argued that the decision was arbitrary and unfair.", "answer": "arbitrary", "ko": "비평가들은 그 결정이 자의적이고 불공정하다고 주장했다.", "ko_hl": "자의적이고"},
@@ -121,7 +121,7 @@
     "lemma": "assembly", "pos": "noun",
     "senses": [
       {
-        "ko": "의회, 집회, 총회", "gloss": "a group of people gathered together, especially to make laws or decisions",
+        "key": "gathering", "ko": "의회, 집회, 총회", "gloss": "a group of people gathered together, especially to make laws or decisions",
         "examples": [
           {"en": "The national assembly passed the new law last week.", "answer": "assembly", "ko": "국회는 지난주 새 법안을 통과시켰다.", "ko_hl": "국회"},
           {"en": "The school holds a general assembly every Monday morning.", "answer": "assembly", "ko": "그 학교는 매주 월요일 아침 전교 조회를 연다.", "ko_hl": "조회"},
@@ -132,7 +132,7 @@
         ]
       },
       {
-        "ko": "조립", "gloss": "the process of putting the parts of something together",
+        "key": "construction", "ko": "조립", "gloss": "the process of putting the parts of something together",
         "examples": [
           {"en": "The furniture comes with simple assembly instructions.", "answer": "assembly", "ko": "그 가구에는 간단한 조립 설명서가 들어 있다.", "ko_hl": "조립"},
           {"en": "Car assembly is now largely done by robots.", "answer": "assembly", "ko": "자동차 조립은 이제 대부분 로봇이 한다.", "ko_hl": "조립"},
@@ -148,7 +148,7 @@
     "lemma": "authority", "pos": "noun",
     "senses": [
       {
-        "ko": "권한, 권위", "gloss": "the power or right to give orders, make decisions, or be respected",
+        "key": "power", "ko": "권한, 권위", "gloss": "the power or right to give orders, make decisions, or be respected",
         "examples": [
           {"en": "Only the manager has the authority to approve refunds.", "answer": "authority", "ko": "환불을 승인할 권한은 관리자에게만 있다.", "ko_hl": "권한"},
           {"en": "Parents need to maintain some authority over young children.", "answer": "authority", "ko": "부모는 어린 자녀에게 어느 정도 권위를 유지할 필요가 있다.", "ko_hl": "권위"},
@@ -159,7 +159,7 @@
         ]
       },
       {
-        "ko": "(주로 복수) 당국", "gloss": "an official organization or government department with power to control something",
+        "key": "officials", "ko": "(주로 복수) 당국", "gloss": "an official organization or government department with power to control something",
         "examples": [
           {"en": "The authorities closed the road after the accident.", "answer": "authorities", "ko": "당국은 사고 후 도로를 폐쇄했다.", "ko_hl": "당국"},
           {"en": "Local authorities are responsible for collecting garbage.", "answer": "authorities", "ko": "지역 당국이 쓰레기 수거를 책임진다.", "ko_hl": "당국"},
@@ -175,7 +175,7 @@
     "lemma": "bulk", "pos": "noun",
     "senses": [
       {
-        "ko": "(the bulk of) 대부분", "gloss": "the main or largest part of something",
+        "key": "majority", "ko": "(the bulk of) 대부분", "gloss": "the main or largest part of something",
         "examples": [
           {"en": "The bulk of the work was completed by volunteers.", "answer": "bulk", "ko": "작업의 대부분은 자원봉사자들이 완료했다.", "ko_hl": "대부분"},
           {"en": "The bulk of the population lives near the coast.", "answer": "bulk", "ko": "인구의 대부분이 해안 근처에 산다.", "ko_hl": "대부분"},
@@ -186,7 +186,7 @@
         ]
       },
       {
-        "ko": "(in bulk) 대량(으로)", "gloss": "in large quantities, usually at a lower price",
+        "key": "large-quantity", "ko": "(in bulk) 대량(으로)", "gloss": "in large quantities, usually at a lower price",
         "examples": [
           {"en": "Rice is cheaper when you buy it in bulk.", "answer": "bulk", "ko": "쌀은 대량으로 사면 더 싸다.", "ko_hl": "대량으로"},
           {"en": "Restaurants usually order vegetables in bulk.", "answer": "bulk", "ko": "식당들은 보통 채소를 대량으로 주문한다.", "ko_hl": "대량으로"},
@@ -202,7 +202,7 @@
     "lemma": "spectrum", "pos": "noun",
     "senses": [
       {
-        "ko": "(빛의) 스펙트럼", "gloss": "the range of colors or wavelengths into which light or radiation can be separated",
+        "key": "light", "ko": "(빛의) 스펙트럼", "gloss": "the range of colors or wavelengths into which light or radiation can be separated",
         "examples": [
           {"en": "White light can be split into a spectrum of colors.", "answer": "spectrum", "ko": "백색광은 여러 색의 스펙트럼으로 나뉠 수 있다.", "ko_hl": "스펙트럼"},
           {"en": "Humans can see only a small part of the electromagnetic spectrum.", "answer": "spectrum", "ko": "인간은 전자기 스펙트럼의 작은 부분만 볼 수 있다.", "ko_hl": "스펙트럼"},
@@ -213,7 +213,7 @@
         ]
       },
       {
-        "ko": "(의견·특성 등의) 범위, 폭", "gloss": "a wide range of related ideas, opinions, or qualities",
+        "key": "range", "ko": "(의견·특성 등의) 범위, 폭", "gloss": "a wide range of related ideas, opinions, or qualities",
         "examples": [
           {"en": "The survey included people from across the political spectrum.", "answer": "spectrum", "ko": "그 설문 조사에는 정치 성향의 전 범위에 걸친 사람들이 포함되었다.", "ko_hl": "범위"},
           {"en": "The course covers a broad spectrum of topics in biology.", "answer": "spectrum", "ko": "그 강좌는 생물학의 폭넓은 주제를 다룬다.", "ko_hl": "폭넓은"},

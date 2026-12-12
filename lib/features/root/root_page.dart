@@ -1,7 +1,7 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_app/app/navigation/app_router.dart';
-import 'package:flutter_app/core/supabase/supabase_service.dart';
+import 'package:flutter_app/common/extension/build_context.dart';
 
 @RoutePage()
 class RootPage extends StatelessWidget {
@@ -11,20 +11,15 @@ class RootPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // A direct browser deep link to /root-route must not bypass real Auth.
-    // Supabase.initialize has restored persisted sessions before runApp.
-    if (SupabaseService.isConfigured) {
-      final session = SupabaseService.client.auth.currentSession;
-      if (session == null || session.isExpired) {
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (context.mounted) context.router.replaceAll([const LandingRoute()]);
-        });
-        return const SizedBox.shrink();
-      }
-    }
+    final destinations = [
+      (icon: Icons.home_outlined, selectedIcon: Icons.home, label: context.locale.navHome),
+      (icon: Icons.menu_book_outlined, selectedIcon: Icons.menu_book, label: context.locale.navWordbook),
+      (icon: Icons.insights_outlined, selectedIcon: Icons.insights, label: context.locale.navStats),
+      (icon: Icons.settings_outlined, selectedIcon: Icons.settings, label: context.locale.navSettings),
+    ];
 
     return AutoTabsRouter(
-      routes: const [HomeRoute(), EventsRoute(), ProfileRoute()],
+      routes: const [HomeRoute(), WordbookRoute(), StatsRoute(), SettingsRoute()],
       homeIndex: 0,
       builder: (context, child) {
         final tabsRouter = AutoTabsRouter.of(context);
@@ -45,22 +40,13 @@ class RootPage extends StatelessWidget {
                             selectedIndex: tabsRouter.activeIndex,
                             onDestinationSelected: tabsRouter.setActiveIndex,
                             labelType: NavigationRailLabelType.all,
-                            destinations: const [
-                              NavigationRailDestination(
-                                icon: Icon(Icons.home_outlined),
-                                selectedIcon: Icon(Icons.home),
-                                label: Text('Home'),
-                              ),
-                              NavigationRailDestination(
-                                icon: Icon(Icons.event_outlined),
-                                selectedIcon: Icon(Icons.event),
-                                label: Text('Events'),
-                              ),
-                              NavigationRailDestination(
-                                icon: Icon(Icons.person_outline),
-                                selectedIcon: Icon(Icons.person),
-                                label: Text('Profile'),
-                              ),
+                            destinations: [
+                              for (final d in destinations)
+                                NavigationRailDestination(
+                                  icon: Icon(d.icon),
+                                  selectedIcon: Icon(d.selectedIcon),
+                                  label: Text(d.label),
+                                ),
                             ],
                           ),
                         ),
@@ -74,22 +60,9 @@ class RootPage extends StatelessWidget {
                   : NavigationBar(
                       selectedIndex: tabsRouter.activeIndex,
                       onDestinationSelected: tabsRouter.setActiveIndex,
-                      destinations: const [
-                        NavigationDestination(
-                          icon: Icon(Icons.home_outlined),
-                          selectedIcon: Icon(Icons.home),
-                          label: 'Home',
-                        ),
-                        NavigationDestination(
-                          icon: Icon(Icons.event_outlined),
-                          selectedIcon: Icon(Icons.event),
-                          label: 'Events',
-                        ),
-                        NavigationDestination(
-                          icon: Icon(Icons.person_outline),
-                          selectedIcon: Icon(Icons.person),
-                          label: 'Profile',
-                        ),
+                      destinations: [
+                        for (final d in destinations)
+                          NavigationDestination(icon: Icon(d.icon), selectedIcon: Icon(d.selectedIcon), label: d.label),
                       ],
                     ),
             );

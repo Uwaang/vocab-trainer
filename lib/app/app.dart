@@ -61,21 +61,17 @@ class App extends ConsumerWidget {
     final themeProvider = ref.watch(themeModeProvider);
 
     return MaterialApp.router(
-      title: 'Flutter Template',
+      onGenerateTitle: (context) => AppLocalizations.of(context)!.appName,
       theme: AppTheme.getThemeData(brightness: Brightness.light),
       darkTheme: AppTheme.getThemeData(brightness: Brightness.dark),
       themeMode: themeProvider.value ?? ThemeMode.system,
+      locale: const Locale('ko'),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       routerConfig: appRouter.config(
-        // Fresh browser entries to protected tabs must check the restored
-        // Supabase session before RootRoute can be displayed.
-        deepLinkBuilder: (link) {
-          if (link.path == '/root-route' || link.path.startsWith('/root-route/')) {
-            return const DeepLink([LandingRoute()]);
-          }
-          return link;
-        },
+        // Browser entries to inner routes (for example a reload) start at the landing page,
+        // which checks onboarding and loads the learning data first.
+        deepLinkBuilder: (_) => const DeepLink([LandingRoute()]),
       ),
       builder: (context, child) {
         if (AppPlatform.isWeb) {

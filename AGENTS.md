@@ -8,9 +8,9 @@ Use this file as the entrypoint for automated work in this repository.
 3. `README.md` for the current quick start and links to detailed guides.
 
 ## Repo Summary
-- This is a Flutter template, not a fully productized app.
+- This is a local-first English vocabulary trainer (Korean UI, NAWL wordbook) built on a Flutter template; it is an MVP, not a store-released app.
 - Core stack: `flutter_riverpod`, `riverpod_annotation`, `freezed`, `json_serializable`, `auto_route`, Material 3, Supabase Auth (`supabase_flutter`), and FVM-managed Flutter.
-- The app includes example features, navigation, theming, codegen, and localization; unused REST, analytics, notification, RASP, and release scaffolding was removed.
+- The app includes the learning features (onboarding, home, study session, wordbook, stats, settings), navigation, theming, codegen, and Korean-only localization; unused REST, analytics, notification, RASP, and release scaffolding was removed.
 - Some integrations are intentionally scaffolded but not fully enabled yet. Check `lib/app/setup/setup_app.dart` before assuming a service is active.
 
 ## Working Defaults
@@ -43,7 +43,7 @@ Use this file as the entrypoint for automated work in this repository.
 
 ## Safety Notes
 - Keep secrets in an external private store. Local `.env*` files are gitignored; CI-only environment fixtures contain no credentials. Never add secrets to commits, PRs, logs, or public artifacts.
-- Supabase Auth initializes only with a public project URL/key pair; without it, the first-screen mock is UI-only. Firebase Auth, Messaging, Analytics, Crashlytics and Remote Config are not active SDK integrations; local notification and freeRASP services are not bundled.
+- Supabase Auth initializes only with a public project URL/key pair, and its sign-in screen is not reachable from the MVP flow; learning data stays in the local database. Firebase Auth, Messaging, Analytics, Crashlytics and Remote Config are not active SDK integrations; local notification and freeRASP services are not bundled.
 - CI builds compile-only unsigned/synthetic platform artifacts. The only signed output is the opt-in `.github/workflows/release-android.yml` (GitHub Releases APK for Obtainium), which runs on `vX.Y.Z` tags only when the repository owner has configured `ANDROID_RELEASE_*` secrets. Never create or push release tags, or change signing, without explicit authorization; store distribution remains out of scope.
 
 ## Documentation Ownership (mandatory)

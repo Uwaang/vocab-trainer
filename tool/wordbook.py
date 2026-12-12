@@ -8,6 +8,7 @@ The rules for writing batch files are in docs/PROJECT_GUIDELINES.md, section "Wo
 """
 import argparse
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -20,6 +21,7 @@ ASSET_PATH = ROOT / 'assets/data/wordbooks/nawl.json'
 
 EXAMPLES_PER_SENSE = 6
 MAX_SENSES = 3
+KEY_RE = re.compile(r'^[a-z]+(-[a-z]+){0,2}$')
 POS = {'noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction'}
 
 META = {
@@ -49,6 +51,12 @@ def load_nawl(source_dir=SOURCE_DIR):
     }
 
 
+def example_id(sense_id, en):
+    """Stable example id: the sense id plus a hash of the normalised sentence."""
+    normalised = ' '.join(en.lower().split())
+    return f'{sense_id}:{hashlib.sha1(normalised.encode("utf-8")).hexdigest()[:10]}'
+
+
 def _occurrences(word, text):
     return [m.start() for m in re.finditer(rf'(?<![A-Za-z]){re.escape(word)}(?![A-Za-z])', text)]
 
@@ -75,14 +83,20 @@ def validate(entries, nawl, label=''):
         if not 1 <= len(senses_in) <= MAX_SENSES:
             errors.append(f'{prefix}{lemma}: needs 1-{MAX_SENSES} senses, has {len(senses_in)}')
         allowed = {w.lower() for w in nawl[lemma]['forms']}
-        senses = []
+        senses, keys = [], set()
         for si, sense in enumerate(senses_in, 1):
-            sid = f'{lemma}#{si}'
+            key = sense.get('key')
+            if not isinstance(key, str) or not KEY_RE.match(key):
+                errors.append(f'{prefix}{lemma} sense {si}: key {key!r} must be 1-3 lowercase words joined by -')
+            elif key in keys:
+                errors.append(f'{prefix}{lemma} sense {si}: duplicate key {key!r}')
+            keys.add(key)
+            sid = f'{lemma}:{key}'
             if not sense.get('ko') or not sense.get('gloss'):
                 errors.append(f'{prefix}{sid}: ko and gloss are required')
             examples = []
             for ei, ex in enumerate(sense.get('examples') or [], 1):
-                eid = f'{sid}-{ei}'
+                eid = f'{sid} example {ei}'
                 en, answer, ko, hl = (ex.get(k, '') for k in ('en', 'answer', 'ko', 'ko_hl'))
                 hits = _occurrences(answer, en) if answer else []
                 if len(hits) != 1:
@@ -94,12 +108,15 @@ def validate(entries, nawl, label=''):
                     errors.append(f'{prefix}{eid}: ko_hl {hl!r} occurs {ko.count(hl) if hl else 0}x in ko')
                     continue
                 examples.append({
-                    'id': eid, 'en': en, 'answer': answer, 'answer_start': hits[0],
+                    'id': example_id(sid, en), 'en': en, 'answer': answer, 'answer_start': hits[0],
                     'ko': ko, 'ko_hl_start': ko.index(hl), 'ko_hl_len': len(hl),
                 })
             if len(examples) != EXAMPLES_PER_SENSE:
                 errors.append(f'{prefix}{sid}: needs {EXAMPLES_PER_SENSE} valid examples, has {len(examples)}')
-            senses.append({'id': sid, 'ko': sense.get('ko'), 'gloss': sense.get('gloss'), 'examples': examples})
+            senses.append({
+                'id': sid, 'key': key, 'lemma': lemma, 'ko': sense.get('ko'), 'gloss': sense.get('gloss'),
+                'examples': examples,
+            })
         words.append({'lemma': lemma, 'pos': entry.get('pos'), **nawl[lemma], 'senses': senses})
     return words, errors, warnings
 
@@ -124,7 +141,7 @@ def collect(generated_dir, nawl):
         seen_lemmas.add(word['lemma'])
         for sense in word.get('senses', []):
             for ex in sense['examples']:
-                key = ex['en'].lower()
+                key = ' '.join(ex['en'].lower().split())
                 if key in seen_en:
                     errors.append(f'{ex["id"]}: duplicate sentence {ex["en"]!r}')
                 seen_en.add(key)

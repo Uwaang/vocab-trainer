@@ -286,7 +286,7 @@ GEN_STATUS="SKIPPED"
             echo "  Makefile 'gen' target not found; falling back to inline codegen."
             fvm flutter gen-l10n \
                 --arb-dir "assets/localization" \
-                --template-arb-file "app_en.arb" \
+                --template-arb-file "app_ko.arb" \
                 --output-localization-file "app_localizations.gen.dart" \
                 --output-dir "lib/assets"
             fvm dart run build_runner build --delete-conflicting-outputs

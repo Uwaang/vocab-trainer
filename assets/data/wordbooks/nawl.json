@@ -16,12 +16,14 @@
    ],
    "senses": [
     {
-     "id": "authority#1",
+     "id": "authority:power",
+     "key": "power",
+     "lemma": "authority",
      "ko": "권한, 권위",
      "gloss": "the power or right to give orders, make decisions, or be respected",
      "examples": [
       {
-       "id": "authority#1-1",
+       "id": "authority:power:848b2b7858",
        "en": "Only the manager has the authority to approve refunds.",
        "answer": "authority",
        "answer_start": 25,
@@ -30,7 +32,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#1-2",
+       "id": "authority:power:7afe4c2a5e",
        "en": "Parents need to maintain some authority over young children.",
        "answer": "authority",
        "answer_start": 30,
@@ -39,7 +41,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#1-3",
+       "id": "authority:power:0a0fd056a7",
        "en": "She spoke with the authority of someone who had studied the subject for decades.",
        "answer": "authority",
        "answer_start": 19,
@@ -48,7 +50,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#1-4",
+       "id": "authority:power:f54d5ff2f2",
        "en": "The committee does not have the authority to change the rules.",
        "answer": "authority",
        "answer_start": 32,
@@ -57,7 +59,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#1-5",
+       "id": "authority:power:6700f60cf8",
        "en": "The teacher lost authority after the incident in class.",
        "answer": "authority",
        "answer_start": 17,
@@ -66,7 +68,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#1-6",
+       "id": "authority:power:b3f77afd95",
        "en": "Who gave you the authority to make this decision?",
        "answer": "authority",
        "answer_start": 17,
@@ -77,12 +79,14 @@
      ]
     },
     {
-     "id": "authority#2",
+     "id": "authority:officials",
+     "key": "officials",
+     "lemma": "authority",
      "ko": "(주로 복수) 당국",
      "gloss": "an official organization or government department with power to control something",
      "examples": [
       {
-       "id": "authority#2-1",
+       "id": "authority:officials:795df1468d",
        "en": "The authorities closed the road after the accident.",
        "answer": "authorities",
        "answer_start": 4,
@@ -91,7 +95,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#2-2",
+       "id": "authority:officials:404a581f73",
        "en": "Local authorities are responsible for collecting garbage.",
        "answer": "authorities",
        "answer_start": 6,
@@ -100,7 +104,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#2-3",
+       "id": "authority:officials:bce1d222d1",
        "en": "Health authorities warned the public about the virus.",
        "answer": "authorities",
        "answer_start": 7,
@@ -109,7 +113,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#2-4",
+       "id": "authority:officials:f9619ba115",
        "en": "The incident was reported to the authorities immediately.",
        "answer": "authorities",
        "answer_start": 33,
@@ -118,7 +122,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#2-5",
+       "id": "authority:officials:978f026591",
        "en": "Tax authorities are investigating the company.",
        "answer": "authorities",
        "answer_start": 4,
@@ -127,7 +131,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "authority#2-6",
+       "id": "authority:officials:bd2414893d",
        "en": "Authorities have not yet identified the cause of the fire.",
        "answer": "Authorities",
        "answer_start": 0,
@@ -151,12 +155,14 @@
    ],
    "senses": [
     {
-     "id": "spectrum#1",
+     "id": "spectrum:light",
+     "key": "light",
+     "lemma": "spectrum",
      "ko": "(빛의) 스펙트럼",
      "gloss": "the range of colors or wavelengths into which light or radiation can be separated",
      "examples": [
       {
-       "id": "spectrum#1-1",
+       "id": "spectrum:light:8f1eff7b4c",
        "en": "White light can be split into a spectrum of colors.",
        "answer": "spectrum",
        "answer_start": 32,
@@ -165,7 +171,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "spectrum#1-2",
+       "id": "spectrum:light:0c4181c7a1",
        "en": "Humans can see only a small part of the electromagnetic spectrum.",
        "answer": "spectrum",
        "answer_start": 56,
@@ -174,7 +180,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "spectrum#1-3",
+       "id": "spectrum:light:0cf0d988fa",
        "en": "A prism separates sunlight into its spectrum.",
        "answer": "spectrum",
        "answer_start": 36,
@@ -183,7 +189,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "spectrum#1-4",
+       "id": "spectrum:light:b6122df41d",
        "en": "Astronomers study the spectrum of a star to learn what it is made of.",
        "answer": "spectrum",
        "answer_start": 22,
@@ -192,7 +198,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "spectrum#1-5",
+       "id": "spectrum:light:4fdba3a786",
        "en": "Ultraviolet light lies just beyond the violet end of the visible spectrum.",
        "answer": "spectrum",
        "answer_start": 65,
@@ -201,7 +207,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "spectrum#1-6",
+       "id": "spectrum:light:f342aeddd1",
        "en": "Each chemical element produces a unique spectrum when heated.",
        "answer": "spectrum",
        "answer_start": 40,
@@ -212,12 +218,14 @@
      ]
     },
     {
-     "id": "spectrum#2",
+     "id": "spectrum:range",
+     "key": "range",
+     "lemma": "spectrum",
      "ko": "(의견·특성 등의) 범위, 폭",
      "gloss": "a wide range of related ideas, opinions, or qualities",
      "examples": [
       {
-       "id": "spectrum#2-1",
+       "id": "spectrum:range:cb9664990a",
        "en": "The survey included people from across the political spectrum.",
        "answer": "spectrum",
        "answer_start": 53,
@@ -226,7 +234,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "spectrum#2-2",
+       "id": "spectrum:range:7a442f1bb1",
        "en": "The course covers a broad spectrum of topics in biology.",
        "answer": "spectrum",
        "answer_start": 26,
@@ -235,7 +243,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "spectrum#2-3",
+       "id": "spectrum:range:342c512204",
        "en": "The new policy received support from a wide spectrum of groups.",
        "answer": "spectrum",
        "answer_start": 44,
@@ -244,7 +252,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "spectrum#2-4",
+       "id": "spectrum:range:d9d56835e2",
        "en": "At the other end of the spectrum, some students found the test too easy.",
        "answer": "spectrum",
        "answer_start": 24,
@@ -253,7 +261,7 @@
        "ko_hl_len": 6
       },
       {
-       "id": "spectrum#2-5",
+       "id": "spectrum:range:a53d31e0ce",
        "en": "Opinions on the issue span the entire spectrum from strong support to total opposition.",
        "answer": "spectrum",
        "answer_start": 38,
@@ -262,7 +270,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "spectrum#2-6",
+       "id": "spectrum:range:6620de0419",
        "en": "The museum attracts a wide spectrum of visitors, from children to retirees.",
        "answer": "spectrum",
        "answer_start": 27,
@@ -284,12 +292,14 @@
    ],
    "senses": [
     {
-     "id": "arbitrary#1",
+     "id": "arbitrary:random-choice",
+     "key": "random-choice",
+     "lemma": "arbitrary",
      "ko": "임의적인, 자의적인, 제멋대로인",
      "gloss": "based on random choice or personal whim rather than reason",
      "examples": [
       {
-       "id": "arbitrary#1-1",
+       "id": "arbitrary:random-choice:57f16a368d",
        "en": "The choice of starting point is arbitrary; any point on the circle will work.",
        "answer": "arbitrary",
        "answer_start": 32,
@@ -298,7 +308,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "arbitrary#1-2",
+       "id": "arbitrary:random-choice:25a300fb88",
        "en": "Critics argued that the decision was arbitrary and unfair.",
        "answer": "arbitrary",
        "answer_start": 37,
@@ -307,7 +317,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "arbitrary#1-3",
+       "id": "arbitrary:random-choice:c2bab46a2f",
        "en": "The rules seemed arbitrary to the new employees.",
        "answer": "arbitrary",
        "answer_start": 17,
@@ -316,7 +326,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "arbitrary#1-4",
+       "id": "arbitrary:random-choice:28ee60381f",
        "en": "The boundaries between the two categories are somewhat arbitrary.",
        "answer": "arbitrary",
        "answer_start": 55,
@@ -325,7 +335,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "arbitrary#1-5",
+       "id": "arbitrary:random-choice:eedc1109f9",
        "en": "Citizens must be protected from arbitrary arrest.",
        "answer": "arbitrary",
        "answer_start": 32,
@@ -334,7 +344,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "arbitrary#1-6",
+       "id": "arbitrary:random-choice:54eb859c47",
        "en": "The researchers assigned each sample an arbitrary number.",
        "answer": "arbitrary",
        "answer_start": 40,
@@ -357,12 +367,14 @@
    ],
    "senses": [
     {
-     "id": "acute#1",
+     "id": "acute:severe",
+     "key": "severe",
+     "lemma": "acute",
      "ko": "(상황이) 심각한, (병이) 급성의",
      "gloss": "very serious or severe; (of an illness) developing suddenly",
      "examples": [
       {
-       "id": "acute#1-1",
+       "id": "acute:severe:966901edf7",
        "en": "There is an acute shortage of clean water in the region.",
        "answer": "acute",
        "answer_start": 12,
@@ -371,7 +383,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "acute#1-2",
+       "id": "acute:severe:b9f8683d05",
        "en": "The patient was admitted with acute pain in the abdomen.",
        "answer": "acute",
        "answer_start": 30,
@@ -380,7 +392,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "acute#1-3",
+       "id": "acute:severe:ad8c7eee19",
        "en": "Housing problems became more acute as the city's population grew.",
        "answer": "acute",
        "answer_start": 29,
@@ -389,7 +401,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "acute#1-4",
+       "id": "acute:severe:4c109e7d7a",
        "en": "Acute infections usually develop quickly but last only a short time.",
        "answer": "Acute",
        "answer_start": 0,
@@ -398,7 +410,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "acute#1-5",
+       "id": "acute:severe:a71bbd8720",
        "en": "The economic crisis caused acute hardship for many families.",
        "answer": "acute",
        "answer_start": 27,
@@ -407,7 +419,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "acute#1-6",
+       "id": "acute:severe:efdc13baad",
        "en": "The need for reform is particularly acute in rural schools.",
        "answer": "acute",
        "answer_start": 36,
@@ -418,12 +430,14 @@
      ]
     },
     {
-     "id": "acute#2",
+     "id": "acute:sharp",
+     "key": "sharp",
+     "lemma": "acute",
      "ko": "(감각·지각이) 예민한, 날카로운",
      "gloss": "(of senses or perception) highly sensitive or sharp",
      "examples": [
       {
-       "id": "acute#2-1",
+       "id": "acute:sharp:451f763a97",
        "en": "Dogs have an acute sense of smell.",
        "answer": "acute",
        "answer_start": 13,
@@ -432,7 +446,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "acute#2-2",
+       "id": "acute:sharp:620b1dd528",
        "en": "Owls rely on their acute hearing to hunt at night.",
        "answer": "acute",
        "answer_start": 19,
@@ -441,7 +455,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "acute#2-3",
+       "id": "acute:sharp:02a9c31bf1",
        "en": "She made several acute observations about the novel's structure.",
        "answer": "acute",
        "answer_start": 17,
@@ -450,7 +464,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "acute#2-4",
+       "id": "acute:sharp:9625063fed",
        "en": "He has an acute awareness of his own limitations.",
        "answer": "acute",
        "answer_start": 10,
@@ -459,7 +473,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "acute#2-5",
+       "id": "acute:sharp:dad34464e3",
        "en": "Some animals have more acute vision than humans.",
        "answer": "acute",
        "answer_start": 23,
@@ -468,7 +482,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "acute#2-6",
+       "id": "acute:sharp:c94d20cd9b",
        "en": "Her acute sensitivity to noise made the open office difficult for her.",
        "answer": "acute",
        "answer_start": 4,
@@ -491,12 +505,14 @@
    ],
    "senses": [
     {
-     "id": "assembly#1",
+     "id": "assembly:gathering",
+     "key": "gathering",
+     "lemma": "assembly",
      "ko": "의회, 집회, 총회",
      "gloss": "a group of people gathered together, especially to make laws or decisions",
      "examples": [
       {
-       "id": "assembly#1-1",
+       "id": "assembly:gathering:08632006c1",
        "en": "The national assembly passed the new law last week.",
        "answer": "assembly",
        "answer_start": 13,
@@ -505,7 +521,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#1-2",
+       "id": "assembly:gathering:076554b18c",
        "en": "The school holds a general assembly every Monday morning.",
        "answer": "assembly",
        "answer_start": 27,
@@ -514,7 +530,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#1-3",
+       "id": "assembly:gathering:a7e1fc9ce9",
        "en": "Freedom of assembly is protected by the constitution.",
        "answer": "assembly",
        "answer_start": 11,
@@ -523,7 +539,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#1-4",
+       "id": "assembly:gathering:c4760e74a1",
        "en": "The assembly voted to approve the budget.",
        "answer": "assembly",
        "answer_start": 4,
@@ -532,7 +548,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#1-5",
+       "id": "assembly:gathering:f0f7b8c11b",
        "en": "Delegates from fifty countries attended the assembly in Geneva.",
        "answer": "assembly",
        "answer_start": 44,
@@ -541,7 +557,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#1-6",
+       "id": "assembly:gathering:e2bacfacce",
        "en": "Hundreds of people gathered in the square for a peaceful assembly.",
        "answer": "assembly",
        "answer_start": 57,
@@ -552,12 +568,14 @@
      ]
     },
     {
-     "id": "assembly#2",
+     "id": "assembly:construction",
+     "key": "construction",
+     "lemma": "assembly",
      "ko": "조립",
      "gloss": "the process of putting the parts of something together",
      "examples": [
       {
-       "id": "assembly#2-1",
+       "id": "assembly:construction:988b1d4347",
        "en": "The furniture comes with simple assembly instructions.",
        "answer": "assembly",
        "answer_start": 32,
@@ -566,7 +584,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#2-2",
+       "id": "assembly:construction:8e4e0d32fe",
        "en": "Car assembly is now largely done by robots.",
        "answer": "assembly",
        "answer_start": 4,
@@ -575,7 +593,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#2-3",
+       "id": "assembly:construction:6c5b367a60",
        "en": "The assembly of the telescope took several months.",
        "answer": "assembly",
        "answer_start": 4,
@@ -584,7 +602,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "assembly#2-4",
+       "id": "assembly:construction:55bb13a9ef",
        "en": "Workers on the assembly line repeat the same task all day.",
        "answer": "assembly",
        "answer_start": 15,
@@ -593,7 +611,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "assembly#2-5",
+       "id": "assembly:construction:69b5840ddf",
        "en": "Proteins are produced through the assembly of amino acids in a specific order.",
        "answer": "assembly",
        "answer_start": 34,
@@ -602,7 +620,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "assembly#2-6",
+       "id": "assembly:construction:784f29113a",
        "en": "Some assembly is required before the machine can be used.",
        "answer": "assembly",
        "answer_start": 5,
@@ -627,12 +645,14 @@
    ],
    "senses": [
     {
-     "id": "accumulate#1",
+     "id": "accumulate:build-up",
+     "key": "build-up",
+     "lemma": "accumulate",
      "ko": "쌓이다, 축적하다, 모으다",
      "gloss": "to gradually gather or increase in amount over time",
      "examples": [
       {
-       "id": "accumulate#1-1",
+       "id": "accumulate:build-up:d0bd2cbe5b",
        "en": "Dust had accumulated on the old bookshelves.",
        "answer": "accumulated",
        "answer_start": 9,
@@ -641,7 +661,7 @@
        "ko_hl_len": 6
       },
       {
-       "id": "accumulate#1-2",
+       "id": "accumulate:build-up:0b4d672207",
        "en": "Over millions of years, layers of sediment accumulated at the bottom of the lake.",
        "answer": "accumulated",
        "answer_start": 43,
@@ -650,7 +670,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "accumulate#1-3",
+       "id": "accumulate:build-up:c9701c921e",
        "en": "Scientists have accumulated a large body of evidence on the issue.",
        "answer": "accumulated",
        "answer_start": 16,
@@ -659,7 +679,7 @@
        "ko_hl_len": 6
       },
       {
-       "id": "accumulate#1-4",
+       "id": "accumulate:build-up:6b1ebec79b",
        "en": "Toxic chemicals can accumulate in the bodies of fish.",
        "answer": "accumulate",
        "answer_start": 20,
@@ -668,7 +688,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "accumulate#1-5",
+       "id": "accumulate:build-up:23c7c633be",
        "en": "He accumulated considerable wealth during his career.",
        "answer": "accumulated",
        "answer_start": 3,
@@ -677,7 +697,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "accumulate#1-6",
+       "id": "accumulate:build-up:d1142a9060",
        "en": "Small errors tend to accumulate when calculations are repeated many times.",
        "answer": "accumulate",
        "answer_start": 21,
@@ -699,12 +719,14 @@
    ],
    "senses": [
     {
-     "id": "adverse#1",
+     "id": "adverse:harmful",
+     "key": "harmful",
+     "lemma": "adverse",
      "ko": "불리한, 부정적인, 해로운",
      "gloss": "having a harmful or unfavorable effect",
      "examples": [
       {
-       "id": "adverse#1-1",
+       "id": "adverse:harmful:3d7147fb11",
        "en": "Doctors must report any adverse reactions to the new medication.",
        "answer": "adverse",
        "answer_start": 24,
@@ -713,7 +735,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "adverse#1-2",
+       "id": "adverse:harmful:6d328b9e16",
        "en": "Adverse weather conditions delayed the launch.",
        "answer": "Adverse",
        "answer_start": 0,
@@ -722,7 +744,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "adverse#1-3",
+       "id": "adverse:harmful:350f2496d5",
        "en": "The policy had an adverse impact on small businesses.",
        "answer": "adverse",
        "answer_start": 18,
@@ -731,7 +753,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "adverse#1-4",
+       "id": "adverse:harmful:16411fa0e2",
        "en": "Children living in poverty often face adverse circumstances.",
        "answer": "adverse",
        "answer_start": 38,
@@ -740,7 +762,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "adverse#1-5",
+       "id": "adverse:harmful:a13750f0ee",
        "en": "The study found no adverse effects from moderate exercise.",
        "answer": "adverse",
        "answer_start": 19,
@@ -749,7 +771,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "adverse#1-6",
+       "id": "adverse:harmful:5628281fdd",
        "en": "The company received adverse publicity after the scandal.",
        "answer": "adverse",
        "answer_start": 21,
@@ -774,12 +796,14 @@
    ],
    "senses": [
     {
-     "id": "absorb#1",
+     "id": "absorb:take-in",
+     "key": "take-in",
+     "lemma": "absorb",
      "ko": "흡수하다",
      "gloss": "to take in a liquid, gas, heat, or other substance",
      "examples": [
       {
-       "id": "absorb#1-1",
+       "id": "absorb:take-in:61749d20fe",
        "en": "Plants absorb water and nutrients through their roots.",
        "answer": "absorb",
        "answer_start": 7,
@@ -788,7 +812,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "absorb#1-2",
+       "id": "absorb:take-in:798bc05086",
        "en": "Dark surfaces absorb more heat than light-colored ones.",
        "answer": "absorb",
        "answer_start": 14,
@@ -797,7 +821,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "absorb#1-3",
+       "id": "absorb:take-in:1c9da5a582",
        "en": "The sponge absorbed most of the spilled coffee.",
        "answer": "absorbed",
        "answer_start": 11,
@@ -806,7 +830,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "absorb#1-4",
+       "id": "absorb:take-in:729ff97777",
        "en": "Oceans have absorbed roughly a quarter of the carbon dioxide released by humans.",
        "answer": "absorbed",
        "answer_start": 12,
@@ -815,7 +839,7 @@
        "ko_hl_len": 6
       },
       {
-       "id": "absorb#1-5",
+       "id": "absorb:take-in:eb2db5b27b",
        "en": "Certain minerals are absorbed more efficiently when taken with food.",
        "answer": "absorbed",
        "answer_start": 21,
@@ -824,7 +848,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "absorb#1-6",
+       "id": "absorb:take-in:cf28449347",
        "en": "The material is designed to absorb sound and reduce echoes in the room.",
        "answer": "absorb",
        "answer_start": 28,
@@ -835,12 +859,14 @@
      ]
     },
     {
-     "id": "absorb#2",
+     "id": "absorb:understand",
+     "key": "understand",
+     "lemma": "absorb",
      "ko": "(정보·지식을) 받아들이다, 이해하다",
      "gloss": "to take in and understand information or ideas",
      "examples": [
       {
-       "id": "absorb#2-1",
+       "id": "absorb:understand:670084c72b",
        "en": "It took me a while to absorb all the information in the lecture.",
        "answer": "absorb",
        "answer_start": 22,
@@ -849,7 +875,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "absorb#2-2",
+       "id": "absorb:understand:18a32c5ed4",
        "en": "Children absorb new languages remarkably quickly.",
        "answer": "absorb",
        "answer_start": 9,
@@ -858,7 +884,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "absorb#2-3",
+       "id": "absorb:understand:0754528aa8",
        "en": "Students need time to absorb complex theories before applying them.",
        "answer": "absorb",
        "answer_start": 22,
@@ -867,7 +893,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "absorb#2-4",
+       "id": "absorb:understand:5d122004c3",
        "en": "She read the report twice to fully absorb its conclusions.",
        "answer": "absorb",
        "answer_start": 35,
@@ -876,7 +902,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "absorb#2-5",
+       "id": "absorb:understand:4c80a9c0f4",
        "en": "Visitors cannot absorb everything in the museum in a single day.",
        "answer": "absorb",
        "answer_start": 16,
@@ -885,7 +911,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "absorb#2-6",
+       "id": "absorb:understand:7bcefcbb73",
        "en": "He was still absorbing the news when the phone rang again.",
        "answer": "absorbing",
        "answer_start": 13,
@@ -910,12 +936,14 @@
    ],
    "senses": [
     {
-     "id": "bulk#1",
+     "id": "bulk:majority",
+     "key": "majority",
+     "lemma": "bulk",
      "ko": "(the bulk of) 대부분",
      "gloss": "the main or largest part of something",
      "examples": [
       {
-       "id": "bulk#1-1",
+       "id": "bulk:majority:934287f51f",
        "en": "The bulk of the work was completed by volunteers.",
        "answer": "bulk",
        "answer_start": 4,
@@ -924,7 +952,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "bulk#1-2",
+       "id": "bulk:majority:6f04ff4b02",
        "en": "The bulk of the population lives near the coast.",
        "answer": "bulk",
        "answer_start": 4,
@@ -933,7 +961,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "bulk#1-3",
+       "id": "bulk:majority:70ee59986a",
        "en": "The bulk of the budget goes to salaries.",
        "answer": "bulk",
        "answer_start": 4,
@@ -942,7 +970,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "bulk#1-4",
+       "id": "bulk:majority:c82e46e485",
        "en": "The bulk of the evidence supports the theory.",
        "answer": "bulk",
        "answer_start": 4,
@@ -951,7 +979,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "bulk#1-5",
+       "id": "bulk:majority:555b7ca56f",
        "en": "The bulk of the damage occurred in the northern part of the city.",
        "answer": "bulk",
        "answer_start": 4,
@@ -960,7 +988,7 @@
        "ko_hl_len": 3
       },
       {
-       "id": "bulk#1-6",
+       "id": "bulk:majority:1d246005f5",
        "en": "Imports make up the bulk of the country's energy supply.",
        "answer": "bulk",
        "answer_start": 20,
@@ -971,12 +999,14 @@
      ]
     },
     {
-     "id": "bulk#2",
+     "id": "bulk:large-quantity",
+     "key": "large-quantity",
+     "lemma": "bulk",
      "ko": "(in bulk) 대량(으로)",
      "gloss": "in large quantities, usually at a lower price",
      "examples": [
       {
-       "id": "bulk#2-1",
+       "id": "bulk:large-quantity:ec8675a86f",
        "en": "Rice is cheaper when you buy it in bulk.",
        "answer": "bulk",
        "answer_start": 35,
@@ -985,7 +1015,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "bulk#2-2",
+       "id": "bulk:large-quantity:6a2238e4c9",
        "en": "Restaurants usually order vegetables in bulk.",
        "answer": "bulk",
        "answer_start": 40,
@@ -994,7 +1024,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "bulk#2-3",
+       "id": "bulk:large-quantity:c678b7de78",
        "en": "The company sells office supplies in bulk to schools.",
        "answer": "bulk",
        "answer_start": 37,
@@ -1003,7 +1033,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "bulk#2-4",
+       "id": "bulk:large-quantity:cdfa335740",
        "en": "Buying in bulk can reduce packaging waste.",
        "answer": "bulk",
        "answer_start": 10,
@@ -1012,7 +1042,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "bulk#2-5",
+       "id": "bulk:large-quantity:8b5f3bb4bf",
        "en": "Bulk orders are shipped within five business days.",
        "answer": "Bulk",
        "answer_start": 0,
@@ -1021,7 +1051,7 @@
        "ko_hl_len": 2
       },
       {
-       "id": "bulk#2-6",
+       "id": "bulk:large-quantity:8542b683ae",
        "en": "Grain is transported in bulk by ship.",
        "answer": "bulk",
        "answer_start": 24,
@@ -1046,12 +1076,14 @@
    ],
    "senses": [
     {
-     "id": "allocate#1",
+     "id": "allocate:assign",
+     "key": "assign",
+     "lemma": "allocate",
      "ko": "할당하다, 배분하다, 배정하다",
      "gloss": "to give or set aside something for a particular purpose or person",
      "examples": [
       {
-       "id": "allocate#1-1",
+       "id": "allocate:assign:c5fe69a72f",
        "en": "The government allocated more funds to public education this year.",
        "answer": "allocated",
        "answer_start": 15,
@@ -1060,7 +1092,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "allocate#1-2",
+       "id": "allocate:assign:7057e0c5aa",
        "en": "Each student is allocated a locker at the start of the semester.",
        "answer": "allocated",
        "answer_start": 16,
@@ -1069,7 +1101,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "allocate#1-3",
+       "id": "allocate:assign:60dc19dd49",
        "en": "Managers must decide how to allocate limited resources.",
        "answer": "allocate",
        "answer_start": 28,
@@ -1078,7 +1110,7 @@
        "ko_hl_len": 4
       },
       {
-       "id": "allocate#1-4",
+       "id": "allocate:assign:8bab6d2607",
        "en": "Ten minutes were allocated for questions after the presentation.",
        "answer": "allocated",
        "answer_start": 17,
@@ -1087,7 +1119,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "allocate#1-5",
+       "id": "allocate:assign:a84dc2e0c3",
        "en": "The land was allocated to farmers who had lost their homes in the flood.",
        "answer": "allocated",
        "answer_start": 13,
@@ -1096,7 +1128,7 @@
        "ko_hl_len": 5
       },
       {
-       "id": "allocate#1-6",
+       "id": "allocate:assign:ff874679d1",
        "en": "Researchers randomly allocated participants to two groups.",
        "answer": "allocated",
        "answer_start": 21,

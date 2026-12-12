@@ -42,7 +42,7 @@ jobs:
       - run: flutter pub get
       - run: dart run tool/create_ci_env.dart
       - run: dart format --output=none --set-exit-if-changed lib test integration_test tool
-      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_ko.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
       - run: dart run build_runner build --delete-conflicting-outputs
       - run: git diff --exit-code
       - run: flutter analyze
@@ -118,7 +118,7 @@ jobs:
           # plugins require 12.14. Keep production resolution unchanged here;
           # regenerate and commit the macOS lock on a macOS host separately.
           rm -f macos/Podfile.lock
-      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_ko.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
       - run: dart run build_runner build --delete-conflicting-outputs
       - name: Build and stage runtime files
         env:
