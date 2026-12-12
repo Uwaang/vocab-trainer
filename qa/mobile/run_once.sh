@@ -25,8 +25,8 @@ for attempt in $(seq 1 10); do
   sleep 10
   adb shell uiautomator dump /sdcard/qa-window.xml || true
   adb exec-out cat /sdcard/qa-window.xml > "$evidence/ui-hierarchy.xml" || true
-  if grep -q 'Mock Sign In' "$evidence/ui-hierarchy.xml"; then
-    echo "PASS: real Android authentication screen visible (after >= $((attempt * 10))s)"
+  if grep -q '시작하기' "$evidence/ui-hierarchy.xml"; then
+    echo "PASS: real Android onboarding screen visible (after >= $((attempt * 10))s)"
     found=1
     break
   fi
@@ -71,7 +71,7 @@ adb exec-out screencap -p > "$evidence/screenshot.png" || true
 adb logcat -d -v time | grep -Ei 'Flutter|Firebase|AndroidRuntime|FATAL EXCEPTION|FreeRASP|Talsec|SignIn|ANR' | tail -n 300 > "$evidence/logcat.txt" || true
 
 if [[ "$found" -ne 1 ]]; then
-  echo "FAIL: Mock Sign In not present after >= 100s" | tee "$evidence/result.txt"
+  echo "FAIL: onboarding start button not present after >= 100s" | tee "$evidence/result.txt"
   exit 1
 fi
-echo "PASS: Mock Sign In visible" | tee "$evidence/result.txt"
+echo "PASS: onboarding start button visible" | tee "$evidence/result.txt"

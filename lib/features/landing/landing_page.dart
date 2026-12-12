@@ -3,13 +3,13 @@ import 'dart:async';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_app/app/navigation/app_router.dart';
-import 'package:flutter_app/common/provider/current_user_state.dart';
-import 'package:flutter_app/common/usecase/authentication/sign_in_completion_use_case.dart';
+import 'package:flutter_app/common/provider/learning_settings_provider.dart';
+import 'package:flutter_app/common/usecase/wordbook/load_wordbook_use_case.dart';
 import 'package:flutter_app/core/flogger.dart';
-import 'package:flutter_app/core/supabase/supabase_service.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+/// Loads the wordbook and settings behind the splash screen, then opens onboarding or the tabs.
 @RoutePage()
 class LandingPage extends ConsumerStatefulWidget {
   const LandingPage({super.key});
@@ -31,28 +31,23 @@ class _LandingPageState extends ConsumerState<LandingPage> {
   }
 
   Future<void> _handleLandingPageNavigation() async {
-    // The SDK restores its locally stored session during initialize().
-    // Do not trust a cached mock profile when a real Supabase project is set.
-    if (SupabaseService.isConfigured) {
-      final session = SupabaseService.client.auth.currentSession;
-      if (session == null || session.isExpired) {
-        await ref.read(currentUserStateProvider.notifier).updateCurrentUser(null);
-      } else {
-        final user = await ref.read(signInCompletionUseCaseProvider.future);
-        await ref.read(currentUserStateProvider.notifier).updateCurrentUser(user);
-      }
+    var onboarded = false;
+    try {
+      final wordbook = ref.read(wordbookProvider.future);
+      onboarded = (await ref.read(learningSettingsProvider.future)).onboarded;
+      await wordbook;
+    } on Object catch (error, stackTrace) {
+      Flogger.e('[LandingPage] Loading learning data failed: $error', stackTrace: stackTrace);
     }
-
-    final currentUser = await ref.read(currentUserStateProvider.future);
     if (!mounted) return;
 
     FlutterNativeSplash.remove();
-    if (currentUser == null) {
-      Flogger.d('[LandingPage] Redirecting to Authentication page');
-      await context.replaceRoute(const AuthenticationRoute());
-    } else {
+    if (onboarded) {
       Flogger.d('[LandingPage] Redirecting to Root page');
       await context.replaceRoute(const RootRoute());
+    } else {
+      Flogger.d('[LandingPage] Redirecting to Onboarding page');
+      await context.replaceRoute(const OnboardingRoute());
     }
   }
 }

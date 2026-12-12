@@ -126,6 +126,10 @@ usual CI test run never performs a live sign-in.
 
 ### App session persistence — manual real-device or browser check
 
+> The vocabulary app does not route to `AuthenticationRoute` yet, so this check
+> (and `qa/web/live-auth.spec.js`, `qa/mobile/run_live_auth_once.sh`) applies
+> only once sign-in is wired back into the app flow.
+
 1. In the test project's dashboard, enable **Anonymous Sign-ins**. Copy the
    test project URL and *publishable* key into the local, gitignored `.env`
    and the flavor-specific `.env-production` used by the app. Do **not** commit either file.

@@ -14,7 +14,7 @@ gen: locale ## Regenerate source and localization.
 	@fvm dart run build_runner build --delete-conflicting-outputs
 
 locale:
-	@fvm flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+	@fvm flutter gen-l10n --arb-dir assets/localization --template-arb-file app_ko.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
 
 watch:
 	@fvm dart run build_runner watch --delete-conflicting-outputs

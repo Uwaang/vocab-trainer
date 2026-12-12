@@ -1,14 +1,17 @@
-# Flutter Template
+# Vocab Trainer
 
-Cross-platform Flutter application template adapted from STRV. **GitHub `main` is the canonical public source and CI entrypoint.** The current default backend integration is **Supabase Auth**. This is a starter project, not a production-ready app.
+An English vocabulary trainer in the style of blank-fill example quizzes: you read an English sentence with the target word blanked out and its Korean translation, then type the exact word form. Learning is per sense (word + meaning), scheduled with FSRS, and every review shows a different example. The UI is Korean; the first wordbook is the NAWL academic word list. It runs offline with local storage and no account.
+
+It is built on a cross-platform Flutter template adapted from STRV. **GitHub `main` is the canonical source and CI entrypoint.** Supabase Auth from the template is kept dormant for future sign-in and sync.
 
 ## Current capabilities
 
 - **Platforms:** Android, iOS, Web (JavaScript and WebAssembly), Windows, Linux and macOS. Hosted CI checks compilation across these platforms, **not** production distribution or interactive GUI readiness.
 - **Architecture:** Flutter, Riverpod, AutoRoute, Freezed/code generation, Material 3, theme/localization, shared UI components and example routes.
-- **Authentication:** Supabase anonymous Auth and session handling when a URL and publishable key are configured. Without both, the first-screen **Mock Sign In** is a UI-only demo.
-- **Not included:** application database schema, migrations or CRUD; Firebase Auth/Messaging/Crashlytics/Analytics/Remote Config as active SDKs; production signing; store deployment; verified Google/Apple OAuth on physical devices.
-- **Examples:** Home, Events, Profile, Debug Tools and authentication screens. No preconfigured notification, analytics, mobile threat-detection or proprietary REST API service.
+- **Learning:** onboarding with a start band, daily goal (new senses + due reviews), study sessions with hints, near-miss retry, retype after wrong answers and end-of-session retries, streak with freezes, a weekly league against your own past four weeks, badges, wordbook browser, stats, text-to-speech, and JSON backup/import.
+- **Authentication:** Supabase Auth code is kept but not reachable from the app flow until sign-in and sync are added.
+- **Not included:** server database schema, migrations or CRUD (learning records are local); Firebase Auth/Messaging/Crashlytics/Analytics/Remote Config as active SDKs; production signing; store deployment; verified Google/Apple OAuth on physical devices.
+- **Screens:** Onboarding, Home, Wordbook, Stats, Settings, Study session, Word detail, Attribution and (develop/staging only) Debug Tools. No preconfigured notification, analytics, mobile threat-detection or proprietary REST API service.
 
 ## Quick start
 
@@ -32,7 +35,7 @@ fvm flutter test
 
 For icons, splash screens and application renaming, use [Project setup](docs/PROJECT_SETUP.md). `make install` now only installs the pinned SDK and resolves dependencies.
 
-The app exposes example Home, Events, Profile and Debug Tools screens. Production signing, store distribution, analytics, notifications and custom REST APIs are intentionally **not bundled**; integrate them only when an application actually requires them.
+Production signing, store distribution, analytics, notifications and custom REST APIs are intentionally **not bundled**; integrate them only when an application actually requires them.
 
 ## Documentation
 
@@ -40,7 +43,7 @@ The app exposes example Home, Events, Profile and Debug Tools screens. Productio
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | AI agent working rules and documentation ownership |
 | [Project overview](docs/PROJECT_OVERVIEW.md) | Repository map, startup and feature inventory |
-| [Project guidelines](docs/PROJECT_GUIDELINES.md) | Implementation conventions and test practices |
+| [Project guidelines](docs/PROJECT_GUIDELINES.md) | Implementation conventions, test practices and wordbook data rules |
 | [Project setup](docs/PROJECT_SETUP.md) | App icons, splash, rebranding and signing setup |
 | [CI and publication](docs/CI.md) | GitHub-hosted builds, conditional runtime QA and public/private boundaries |
 | [Runtime QA](docs/QA.md) | Web and Android optional smoke checks, live-test boundaries |

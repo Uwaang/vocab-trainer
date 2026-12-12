@@ -5,4 +5,4 @@ appId: com.strv.flutter.template
 ---
 - launchApp:
     clearState: true
-- assertVisible: "Mock Sign In"
+- assertVisible: "시작하기"

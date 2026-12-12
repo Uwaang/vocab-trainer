@@ -30,6 +30,8 @@ dependencies:
 
   # Storage
   shared_preferences: ^2.5.4
+  sembast: ^3.10.2
+  sembast_web: ^2.4.7
 
   # Default backend and authentication
   supabase_flutter: ^2.18.3
@@ -61,6 +63,12 @@ dependencies:
   # Utility
   collection: 1.19.1
   crypto: ^3.0.7
+  uuid: ^4.7.0
+
+  # Learning
+  fsrs: ^2.0.1
+  flutter_tts: ^4.2.5
+  file_picker: ^13.6.1
 
 
 dev_dependencies:
@@ -123,3 +131,4 @@ flutter:
     - .env-development
     - assets/png/
     - assets/svg/
+    - assets/data/wordbooks/

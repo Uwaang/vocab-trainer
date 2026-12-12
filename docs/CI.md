@@ -52,7 +52,7 @@ This is **public, mock-only UI preview**, not production hosting. It reuses the 
 Workflow: `.github/workflows/android-runtime-smoke.yml`
 
 - **Manual `workflow_dispatch` only**. An Android emulator run is not a required PR or `main` merge gate.
-- Build a non-production profile APK, start an Android API 34 emulator, assert the rendered `Mock Sign In` screen and retain useful failure evidence.
+- Build a non-production profile APK, start an Android API 34 emulator, assert the rendered onboarding screen (`시작하기`) and retain useful failure evidence.
 - The Gradle preparation experiment uses `gradle/actions/setup-gradle@v6` with `cache-provider: basic` (open-source cache), replacing bespoke multi-mirror download and ZIP caching. The wrapper distribution remains version 8.14.3 and pins `distributionSha256Sum` in `android/gradle/wrapper/gradle-wrapper.properties`.
 - `setup-gradle` validates the wrapper JAR. The distribution SHA check is enforced separately by Gradle Wrapper.
 - **The simplified Gradle path is experimental until the emulator job succeeds**; restore the prior implementation if the old failure mode reappears. No auto-trigger is left on long-lived branches.

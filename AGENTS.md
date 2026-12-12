@@ -8,9 +8,9 @@ Use this file as the entrypoint for automated work in this repository.
 3. `README.md` for the current quick start and links to detailed guides.
 
 ## Repo Summary
-- This is a Flutter template, not a fully productized app.
+- This is a local-first English vocabulary trainer (Korean UI, NAWL wordbook) built on a Flutter template; it is an MVP, not a store-released app.
 - Core stack: `flutter_riverpod`, `riverpod_annotation`, `freezed`, `json_serializable`, `auto_route`, Material 3, Supabase Auth (`supabase_flutter`), and FVM-managed Flutter.
-- The app includes example features, navigation, theming, codegen, and localization; unused REST, analytics, notification, RASP, and release scaffolding was removed.
+- The app includes the learning features (onboarding, home, study session, wordbook, stats, settings), navigation, theming, codegen, and Korean-only localization; unused REST, analytics, notification, RASP, and release scaffolding was removed.
 - Some integrations are intentionally scaffolded but not fully enabled yet. Check `lib/app/setup/setup_app.dart` before assuming a service is active.
 
 ## Working Defaults
@@ -43,13 +43,14 @@ Use this file as the entrypoint for automated work in this repository.
 
 ## Safety Notes
 - Keep secrets in an external private store. Local `.env*` files are gitignored; CI-only environment fixtures contain no credentials. Never add secrets to commits, PRs, logs, or public artifacts.
-- Supabase Auth initializes only with a public project URL/key pair; without it, the first-screen mock is UI-only. Firebase Auth, Messaging, Analytics, Crashlytics and Remote Config are not active SDK integrations; local notification and freeRASP services are not bundled.
+- Supabase Auth initializes only with a public project URL/key pair, and its sign-in screen is not reachable from the MVP flow; learning data stays in the local database. Firebase Auth, Messaging, Analytics, Crashlytics and Remote Config are not active SDK integrations; local notification and freeRASP services are not bundled.
 - CI builds compile-only unsigned/synthetic platform artifacts. The only signed output is the opt-in `.github/workflows/release-android.yml` (GitHub Releases APK for Obtainium), which runs on `vX.Y.Z` tags only when the repository owner has configured `ANDROID_RELEASE_*` secrets. Never create or push release tags, or change signing, without explicit authorization; store distribution remains out of scope.
 
 ## Documentation Ownership (mandatory)
 - **Canonical human-readable documentation belongs in `docs/`.** The only documentation entrypoints at the repository root are `README.md` (overview and quick start) and `AGENTS.md` (agent instructions).
-- Before creating a document, check whether an existing `docs/` page covers the subject. **Update the existing page first.** Avoid scattered `README.md`, `NOTES.md`, implementation reports, and redundant summaries alongside feature/test code.
-- Maintain one source of truth per topic: `docs/PROJECT_OVERVIEW.md` for the repo map, `docs/PROJECT_GUIDELINES.md` for implementation rules, `docs/CI.md` for GitHub Actions CI and public-source boundaries, `docs/QA.md` for runtime smoke checks, `docs/SUPABASE_FIRST.md` for Auth setup, and `docs/PROJECT_SETUP.md` for app initialization and Android signing. Other documents should link to these instead of copying their content.
+- **Do not create new Markdown files.** Add new content as a section of the existing page that fits best (usually one of the canonical pages below), even when the topic is new. Create a new `.md` file only when the user explicitly asks for one or approves it first.
+- Before writing, check whether an existing `docs/` page already covers the subject and **update that content in place.** Avoid scattered `README.md`, `NOTES.md`, implementation reports, and redundant summaries alongside feature/test code.
+- Maintain one source of truth per topic: `docs/PROJECT_OVERVIEW.md` for the repo map, `docs/PROJECT_GUIDELINES.md` for implementation rules, `docs/CI.md` for GitHub Actions CI and public-source boundaries, `docs/QA.md` for runtime smoke checks, `docs/SUPABASE_FIRST.md` for Auth setup, and `docs/PROJECT_SETUP.md` for app initialization and Android signing. Wordbook data sources, license and writing rules are a section of `docs/PROJECT_GUIDELINES.md`. Other documents should link to these instead of copying their content.
 - When changing behavior, dependencies, CI, commands, or public setup, check whether the canonical documentation becomes inaccurate; update affected content **in the same change**. A code-only change that does not affect any documented contract needs no documentation edit.
 - For document moves/renames, update inbound links and delete superseded files. Do not preserve obsolete duplicated guidance merely as a stub.
 - Tool-required artifacts (for example `.claude/CLAUDE.md`, `.agents/skills/**/SKILL.md`, command definitions, code templates and configuration files) may remain at required paths. These are not permission to create independent narrative documentation elsewhere.
