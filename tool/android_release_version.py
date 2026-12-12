@@ -1,8 +1,9 @@
 """Map a vMAJOR.MINOR.PATCH release tag to Android versionName/versionCode.
 
-versionCode = MAJOR * 10,000,000 + MINOR * 10,000 + PATCH, so v1.0.0 keeps
-the template's existing pubspec build number 10000000 and every later
-stable tag installs over the previous one.
+versionCode = MAJOR * 10,000,000 + MINOR * 10,000 + PATCH, so every later
+stable tag installs over the previous one. Pre-1.0 tags such as v0.1.0 are
+allowed (versionCode 10000); v0.0.0 is rejected because Android needs a
+versionCode of at least 1.
 """
 
 import argparse
@@ -13,13 +14,15 @@ MAX_ANDROID_VERSION_CODE = 2_100_000_000
 
 
 def parse_release_tag(tag: str) -> tuple[str, int]:
-    match = re.fullmatch(r'v([1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', tag)
+    match = re.fullmatch(r'v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)', tag)
     if match is None:
         raise ValueError('Use a plain stable tag vMAJOR.MINOR.PATCH, such as v1.0.1')
     major, minor, patch = map(int, match.groups())
     if minor >= 1000 or patch >= 10000:
         raise ValueError('MINOR must be < 1000 and PATCH must be < 10000')
     version_code = major * 10_000_000 + minor * 10_000 + patch
+    if version_code < 1:
+        raise ValueError('v0.0.0 has no valid Android versionCode; start at v0.0.1 or later')
     if version_code > MAX_ANDROID_VERSION_CODE:
         raise ValueError('Android versionCode exceeds the supported limit')
     return f'{major}.{minor}.{patch}', version_code
