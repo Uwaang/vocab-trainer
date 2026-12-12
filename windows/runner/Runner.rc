@@ -94,7 +94,7 @@ BEGIN
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "보카 트레이너" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 Uwaang. All rights reserved." "\0"
-            VALUE "OriginalFilename", "template.exe" "\0"
+            VALUE "OriginalFilename", "vocab_trainer.exe" "\0"
             VALUE "ProductName", "보카 트레이너" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
