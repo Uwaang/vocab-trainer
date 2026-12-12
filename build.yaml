@@ -41,6 +41,8 @@ targets:
           - lib/core/analytics/analytics_manager.dart
           - lib/core/analytics/analytics_route_observer.dart
           - lib/core/database/shared_preferences.dart
+          - lib/core/database/app_database.dart
+          - lib/core/tts/tts_service.dart
           - lib/core/network/dio_provider.dart
           
           - lib/features/*_state.dart
@@ -50,6 +52,8 @@ targets:
       # Title: Json Serializable
       json_serializable|json_serializable:
         enabled: true
+        options:
+          explicit_to_json: true
         generate_for:
           - lib/common/data/dto/*_dto.dart
           - lib/common/data/dto/**/*_dto.dart

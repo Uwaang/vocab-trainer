@@ -7,17 +7,17 @@ is separate from the already-green hosted build and runtime smoke PRs.
 
 - Real anonymous Supabase Auth client sign-in, refresh-token session restoration,
   and local sign-out passed an opt-in Flutter SDK test:
-  [SDK run](https://github.com/Uwaang/flutter-template/actions/runs/42776324792).
+  [SDK run](https://github.com/Uwaang/vocab-trainer/actions/runs/42776324792).
 - A compiled Flutter Web browser session passed real anonymous login, full
   reload with session restored, sign-out, signed-out reload, and protected
-  route checks: [one-time Web E2E](https://github.com/Uwaang/flutter-template/actions/runs/42784400895).
+  route checks: [one-time Web E2E](https://github.com/Uwaang/vocab-trainer/actions/runs/42784400895).
 - An Android API 34 emulator passed real anonymous login, **app process
   relaunch** with session restored, logout, and signed-out relaunch:
-  [one-time Android E2E](https://github.com/Uwaang/flutter-template/actions/runs/42785429226).
+  [one-time Android E2E](https://github.com/Uwaang/vocab-trainer/actions/runs/42785429226).
 - Hosted quality plus all seven **compile-only** targets passed:
-  [platform matrix](https://github.com/Uwaang/flutter-template/actions/runs/42788052694).
+  [platform matrix](https://github.com/Uwaang/vocab-trainer/actions/runs/42788052694).
   Web JS and Web WASM compiled first-screen checks passed:
-  [Web runtime smoke](https://github.com/Uwaang/flutter-template/actions/runs/42788045284).
+  [Web runtime smoke](https://github.com/Uwaang/vocab-trainer/actions/runs/42788045284).
 - The temporary push-triggered live Web and Android test **workflows were
   removed after success**. Optional test scripts remain for explicitly
   authorized runs using a disposable project. Running them can create new
@@ -81,8 +81,8 @@ without a separate explicit decision.
 ## Native OAuth callback template
 
 For Android, iOS and macOS, the template registers the URI scheme
-`fluttertemplate` with host `login-callback`. Configure
-`SUPABASE_OAUTH_REDIRECT_URL=fluttertemplate://login-callback` in real
+`vocabtrainer` with host `login-callback`. Configure
+`SUPABASE_OAUTH_REDIRECT_URL=vocabtrainer://login-callback` in real
 local flavor environment files and add that exact URL to your Supabase Auth
 redirect allow list. A real Supabase project plus Google/Apple provider
 credentials are required for functional OAuth E2E validation.
@@ -126,6 +126,10 @@ usual CI test run never performs a live sign-in.
 
 ### App session persistence — manual real-device or browser check
 
+> The vocabulary app does not route to `AuthenticationRoute` yet, so this check
+> (and `qa/web/live-auth.spec.js`, `qa/mobile/run_live_auth_once.sh`) applies
+> only once sign-in is wired back into the app flow.
+
 1. In the test project's dashboard, enable **Anonymous Sign-ins**. Copy the
    test project URL and *publishable* key into the local, gitignored `.env`
    and the flavor-specific `.env-production` used by the app. Do **not** commit either file.
@@ -160,22 +164,22 @@ The existing Auth-state stream and session restoration determine success,
 2. **Supabase Authentication > URL Configuration > Redirect URLs** — add the
    *actual Flutter app return URLs* to this allow list. Keep these exact for
    release/staging; examples:
-   - `https://uwaang.github.io/flutter-template/` (main Pages root)
-   - `https://uwaang.github.io/flutter-template/previews/pr-N/`
+   - `https://uwaang.github.io/vocab-trainer/` (main Pages root)
+   - `https://uwaang.github.io/vocab-trainer/previews/pr-N/`
      (specific preview only, if running a separately authorized real-Auth
      preview; avoid granting all preview paths)
    - `http://localhost:8080/authentication` (only for a local Web path-route
      test on that port and route)
-   - `fluttertemplate://login-callback` (registered Android/iOS/macOS scheme)
+   - `vocabtrainer://login-callback` (registered Android/iOS/macOS scheme)
 3. **Flutter app `redirectTo`** — the use cases choose the current Web HTTP(S)
    origin + **pathname**, stripping any query and Flutter hash fragment, or
    `SUPABASE_OAUTH_REDIRECT_URL` on native. This preserves Pages' nested
-   `/flutter-template/previews/pr-N/` base path, rather than falling back
+   `/vocab-trainer/previews/pr-N/` base path, rather than falling back
    unintentionally to a Supabase Site URL for all apps.
 
 On Pages, Flutter uses hash routing, e.g.
-`https://uwaang.github.io/flutter-template/#/authentication`. Only the
-existing document path `https://uwaang.github.io/flutter-template/` belongs
+`https://uwaang.github.io/vocab-trainer/#/authentication`. Only the
+existing document path `https://uwaang.github.io/vocab-trainer/` belongs
 in the redirect allow list; `#/authentication` is a client-side fragment,
 not a route that GitHub Pages serves. Local SPA hosts may use path routing
 and need an `index.html` rewrite for direct-route refreshes.
@@ -211,9 +215,8 @@ and need an `index.html` rewrite for direct-route refreshes.
    provider credentials exist.
 3. For Android/iOS/macOS verify the registered URI handler returns to
    the running app and restores the session, not merely that a browser
-   launches. `fluttertemplate://login-callback` is a starter scheme that
-   must be changed when rebranding or if another installed app could
-   claim it. Windows/Linux protocol handler registration and interactive
+   launches. `vocabtrainer://login-callback` is this app's scheme; change it
+   if another installed app could claim it. Windows/Linux protocol handler registration and interactive
    OAuth are not verified.
 4. After each real test, review any user records created in `auth.users`
    on the disposable project. Sign-out does **not** delete them. Avoid

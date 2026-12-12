@@ -125,7 +125,7 @@ jobs:
           flutter pub get
           # Placeholder (mock-only) environment: no Supabase project is baked in.
           dart run tool/create_ci_env.dart
-          flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+          flutter gen-l10n --arb-dir assets/localization --template-arb-file app_ko.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
           dart run build_runner build --delete-conflicting-outputs
 
       - name: Restore private keystore

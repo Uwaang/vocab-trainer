@@ -33,9 +33,9 @@ void main() {
     final result = resolveOAuthRedirectUrl(
       isWeb: false,
       currentUri: Uri.parse('file:///'),
-      nativeRedirectUrl: ' fluttertemplate://login-callback ',
+      nativeRedirectUrl: ' vocabtrainer://login-callback ',
     );
-    expect(result, 'fluttertemplate://login-callback');
+    expect(result, 'vocabtrainer://login-callback');
   });
 
   test('Native OAuth fails without a registered callback', () {
@@ -54,7 +54,7 @@ void main() {
       () => resolveOAuthRedirectUrl(
         isWeb: false,
         currentUri: Uri.parse('file:///'),
-        nativeRedirectUrl: 'fluttertemplate:callback',
+        nativeRedirectUrl: 'vocabtrainer:callback',
       ),
       throwsFormatException,
     );

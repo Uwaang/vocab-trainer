@@ -11,7 +11,7 @@ This is a deliberately small proof of concept, **not** an exhaustive QA suite.
 One Chromium test is run separately against the compiled **Web JS** and **Web WASM** release outputs:
 
 1. The Flutter splash element disappears within 30 seconds.
-2. The real authentication screen exposes **Mock Sign In**.
+2. A fresh browser reaches the real onboarding screen and its **시작하기** (start) button.
 3. No uncaught JavaScript exception was emitted during startup.
 
 A successful `flutter build web`, downloaded bundle, HTTP 200, Flutter canvas
@@ -21,9 +21,11 @@ element, or process exit code alone does **not** meet this gate.
 
 The regular Web JS and Web WASM first-screen PoC passed on the Supabase-first
 branch: [successful run](https://github.com/Uwaang/flutter-template/actions/runs/42788045284).
-It uses **no live Supabase credentials** and displays only `Mock Sign In`.
+It uses **no live Supabase credentials**. (That run predates the vocabulary app, when the first screen was `Mock Sign In`.)
 
-An explicitly opted-in `live-auth.spec.js` additionally passed against a
+A second test finishes onboarding, switches the Home, Wordbook and Settings tabs, and resizes the window to check that the navigation rail keeps the selected tab.
+
+An explicitly opted-in `live-auth.spec.js` (now dormant, because the app no longer routes to sign-in) additionally passed against a
 disposable Supabase test project: [one-time browser E2E](https://github.com/Uwaang/flutter-template/actions/runs/42784400895).
 It checks anonymous sign-in, browser reload persistence, sign-out, and
 protected-route rejection. The push-triggered **live** workflow was removed
@@ -72,7 +74,7 @@ reviewed backend/test-account strategy, and stable locked dependencies.
 
 One **optional** GitHub Actions run: build a synthetic, debug-signed Android
 profile APK, launch it in an API 34 emulator, and assert the visible
-`Mock Sign In` screen. This is **not** a required merge/release gate.
+onboarding screen (`시작하기`). This is **not** a required merge/release gate.
 
 - Workflow: `.github/workflows/android-runtime-smoke.yml`; **manual dispatch only** after the workflow exists on the default branch. Normal PRs and `main` pushes do not launch an Android emulator.
 - Fixture: the same `tool/create_ci_env.dart` placeholders as other CI jobs

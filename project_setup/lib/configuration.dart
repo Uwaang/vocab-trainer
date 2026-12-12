@@ -19,10 +19,10 @@ class Configuration {
   static const splashScreenPlatforms = [SetupPlatform.android, SetupPlatform.ios, SetupPlatform.web];
 
   // Title: Rename
-  static const renameOldAppName = 'Flutter Template';
-  static const renameNewAppName = 'Flutter Template';
-  static const renameOldPackageName = 'com.example.fluttertemplate';
-  static const renameNewPackageName = 'com.example.fluttertemplate';
+  static const renameOldAppName = '보카 트레이너';
+  static const renameNewAppName = '보카 트레이너';
+  static const renameOldPackageName = 'io.github.uwaang.vocabtrainer';
+  static const renameNewPackageName = 'io.github.uwaang.vocabtrainer';
   static const renameAppNameIncludedFiles = [
     'README.md',
     'AndroidManifest.xml',

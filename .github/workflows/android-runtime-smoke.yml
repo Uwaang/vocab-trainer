@@ -34,7 +34,7 @@ jobs:
       - run: flutter pub get
       - run: dart run tool/create_ci_env.dart
       - run: python3 tool/prepare_native_ci.py android
-      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_ko.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
       - run: dart run build_runner build --delete-conflicting-outputs
 
       - name: Build synthetic debug-signed Android profile APK

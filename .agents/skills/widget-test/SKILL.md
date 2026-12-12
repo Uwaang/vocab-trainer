@@ -76,7 +76,7 @@ Adapt imports to the current code. If the existing nearby tests use `patrolWidge
 - If the widget uses `context.router`, prefer an AutoRoute-aware harness or test the lower-level
   content widget instead of the route page.
 - If the widget reads `context.locale`, include generated localization delegates.
-- Add localization keys in `assets/localization/app_en.arb` and run `make gen` before relying on
+- Add localization keys in `assets/localization/app_ko.arb` and run `make gen` before relying on
   generated getters.
 
 ## Workflow

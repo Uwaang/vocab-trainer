@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # One-time Android real Auth E2E. Never print tokens or stored session values.
 set -euo pipefail
-package="com.strv.flutter.template"
+package="io.github.uwaang.vocabtrainer"
 apk="build/app/outputs/flutter-apk/app-production-profile.apk"
 xml_file="$(mktemp)"
 trap 'rm -f "$xml_file"' EXIT

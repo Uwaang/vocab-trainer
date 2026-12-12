@@ -40,7 +40,7 @@ Not every feature needs every file. Simple screens in the template only use `*_p
 - Typography uses the platform sans-serif from Material 3 typography for every text role; no display font is bundled, so Latin and Hangul headings share one family. A derived app that needs a brand font should declare it under `flutter: fonts:` in `pubspec.yaml`, run `make gen`, and set `fontFamily` in `CustomTextTheme` (`lib/app/theme/custom_text_theme.dart`); prefer a font that covers the app's languages (for Korean, one with Hangul glyphs).
 - Avoid speculative spacing/radius tokens. Introduce shared design tokens only after a genuinely repeated use arises; reserve `ThemeExtension` for colors or values that cannot be expressed by standard Material 3 properties.
 - Regular `ElevatedButton` instances keep Material 3 defaults. `CustomButtonPrimary` retains useful loading, disabled and haptic behavior; it does not force a custom appearance on every Material button.
-- The Home/Events/Profile and Event Detail screens are illustrative Material 3 examples, not business features or a live events database. They may be redesigned in a separately scoped UI task; retain real route and sign-out behavior. Do not add pretend statistics or sample CRUD services just to fill a screen.
+- The screens are real learning features backed by the local learning store. Show only figures computed from actual records; do not add pretend statistics or sample data to fill a screen.
 - The existing responsive NavigationBar/NavigationRail shell is managed in RootPage; do not duplicate its breakpoint logic inside demo content. Figma/Widgetbook automation remains opt-in.
 - For new features prefer built-in Material 3 widgets; create shared wrappers for actual repeated behavior, not solely to rename existing Flutter widgets.
 - The debug UI examples use Flutter's `SwitchListTile`, `RadioGroup` / `RadioListTile`, and standard `showDatePicker` / `showTimePicker` APIs directly. Do not restore style-only wrappers for these stock controls.
@@ -71,10 +71,10 @@ Not every feature needs every file. Simple screens in the template only use `*_p
 ## Navigation
 - AutoRoute is configured in `lib/app/navigation/app_router.dart`.
 - Use generated route classes through `context.router`.
-- The main authenticated shell is `RootRoute`, which hosts tab routes for Home, Events, and Profile.
+- The main shell is `RootRoute`, which hosts tab routes for Home, Wordbook, Stats and Settings.
 - `RootPage` uses an `AutoTabsRouter` shell with Material 3 `NavigationBar` below 600 logical pixels and `NavigationRail` at 600 pixels or wider (including resized desktop/web windows). The tab page stays inside the same `AutoTabsRouter`; only navigation chrome changes with the available width.
 - `tabsRouter.activeIndex` / `tabsRouter.setActiveIndex` remain the **only source of tab selection state** for both layouts. Avoid separate rail selection state or platform-specific branching. The wide layout keeps tab content in the remaining width next to the rail.
-- Other top-level routes currently include Landing, Authentication, Event Detail, and Debug Tools.
+- Other top-level routes are Landing, Onboarding, Study Session (full-screen dialog), Word Detail, Attribution, Debug Tools and the dormant Authentication route.
 
 ## Data And Networking
 - The base template has **no default application REST API or Dio client**. Supabase Auth handles identity only.
@@ -88,6 +88,10 @@ Not every feature needs every file. Simple screens in the template only use `*_p
 - The only configured default backend is **Supabase Auth**, via `lib/core/supabase/supabase_service.dart`. When URL/key are both absent, first-screen demo uses mock sign-in; a mock user is not a Supabase session.
 - Authorization tokens come from the authenticated Supabase session via `getAuthorizationTokenUseCase`. Google/Apple provider callbacks require external configuration and are not verified on all target devices.
 - SCRUM-437 expressly excludes creating database tables, migrations, application CRUD, Supabase Storage or Edge Functions. `getDatabaseUserUseCase` / `setDatabaseUserUseCase` refer to the existing **local SharedPreferences** cache, not a Supabase application table.
+- Learning records live in the local sembast database behind `LearningStore` (`lib/core/database/learning_store.dart`; IndexedDB on Web). Widgets and notifiers reach it only through providers and use cases. The database is opened once by the keep-alive `learningStoreProvider`.
+- Learning progress is keyed by the sense id `<lemma>:<key>` (see [Wordbook Data](#wordbook-data)), and every review log carries the local profile id. Keep both stable: they are what a later account sync would upload and merge.
+- Learning use cases take `LearningDeps.of(ref)` before their first `await` and pass it to plain functions (`submitAnswer`, `settleDay`, `buildStudyQueue`, `loadStudySnapshot`), which page notifiers may call directly. Inject time through `clockProvider` and randomness through `randomProvider` so tests stay deterministic.
+- The study day starts at 04:00 local time (`StudyDay`). Change schedule, XP, streak, league or badge thresholds only in `PlanRules` and `RewardRules`, and update the PRD-backed tests with them.
 
 ## Local Storage
 - SharedPreferences access is centralized in `lib/core/database/shared_preferences.dart`.
@@ -97,10 +101,82 @@ Not every feature needs every file. Simple screens in the template only use `*_p
 ## Localization And Assets
 - Localization is generated into `lib/assets/`.
 - Add strings to the ARB files under `assets/localization/`.
-- The current template only includes `assets/localization/app_en.arb`.
+- The app is Korean only: `assets/localization/app_ko.arb` is the template and only ARB file.
 - Use generated localization through `context.locale`.
 - Use generated asset accessors from `Assets.*` instead of raw asset paths whenever possible.
 - Run `make gen` after changing localization inputs or asset declarations.
+
+## Wordbook Data
+Vocabulary data ships as a built JSON asset. Its sources, format and writing rules are defined here.
+
+### Sources and license
+- **NAWL** (New Academic Word List 1.2, about 960 words of general academic English) supplies the word list, frequency rank, band (1-19) and word forms. It is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) by Browne, C., Culligan, B., and Phillips, J. ([official page](https://www.newgeneralservicelist.com/new-academic-word-list)). The unmodified files are kept in `tool/wordbook/sources/nawl/`.
+- Senses, Korean meanings, example sentences and translations are original writing for this project, released under the same CC BY-SA 4.0 license because the asset combines them with NAWL data. The built asset carries the attribution in its `attribution` field, and the app must show it (for example on an about or licenses screen).
+- Never copy definitions, example sentences or translations from dictionaries, commercial wordbooks or textbooks.
+- NAWL deliberately excludes the 2,800 core words of the New General Service List (NGSL), so common TOEFL words such as *yield* or *phase* are not in it. NGSL words are a later wordbook.
+
+### Layout
+- `tool/wordbook/sources/nawl/`: unmodified NAWL files (`NAWL_12_stats.csv` for rank and band, `NAWL_12_lemmatized_for_teaching.csv` for word forms).
+- `tool/wordbook/generated/nawl/*.json`: written batch files in the format below; a word appears in exactly one batch. `pilot.json` is the reference for tone and quality.
+- `tool/wordbook.py`: `plan`, `check` and `build` commands; tests in `tool/test_wordbook.py`.
+- `assets/data/wordbooks/nawl.json`: built app asset. Generated by `build`; do not edit by hand.
+
+### Batch file format
+A batch file is a JSON array of word entries:
+
+```json
+[
+  {
+    "lemma": "bulk",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "majority",
+        "ko": "(the bulk of) 대부분",
+        "gloss": "the main or largest part of something",
+        "examples": [
+          {"en": "The bulk of the evidence supports the theory.", "answer": "bulk",
+           "ko": "증거의 대부분이 그 이론을 뒷받침한다.", "ko_hl": "대부분"}
+        ]
+      }
+    ]
+  },
+  {"lemma": "sin", "skip": "Abbreviation of sine; not useful as a vocabulary item"}
+]
+```
+
+- `lemma`: the NAWL headword exactly as in the source list. `pos`: `noun`, `verb`, `adjective`, `adverb`, `preposition` or `conjunction`.
+- `skip`: instead of `pos` and `senses`, a reason for leaving the word out of the wordbook.
+- `senses[].key`: 1 to 3 lowercase English words joined by `-` (`majority`, `large-quantity`), unique within the word. It names the sense permanently: the app stores learning progress under the sense id `<lemma>:<key>`, so never rename or reuse a key once it is committed.
+- `senses[].ko`: short Korean meaning; `senses[].gloss`: short English definition in your own words.
+- `examples[].answer`: the exact form of the word as it appears in `en`, case included. It becomes the blank.
+- `examples[].ko_hl`: the exact substring of `ko` that translates the blank; the app highlights it.
+- `build` adds `rank`, `band`, `forms`, the sense id (`bulk:majority`), example ids (`bulk:majority:<first 10 hex digits of the SHA-1 of the sentence, lowercased with spaces collapsed>`) and character offsets for the blank and the highlight. Ids do not depend on order, so senses and examples can be reordered, and editing a sentence only gives that sentence a new id.
+
+### Writing senses
+1. Give each word **1 to 3 senses**, most important first. Include only senses a learner meets in academic reading and lectures (TOEFL level); leave out rare, archaic, slang and highly technical senses.
+2. A sense is a separate **meaning**. Split senses when the Korean meaning differs (bulk: "대부분" vs "(in bulk) 대량"); do not split grammatical variations of one meaning.
+3. Every example of a sense must use the word **in that sense only**. If a sentence could be read in another listed sense, rewrite it.
+4. `ko` is concise: two or three Korean equivalents separated by commas, with a parenthetical context marker when it helps, for example `(감각·지각이) 예민한, 날카로운`.
+5. Skip a word (with a reason) only when it has no learnable meaning as an English vocabulary item, such as an abbreviation or symbol, not because it is technical.
+
+### Writing example sentences
+1. Exactly **6 examples per sense**, 8 to 20 words each, natural modern English at the difficulty of TOEFL reading passages and lectures.
+2. Vary topics (natural science, social science, history, arts, campus life, everyday life) and sentence structures; no two examples of a sense share a topic or pattern.
+3. Mix word forms where natural (absorb / absorbed / absorbing). `answer` must be a form of the lemma and appear **exactly once** in the sentence as a whole word.
+4. The context, together with the Korean translation, must make the meaning inferable; avoid sentences where many other words fit the blank equally well.
+5. Statements are true or plainly hypothetical. No real living people, brands, politics or other sensitive topics. Never reuse a sentence from another sense or word.
+
+### Writing Korean translations
+1. Natural written Korean in plain style (해라체: ~다), not a word-for-word gloss.
+2. `ko_hl` is the shortest span that carries the target word's meaning and appears **exactly once** in `ko`; rephrase the translation if the span would repeat.
+3. When English uses a fixed phrase (the bulk of, in bulk), highlight the Korean that carries the target word's meaning (대부분, 대량으로).
+
+### Pipeline
+- `python3 tool/wordbook.py plan` lists the words without a batch file, in rank order, 40 per batch (`r<first rank>` ids).
+- Write each batch to `tool/wordbook/generated/nawl/<id>.json`, then run `python3 tool/wordbook.py check <file>` and fix every `ERROR`; review `WARN` lines (usually an irregular form missing from the NAWL list).
+- Before committing a batch, a second reviewer (not its writer) confirms that every example uses the stated sense and that the translation and highlight read naturally.
+- `python3 tool/wordbook.py build` validates all batches and rewrites the asset; commit the batch files together with the rebuilt asset.
 
 ## Code Generation
 - The repo uses `freezed`, `json_serializable`, `riverpod_generator`, `auto_route_generator`, and FlutterGen.

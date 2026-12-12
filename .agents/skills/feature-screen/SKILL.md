@@ -65,6 +65,6 @@ For simple static screens, `*_state.dart` and `*_event.dart` may be unnecessary.
 ## Watch Outs
 - This template mixes fully-wired code with scaffolded placeholders. Check `lib/app/setup/setup_app.dart` before assuming a service is active.
 - Do not invent a `CustomScaffold`; current template screens use `Scaffold` directly.
-- Localization currently starts from `assets/localization/app_en.arb`. Add keys there and regenerate.
+- Localization currently starts from `assets/localization/app_ko.arb`. Add keys there and regenerate.
 - If a screen overflows or needs meaningful responsive behavior, use the `layout-debug` skill before
   final verification.

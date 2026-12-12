@@ -55,16 +55,21 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: dart run tool/create_ci_env.dart
-      - run: flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets
+      # This job builds other revisions (main, other PRs) with this workflow file, so
+      # take the template ARB the checked-out tree has: app_ko.arb, or app_en.arb before it.
+      - run: |
+          template=app_ko.arb
+          [ -f "assets/localization/$template" ] || template=app_en.arb
+          flutter gen-l10n --arb-dir assets/localization --template-arb-file "$template" --output-localization-file app_localizations.gen.dart --output-dir lib/assets
       - run: dart run build_runner build --delete-conflicting-outputs
       - name: Build main (mock-only, no secret credentials)
         run: |
           set -euo pipefail
-          flutter build web --release --pwa-strategy=none -t lib/main_production.dart --dart-define=FLUTTER_TEMPLATE_PAGES_HASH_ROUTING=true --base-href "/flutter-template/"
+          flutter build web --release --pwa-strategy=none -t lib/main_production.dart --dart-define=FLUTTER_TEMPLATE_PAGES_HASH_ROUTING=true --base-href "/vocab-trainer/"
           mkdir -p "$GITHUB_WORKSPACE/pages-site"
           cp -a build/web/. "$GITHUB_WORKSPACE/pages-site/"
           touch "$GITHUB_WORKSPACE/pages-site/.nojekyll"
-          grep -q '<base href="/flutter-template/">' "$GITHUB_WORKSPACE/pages-site/index.html"
+          grep -q '<base href="/vocab-trainer/">' "$GITHUB_WORKSPACE/pages-site/index.html"
 
       - name: Discover same-repository PRs (max 3)
         env:
@@ -97,14 +102,16 @@ jobs:
               cd "$source_dir" &&
               flutter pub get &&
               dart run tool/create_ci_env.dart &&
-              flutter gen-l10n --arb-dir assets/localization --template-arb-file app_en.arb --output-localization-file app_localizations.gen.dart --output-dir lib/assets &&
+              template=app_ko.arb &&
+              { [ -f "assets/localization/$template" ] || template=app_en.arb; } &&
+              flutter gen-l10n --arb-dir assets/localization --template-arb-file "$template" --output-localization-file app_localizations.gen.dart --output-dir lib/assets &&
               dart run build_runner build --delete-conflicting-outputs &&
-              flutter build web --release --pwa-strategy=none -t lib/main_production.dart --dart-define=FLUTTER_TEMPLATE_PAGES_HASH_ROUTING=true --base-href "/flutter-template/previews/pr-${number}/" &&
-              grep -q "<base href=\"/flutter-template/previews/pr-${number}/\">" build/web/index.html &&
+              flutter build web --release --pwa-strategy=none -t lib/main_production.dart --dart-define=FLUTTER_TEMPLATE_PAGES_HASH_ROUTING=true --base-href "/vocab-trainer/previews/pr-${number}/" &&
+              grep -q "<base href=\"/vocab-trainer/previews/pr-${number}/\">" build/web/index.html &&
               mkdir -p "$output_dir" &&
               cp -a build/web/. "$output_dir/"
             ); then
-              echo "Built preview for PR #${number} at /flutter-template/previews/pr-${number}/"
+              echo "Built preview for PR #${number} at /vocab-trainer/previews/pr-${number}/"
             else
               echo "::warning::PR #${number} could not build; main preview remains available"
               rm -rf "$output_dir"
