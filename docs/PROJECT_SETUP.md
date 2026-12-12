@@ -3,7 +3,7 @@
 Use `project_setup/` to customize a new application from this starter. This project is Supabase-first, not the original STRV Firebase distribution template.
 
 ## Identity, icons and splash
-1. Update `project_setup/lib/configuration.dart` with the desired app name, package ID and visual settings. The starter's generic `com.example.fluttertemplate` is a placeholder, not a deployable production identity.
+1. Update `project_setup/lib/configuration.dart` with the desired app name, package ID and visual settings. This app was renamed to `보카 트레이너` / `io.github.uwaang.vocabtrainer`; the starter's generic `com.example.fluttertemplate` was only a placeholder.
 2. Save a transparent 900 × 900 PNG at `project_setup/resources/icon.png` to generate icons.
 3. Save a transparent 768 × 768 PNG at `project_setup/resources/splash.png` for splash art, with the visible area inside a circle.
 4. From the repository root, run `make setup` and choose the relevant option.
@@ -33,7 +33,7 @@ The inherited `extras/secrets` SOPS/age fixtures and Makefile decrypt/deploy com
 ## Obtainium Android releases (opt-in, one time per repository)
 `.github/workflows/release-android.yml` publishes one signed APK to GitHub Releases for each `vMAJOR.MINOR.PATCH` tag, which [Obtainium](https://github.com/ImranR98/Obtainium) can track for updates without a store. It does nothing until the repository has all four secrets below; see [CI](CI.md#android-releases-for-obtainium) for its gates.
 
-1. **Fix the package ID first.** Android only installs an update over an app with the same application ID and signing certificate. Decide the ID with `make setup` before the first release and never change it afterwards. The template itself keeps `com.example.fluttertemplate`, which is fine for sideloading but not accepted by Google Play.
+1. **Fix the package ID first.** Android only installs an update over an app with the same application ID and signing certificate. Decide the ID with `make setup` before the first release and never change it afterwards. This app uses `io.github.uwaang.vocabtrainer`; do not change it after the first signed release.
 2. **Create and back up a private keystore** outside the repository:
    ```sh
    keytool -genkeypair -v -keystore android-release.jks -alias release -keyalg RSA -keysize 3072 -validity 10000 -storetype PKCS12

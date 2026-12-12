@@ -36,8 +36,8 @@ Workflow: `.github/workflows/pages-preview.yml` (SCRUM-447).
 
 This is **public, mock-only UI preview**, not production hosting. It reuses the existing Flutter Web build steps with `tool/create_ci_env.dart`, keeps Supabase credentials empty, and disables the default PWA service-worker caching for rapidly changing previews.
 
-- After Pages is enabled, the expected **main** URL is `https://uwaang.github.io/flutter-template/`.
-- Open, same-repository PRs (maximum three newest) are built into `https://uwaang.github.io/flutter-template/previews/pr-N/`, including the Material 3 redesign in PR #10. PRs from forks are not built.
+- After Pages is enabled, the expected **main** URL is `https://uwaang.github.io/vocab-trainer/`.
+- Open, same-repository PRs (maximum three newest) are built into `https://uwaang.github.io/vocab-trainer/previews/pr-N/`. PRs from forks are not built.
 - The actual site is a single GitHub Pages deployment from the **default branch**; `flutter build web --base-href` is set independently for the root app and each PR subdirectory. GitHub's `actions/upload-pages-artifact` and `actions/deploy-pages` publish it. Build jobs are read-only; only the separate deployment job has Pages/OIDC permissions.
 - A push to `main`, successful PR Web JS/WASM runtime-smoke workflow, or manual `workflow_dispatch` refreshes the site. Draft PRs are included. A PR closed **without merging** may remain in Pages until the next refresh; manually run the workflow to remove it immediately.
 - The build job also runs without deploying when this workflow itself changes in a pull request. This is a build smoke, **not** proof of a successful Pages deployment.

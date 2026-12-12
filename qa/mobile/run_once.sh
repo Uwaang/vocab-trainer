@@ -17,8 +17,8 @@ if ! adb install -r "$apk"; then
   echo "FAIL: APK install failed" | tee "$evidence/result.txt"
   exit 2
 fi
-adb shell am force-stop com.strv.flutter.template || true
-adb shell monkey -p com.strv.flutter.template -c android.intent.category.LAUNCHER 1
+adb shell am force-stop io.github.uwaang.vocabtrainer || true
+adb shell monkey -p io.github.uwaang.vocabtrainer -c android.intent.category.LAUNCHER 1
 
 found=0
 for attempt in $(seq 1 10); do
@@ -62,7 +62,7 @@ PY
       read -r tap_x tap_y <<< "$coords"
       adb shell input tap "$tap_x" "$tap_y" || true
       sleep 2
-      adb shell am start -n com.strv.flutter.template/.MainActivity || true
+      adb shell am start -n io.github.uwaang.vocabtrainer/.MainActivity || true
     fi
   fi
 done

@@ -105,9 +105,9 @@ patrol:
   app_name: flutter_app
   test_directory: integration_test
   android:
-    package_name: com.example.fluttertemplate
+    package_name: io.github.uwaang.vocabtrainer
   ios:
-    bundle_id: com.example.fluttertemplate
+    bundle_id: io.github.uwaang.vocabtrainer
 
 
 flutter_gen:

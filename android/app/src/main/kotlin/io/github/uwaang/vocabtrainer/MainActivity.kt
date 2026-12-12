@@ -1,4 +1,4 @@
-package com.example.fluttertemplate
+package io.github.uwaang.vocabtrainer
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 
