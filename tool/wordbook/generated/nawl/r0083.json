@@ -2113,5 +2113,581 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "axis",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "line",
+        "ko": "축, 중심선",
+        "gloss": "an imaginary line around which something turns, or a reference line on a graph",
+        "examples": [
+          {
+            "en": "The earth spins on its axis once every twenty-four hours.",
+            "answer": "axis",
+            "ko": "지구는 24시간마다 한 번씩 자전축을 중심으로 돈다.",
+            "ko_hl": "자전축"
+          },
+          {
+            "en": "Because the planet's axis is tilted, we experience different seasons.",
+            "answer": "axis",
+            "ko": "행성의 축이 기울어져 있기 때문에 우리는 서로 다른 계절을 겪는다.",
+            "ko_hl": "축이"
+          },
+          {
+            "en": "Label the horizontal axis of your graph with the time in minutes.",
+            "answer": "axis",
+            "ko": "그래프의 가로축에 분 단위로 시간을 표시하라.",
+            "ko_hl": "가로축"
+          },
+          {
+            "en": "The butterfly's wings are perfectly balanced on either side of a central axis.",
+            "answer": "axis",
+            "ko": "나비의 날개는 중심축 양쪽으로 완벽하게 균형을 이룬다.",
+            "ko_hl": "중심축"
+          },
+          {
+            "en": "Uranus rotates on an axis that lies almost flat compared with its orbit.",
+            "answer": "axis",
+            "ko": "천왕성은 공전 궤도에 비해 거의 누운 축을 중심으로 자전한다.",
+            "ko_hl": "축을"
+          },
+          {
+            "en": "The old city was planned along a straight axis running from the palace to the river.",
+            "answer": "axis",
+            "ko": "옛 도시는 궁궐에서 강까지 곧게 뻗은 중심선을 따라 설계되었다.",
+            "ko_hl": "중심선"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rational",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "reasonable",
+        "ko": "합리적인, 이성적인",
+        "gloss": "based on clear thinking and reason rather than emotion",
+        "examples": [
+          {
+            "en": "Economists once assumed that shoppers always make rational choices.",
+            "answer": "rational",
+            "ko": "경제학자들은 한때 소비자가 늘 합리적인 선택을 한다고 가정했다.",
+            "ko_hl": "합리적인"
+          },
+          {
+            "en": "Try to stay rational and calm when you receive a disappointing grade.",
+            "answer": "rational",
+            "ko": "실망스러운 성적을 받았을 때도 이성적이고 침착함을 유지하려고 노력하라.",
+            "ko_hl": "이성적이고"
+          },
+          {
+            "en": "Enlightenment thinkers believed that society could be improved through rational inquiry.",
+            "answer": "rational",
+            "ko": "계몽주의 사상가들은 이성적인 탐구를 통해 사회가 개선될 수 있다고 믿었다.",
+            "ko_hl": "이성적인"
+          },
+          {
+            "en": "There must be a rational explanation for the strange lights over the lake.",
+            "answer": "rational",
+            "ko": "호수 위의 이상한 불빛에는 분명 합리적인 설명이 있을 것이다.",
+            "ko_hl": "합리적인"
+          },
+          {
+            "en": "Fear of flying is not entirely rational, since air travel is very safe.",
+            "answer": "rational",
+            "ko": "비행기 여행은 매우 안전하므로 비행 공포는 전적으로 합리적인 것은 아니다.",
+            "ko_hl": "합리적인"
+          },
+          {
+            "en": "The committee made a rational decision based on costs, risks, and benefits.",
+            "answer": "rational",
+            "ko": "위원회는 비용과 위험, 이익을 근거로 이치에 맞는 결정을 내렸다.",
+            "ko_hl": "이치에 맞는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "locus",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "center",
+        "ko": "중심, 중심지, 소재",
+        "gloss": "the place or point where something is centered or happens most",
+        "examples": [
+          {
+            "en": "Florence became the locus of artistic innovation during the fifteenth century.",
+            "answer": "locus",
+            "ko": "피렌체는 15세기에 예술 혁신의 중심지가 되었다.",
+            "ko_hl": "중심지"
+          },
+          {
+            "en": "The kitchen was the locus of family life in most farmhouses.",
+            "answer": "locus",
+            "ko": "대부분의 농가에서 부엌은 가족생활의 중심이었다.",
+            "ko_hl": "중심이었다"
+          },
+          {
+            "en": "Researchers tried to identify the locus of the infection within the hospital.",
+            "answer": "locus",
+            "ko": "연구자들은 병원 안에서 감염이 시작된 근원지를 찾아내려 했다.",
+            "ko_hl": "근원지"
+          },
+          {
+            "en": "In this company, the locus of power lies with a small group of founders.",
+            "answer": "locus",
+            "ko": "이 회사에서 권력의 소재는 소수의 창업자 집단에 있다.",
+            "ko_hl": "소재"
+          },
+          {
+            "en": "The student union serves as the social locus of the campus.",
+            "answer": "locus",
+            "ko": "학생회관은 캠퍼스의 사교 중심지 역할을 한다.",
+            "ko_hl": "중심지"
+          },
+          {
+            "en": "Scientists believe the brain region acts as the locus of fear responses.",
+            "answer": "locus",
+            "ko": "과학자들은 그 뇌 영역이 공포 반응의 중추 역할을 한다고 본다.",
+            "ko_hl": "중추"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "elite",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "top-group",
+        "ko": "엘리트, (사회의) 상류층, 정예",
+        "gloss": "a small group of people who have the most power, wealth, skill, or status",
+        "examples": [
+          {
+            "en": "In medieval Europe, only the elite could afford to read and own books.",
+            "answer": "elite",
+            "ko": "중세 유럽에서는 상류층만이 책을 읽고 소유할 여유가 있었다.",
+            "ko_hl": "상류층"
+          },
+          {
+            "en": "The city's merchant elite paid for many of its grand churches.",
+            "answer": "elite",
+            "ko": "그 도시의 상인 엘리트층이 웅장한 교회 상당수의 건축비를 댔다.",
+            "ko_hl": "엘리트층"
+          },
+          {
+            "en": "Only the elite of the sport are invited to compete in this tournament.",
+            "answer": "elite",
+            "ko": "그 종목의 정예 선수들만이 이 대회에 초대받는다.",
+            "ko_hl": "정예"
+          },
+          {
+            "en": "Some critics argue that the arts should not belong only to a wealthy elite.",
+            "answer": "elite",
+            "ko": "일부 비평가들은 예술이 부유한 특권층만의 것이어서는 안 된다고 주장한다.",
+            "ko_hl": "특권층"
+          },
+          {
+            "en": "Ancient Egyptian elites were buried with jewelry, furniture, and food.",
+            "answer": "elites",
+            "ko": "고대 이집트의 지배층은 장신구와 가구, 음식과 함께 매장되었다.",
+            "ko_hl": "지배층"
+          },
+          {
+            "en": "The scholarship helps talented students who are not part of the elite.",
+            "answer": "elite",
+            "ko": "그 장학금은 엘리트 계층에 속하지 않은 재능 있는 학생들을 돕는다.",
+            "ko_hl": "엘리트 계층"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "approximation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "estimate",
+        "ko": "근사치, 대략적인 추정",
+        "gloss": "a value, guess, or description that is close to but not exactly correct",
+        "examples": [
+          {
+            "en": "Using 3.14 for pi is a useful approximation in most calculations.",
+            "answer": "approximation",
+            "ko": "원주율을 3.14로 쓰는 것은 대부분의 계산에서 유용한 근사치다.",
+            "ko_hl": "근사치"
+          },
+          {
+            "en": "The map gives only a rough approximation of the island's coastline.",
+            "answer": "approximation",
+            "ko": "그 지도는 섬의 해안선을 대략적으로만 보여 준다.",
+            "ko_hl": "대략적으로만"
+          },
+          {
+            "en": "Population figures from the ancient world are at best approximations.",
+            "answer": "approximations",
+            "ko": "고대 세계의 인구 수치는 기껏해야 추정치에 불과하다.",
+            "ko_hl": "추정치"
+          },
+          {
+            "en": "Newton's laws are an excellent approximation for objects moving at everyday speeds.",
+            "answer": "approximation",
+            "ko": "뉴턴의 법칙은 일상적인 속도로 움직이는 물체에 대해 매우 훌륭한 근사이다.",
+            "ko_hl": "근사"
+          },
+          {
+            "en": "The actor's accent was only a poor approximation of a real Scottish voice.",
+            "answer": "approximation",
+            "ko": "그 배우의 억양은 진짜 스코틀랜드 말씨를 어설프게 흉내 낸 것에 불과했다.",
+            "ko_hl": "흉내 낸 것"
+          },
+          {
+            "en": "Give me an approximation of how many hours the project will take.",
+            "answer": "approximation",
+            "ko": "그 프로젝트에 몇 시간이 걸릴지 대략 어림해서 알려 달라.",
+            "ko_hl": "어림해서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "thesis",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "argument",
+        "ko": "논지, 주장, 명제",
+        "gloss": "the main idea or argument that a writer or speaker tries to prove",
+        "examples": [
+          {
+            "en": "State your thesis clearly in the first paragraph of the essay.",
+            "answer": "thesis",
+            "ko": "에세이의 첫 문단에서 논지를 명확하게 밝혀라.",
+            "ko_hl": "논지를"
+          },
+          {
+            "en": "The author's central thesis is that cities shaped the rise of democracy.",
+            "answer": "thesis",
+            "ko": "저자의 핵심 주장은 도시가 민주주의의 성장을 이끌었다는 것이다.",
+            "ko_hl": "주장은"
+          },
+          {
+            "en": "New fossil evidence supports the thesis that birds descended from dinosaurs.",
+            "answer": "thesis",
+            "ko": "새로운 화석 증거는 새가 공룡의 후손이라는 학설을 뒷받침한다.",
+            "ko_hl": "학설을"
+          },
+          {
+            "en": "Each paragraph should present evidence that supports your thesis.",
+            "answer": "thesis",
+            "ko": "각 문단은 당신의 논지를 뒷받침하는 근거를 제시해야 한다.",
+            "ko_hl": "논지를"
+          },
+          {
+            "en": "Critics attacked the book's thesis as too simple to explain the war.",
+            "answer": "thesis",
+            "ko": "비평가들은 그 책의 주장이 전쟁을 설명하기에는 너무 단순하다고 비판했다.",
+            "ko_hl": "주장이"
+          },
+          {
+            "en": "Her lecture challenged the popular thesis that technology always increases happiness.",
+            "answer": "thesis",
+            "ko": "그녀의 강연은 기술이 언제나 행복을 늘린다는 통념적인 명제에 이의를 제기했다.",
+            "ko_hl": "명제"
+          }
+        ]
+      },
+      {
+        "key": "dissertation",
+        "ko": "학위 논문, 졸업 논문",
+        "gloss": "a long piece of writing done for a university degree",
+        "examples": [
+          {
+            "en": "She spent three years writing her doctoral thesis on desert plants.",
+            "answer": "thesis",
+            "ko": "그녀는 사막 식물에 관한 박사 학위 논문을 쓰는 데 3년을 보냈다.",
+            "ko_hl": "학위 논문"
+          },
+          {
+            "en": "Every senior in the history department must complete a thesis to graduate.",
+            "answer": "thesis",
+            "ko": "사학과 4학년생은 모두 졸업하려면 졸업 논문을 완성해야 한다.",
+            "ko_hl": "졸업 논문"
+          },
+          {
+            "en": "My thesis advisor suggested that I narrow the topic to one region.",
+            "answer": "thesis",
+            "ko": "내 논문 지도 교수님은 주제를 한 지역으로 좁히라고 제안하셨다.",
+            "ko_hl": "논문"
+          },
+          {
+            "en": "The library keeps printed copies of every master's thesis submitted since 1960.",
+            "answer": "thesis",
+            "ko": "그 도서관은 1960년 이후 제출된 모든 석사 논문의 인쇄본을 보관한다.",
+            "ko_hl": "석사 논문"
+          },
+          {
+            "en": "He defended his thesis before a committee of four professors.",
+            "answer": "thesis",
+            "ko": "그는 교수 네 명으로 구성된 위원회 앞에서 학위 논문 심사를 받았다.",
+            "ko_hl": "학위 논문"
+          },
+          {
+            "en": "Several chapters of her thesis were later published as journal articles.",
+            "answer": "thesis",
+            "ko": "그녀의 학위 논문 중 몇 장은 나중에 학술지 논문으로 출판되었다.",
+            "ko_hl": "학위 논문"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sin",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "wrongdoing",
+        "ko": "죄, 죄악, (도덕적) 잘못",
+        "gloss": "an act that breaks a moral or religious rule, or a serious wrong",
+        "examples": [
+          {
+            "en": "In many medieval stories, pride is treated as the most dangerous sin.",
+            "answer": "sin",
+            "ko": "중세의 많은 이야기에서 교만은 가장 위험한 죄로 다루어진다.",
+            "ko_hl": "죄로"
+          },
+          {
+            "en": "The novel's hero spends his life trying to make up for a youthful sin.",
+            "answer": "sin",
+            "ko": "그 소설의 주인공은 젊은 시절에 지은 죄를 속죄하려고 평생을 보낸다.",
+            "ko_hl": "죄를"
+          },
+          {
+            "en": "Puritan laws punished behavior that was considered a sin, such as dancing on Sundays.",
+            "answer": "sin",
+            "ko": "청교도의 법은 일요일에 춤추는 것처럼 죄악으로 여겨진 행동을 처벌했다.",
+            "ko_hl": "죄악으로"
+          },
+          {
+            "en": "The painting shows a village gossip confessing her sins to a priest.",
+            "answer": "sins",
+            "ko": "그 그림은 동네의 수다쟁이 여인이 사제에게 자신의 죄를 고백하는 모습을 보여 준다.",
+            "ko_hl": "죄를"
+          },
+          {
+            "en": "In some old traditions, wasting food was regarded as a sin.",
+            "answer": "sin",
+            "ko": "일부 옛 전통에서는 음식을 낭비하는 것이 죄로 여겨졌다.",
+            "ko_hl": "죄로"
+          },
+          {
+            "en": "Dante's poem sorts sinners into circles according to the seriousness of their sins.",
+            "answer": "sins",
+            "ko": "단테의 시는 죄의 경중에 따라 죄인들을 여러 고리로 나눈다.",
+            "ko_hl": "죄의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "classification",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "sorting",
+        "ko": "분류, 분류 체계",
+        "gloss": "the act or system of arranging things into groups according to shared features",
+        "examples": [
+          {
+            "en": "Linnaeus developed a classification of living things that scientists still use.",
+            "answer": "classification",
+            "ko": "린네는 과학자들이 지금도 사용하는 생물 분류 체계를 고안했다.",
+            "ko_hl": "분류 체계"
+          },
+          {
+            "en": "The classification of stars depends mainly on their temperature and color.",
+            "answer": "classification",
+            "ko": "별의 분류는 주로 온도와 색깔에 따라 이루어진다.",
+            "ko_hl": "분류는"
+          },
+          {
+            "en": "Librarians follow a strict classification so that books are easy to find.",
+            "answer": "classification",
+            "ko": "사서들은 책을 쉽게 찾을 수 있도록 엄격한 분류법을 따른다.",
+            "ko_hl": "분류법"
+          },
+          {
+            "en": "Pluto's classification changed from planet to dwarf planet in 2006.",
+            "answer": "classification",
+            "ko": "명왕성의 분류는 2006년에 행성에서 왜소행성으로 바뀌었다.",
+            "ko_hl": "분류는"
+          },
+          {
+            "en": "Music stores often struggle with the classification of songs that mix several styles.",
+            "answer": "classification",
+            "ko": "음반 가게들은 여러 장르가 섞인 노래를 분류하는 데 흔히 애를 먹는다.",
+            "ko_hl": "분류하는"
+          },
+          {
+            "en": "The hurricane's classification was raised after its winds grew stronger overnight.",
+            "answer": "classification",
+            "ko": "밤사이 바람이 더 강해지자 그 허리케인의 등급이 상향되었다.",
+            "ko_hl": "등급이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "threshold",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "level",
+        "ko": "한계점, 기준점, 문턱",
+        "gloss": "the level or point at which something starts to happen or change",
+        "examples": [
+          {
+            "en": "Most adults cannot hear sounds above a certain frequency threshold.",
+            "answer": "threshold",
+            "ko": "대부분의 성인은 특정 주파수 한계점을 넘는 소리를 듣지 못한다.",
+            "ko_hl": "한계점"
+          },
+          {
+            "en": "Families with incomes below the threshold qualify for free school meals.",
+            "answer": "threshold",
+            "ko": "소득이 기준선 아래인 가정은 무상 급식을 받을 자격이 있다.",
+            "ko_hl": "기준선"
+          },
+          {
+            "en": "Some people have a very low pain threshold and feel injuries more sharply.",
+            "answer": "threshold",
+            "ko": "어떤 사람은 통증 역치가 매우 낮아서 상처를 더 날카롭게 느낀다.",
+            "ko_hl": "역치"
+          },
+          {
+            "en": "Once the ice melts past a critical threshold, the change may be impossible to reverse.",
+            "answer": "threshold",
+            "ko": "빙하가 임계점을 넘어 녹으면 그 변화는 되돌릴 수 없을지도 모른다.",
+            "ko_hl": "임계점"
+          },
+          {
+            "en": "A nerve cell fires only when the incoming signal reaches its threshold.",
+            "answer": "threshold",
+            "ko": "신경 세포는 들어오는 신호가 문턱값에 도달할 때만 신호를 발사한다.",
+            "ko_hl": "문턱값"
+          },
+          {
+            "en": "The petition passed the threshold of ten thousand signatures in a week.",
+            "answer": "threshold",
+            "ko": "그 청원은 일주일 만에 서명 1만 건이라는 기준점을 넘었다.",
+            "ko_hl": "기준점"
+          }
+        ]
+      },
+      {
+        "key": "doorway",
+        "ko": "문지방, 문간",
+        "gloss": "the floor or entrance at the bottom of a doorway",
+        "examples": [
+          {
+            "en": "She paused on the threshold before stepping into the dark room.",
+            "answer": "threshold",
+            "ko": "그녀는 어두운 방으로 들어서기 전에 문지방에서 잠시 멈췄다.",
+            "ko_hl": "문지방"
+          },
+          {
+            "en": "In some cultures, it is considered unlucky to stand on the threshold.",
+            "answer": "threshold",
+            "ko": "어떤 문화에서는 문지방을 밟고 서는 것을 불길하게 여긴다.",
+            "ko_hl": "문지방"
+          },
+          {
+            "en": "The cat waited on the threshold, unsure whether to come inside.",
+            "answer": "threshold",
+            "ko": "고양이는 안으로 들어올지 망설이며 문간에서 기다렸다.",
+            "ko_hl": "문간"
+          },
+          {
+            "en": "Archaeologists found coins buried beneath the threshold of the ancient house.",
+            "answer": "threshold",
+            "ko": "고고학자들은 고대 가옥의 문지방 아래에 묻힌 동전을 발견했다.",
+            "ko_hl": "문지방"
+          },
+          {
+            "en": "The old stone threshold had been worn smooth by centuries of footsteps.",
+            "answer": "threshold",
+            "ko": "오래된 돌 문지방은 수백 년 동안의 발걸음에 닳아 반들반들해져 있었다.",
+            "ko_hl": "문지방"
+          },
+          {
+            "en": "A guest appeared on the threshold just as the family sat down to dinner.",
+            "answer": "threshold",
+            "ko": "가족이 저녁 식사를 하려고 막 앉았을 때 손님 한 명이 문간에 나타났다.",
+            "ko_hl": "문간"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "syndrome",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "condition",
+        "ko": "증후군, (특정) 현상",
+        "gloss": "a set of symptoms that occur together, or a typical pattern of behavior or problems",
+        "examples": [
+          {
+            "en": "Chronic fatigue syndrome causes extreme tiredness that rest does not relieve.",
+            "answer": "syndrome",
+            "ko": "만성 피로 증후군은 쉬어도 나아지지 않는 극심한 피로를 일으킨다.",
+            "ko_hl": "증후군"
+          },
+          {
+            "en": "Doctors identified a rare syndrome affecting both the heart and the lungs.",
+            "answer": "syndrome",
+            "ko": "의사들은 심장과 폐 모두에 영향을 주는 희귀 증후군을 확인했다.",
+            "ko_hl": "증후군"
+          },
+          {
+            "en": "Some workers develop a syndrome linked to poor air in sealed office buildings.",
+            "answer": "syndrome",
+            "ko": "일부 직장인은 밀폐된 사무용 건물의 나쁜 공기와 관련된 증후군을 겪는다.",
+            "ko_hl": "증후군"
+          },
+          {
+            "en": "The syndrome was named after the physician who first described it in 1866.",
+            "answer": "syndrome",
+            "ko": "그 증후군은 1866년에 그것을 처음 기술한 의사의 이름을 따서 명명되었다.",
+            "ko_hl": "증후군은"
+          },
+          {
+            "en": "Many first-year students suffer from a syndrome of homesickness and poor sleep.",
+            "answer": "syndrome",
+            "ko": "많은 신입생이 향수병과 수면 부족이 겹친 증상을 겪는다.",
+            "ko_hl": "증상"
+          },
+          {
+            "en": "Economists describe a syndrome in which resource wealth weakens other industries.",
+            "answer": "syndrome",
+            "ko": "경제학자들은 자원으로 얻은 부가 다른 산업을 약화시키는 현상을 설명한다.",
+            "ko_hl": "현상을"
+          }
+        ]
+      }
+    ]
   }
 ]

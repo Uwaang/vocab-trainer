@@ -1463,5 +1463,483 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "diameter",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "width",
+        "ko": "지름, 직경",
+        "gloss": "the length of a straight line passing through the center of a circle or sphere",
+        "examples": [
+          {
+            "en": "The moon's diameter is about one quarter of Earth's.",
+            "answer": "diameter",
+            "ko": "달의 지름은 지구 지름의 약 4분의 1이다.",
+            "ko_hl": "지름은"
+          },
+          {
+            "en": "Foresters measure the diameter of a tree trunk at chest height.",
+            "answer": "diameter",
+            "ko": "산림 관리원들은 가슴 높이에서 나무줄기의 직경을 잰다.",
+            "ko_hl": "직경을"
+          },
+          {
+            "en": "The pipe has a diameter of ten centimeters, so it can carry a lot of water.",
+            "answer": "diameter",
+            "ko": "그 관은 지름이 10센티미터라서 많은 물을 운반할 수 있다.",
+            "ko_hl": "지름이"
+          },
+          {
+            "en": "Some ancient stone circles in Britain are over a hundred meters in diameter.",
+            "answer": "diameter",
+            "ko": "영국의 일부 고대 환상 열석은 직경이 100미터가 넘는다.",
+            "ko_hl": "직경이"
+          },
+          {
+            "en": "To find the radius, divide the diameter by two.",
+            "answer": "diameter",
+            "ko": "반경을 구하려면 지름을 2로 나누어라.",
+            "ko_hl": "지름을"
+          },
+          {
+            "en": "The crater left by the meteorite measures nearly a kilometer in diameter.",
+            "answer": "diameter",
+            "ko": "그 운석이 남긴 분화구는 직경이 거의 1킬로미터에 이른다.",
+            "ko_hl": "직경이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cone",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "shape",
+        "ko": "원뿔, 원뿔꼴",
+        "gloss": "a solid shape with a round base that narrows to a point at the top",
+        "examples": [
+          {
+            "en": "Volcanoes often form a cone as layers of lava and ash build up.",
+            "answer": "cone",
+            "ko": "화산은 용암과 화산재가 층층이 쌓이면서 흔히 원뿔 모양을 이룬다.",
+            "ko_hl": "원뿔"
+          },
+          {
+            "en": "Students calculated the volume of a cone using its height and base.",
+            "answer": "cone",
+            "ko": "학생들은 높이와 밑면을 이용해 원뿔의 부피를 계산했다.",
+            "ko_hl": "원뿔의"
+          },
+          {
+            "en": "Workers placed orange traffic cones around the hole in the road.",
+            "answer": "cones",
+            "ko": "인부들은 도로에 난 구멍 주위에 주황색 원뿔형 교통 표지를 세웠다.",
+            "ko_hl": "원뿔형"
+          },
+          {
+            "en": "The flashlight sends out a cone of light that widens with distance.",
+            "answer": "cone",
+            "ko": "손전등은 멀어질수록 넓어지는 원뿔꼴의 빛을 내보낸다.",
+            "ko_hl": "원뿔꼴의"
+          },
+          {
+            "en": "Traditional houses in the region have roofs shaped like a cone.",
+            "answer": "cone",
+            "ko": "그 지역의 전통 가옥은 원뿔처럼 생긴 지붕을 얹고 있다.",
+            "ko_hl": "원뿔처럼"
+          },
+          {
+            "en": "The child dropped her ice cream cone on the sidewalk.",
+            "answer": "cone",
+            "ko": "아이가 콘 아이스크림을 인도에 떨어뜨렸다.",
+            "ko_hl": "콘"
+          }
+        ]
+      },
+      {
+        "key": "seed-case",
+        "ko": "솔방울, 구과",
+        "gloss": "the hard, woody fruit of a pine or similar tree that holds its seeds",
+        "examples": [
+          {
+            "en": "Squirrels tear apart pine cones to reach the seeds inside.",
+            "answer": "cones",
+            "ko": "다람쥐는 안에 든 씨앗을 먹으려고 솔방울을 뜯어낸다.",
+            "ko_hl": "솔방울을"
+          },
+          {
+            "en": "Some pine cones open only after the heat of a forest fire.",
+            "answer": "cones",
+            "ko": "어떤 구과는 산불의 열을 받아야만 벌어진다.",
+            "ko_hl": "구과는"
+          },
+          {
+            "en": "Children collected fir cones in the park for a craft project.",
+            "answer": "cones",
+            "ko": "아이들은 공작 과제를 하려고 공원에서 전나무 열매를 주웠다.",
+            "ko_hl": "열매를"
+          },
+          {
+            "en": "The cone of this tree takes two years to mature.",
+            "answer": "cone",
+            "ko": "이 나무의 솔방울은 다 익는 데 2년이 걸린다.",
+            "ko_hl": "솔방울은"
+          },
+          {
+            "en": "Botanists classify conifers partly by the size and shape of their cones.",
+            "answer": "cones",
+            "ko": "식물학자들은 부분적으로 구과의 크기와 모양에 따라 침엽수를 분류한다.",
+            "ko_hl": "구과의"
+          },
+          {
+            "en": "Fossil cones show that these trees grew here millions of years ago.",
+            "answer": "cones",
+            "ko": "구과 화석은 이 나무들이 수백만 년 전 이곳에서 자랐음을 보여 준다.",
+            "ko_hl": "구과"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dependence",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "reliance",
+        "ko": "의존, 의지",
+        "gloss": "the state of needing someone or something for support or survival",
+        "examples": [
+          {
+            "en": "The island's dependence on tourism made it vulnerable during the pandemic.",
+            "answer": "dependence",
+            "ko": "관광에 대한 의존 때문에 그 섬은 팬데믹 동안 큰 타격을 입기 쉬웠다.",
+            "ko_hl": "의존"
+          },
+          {
+            "en": "Farmers hoped to reduce their dependence on chemical fertilizers.",
+            "answer": "dependence",
+            "ko": "농부들은 화학 비료에 대한 의존도를 줄이기를 바랐다.",
+            "ko_hl": "의존도를"
+          },
+          {
+            "en": "Young birds show complete dependence on their parents for food.",
+            "answer": "dependence",
+            "ko": "어린 새는 먹이를 전적으로 부모에게 의존한다.",
+            "ko_hl": "의존한다"
+          },
+          {
+            "en": "The colony's dependence on imported grain worried its governors.",
+            "answer": "dependence",
+            "ko": "식민지가 수입 곡물에 의존하는 상황은 총독들을 걱정시켰다.",
+            "ko_hl": "의존하는"
+          },
+          {
+            "en": "Too much dependence on calculators can weaken basic math skills.",
+            "answer": "dependence",
+            "ko": "계산기에 지나치게 의지하면 기초 수학 실력이 약해질 수 있다.",
+            "ko_hl": "의지하면"
+          },
+          {
+            "en": "The study explores the mutual dependence between flowers and the bees that pollinate them.",
+            "answer": "dependence",
+            "ko": "그 연구는 꽃과 꽃가루를 옮기는 벌 사이의 상호 의존을 탐구한다.",
+            "ko_hl": "의존을"
+          }
+        ]
+      },
+      {
+        "key": "addiction",
+        "ko": "(약물 등의) 의존증, 중독",
+        "gloss": "a condition in which a person cannot stop using a drug or substance",
+        "examples": [
+          {
+            "en": "Doctors monitor patients closely to prevent dependence on strong painkillers.",
+            "answer": "dependence",
+            "ko": "의사들은 강한 진통제에 대한 의존증을 막기 위해 환자를 면밀히 관찰한다.",
+            "ko_hl": "의존증을"
+          },
+          {
+            "en": "Nicotine dependence makes it hard for many smokers to quit.",
+            "answer": "dependence",
+            "ko": "니코틴 중독 때문에 많은 흡연자가 담배를 끊기 어렵다.",
+            "ko_hl": "중독"
+          },
+          {
+            "en": "The clinic offers counseling for people struggling with alcohol dependence.",
+            "answer": "dependence",
+            "ko": "그 진료소는 알코올 의존증으로 고생하는 사람들에게 상담을 제공한다.",
+            "ko_hl": "의존증으로"
+          },
+          {
+            "en": "Researchers tested whether the new sleeping pill carries a risk of dependence.",
+            "answer": "dependence",
+            "ko": "연구자들은 새 수면제에 의존증 위험이 있는지 시험했다.",
+            "ko_hl": "의존증"
+          },
+          {
+            "en": "Signs of caffeine dependence include headaches when coffee is skipped.",
+            "answer": "dependence",
+            "ko": "카페인 의존증의 징후로는 커피를 거를 때 생기는 두통이 있다.",
+            "ko_hl": "의존증의"
+          },
+          {
+            "en": "Treatment for drug dependence often combines medicine with behavioral therapy.",
+            "answer": "dependence",
+            "ko": "약물 중독 치료는 흔히 약물 요법과 행동 치료를 병행한다.",
+            "ko_hl": "중독"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "organism",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "living-thing",
+        "ko": "생물, 유기체",
+        "gloss": "a single living plant, animal, fungus or other living thing",
+        "examples": [
+          {
+            "en": "Bacteria are among the smallest organisms on Earth.",
+            "answer": "organisms",
+            "ko": "세균은 지구에서 가장 작은 생물에 속한다.",
+            "ko_hl": "생물에"
+          },
+          {
+            "en": "Every organism needs energy to grow and reproduce.",
+            "answer": "organism",
+            "ko": "모든 생물은 자라고 번식하는 데 에너지가 필요하다.",
+            "ko_hl": "생물은"
+          },
+          {
+            "en": "Deep-sea organisms survive without any sunlight at all.",
+            "answer": "organisms",
+            "ko": "심해 생물들은 햇빛이 전혀 없어도 살아간다.",
+            "ko_hl": "생물들은"
+          },
+          {
+            "en": "The lake was so polluted that few organisms could live in it.",
+            "answer": "organisms",
+            "ko": "그 호수는 너무 오염되어 살 수 있는 생물이 거의 없었다.",
+            "ko_hl": "생물이"
+          },
+          {
+            "en": "Scientists sometimes compare a city to an organism with its own circulation system.",
+            "answer": "organism",
+            "ko": "과학자들은 때때로 도시를 고유한 순환 체계를 지닌 유기체에 비유한다.",
+            "ko_hl": "유기체에"
+          },
+          {
+            "en": "Genetically modified organisms are tested carefully before they are grown on farms.",
+            "answer": "organisms",
+            "ko": "유전자 변형 생물체는 농장에서 재배되기 전에 신중하게 시험된다.",
+            "ko_hl": "생물체는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "emergence",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "appearance",
+        "ko": "출현, 등장, 부상",
+        "gloss": "the process of appearing or becoming known or important",
+        "examples": [
+          {
+            "en": "The emergence of flowering plants changed the diet of many dinosaurs.",
+            "answer": "emergence",
+            "ko": "꽃피는 식물의 출현은 많은 공룡의 먹이를 바꾸어 놓았다.",
+            "ko_hl": "출현은"
+          },
+          {
+            "en": "Historians link the emergence of cities to the growth of farming.",
+            "answer": "emergence",
+            "ko": "역사가들은 도시의 등장을 농업의 발달과 연관 짓는다.",
+            "ko_hl": "등장을"
+          },
+          {
+            "en": "The emergence of new viruses is a constant concern for public health officials.",
+            "answer": "emergence",
+            "ko": "새로운 바이러스의 출현은 보건 당국에 늘 걱정거리이다.",
+            "ko_hl": "출현은"
+          },
+          {
+            "en": "The 1920s saw the emergence of jazz as a popular style of music.",
+            "answer": "emergence",
+            "ko": "1920년대에 재즈가 대중 음악 양식으로 부상했다.",
+            "ko_hl": "부상했다"
+          },
+          {
+            "en": "Cicadas time their emergence from the ground to happen every seventeen years.",
+            "answer": "emergence",
+            "ko": "매미는 17년마다 땅 위로 나오도록 시기를 맞춘다.",
+            "ko_hl": "나오도록"
+          },
+          {
+            "en": "The emergence of online classes changed how many students attend college.",
+            "answer": "emergence",
+            "ko": "온라인 수업의 등장으로 많은 학생이 대학에 다니는 방식이 달라졌다.",
+            "ko_hl": "등장으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "overlap",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "coincide",
+        "ko": "겹치다, 중복되다",
+        "gloss": "to cover part of the same space, time or subject as something else",
+        "examples": [
+          {
+            "en": "The roof tiles overlap so that rain runs off without leaking through.",
+            "answer": "overlap",
+            "ko": "지붕 기와는 비가 새지 않고 흘러내리도록 서로 겹친다.",
+            "ko_hl": "겹친다"
+          },
+          {
+            "en": "The ranges of the two species overlap in the northern forests.",
+            "answer": "overlap",
+            "ko": "두 종의 서식 범위는 북부 숲에서 겹친다.",
+            "ko_hl": "겹친다"
+          },
+          {
+            "en": "My chemistry lab overlaps with my history lecture on Thursdays.",
+            "answer": "overlaps",
+            "ko": "목요일에는 화학 실험 시간이 역사 강의와 겹친다.",
+            "ko_hl": "겹친다"
+          },
+          {
+            "en": "The two reports overlapped so much that the editor combined them.",
+            "answer": "overlapped",
+            "ko": "두 보고서는 내용이 많이 중복되어 편집자가 하나로 합쳤다.",
+            "ko_hl": "중복되어"
+          },
+          {
+            "en": "The reigns of the two kings briefly overlapped during a period of civil war.",
+            "answer": "overlapped",
+            "ko": "두 왕의 통치 기간은 내전 시기에 잠시 겹쳤다.",
+            "ko_hl": "겹쳤다"
+          },
+          {
+            "en": "Painters sometimes use overlapping shapes to create a sense of depth.",
+            "answer": "overlapping",
+            "ko": "화가들은 때때로 겹치는 형태를 이용해 깊이감을 만든다.",
+            "ko_hl": "겹치는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "substitution",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "replacement",
+        "ko": "대체, 대용, 교체",
+        "gloss": "the act of using one thing or person in place of another",
+        "examples": [
+          {
+            "en": "The substitution of honey for sugar changes the texture of the cake.",
+            "answer": "substitution",
+            "ko": "설탕 대신 꿀로 대체하면 케이크의 식감이 달라진다.",
+            "ko_hl": "대체하면"
+          },
+          {
+            "en": "The coach made a substitution after the goalkeeper was injured.",
+            "answer": "substitution",
+            "ko": "골키퍼가 다치자 감독은 선수를 교체했다.",
+            "ko_hl": "교체했다"
+          },
+          {
+            "en": "In chemistry, a substitution reaction replaces one atom with another.",
+            "answer": "substitution",
+            "ko": "화학에서 치환 반응은 한 원자를 다른 원자로 바꾼다.",
+            "ko_hl": "치환"
+          },
+          {
+            "en": "During the war, the substitution of cheaper metals for copper was common.",
+            "answer": "substitution",
+            "ko": "전쟁 중에는 구리 대신 값싼 금속을 대용하는 일이 흔했다.",
+            "ko_hl": "대용하는"
+          },
+          {
+            "en": "Simple substitution codes replace each letter with a different letter.",
+            "answer": "substitution",
+            "ko": "단순 대체 암호는 각 글자를 다른 글자로 바꾼다.",
+            "ko_hl": "대체"
+          },
+          {
+            "en": "The menu allows the substitution of a salad for fries at no extra cost.",
+            "answer": "substitution",
+            "ko": "그 메뉴는 추가 요금 없이 감자튀김을 샐러드로 바꿀 수 있게 해 준다.",
+            "ko_hl": "바꿀 수"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "explicitly",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "clearly-stated",
+        "ko": "명시적으로, 분명히",
+        "gloss": "in a clear and direct way, leaving no doubt",
+        "examples": [
+          {
+            "en": "The syllabus explicitly states that late assignments will not be accepted.",
+            "answer": "explicitly",
+            "ko": "강의 계획서에는 늦게 낸 과제는 받지 않는다고 명시적으로 적혀 있다.",
+            "ko_hl": "명시적으로"
+          },
+          {
+            "en": "The law explicitly protects the right of workers to form unions.",
+            "answer": "explicitly",
+            "ko": "그 법은 노동자가 노동조합을 결성할 권리를 명시적으로 보호한다.",
+            "ko_hl": "명시적으로"
+          },
+          {
+            "en": "The author never explicitly says who the narrator is.",
+            "answer": "explicitly",
+            "ko": "작가는 화자가 누구인지 한 번도 분명히 밝히지 않는다.",
+            "ko_hl": "분명히"
+          },
+          {
+            "en": "Children learn many grammar rules without being explicitly taught them.",
+            "answer": "explicitly",
+            "ko": "아이들은 명시적으로 배우지 않고도 많은 문법 규칙을 익힌다.",
+            "ko_hl": "명시적으로"
+          },
+          {
+            "en": "The instructions explicitly warn against mixing the two chemicals.",
+            "answer": "explicitly",
+            "ko": "설명서는 두 화학 물질을 섞지 말라고 분명히 경고한다.",
+            "ko_hl": "분명히"
+          },
+          {
+            "en": "Ancient treaties rarely stated their boundaries as explicitly as modern ones do.",
+            "answer": "explicitly",
+            "ko": "고대 조약은 현대 조약만큼 국경을 명확하게 밝힌 경우가 드물었다.",
+            "ko_hl": "명확하게"
+          }
+        ]
+      }
+    ]
   }
 ]
