@@ -431,13 +431,7 @@
             "ko_hl": "손재주"
           }
         ]
-      }
-    ]
-  },
-  {
-    "lemma": "manual",
-    "pos": "noun",
-    "senses": [
+      },
       {
         "key": "handbook",
         "ko": "설명서, 안내서",

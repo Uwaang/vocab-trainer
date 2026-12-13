@@ -1,0 +1,376 @@
+[
+  {
+    "lemma": "artifact",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "object",
+        "ko": "(역사적) 유물, 인공물",
+        "gloss": "an object made by people, especially one of historical interest",
+        "examples": [
+          {
+            "en": "Archaeologists found stone tools and other artifacts near the ancient riverbank.",
+            "answer": "artifacts",
+            "ko": "고고학자들은 고대 강둑 근처에서 석기와 다른 유물을 발견했다.",
+            "ko_hl": "유물"
+          },
+          {
+            "en": "The museum displays artifacts recovered from a sunken merchant ship.",
+            "answer": "artifacts",
+            "ko": "그 박물관은 침몰한 상선에서 건져 낸 유물을 전시한다.",
+            "ko_hl": "유물"
+          },
+          {
+            "en": "Each artifact in the collection is labeled with its estimated age and origin.",
+            "answer": "artifact",
+            "ko": "소장품의 각 유물에는 추정 연대와 출처가 표시되어 있다.",
+            "ko_hl": "유물"
+          },
+          {
+            "en": "Pottery is one of the most common artifacts at early farming settlements.",
+            "answer": "artifacts",
+            "ko": "토기는 초기 농경 정착지에서 가장 흔히 나오는 유물 가운데 하나다.",
+            "ko_hl": "유물"
+          },
+          {
+            "en": "Students handled replica artifacts to learn how people cooked thousands of years ago.",
+            "answer": "artifacts",
+            "ko": "학생들은 수천 년 전 사람들이 어떻게 요리했는지 배우려고 복제 유물을 만져 보았다.",
+            "ko_hl": "유물"
+          },
+          {
+            "en": "Without written records, historians must rely on artifacts to reconstruct daily life.",
+            "answer": "artifacts",
+            "ko": "기록이 없으면 역사가들은 일상생활을 재구성하기 위해 유물에 의존해야 한다.",
+            "ko_hl": "유물"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "carrier",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "disease",
+        "ko": "(병원체) 보균자, 매개체",
+        "gloss": "a person or animal that carries and can pass on a disease",
+        "examples": [
+          {
+            "en": "Mosquitoes are the main carriers of malaria in tropical regions.",
+            "answer": "carriers",
+            "ko": "모기는 열대 지역에서 말라리아의 주요 매개체다.",
+            "ko_hl": "매개체"
+          },
+          {
+            "en": "A healthy carrier can spread the virus without ever showing symptoms.",
+            "answer": "carrier",
+            "ko": "건강한 보균자는 증상을 전혀 보이지 않고도 바이러스를 퍼뜨릴 수 있다.",
+            "ko_hl": "보균자"
+          },
+          {
+            "en": "Rats were long blamed as carriers of the fleas that spread plague.",
+            "answer": "carriers",
+            "ko": "쥐는 오랫동안 흑사병을 퍼뜨리는 벼룩의 매개체로 지목되었다.",
+            "ko_hl": "매개체"
+          },
+          {
+            "en": "Genetic tests can show whether parents are carriers of an inherited disorder.",
+            "answer": "carriers",
+            "ko": "유전자 검사는 부모가 유전 질환의 보인자인지 보여 줄 수 있다.",
+            "ko_hl": "보인자"
+          },
+          {
+            "en": "Ticks act as carriers for several bacterial infections that affect humans and pets.",
+            "answer": "carriers",
+            "ko": "진드기는 사람과 반려동물에게 영향을 주는 여러 세균 감염의 매개체 역할을 한다.",
+            "ko_hl": "매개체"
+          },
+          {
+            "en": "Researchers screened the farm workers to identify any carriers of the parasite.",
+            "answer": "carriers",
+            "ko": "연구자들은 기생충 보유자를 찾아내기 위해 농장 노동자들을 검사했다.",
+            "ko_hl": "보유자"
+          }
+        ]
+      },
+      {
+        "key": "transport",
+        "ko": "운송 회사, 운반하는 것",
+        "gloss": "a company or vehicle that transports people or goods",
+        "examples": [
+          {
+            "en": "The airline is the country's largest carrier of international passengers.",
+            "answer": "carrier",
+            "ko": "그 항공사는 그 나라에서 국제선 승객을 가장 많이 실어 나르는 운송사다.",
+            "ko_hl": "운송사"
+          },
+          {
+            "en": "Freight carriers raised their prices when fuel costs climbed sharply.",
+            "answer": "carriers",
+            "ko": "연료비가 급등하자 화물 운송 회사들은 요금을 올렸다.",
+            "ko_hl": "화물 운송 회사들"
+          },
+          {
+            "en": "The package was lost somewhere between the seller and the shipping carrier.",
+            "answer": "carrier",
+            "ko": "그 소포는 판매자와 배송 업체 사이 어딘가에서 분실되었다.",
+            "ko_hl": "배송 업체"
+          },
+          {
+            "en": "Small regional carriers connect remote towns to major airports.",
+            "answer": "carriers",
+            "ko": "소규모 지역 항공사들이 외딴 마을을 주요 공항과 연결한다.",
+            "ko_hl": "항공사들"
+          },
+          {
+            "en": "Students compared several moving carriers before shipping their belongings home.",
+            "answer": "carriers",
+            "ko": "학생들은 짐을 집으로 부치기 전에 여러 이삿짐 운송 업체를 비교했다.",
+            "ko_hl": "운송 업체"
+          },
+          {
+            "en": "Oil tankers are bulk carriers designed to move huge amounts of liquid cargo.",
+            "answer": "carriers",
+            "ko": "유조선은 막대한 양의 액체 화물을 옮기도록 설계된 대형 운반선이다.",
+            "ko_hl": "운반선"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "surgical",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "surgery",
+        "ko": "외과의, 수술의",
+        "gloss": "relating to or used in medical operations",
+        "examples": [
+          {
+            "en": "The hospital recently bought new surgical equipment for its heart unit.",
+            "answer": "surgical",
+            "ko": "그 병원은 최근 심장 병동을 위해 새 수술 장비를 구입했다.",
+            "ko_hl": "수술"
+          },
+          {
+            "en": "Surgical masks help prevent doctors from spreading germs during operations.",
+            "answer": "Surgical",
+            "ko": "수술용 마스크는 의사가 수술 중에 세균을 퍼뜨리는 것을 막는 데 도움이 된다.",
+            "ko_hl": "수술용"
+          },
+          {
+            "en": "Some injuries heal on their own, while others require surgical treatment.",
+            "answer": "surgical",
+            "ko": "어떤 부상은 저절로 낫지만 다른 부상은 외과적 치료가 필요하다.",
+            "ko_hl": "외과적"
+          },
+          {
+            "en": "Medical students practice surgical techniques on realistic training models.",
+            "answer": "surgical",
+            "ko": "의대생들은 실물과 비슷한 훈련용 모형으로 수술 기법을 연습한다.",
+            "ko_hl": "수술"
+          },
+          {
+            "en": "Ancient healers used bronze surgical instruments to treat wounds.",
+            "answer": "surgical",
+            "ko": "고대 치료사들은 상처를 치료하기 위해 청동 수술 도구를 사용했다.",
+            "ko_hl": "수술"
+          },
+          {
+            "en": "Robotic systems allow surgical teams to make smaller and more precise cuts.",
+            "answer": "surgical",
+            "ko": "로봇 시스템 덕분에 수술 팀은 더 작고 정밀하게 절개할 수 있다.",
+            "ko_hl": "수술"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "coordination",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "organize",
+        "ko": "조정, 협조, 조율",
+        "gloss": "the act of organizing people or groups so they work together effectively",
+        "examples": [
+          {
+            "en": "The rescue required close coordination between firefighters and medical staff.",
+            "answer": "coordination",
+            "ko": "그 구조 작업에는 소방관과 의료진 사이의 긴밀한 협조가 필요했다.",
+            "ko_hl": "협조"
+          },
+          {
+            "en": "Poor coordination among departments led to delays in the building project.",
+            "answer": "coordination",
+            "ko": "부서 간 조율이 부족해 건축 사업이 지연되었다.",
+            "ko_hl": "조율"
+          },
+          {
+            "en": "International coordination is essential for tracking migratory bird populations.",
+            "answer": "coordination",
+            "ko": "철새 개체군을 추적하려면 국제적인 공조가 필수적이다.",
+            "ko_hl": "공조"
+          },
+          {
+            "en": "The festival's success depended on the coordination of hundreds of volunteers.",
+            "answer": "coordination",
+            "ko": "축제의 성공은 수백 명의 자원봉사자를 조정하는 데 달려 있었다.",
+            "ko_hl": "조정하는"
+          },
+          {
+            "en": "Group projects teach students the value of coordination and clear communication.",
+            "answer": "coordination",
+            "ko": "조별 과제는 학생들에게 협조와 명확한 소통의 가치를 가르쳐 준다.",
+            "ko_hl": "협조"
+          },
+          {
+            "en": "Ant colonies show remarkable coordination without any central leader.",
+            "answer": "coordination",
+            "ko": "개미 군락은 중앙의 지도자 없이도 놀라운 협동을 보여 준다.",
+            "ko_hl": "협동"
+          }
+        ]
+      },
+      {
+        "key": "body",
+        "ko": "(신체의) 조정력, 협응",
+        "gloss": "the ability to control body movements smoothly together",
+        "examples": [
+          {
+            "en": "Juggling improves hand-eye coordination over time.",
+            "answer": "coordination",
+            "ko": "저글링은 시간이 지나면서 눈과 손의 협응력을 향상시킨다.",
+            "ko_hl": "협응력"
+          },
+          {
+            "en": "Alcohol slows reaction time and impairs physical coordination.",
+            "answer": "coordination",
+            "ko": "알코올은 반응 시간을 늦추고 신체 조정 능력을 떨어뜨린다.",
+            "ko_hl": "조정 능력"
+          },
+          {
+            "en": "Toddlers gradually develop the coordination needed to walk and climb stairs.",
+            "answer": "coordination",
+            "ko": "유아는 걷고 계단을 오르는 데 필요한 운동 조절 능력을 점차 발달시킨다.",
+            "ko_hl": "운동 조절 능력"
+          },
+          {
+            "en": "Dancers train for years to achieve precise coordination of their arms and legs.",
+            "answer": "coordination",
+            "ko": "무용수들은 팔과 다리의 정확한 협응을 얻기 위해 수년간 훈련한다.",
+            "ko_hl": "협응"
+          },
+          {
+            "en": "Damage to the cerebellum can cause problems with balance and coordination.",
+            "answer": "coordination",
+            "ko": "소뇌가 손상되면 균형과 협응에 문제가 생길 수 있다.",
+            "ko_hl": "협응"
+          },
+          {
+            "en": "Video games may sharpen the coordination between what players see and how they move.",
+            "answer": "coordination",
+            "ko": "비디오 게임은 플레이어가 보는 것과 움직이는 방식 사이의 협응을 날카롭게 할 수 있다.",
+            "ko_hl": "협응"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "turbulent",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "unsettled",
+        "ko": "격동의, 혼란스러운",
+        "gloss": "full of confusion, disorder, or sudden change",
+        "examples": [
+          {
+            "en": "The country went through a turbulent decade of economic crises and rapid change.",
+            "answer": "turbulent",
+            "ko": "그 나라는 경제 위기와 급격한 변화로 격동의 10년을 겪었다.",
+            "ko_hl": "격동의"
+          },
+          {
+            "en": "Her letters describe a turbulent childhood marked by frequent moves.",
+            "answer": "turbulent",
+            "ko": "그녀의 편지는 잦은 이사로 얼룩진 혼란스러운 어린 시절을 묘사한다.",
+            "ko_hl": "혼란스러운"
+          },
+          {
+            "en": "The composer wrote his darkest symphony during a turbulent period of his life.",
+            "answer": "turbulent",
+            "ko": "그 작곡가는 인생의 격동기에 가장 어두운 교향곡을 썼다.",
+            "ko_hl": "격동기"
+          },
+          {
+            "en": "Many students find the first year of college an exciting but turbulent time.",
+            "answer": "turbulent",
+            "ko": "많은 학생들은 대학 첫해를 신나지만 혼란스러운 시기로 여긴다.",
+            "ko_hl": "혼란스러운"
+          },
+          {
+            "en": "The industrial revolution was a turbulent era for workers and their families.",
+            "answer": "turbulent",
+            "ko": "산업 혁명은 노동자와 그 가족들에게 격변의 시대였다.",
+            "ko_hl": "격변의"
+          },
+          {
+            "en": "Investors grew nervous as markets remained turbulent for months.",
+            "answer": "turbulent",
+            "ko": "시장이 몇 달 동안 불안정한 상태로 이어지자 투자자들은 초조해졌다.",
+            "ko_hl": "불안정한"
+          }
+        ]
+      },
+      {
+        "key": "flow",
+        "ko": "(공기·물이) 난기류의, 거센",
+        "gloss": "moving in an irregular, violent way, used of air or water",
+        "examples": [
+          {
+            "en": "Salmon must swim through turbulent rivers to reach their spawning grounds.",
+            "answer": "turbulent",
+            "ko": "연어는 산란지에 도달하려고 거센 강물을 헤엄쳐 지나가야 한다.",
+            "ko_hl": "거센"
+          },
+          {
+            "en": "The plane shook as it passed through turbulent air over the mountains.",
+            "answer": "turbulent",
+            "ko": "비행기는 산 위의 난기류를 통과하며 흔들렸다.",
+            "ko_hl": "난기류"
+          },
+          {
+            "en": "Engineers study turbulent flow to design more efficient pipes and wings.",
+            "answer": "turbulent",
+            "ko": "공학자들은 더 효율적인 관과 날개를 설계하려고 난류를 연구한다.",
+            "ko_hl": "난류"
+          },
+          {
+            "en": "Turbulent waters near the cliffs make the bay dangerous for small boats.",
+            "answer": "Turbulent",
+            "ko": "절벽 근처의 소용돌이치는 물살 때문에 그 만은 작은 배에게 위험하다.",
+            "ko_hl": "소용돌이치는"
+          },
+          {
+            "en": "Stars form inside turbulent clouds of gas and dust in space.",
+            "answer": "turbulent",
+            "ko": "별은 우주의 요동치는 가스와 먼지 구름 속에서 형성된다.",
+            "ko_hl": "요동치는"
+          },
+          {
+            "en": "The kayakers carefully scouted the turbulent rapids before paddling through them.",
+            "answer": "turbulent",
+            "ko": "카약 선수들은 거센 급류를 건너기 전에 그곳을 신중히 살폈다.",
+            "ko_hl": "거센"
+          }
+        ]
+      }
+    ]
+  }
+]
