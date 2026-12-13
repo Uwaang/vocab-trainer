@@ -323,5 +323,281 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "elimination",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "removal",
+        "ko": "제거, 철폐",
+        "gloss": "the act of removing or getting rid of something",
+        "examples": [
+          {
+            "en": "The elimination of trade barriers lowered prices for many imported goods.",
+            "answer": "elimination",
+            "ko": "무역 장벽의 철폐로 많은 수입품의 가격이 내려갔다.",
+            "ko_hl": "철폐로"
+          },
+          {
+            "en": "Vaccination campaigns led to the complete elimination of smallpox.",
+            "answer": "elimination",
+            "ko": "예방 접종 운동은 천연두의 완전한 박멸로 이어졌다.",
+            "ko_hl": "박멸로"
+          },
+          {
+            "en": "The kidneys are responsible for the elimination of waste from the blood.",
+            "answer": "elimination",
+            "ko": "신장은 혈액에서 노폐물을 제거하는 일을 맡는다.",
+            "ko_hl": "제거하는"
+          },
+          {
+            "en": "Careful editing led to the elimination of every unnecessary sentence in the essay.",
+            "answer": "elimination",
+            "ko": "꼼꼼한 퇴고로 에세이의 불필요한 문장이 모두 제거되었다.",
+            "ko_hl": "제거되었다"
+          },
+          {
+            "en": "Detectives reached their conclusion through a process of elimination.",
+            "answer": "elimination",
+            "ko": "형사들은 소거법을 통해 결론에 도달했다.",
+            "ko_hl": "소거법을"
+          },
+          {
+            "en": "The elimination of a top predator can disrupt an entire food web.",
+            "answer": "elimination",
+            "ko": "최상위 포식자가 사라지면 먹이 그물 전체가 흔들릴 수 있다.",
+            "ko_hl": "사라지면"
+          }
+        ]
+      },
+      {
+        "key": "contest-loss",
+        "ko": "탈락",
+        "gloss": "the act of being knocked out of a competition",
+        "examples": [
+          {
+            "en": "The team's early elimination from the tournament disappointed its fans.",
+            "answer": "elimination",
+            "ko": "토너먼트에서의 이른 탈락은 팬들을 실망시켰다.",
+            "ko_hl": "탈락은"
+          },
+          {
+            "en": "Each round of the spelling contest ends with the elimination of several students.",
+            "answer": "elimination",
+            "ko": "철자 대회의 각 라운드는 학생 몇 명의 탈락으로 끝난다.",
+            "ko_hl": "탈락으로"
+          },
+          {
+            "en": "Contestants facing elimination performed their most daring routines.",
+            "answer": "elimination",
+            "ko": "탈락 위기에 놓인 참가자들은 가장 과감한 연기를 펼쳤다.",
+            "ko_hl": "탈락"
+          },
+          {
+            "en": "The chess club uses a single-elimination format for its spring championship.",
+            "answer": "elimination",
+            "ko": "체스 동아리는 봄 선수권 대회에 단판 탈락 방식을 사용한다.",
+            "ko_hl": "탈락"
+          },
+          {
+            "en": "After her elimination in the semifinal, she stayed to cheer for her teammates.",
+            "answer": "elimination",
+            "ko": "준결승에서 탈락한 뒤 그녀는 남아서 팀 동료들을 응원했다.",
+            "ko_hl": "탈락한"
+          },
+          {
+            "en": "The judges announced the elimination of two bands after the first night.",
+            "answer": "elimination",
+            "ko": "심사위원들은 첫날 밤이 끝난 뒤 두 밴드의 탈락을 발표했다.",
+            "ko_hl": "탈락을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "exit",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "way-out",
+        "ko": "출구",
+        "gloss": "a door or passage through which you leave a place",
+        "examples": [
+          {
+            "en": "Please keep the emergency exit clear at all times.",
+            "answer": "exit",
+            "ko": "비상구는 항상 막히지 않게 해 주십시오.",
+            "ko_hl": "비상구는"
+          },
+          {
+            "en": "The nearest exit is located at the back of the lecture hall.",
+            "answer": "exit",
+            "ko": "가장 가까운 출구는 강의실 뒤쪽에 있다.",
+            "ko_hl": "출구는"
+          },
+          {
+            "en": "We missed our highway exit and had to drive another ten miles.",
+            "answer": "exit",
+            "ko": "우리는 고속도로 출구를 놓쳐서 10마일을 더 운전해야 했다.",
+            "ko_hl": "출구를"
+          },
+          {
+            "en": "Ants marked the nest exit with chemical trails for returning workers.",
+            "answer": "exit",
+            "ko": "개미들은 돌아오는 일개미를 위해 화학 물질 흔적으로 둥지 출구를 표시했다.",
+            "ko_hl": "출구를"
+          },
+          {
+            "en": "The cave has only one narrow exit, which floods during heavy rain.",
+            "answer": "exit",
+            "ko": "그 동굴에는 좁은 출구가 하나뿐인데, 폭우 때면 물에 잠긴다.",
+            "ko_hl": "출구가"
+          },
+          {
+            "en": "Signs above each exit glow green so they are visible in smoke.",
+            "answer": "exit",
+            "ko": "각 출구 위의 표지판은 연기 속에서도 보이도록 초록색으로 빛난다.",
+            "ko_hl": "출구"
+          }
+        ]
+      },
+      {
+        "key": "departure",
+        "ko": "퇴장, 떠남, 탈퇴",
+        "gloss": "the act of leaving a place, situation, or organization",
+        "examples": [
+          {
+            "en": "The actor made a dramatic exit at the end of the second act.",
+            "answer": "exit",
+            "ko": "그 배우는 2막 끝에 극적으로 퇴장했다.",
+            "ko_hl": "퇴장했다"
+          },
+          {
+            "en": "The sudden exit of several investors left the startup short of money.",
+            "answer": "exit",
+            "ko": "몇몇 투자자가 갑자기 빠져나가자 그 신생 기업은 자금이 부족해졌다.",
+            "ko_hl": "빠져나가자"
+          },
+          {
+            "en": "Exit interviews help companies understand why employees choose to leave.",
+            "answer": "Exit",
+            "ko": "퇴사 면담은 회사가 직원들이 떠나는 이유를 이해하는 데 도움이 된다.",
+            "ko_hl": "퇴사"
+          },
+          {
+            "en": "The country's exit from the trade agreement took several years to complete.",
+            "answer": "exit",
+            "ko": "그 나라가 무역 협정에서 탈퇴하는 데는 몇 년이 걸렸다.",
+            "ko_hl": "탈퇴하는"
+          },
+          {
+            "en": "Her quiet exit from the party went unnoticed by most of the guests.",
+            "answer": "exit",
+            "ko": "그녀가 파티에서 조용히 빠져나간 것을 대부분의 손님은 눈치채지 못했다.",
+            "ko_hl": "빠져나간"
+          },
+          {
+            "en": "The firm's exit from the market opened opportunities for smaller competitors.",
+            "answer": "exit",
+            "ko": "그 회사의 시장 철수는 더 작은 경쟁사들에게 기회를 열어 주었다.",
+            "ko_hl": "철수는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "corruption",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "dishonesty",
+        "ko": "부패, 비리",
+        "gloss": "dishonest or illegal behavior by people in positions of power",
+        "examples": [
+          {
+            "en": "Investigators uncovered corruption in the city's building permit office.",
+            "answer": "corruption",
+            "ko": "조사관들은 시의 건축 허가 부서에서 비리를 적발했다.",
+            "ko_hl": "비리를"
+          },
+          {
+            "en": "Historians argue that widespread corruption weakened the late empire.",
+            "answer": "corruption",
+            "ko": "역사가들은 만연한 부패가 제국 말기를 약화시켰다고 주장한다.",
+            "ko_hl": "부패가"
+          },
+          {
+            "en": "Low wages for officials can make corruption more tempting.",
+            "answer": "corruption",
+            "ko": "공무원의 낮은 임금은 부패의 유혹을 더 키울 수 있다.",
+            "ko_hl": "부패의"
+          },
+          {
+            "en": "Independent auditors help reduce corruption in large public projects.",
+            "answer": "corruption",
+            "ko": "독립 감사인은 대규모 공공사업의 부패를 줄이는 데 도움을 준다.",
+            "ko_hl": "부패를"
+          },
+          {
+            "en": "The novel follows a young clerk who discovers corruption at the bank where he works.",
+            "answer": "corruption",
+            "ko": "그 소설은 자신이 일하는 은행에서 비리를 발견한 젊은 직원을 따라간다.",
+            "ko_hl": "비리를"
+          },
+          {
+            "en": "Economists study how corruption discourages foreign investment.",
+            "answer": "corruption",
+            "ko": "경제학자들은 부패가 외국인 투자를 어떻게 위축시키는지 연구한다.",
+            "ko_hl": "부패가"
+          }
+        ]
+      },
+      {
+        "key": "damage",
+        "ko": "(데이터 등의) 손상, 변형",
+        "gloss": "damage to data or text that causes errors or changes",
+        "examples": [
+          {
+            "en": "A power failure during saving caused corruption of the database file.",
+            "answer": "corruption",
+            "ko": "저장 중 정전으로 데이터베이스 파일이 손상되었다.",
+            "ko_hl": "손상되었다"
+          },
+          {
+            "en": "The software checks each download for data corruption before installing it.",
+            "answer": "corruption",
+            "ko": "그 소프트웨어는 설치 전에 다운로드 파일마다 데이터 손상 여부를 검사한다.",
+            "ko_hl": "손상"
+          },
+          {
+            "en": "Scholars noticed corruption in the ancient manuscript where copyists had made errors.",
+            "answer": "corruption",
+            "ko": "학자들은 필경사들이 실수한 부분에서 고대 필사본의 변형을 발견했다.",
+            "ko_hl": "변형을"
+          },
+          {
+            "en": "Regular backups protect research data against accidental corruption.",
+            "answer": "corruption",
+            "ko": "정기적인 백업은 연구 데이터를 우발적인 손상으로부터 보호한다.",
+            "ko_hl": "손상으로부터"
+          },
+          {
+            "en": "Corruption of the video file made the last few minutes impossible to play.",
+            "answer": "Corruption",
+            "ko": "동영상 파일이 손상되어 마지막 몇 분을 재생할 수 없었다.",
+            "ko_hl": "손상되어"
+          },
+          {
+            "en": "Some place names changed over centuries through gradual corruption of the original words.",
+            "answer": "corruption",
+            "ko": "어떤 지명은 수 세기에 걸쳐 원래 단어가 점차 변형되면서 바뀌었다.",
+            "ko_hl": "변형되면서"
+          }
+        ]
+      }
+    ]
   }
 ]

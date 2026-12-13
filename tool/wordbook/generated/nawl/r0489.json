@@ -1579,5 +1579,244 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "theorist",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "thinker",
+        "ko": "이론가",
+        "gloss": "a person who develops or studies theories in a particular field",
+        "examples": [
+          {
+            "en": "The theorist argued that language shapes the way people think.",
+            "answer": "theorist",
+            "ko": "그 이론가는 언어가 사람들의 사고방식을 형성한다고 주장했다.",
+            "ko_hl": "이론가"
+          },
+          {
+            "en": "Early music theorists described the mathematical ratios behind harmony.",
+            "answer": "theorists",
+            "ko": "초기 음악 이론가들은 화음의 바탕이 되는 수학적 비율을 설명했다.",
+            "ko_hl": "이론가"
+          },
+          {
+            "en": "Some economic theorists doubt that markets always correct themselves.",
+            "answer": "theorists",
+            "ko": "일부 경제 이론가는 시장이 늘 스스로 바로잡힌다는 데 의문을 품는다.",
+            "ko_hl": "이론가"
+          },
+          {
+            "en": "The course compares the views of several leading learning theorists.",
+            "answer": "theorists",
+            "ko": "그 강좌는 주요 학습 이론가 몇 명의 견해를 비교한다.",
+            "ko_hl": "이론가"
+          },
+          {
+            "en": "Unlike experimental physicists, a theorist may work mainly with equations.",
+            "answer": "theorist",
+            "ko": "실험 물리학자와 달리 이론가는 주로 방정식을 다룰 수 있다.",
+            "ko_hl": "이론가"
+          },
+          {
+            "en": "Film theorists have long debated whether cinema is closer to painting or theater.",
+            "answer": "theorists",
+            "ko": "영화 이론가들은 영화가 회화와 연극 중 어느 쪽에 더 가까운지 오랫동안 논쟁해 왔다.",
+            "ko_hl": "영화 이론가들"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "manipulate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "control-unfairly",
+        "ko": "(부정하게) 조종하다, 조작하다",
+        "gloss": "to control or influence people or information in a clever, dishonest way",
+        "examples": [
+          {
+            "en": "Advertisers sometimes manipulate emotions to make people buy more.",
+            "answer": "manipulate",
+            "ko": "광고주들은 사람들이 더 많이 사게 하려고 때때로 감정을 조종한다.",
+            "ko_hl": "조종한다"
+          },
+          {
+            "en": "The researcher was dismissed for manipulating data to fit his theory.",
+            "answer": "manipulating",
+            "ko": "그 연구자는 자기 이론에 맞추려고 자료를 조작해 해고되었다.",
+            "ko_hl": "조작해"
+          },
+          {
+            "en": "Some characters in the play manipulate others to gain power.",
+            "answer": "manipulate",
+            "ko": "그 희곡의 일부 인물은 권력을 얻으려고 남을 조종한다.",
+            "ko_hl": "조종한다"
+          },
+          {
+            "en": "Students learned how misleading graphs can manipulate readers.",
+            "answer": "manipulate",
+            "ko": "학생들은 오해를 부르는 그래프가 어떻게 독자를 현혹할 수 있는지 배웠다.",
+            "ko_hl": "현혹할"
+          },
+          {
+            "en": "He felt manipulated into agreeing to a deal he did not want.",
+            "answer": "manipulated",
+            "ko": "그는 원치 않는 거래에 동의하도록 조종당했다고 느꼈다.",
+            "ko_hl": "조종당했다고"
+          },
+          {
+            "en": "Fake reviews can manipulate the ratings of online products.",
+            "answer": "manipulate",
+            "ko": "가짜 후기는 온라인 상품의 평점을 조작할 수 있다.",
+            "ko_hl": "조작할"
+          }
+        ]
+      },
+      {
+        "key": "handle",
+        "ko": "(능숙하게) 다루다, 조작하다",
+        "gloss": "to handle, move or adjust something skillfully with the hands or a tool",
+        "examples": [
+          {
+            "en": "Raccoons can manipulate small objects with their front paws.",
+            "answer": "manipulate",
+            "ko": "너구리는 앞발로 작은 물건을 다룰 수 있다.",
+            "ko_hl": "다룰"
+          },
+          {
+            "en": "Surgeons manipulate tiny instruments through small openings in the body.",
+            "answer": "manipulate",
+            "ko": "외과의는 몸에 낸 작은 구멍을 통해 아주 작은 기구를 조작한다.",
+            "ko_hl": "조작한다"
+          },
+          {
+            "en": "The sculptor manipulated the soft clay into the shape of a bird.",
+            "answer": "manipulated",
+            "ko": "조각가는 부드러운 점토를 주물러 새 모양을 만들었다.",
+            "ko_hl": "주물러"
+          },
+          {
+            "en": "Scientists can now manipulate individual atoms with special microscopes.",
+            "answer": "manipulate",
+            "ko": "과학자들은 이제 특수 현미경으로 원자 하나하나를 다룰 수 있다.",
+            "ko_hl": "다룰"
+          },
+          {
+            "en": "Children develop fine motor skills by manipulating building blocks.",
+            "answer": "manipulating",
+            "ko": "아이들은 블록을 손으로 다루면서 소근육 운동 능력을 기른다.",
+            "ko_hl": "손으로 다루면서"
+          },
+          {
+            "en": "The software lets users manipulate 3D models on the screen.",
+            "answer": "manipulate",
+            "ko": "그 소프트웨어로 사용자는 화면에서 3D 모형을 조작할 수 있다.",
+            "ko_hl": "조작할"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "alliance",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "partnership",
+        "ko": "동맹, 연합, 제휴",
+        "gloss": "an agreement between groups or countries to work together for shared goals",
+        "examples": [
+          {
+            "en": "The two kingdoms formed an alliance against a common enemy.",
+            "answer": "alliance",
+            "ko": "두 왕국은 공동의 적에 맞서 동맹을 맺었다.",
+            "ko_hl": "동맹"
+          },
+          {
+            "en": "Several universities created an alliance to share research equipment.",
+            "answer": "alliance",
+            "ko": "여러 대학이 연구 장비를 공유하려고 연합체를 만들었다.",
+            "ko_hl": "연합체"
+          },
+          {
+            "en": "Some ant species form alliances with plants that give them shelter.",
+            "answer": "alliances",
+            "ko": "일부 개미 종은 자신에게 보금자리를 주는 식물과 공생 관계를 맺는다.",
+            "ko_hl": "공생 관계"
+          },
+          {
+            "en": "The alliance between farmers and city merchants shaped the town's growth.",
+            "answer": "alliance",
+            "ko": "농민과 도시 상인의 연대가 그 도시의 성장을 이끌었다.",
+            "ko_hl": "연대"
+          },
+          {
+            "en": "Ancient Greek city-states often switched alliances during long wars.",
+            "answer": "alliances",
+            "ko": "고대 그리스 도시 국가들은 긴 전쟁 동안 동맹 상대를 자주 바꾸었다.",
+            "ko_hl": "동맹"
+          },
+          {
+            "en": "Local charities joined in an alliance to fight child hunger.",
+            "answer": "alliance",
+            "ko": "지역 자선 단체들은 아동 기아 퇴치를 위해 연합을 결성했다.",
+            "ko_hl": "연합"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "crystal",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "solid-structure",
+        "ko": "결정, 수정",
+        "gloss": "a solid with atoms arranged in a regular repeating pattern, or a clear mineral of this kind",
+        "examples": [
+          {
+            "en": "Salt crystals formed on the rocks as the seawater evaporated.",
+            "answer": "crystals",
+            "ko": "바닷물이 증발하면서 바위 위에 소금 결정이 생겼다.",
+            "ko_hl": "결정"
+          },
+          {
+            "en": "Every snowflake is made of ice crystals with six sides.",
+            "answer": "crystals",
+            "ko": "모든 눈송이는 육각형의 얼음 결정으로 이루어져 있다.",
+            "ko_hl": "결정"
+          },
+          {
+            "en": "The cave walls sparkled with huge crystals of gypsum.",
+            "answer": "crystals",
+            "ko": "동굴 벽이 거대한 석고 결정으로 반짝였다.",
+            "ko_hl": "결정"
+          },
+          {
+            "en": "Students grew sugar crystals on a string in the science lab.",
+            "answer": "crystals",
+            "ko": "학생들은 과학 실험실에서 실에 설탕 결정을 키웠다.",
+            "ko_hl": "결정"
+          },
+          {
+            "en": "A slowly cooled liquid usually forms larger crystals.",
+            "answer": "crystals",
+            "ko": "천천히 식은 액체는 대개 더 큰 결정을 형성한다.",
+            "ko_hl": "결정"
+          },
+          {
+            "en": "The old radio used a quartz crystal to tune into stations.",
+            "answer": "crystal",
+            "ko": "그 옛날 라디오는 방송국 주파수를 맞추는 데 수정을 사용했다.",
+            "ko_hl": "수정"
+          }
+        ]
+      }
+    ]
   }
 ]
