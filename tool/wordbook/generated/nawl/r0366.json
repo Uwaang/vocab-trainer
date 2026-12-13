@@ -1769,5 +1769,287 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "randomize",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "assign-randomly",
+    "ko": "무작위로 배정하다, 무작위화하다",
+    "gloss": "to arrange or assign things by chance so that no pattern or bias affects the result",
+    "examples": [
+     {
+      "en": "Participants were randomized into either the exercise group or the control group.",
+      "answer": "randomized",
+      "ko": "참가자들은 운동 집단이나 통제 집단 중 하나에 무작위로 배정되었다.",
+      "ko_hl": "무작위로 배정되었다"
+     },
+     {
+      "en": "The survey software randomizes the order of the questions for each respondent.",
+      "answer": "randomizes",
+      "ko": "그 설문 소프트웨어는 응답자마다 질문 순서를 무작위로 섞는다.",
+      "ko_hl": "무작위로 섞는다"
+     },
+     {
+      "en": "To avoid bias, the teacher randomized which students presented first.",
+      "answer": "randomized",
+      "ko": "편향을 피하기 위해 교사는 어떤 학생이 먼저 발표할지를 무작위로 정했다.",
+      "ko_hl": "무작위로 정했다"
+     },
+     {
+      "en": "Farm researchers randomize the location of test plots so that soil differences do not distort the results.",
+      "answer": "randomize",
+      "ko": "농업 연구자들은 토양 차이가 결과를 왜곡하지 않도록 시험 구획의 위치를 무작위로 정한다.",
+      "ko_hl": "무작위로 정한다"
+     },
+     {
+      "en": "A randomized trial is considered the strongest test of whether a medicine works.",
+      "answer": "randomized",
+      "ko": "무작위 배정 시험은 약이 효과가 있는지를 가리는 가장 강력한 검증으로 여겨진다.",
+      "ko_hl": "무작위 배정"
+     },
+     {
+      "en": "The music app can randomize your playlist so songs play in a different order each time.",
+      "answer": "randomize",
+      "ko": "그 음악 앱은 재생 목록을 무작위로 섞어 매번 다른 순서로 노래를 틀 수 있다.",
+      "ko_hl": "무작위로 섞어"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "sensory",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "of-senses",
+    "ko": "감각의, 지각의",
+    "gloss": "relating to the physical senses such as sight, hearing, touch, taste, and smell",
+    "examples": [
+     {
+      "en": "Sensory information travels from the eyes and ears to different regions of the brain.",
+      "answer": "Sensory",
+      "ko": "감각 정보는 눈과 귀에서 뇌의 여러 영역으로 전달된다.",
+      "ko_hl": "감각"
+     },
+     {
+      "en": "Whiskers are sensory organs that help cats judge whether they can fit through a gap.",
+      "answer": "sensory",
+      "ko": "수염은 고양이가 틈을 빠져나갈 수 있는지 판단하도록 돕는 감각 기관이다.",
+      "ko_hl": "감각"
+     },
+     {
+      "en": "The museum created a quiet room for visitors who feel overwhelmed by sensory input.",
+      "answer": "sensory",
+      "ko": "그 박물관은 감각 자극에 압도되는 관람객을 위해 조용한 방을 마련했다.",
+      "ko_hl": "감각"
+     },
+     {
+      "en": "Some fish have sensory cells along their sides that detect changes in water pressure.",
+      "answer": "sensory",
+      "ko": "어떤 물고기는 몸 옆면을 따라 수압 변화를 감지하는 감각 세포가 있다.",
+      "ko_hl": "감각"
+     },
+     {
+      "en": "Poets often use sensory details, such as the smell of rain, to bring a scene to life.",
+      "answer": "sensory",
+      "ko": "시인들은 장면에 생기를 불어넣기 위해 비 냄새 같은 감각적 묘사를 자주 사용한다.",
+      "ko_hl": "감각적"
+     },
+     {
+      "en": "Older adults may experience a gradual decline in sensory abilities like taste and hearing.",
+      "answer": "sensory",
+      "ko": "노인들은 미각이나 청각 같은 감각 능력이 점차 저하될 수 있다.",
+      "ko_hl": "감각"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "confine",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "limit",
+    "ko": "(범위를) 국한하다, 한정하다",
+    "gloss": "to keep something within particular limits",
+    "examples": [
+     {
+      "en": "Please confine your comments to the topic of today's reading.",
+      "answer": "confine",
+      "ko": "오늘 읽은 내용의 주제로 의견을 한정해 주십시오.",
+      "ko_hl": "한정해"
+     },
+     {
+      "en": "The disease was confined to a few villages in the northern valley.",
+      "answer": "confined",
+      "ko": "그 질병은 북쪽 계곡의 몇몇 마을에 국한되었다.",
+      "ko_hl": "국한되었다"
+     },
+     {
+      "en": "This species of tree is not confined to tropical regions; it also grows in temperate zones.",
+      "answer": "confined",
+      "ko": "이 수종은 열대 지역에만 국한되지 않고 온대 지역에서도 자란다.",
+      "ko_hl": "국한되지"
+     },
+     {
+      "en": "The study confined its analysis to students in their first year of college.",
+      "answer": "confined",
+      "ko": "그 연구는 분석 대상을 대학 1학년 학생들로 한정했다.",
+      "ko_hl": "한정했다"
+     },
+     {
+      "en": "Firefighters worked to confine the blaze to a single building.",
+      "answer": "confine",
+      "ko": "소방관들은 불길이 건물 한 채를 넘어 번지지 않도록 막으려 애썼다.",
+      "ko_hl": "넘어 번지지 않도록"
+     },
+     {
+      "en": "Early printing was largely confined to religious texts and legal documents.",
+      "answer": "confined",
+      "ko": "초기 인쇄는 주로 종교 문헌과 법률 문서에 국한되었다.",
+      "ko_hl": "국한되었다"
+     }
+    ]
+   },
+   {
+    "key": "shut-in",
+    "ko": "가두다, (좁은 곳에) 갇히게 하다",
+    "gloss": "to keep a person or animal in a closed or small space",
+    "examples": [
+     {
+      "en": "Hens confined in small cages cannot spread their wings.",
+      "answer": "confined",
+      "ko": "좁은 우리에 갇힌 암탉은 날개를 펼 수 없다.",
+      "ko_hl": "갇힌"
+     },
+     {
+      "en": "A broken leg confined him to his dormitory room for two weeks.",
+      "answer": "confined",
+      "ko": "다리가 부러져 그는 2주 동안 기숙사 방에 갇혀 지냈다.",
+      "ko_hl": "갇혀"
+     },
+     {
+      "en": "Zoos are moving away from confining large animals in small concrete enclosures.",
+      "answer": "confining",
+      "ko": "동물원들은 큰 동물을 작은 콘크리트 우리에 가두는 방식에서 벗어나고 있다.",
+      "ko_hl": "가두는"
+     },
+     {
+      "en": "Gas confined in a sealed container exerts pressure on the walls.",
+      "answer": "confined",
+      "ko": "밀폐된 용기에 갇힌 기체는 용기 벽에 압력을 가한다.",
+      "ko_hl": "갇힌"
+     },
+     {
+      "en": "In medieval times, prisoners were often confined in towers or underground cells.",
+      "answer": "confined",
+      "ko": "중세에는 죄수들이 흔히 탑이나 지하 감방에 감금되었다.",
+      "ko_hl": "감금되었다"
+     },
+     {
+      "en": "Heavy snow confined the hikers to their cabin for three days.",
+      "answer": "confined",
+      "ko": "폭설 때문에 등산객들은 사흘 동안 오두막에 갇혀 있었다.",
+      "ko_hl": "갇혀"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "peripheral",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "minor",
+    "ko": "주변적인, 지엽적인",
+    "gloss": "not central or most important",
+    "examples": [
+     {
+      "en": "The lecture spent too much time on peripheral details and too little on the main theory.",
+      "answer": "peripheral",
+      "ko": "그 강의는 지엽적인 세부 사항에 너무 많은 시간을 쓰고 핵심 이론에는 너무 적은 시간을 썼다.",
+      "ko_hl": "지엽적인"
+     },
+     {
+      "en": "In the original novel, the gardener is only a peripheral character.",
+      "answer": "peripheral",
+      "ko": "원작 소설에서 정원사는 주변 인물에 불과하다.",
+      "ko_hl": "주변"
+     },
+     {
+      "en": "For most students, the cost of textbooks is a peripheral concern compared with tuition.",
+      "answer": "peripheral",
+      "ko": "대부분의 학생에게 교재비는 등록금에 비하면 부차적인 걱정이다.",
+      "ko_hl": "부차적인"
+     },
+     {
+      "en": "The committee dismissed the objection as peripheral to the main question.",
+      "answer": "peripheral",
+      "ko": "위원회는 그 이의가 핵심 문제와는 거리가 먼 것이라며 받아들이지 않았다.",
+      "ko_hl": "거리가 먼"
+     },
+     {
+      "en": "Some scholars argue that trade played only a peripheral role in the empire's growth.",
+      "answer": "peripheral",
+      "ko": "일부 학자들은 무역이 그 제국의 성장에서 주변적인 역할만 했다고 주장한다.",
+      "ko_hl": "주변적인"
+     },
+     {
+      "en": "The data on weather were peripheral to the study, which focused on traffic accidents.",
+      "answer": "peripheral",
+      "ko": "교통사고에 초점을 둔 그 연구에서 날씨 자료는 부수적인 것이었다.",
+      "ko_hl": "부수적인"
+     }
+    ]
+   },
+   {
+    "key": "outer-edge",
+    "ko": "(위치가) 주변부의, 말초의",
+    "gloss": "located at or relating to the outer edge of something",
+    "examples": [
+     {
+      "en": "Peripheral vision lets us notice movement at the edges of what we are looking at.",
+      "answer": "Peripheral",
+      "ko": "주변 시야 덕분에 우리는 보고 있는 것의 가장자리에서 일어나는 움직임을 알아챈다.",
+      "ko_hl": "주변"
+     },
+     {
+      "en": "Cold weather narrows the peripheral blood vessels in the hands and feet.",
+      "answer": "peripheral",
+      "ko": "추운 날씨는 손발의 말초 혈관을 수축시킨다.",
+      "ko_hl": "말초"
+     },
+     {
+      "en": "The peripheral nervous system connects the brain and spinal cord to the rest of the body.",
+      "answer": "peripheral",
+      "ko": "말초 신경계는 뇌와 척수를 몸의 나머지 부분과 연결한다.",
+      "ko_hl": "말초"
+     },
+     {
+      "en": "New housing was built in the peripheral districts, far from the city center.",
+      "answer": "peripheral",
+      "ko": "새 주택은 도심에서 멀리 떨어진 외곽 지역에 지어졌다.",
+      "ko_hl": "외곽"
+     },
+     {
+      "en": "Peripheral devices such as printers and scanners connect to the computer by cable.",
+      "answer": "Peripheral",
+      "ko": "프린터와 스캐너 같은 주변 기기는 케이블로 컴퓨터에 연결된다.",
+      "ko_hl": "주변"
+     },
+     {
+      "en": "Plants on the peripheral edge of the field received less water from the sprinklers.",
+      "answer": "peripheral",
+      "ko": "밭의 가장자리 쪽 식물들은 스프링클러에서 물을 덜 받았다.",
+      "ko_hl": "가장자리 쪽"
+     }
+    ]
+   }
+  ]
  }
 ]

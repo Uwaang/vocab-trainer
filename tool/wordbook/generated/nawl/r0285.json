@@ -2123,5 +2123,330 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "critique",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "evaluation",
+        "ko": "비평, 평론, 비판적 분석",
+        "gloss": "a careful written or spoken judgment of the strengths and weaknesses of something",
+        "examples": [
+          {
+            "en": "The professor asked each student to write a critique of a recent novel.",
+            "answer": "critique",
+            "ko": "교수는 학생마다 최근 소설에 대한 비평을 쓰라고 했다.",
+            "ko_hl": "비평"
+          },
+          {
+            "en": "Her critique of the experiment pointed out several flaws in its design.",
+            "answer": "critique",
+            "ko": "그녀의 비판적 분석은 그 실험 설계의 몇 가지 결함을 지적했다.",
+            "ko_hl": "비판적 분석"
+          },
+          {
+            "en": "Art students present their work every Friday for a group critique.",
+            "answer": "critique",
+            "ko": "미술 전공 학생들은 매주 금요일 합평을 위해 작품을 발표한다.",
+            "ko_hl": "합평"
+          },
+          {
+            "en": "The book offers a thoughtful critique of modern consumer culture.",
+            "answer": "critique",
+            "ko": "그 책은 현대 소비문화에 대한 사려 깊은 비판을 제시한다.",
+            "ko_hl": "비판"
+          },
+          {
+            "en": "A good critique explains not only what fails but also what succeeds.",
+            "answer": "critique",
+            "ko": "좋은 비평은 무엇이 실패했는지뿐 아니라 무엇이 성공했는지도 설명한다.",
+            "ko_hl": "비평"
+          },
+          {
+            "en": "The architect welcomed the critique and revised her plans accordingly.",
+            "answer": "critique",
+            "ko": "그 건축가는 비평을 받아들이고 그에 따라 설계를 수정했다.",
+            "ko_hl": "비평"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "differentiation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "distinction",
+        "ko": "구별, 차별화",
+        "gloss": "the act of recognizing or making a difference between things",
+        "examples": [
+          {
+            "en": "The differentiation between weather and climate is important in earth science.",
+            "answer": "differentiation",
+            "ko": "지구과학에서는 날씨와 기후를 구별하는 것이 중요하다.",
+            "ko_hl": "구별하는"
+          },
+          {
+            "en": "Product differentiation helps small companies compete with larger ones.",
+            "answer": "differentiation",
+            "ko": "제품 차별화는 작은 회사들이 큰 회사들과 경쟁하는 데 도움이 된다.",
+            "ko_hl": "차별화"
+          },
+          {
+            "en": "Young infants show little differentiation between familiar and unfamiliar faces.",
+            "answer": "differentiation",
+            "ko": "어린 영아는 익숙한 얼굴과 낯선 얼굴을 거의 구별하지 못한다.",
+            "ko_hl": "구별하지"
+          },
+          {
+            "en": "The new law makes no differentiation between full-time and part-time workers.",
+            "answer": "differentiation",
+            "ko": "새 법은 정규직과 시간제 근로자를 구분하지 않는다.",
+            "ko_hl": "구분하지"
+          },
+          {
+            "en": "Clear differentiation of colors on the map makes each region easy to identify.",
+            "answer": "differentiation",
+            "ko": "지도에서 색을 뚜렷이 구분하면 각 지역을 쉽게 알아볼 수 있다.",
+            "ko_hl": "구분하면"
+          },
+          {
+            "en": "Social differentiation increased as early cities developed specialized jobs.",
+            "answer": "differentiation",
+            "ko": "초기 도시에서 전문 직업이 생겨나면서 사회적 분화가 커졌다.",
+            "ko_hl": "분화"
+          }
+        ]
+      },
+      {
+        "key": "biology",
+        "ko": "(세포의) 분화",
+        "gloss": "the process by which cells become specialized in structure and function",
+        "examples": [
+          {
+            "en": "Cell differentiation allows a single fertilized egg to form a complex body.",
+            "answer": "differentiation",
+            "ko": "세포 분화 덕분에 하나의 수정란이 복잡한 몸을 형성할 수 있다.",
+            "ko_hl": "분화"
+          },
+          {
+            "en": "Scientists are studying the genes that control differentiation in plant roots.",
+            "answer": "differentiation",
+            "ko": "과학자들은 식물 뿌리의 분화를 조절하는 유전자를 연구하고 있다.",
+            "ko_hl": "분화"
+          },
+          {
+            "en": "Errors in differentiation can lead to abnormal tissue growth.",
+            "answer": "differentiation",
+            "ko": "분화 과정의 오류는 비정상적인 조직 성장으로 이어질 수 있다.",
+            "ko_hl": "분화"
+          },
+          {
+            "en": "During differentiation, stem cells gradually become blood, bone, or nerve cells.",
+            "answer": "differentiation",
+            "ko": "분화 과정에서 줄기세포는 점차 혈액, 뼈, 신경 세포가 된다.",
+            "ko_hl": "분화"
+          },
+          {
+            "en": "The textbook chapter explains differentiation using diagrams of a developing frog embryo.",
+            "answer": "differentiation",
+            "ko": "그 교과서 단원은 발달 중인 개구리 배아 그림을 이용해 분화를 설명한다.",
+            "ko_hl": "분화"
+          },
+          {
+            "en": "Chemical signals from neighboring cells guide differentiation in the early embryo.",
+            "answer": "differentiation",
+            "ko": "이웃 세포에서 오는 화학 신호가 초기 배아의 분화를 이끈다.",
+            "ko_hl": "분화"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "closure",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "shutting",
+        "ko": "폐쇄, 휴업",
+        "gloss": "the permanent or temporary closing of a place or organization",
+        "examples": [
+          {
+            "en": "The closure of the factory left hundreds of workers without jobs.",
+            "answer": "closure",
+            "ko": "공장 폐쇄로 수백 명의 노동자가 일자리를 잃었다.",
+            "ko_hl": "폐쇄"
+          },
+          {
+            "en": "Road closures are expected during the marathon on Sunday morning.",
+            "answer": "closures",
+            "ko": "일요일 오전 마라톤 동안 도로 통제가 예상된다.",
+            "ko_hl": "통제"
+          },
+          {
+            "en": "The beach faced temporary closure after high levels of bacteria were found.",
+            "answer": "closure",
+            "ko": "높은 수치의 세균이 발견된 뒤 그 해변은 일시적으로 폐쇄되었다.",
+            "ko_hl": "폐쇄되었다"
+          },
+          {
+            "en": "Parents protested the planned closure of the village school.",
+            "answer": "closure",
+            "ko": "학부모들은 마을 학교의 폐교 계획에 항의했다.",
+            "ko_hl": "폐교"
+          },
+          {
+            "en": "The library announced its closure for two weeks of renovation.",
+            "answer": "closure",
+            "ko": "도서관은 2주간의 보수 공사로 휴관한다고 발표했다.",
+            "ko_hl": "휴관한다고"
+          },
+          {
+            "en": "The closure of the mine changed the economy of the entire valley.",
+            "answer": "closure",
+            "ko": "광산 폐쇄는 그 계곡 전체의 경제를 바꾸어 놓았다.",
+            "ko_hl": "폐쇄"
+          }
+        ]
+      },
+      {
+        "key": "resolution",
+        "ko": "(정신적) 마무리, 종결감",
+        "gloss": "a feeling that an emotional or difficult experience has ended and you can move on",
+        "examples": [
+          {
+            "en": "Finding out what happened gave the family some sense of closure.",
+            "answer": "closure",
+            "ko": "무슨 일이 있었는지 알게 되자 가족은 어느 정도 마음의 정리가 되었다.",
+            "ko_hl": "마음의 정리"
+          },
+          {
+            "en": "Writing a letter to her old friend helped her reach closure after the argument.",
+            "answer": "closure",
+            "ko": "옛 친구에게 편지를 쓴 것이 말다툼 후 그녀가 마음을 정리하는 데 도움이 되었다.",
+            "ko_hl": "마음을 정리하는"
+          },
+          {
+            "en": "Readers wanted more closure at the end of the mystery novel.",
+            "answer": "closure",
+            "ko": "독자들은 그 추리 소설의 결말에서 더 확실한 마무리를 원했다.",
+            "ko_hl": "마무리"
+          },
+          {
+            "en": "Psychologists say rituals such as funerals help people find closure.",
+            "answer": "closure",
+            "ko": "심리학자들은 장례식 같은 의식이 사람들이 감정을 매듭짓는 데 도움이 된다고 말한다.",
+            "ko_hl": "매듭짓는"
+          },
+          {
+            "en": "A final team meeting gave everyone closure after the long project ended.",
+            "answer": "closure",
+            "ko": "마지막 팀 회의는 긴 프로젝트가 끝난 뒤 모두에게 마무리하는 느낌을 주었다.",
+            "ko_hl": "마무리하는"
+          },
+          {
+            "en": "Without a clear answer, he struggled to find closure for years.",
+            "answer": "closure",
+            "ko": "분명한 답이 없어서 그는 몇 년 동안 마음을 정리하지 못해 힘들어했다.",
+            "ko_hl": "마음을 정리하지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "minimize",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "reduce",
+        "ko": "최소화하다, 최소한으로 줄이다",
+        "gloss": "to reduce something to the smallest possible amount or degree",
+        "examples": [
+          {
+            "en": "Wearing a helmet minimizes the risk of head injury while cycling.",
+            "answer": "minimizes",
+            "ko": "헬멧을 쓰면 자전거를 탈 때 머리 부상의 위험이 최소화된다.",
+            "ko_hl": "최소화된다"
+          },
+          {
+            "en": "Engineers designed the bridge to minimize vibration in strong winds.",
+            "answer": "minimize",
+            "ko": "기술자들은 강풍 속에서 진동을 최소화하도록 다리를 설계했다.",
+            "ko_hl": "최소화하도록"
+          },
+          {
+            "en": "To minimize waste, the cafeteria now composts leftover food.",
+            "answer": "minimize",
+            "ko": "쓰레기를 최소한으로 줄이기 위해 구내식당은 이제 남은 음식을 퇴비로 만든다.",
+            "ko_hl": "최소한으로 줄이기"
+          },
+          {
+            "en": "Researchers took steps to minimize bias in the survey questions.",
+            "answer": "minimize",
+            "ko": "연구자들은 설문 문항의 편향을 최소화하기 위한 조치를 취했다.",
+            "ko_hl": "최소화하기"
+          },
+          {
+            "en": "Some animals hibernate to minimize energy use during the cold months.",
+            "answer": "minimize",
+            "ko": "어떤 동물들은 추운 몇 달 동안 에너지 소비를 최소화하려고 겨울잠을 잔다.",
+            "ko_hl": "최소화하려고"
+          },
+          {
+            "en": "Careful planning minimized delays during the move to the new building.",
+            "answer": "minimized",
+            "ko": "세심한 계획 덕분에 새 건물로 이전하는 동안 지연이 최소화되었다.",
+            "ko_hl": "최소화되었다"
+          }
+        ]
+      },
+      {
+        "key": "downplay",
+        "ko": "(중요성을) 축소하다, 과소평가하다",
+        "gloss": "to make something seem less important or serious than it is",
+        "examples": [
+          {
+            "en": "He tried to minimize his mistake by blaming the unclear instructions.",
+            "answer": "minimize",
+            "ko": "그는 지시가 불분명했다며 자신의 실수를 축소하려 했다.",
+            "ko_hl": "축소하려"
+          },
+          {
+            "en": "Historians warn against minimizing the role of ordinary workers in past events.",
+            "answer": "minimizing",
+            "ko": "역사가들은 과거 사건에서 평범한 노동자들의 역할을 과소평가하는 것을 경계한다.",
+            "ko_hl": "과소평가하는"
+          },
+          {
+            "en": "She minimized her own contribution, giving credit to the whole team.",
+            "answer": "minimized",
+            "ko": "그녀는 공을 팀 전체에 돌리며 자신의 기여를 낮추어 말했다.",
+            "ko_hl": "낮추어 말했다"
+          },
+          {
+            "en": "Doctors should never minimize a patient's description of pain.",
+            "answer": "minimize",
+            "ko": "의사는 환자가 설명하는 통증을 결코 대수롭지 않게 여겨서는 안 된다.",
+            "ko_hl": "대수롭지 않게 여겨서는"
+          },
+          {
+            "en": "The report minimized the problem, so nobody took action for years.",
+            "answer": "minimized",
+            "ko": "그 보고서가 문제를 축소해서 몇 년 동안 아무도 조치를 취하지 않았다.",
+            "ko_hl": "축소해서"
+          },
+          {
+            "en": "Friends sometimes minimize our worries in an attempt to comfort us.",
+            "answer": "minimize",
+            "ko": "친구들은 때때로 우리를 위로하려고 우리의 걱정을 별것 아닌 일로 치부한다.",
+            "ko_hl": "별것 아닌 일로 치부한다"
+          }
+        ]
+      }
+    ]
   }
 ]

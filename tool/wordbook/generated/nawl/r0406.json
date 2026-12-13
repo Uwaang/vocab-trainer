@@ -2058,5 +2058,336 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "absorption",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "taking-in",
+        "ko": "흡수",
+        "gloss": "the process of taking in a liquid, gas, heat or nutrients",
+        "examples": [
+          {
+            "en": "Vitamin D improves the absorption of calcium from food.",
+            "answer": "absorption",
+            "ko": "비타민 D는 음식에서 칼슘의 흡수를 높인다.",
+            "ko_hl": "흡수를"
+          },
+          {
+            "en": "Most nutrient absorption takes place in the small intestine.",
+            "answer": "absorption",
+            "ko": "영양소 흡수는 대부분 소장에서 일어난다.",
+            "ko_hl": "흡수는"
+          },
+          {
+            "en": "Dark clothing increases the absorption of heat on sunny days.",
+            "answer": "absorption",
+            "ko": "맑은 날 어두운 옷은 열 흡수를 늘린다.",
+            "ko_hl": "흡수를"
+          },
+          {
+            "en": "The soil's rate of water absorption drops sharply after a long drought.",
+            "answer": "absorption",
+            "ko": "긴 가뭄 뒤에는 토양의 물 흡수 속도가 급격히 떨어진다.",
+            "ko_hl": "흡수"
+          },
+          {
+            "en": "Forests play a major role in the absorption of carbon dioxide.",
+            "answer": "absorption",
+            "ko": "숲은 이산화탄소 흡수에 큰 역할을 한다.",
+            "ko_hl": "흡수에"
+          },
+          {
+            "en": "Thick curtains improve sound absorption in the rehearsal room.",
+            "answer": "absorption",
+            "ko": "두꺼운 커튼은 연습실의 소리 흡수를 높여 준다.",
+            "ko_hl": "흡수를"
+          }
+        ]
+      },
+      {
+        "key": "engagement",
+        "ko": "몰두, 열중",
+        "gloss": "the state of being completely interested in something",
+        "examples": [
+          {
+            "en": "Her complete absorption in the novel made her miss her bus stop.",
+            "answer": "absorption",
+            "ko": "그녀는 소설에 완전히 몰두한 나머지 내릴 정류장을 놓쳤다.",
+            "ko_hl": "몰두한"
+          },
+          {
+            "en": "The child's absorption in building the model lasted the whole afternoon.",
+            "answer": "absorption",
+            "ko": "모형을 만드는 아이의 열중은 오후 내내 이어졌다.",
+            "ko_hl": "열중은"
+          },
+          {
+            "en": "Psychologists link deep absorption in a task to feelings of happiness.",
+            "answer": "absorption",
+            "ko": "심리학자들은 과제에 깊이 몰입하는 것을 행복감과 연결 짓는다.",
+            "ko_hl": "몰입하는"
+          },
+          {
+            "en": "The scientist's absorption in her research left little time for hobbies.",
+            "answer": "absorption",
+            "ko": "그 과학자는 연구에 몰두하느라 취미 생활을 할 시간이 거의 없었다.",
+            "ko_hl": "몰두하느라"
+          },
+          {
+            "en": "Musicians often describe a state of total absorption during a performance.",
+            "answer": "absorption",
+            "ko": "음악가들은 공연 중에 완전히 몰입한 상태를 자주 묘사한다.",
+            "ko_hl": "몰입한"
+          },
+          {
+            "en": "His absorption in video games began to affect his grades.",
+            "answer": "absorption",
+            "ko": "그가 비디오 게임에 빠져 지내는 것이 성적에 영향을 미치기 시작했다.",
+            "ko_hl": "빠져 지내는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "monetary",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "money",
+        "ko": "통화의, 금전적인",
+        "gloss": "relating to money, especially the money supply of a country",
+        "examples": [
+          {
+            "en": "The central bank adjusts monetary policy to keep inflation under control.",
+            "answer": "monetary",
+            "ko": "중앙은행은 물가 상승을 억제하기 위해 통화 정책을 조정한다.",
+            "ko_hl": "통화"
+          },
+          {
+            "en": "The ancient coins have little monetary value but great historical importance.",
+            "answer": "monetary",
+            "ko": "그 고대 동전은 금전적 가치는 적지만 역사적으로 매우 중요하다.",
+            "ko_hl": "금전적"
+          },
+          {
+            "en": "Several countries share a single monetary system and a common currency.",
+            "answer": "monetary",
+            "ko": "여러 나라가 하나의 통화 체제와 공동 화폐를 사용한다.",
+            "ko_hl": "통화 체제와"
+          },
+          {
+            "en": "The prize includes a medal but no monetary reward.",
+            "answer": "monetary",
+            "ko": "그 상에는 메달이 있지만 상금은 없다.",
+            "ko_hl": "상금은"
+          },
+          {
+            "en": "Economists study how monetary changes affect employment and prices.",
+            "answer": "monetary",
+            "ko": "경제학자들은 통화의 변화가 고용과 물가에 어떤 영향을 주는지 연구한다.",
+            "ko_hl": "통화의"
+          },
+          {
+            "en": "Volunteers receive no monetary compensation, only meals and training.",
+            "answer": "monetary",
+            "ko": "자원봉사자들은 금전적 보상 없이 식사와 교육만 받는다.",
+            "ko_hl": "금전적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "thermal",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "heat",
+        "ko": "열의, 보온의",
+        "gloss": "relating to heat, or designed to keep you warm",
+        "examples": [
+          {
+            "en": "Thermal energy from deep underground can be used to heat homes.",
+            "answer": "Thermal",
+            "ko": "땅속 깊은 곳의 열에너지는 집을 데우는 데 쓰일 수 있다.",
+            "ko_hl": "열에너지는"
+          },
+          {
+            "en": "Hikers wore thermal underwear beneath their jackets on the winter climb.",
+            "answer": "thermal",
+            "ko": "등산객들은 겨울 산행에서 재킷 안에 보온 내의를 입었다.",
+            "ko_hl": "보온"
+          },
+          {
+            "en": "Thermal cameras detect animals at night by the heat their bodies give off.",
+            "answer": "Thermal",
+            "ko": "열화상 카메라는 동물의 몸에서 나오는 열로 밤에 동물을 감지한다.",
+            "ko_hl": "열화상"
+          },
+          {
+            "en": "Eagles ride rising thermal currents to soar without flapping their wings.",
+            "answer": "thermal",
+            "ko": "독수리는 상승하는 열기류를 타고 날갯짓 없이 높이 난다.",
+            "ko_hl": "열기류를"
+          },
+          {
+            "en": "Metals have high thermal conductivity, so they feel cold to the touch.",
+            "answer": "thermal",
+            "ko": "금속은 열전도율이 높아서 만지면 차갑게 느껴진다.",
+            "ko_hl": "열전도율이"
+          },
+          {
+            "en": "The town is famous for its natural thermal springs.",
+            "answer": "thermal",
+            "ko": "그 마을은 천연 온천으로 유명하다.",
+            "ko_hl": "온천으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "likewise",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "similarly",
+        "ko": "마찬가지로, 똑같이",
+        "gloss": "in the same way; also",
+        "examples": [
+          {
+            "en": "The first experiment failed, and the second one likewise produced no clear result.",
+            "answer": "likewise",
+            "ko": "첫 번째 실험은 실패했고, 두 번째 실험도 마찬가지로 뚜렷한 결과를 내지 못했다.",
+            "ko_hl": "마찬가지로"
+          },
+          {
+            "en": "She stood up to leave, and the other guests did likewise.",
+            "answer": "likewise",
+            "ko": "그녀가 떠나려고 일어서자 다른 손님들도 똑같이 했다.",
+            "ko_hl": "똑같이"
+          },
+          {
+            "en": "Bees pollinate many crops; likewise, bats pollinate certain desert plants.",
+            "answer": "likewise",
+            "ko": "벌은 많은 작물의 꽃가루받이를 한다. 마찬가지로 박쥐는 일부 사막 식물의 꽃가루받이를 한다.",
+            "ko_hl": "마찬가지로"
+          },
+          {
+            "en": "The teacher wrote her notes neatly and encouraged her students to do likewise.",
+            "answer": "likewise",
+            "ko": "교사는 필기를 깔끔하게 했고 학생들에게도 그렇게 하라고 권했다.",
+            "ko_hl": "그렇게"
+          },
+          {
+            "en": "Prices rose sharply in the cities, and rents in rural areas likewise increased.",
+            "answer": "likewise",
+            "ko": "도시에서 물가가 급등했고, 시골의 임대료도 마찬가지로 올랐다.",
+            "ko_hl": "마찬가지로"
+          },
+          {
+            "en": "Ancient builders valued symmetry, and Renaissance architects likewise sought balance in their designs.",
+            "answer": "likewise",
+            "ko": "고대 건축가들은 대칭을 중시했고, 르네상스 건축가들 역시 설계에서 균형을 추구했다.",
+            "ko_hl": "역시"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tolerance",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "acceptance",
+        "ko": "관용, 포용",
+        "gloss": "willingness to accept beliefs or behavior different from your own",
+        "examples": [
+          {
+            "en": "The city has a long tradition of religious tolerance and open trade.",
+            "answer": "tolerance",
+            "ko": "그 도시에는 종교적 관용과 개방적 교역의 오랜 전통이 있다.",
+            "ko_hl": "관용과"
+          },
+          {
+            "en": "Living in a shared dorm teaches students patience and tolerance.",
+            "answer": "tolerance",
+            "ko": "공동 기숙사 생활은 학생들에게 인내와 포용을 가르친다.",
+            "ko_hl": "포용을"
+          },
+          {
+            "en": "Schools try to promote tolerance among children from different cultures.",
+            "answer": "tolerance",
+            "ko": "학교는 서로 다른 문화권의 아이들 사이에 관용을 키우려 노력한다.",
+            "ko_hl": "관용을"
+          },
+          {
+            "en": "The philosopher argued that tolerance is necessary for a peaceful society.",
+            "answer": "tolerance",
+            "ko": "그 철학자는 평화로운 사회를 위해 관용이 꼭 필요하다고 주장했다.",
+            "ko_hl": "관용이"
+          },
+          {
+            "en": "Travel can increase our tolerance for unfamiliar customs and foods.",
+            "answer": "tolerance",
+            "ko": "여행은 낯선 관습과 음식에 대한 우리의 포용력을 넓혀 줄 수 있다.",
+            "ko_hl": "포용력을"
+          },
+          {
+            "en": "The club has zero tolerance for bullying of any kind.",
+            "answer": "tolerance",
+            "ko": "그 동아리는 어떤 종류의 괴롭힘도 일절 용납하지 않는다.",
+            "ko_hl": "용납하지"
+          }
+        ]
+      },
+      {
+        "key": "endurance",
+        "ko": "내성, 견디는 힘",
+        "gloss": "the ability to endure difficult conditions, drugs or substances without harm",
+        "examples": [
+          {
+            "en": "Camels have a remarkable tolerance for heat and long periods without water.",
+            "answer": "tolerance",
+            "ko": "낙타는 더위와 오랫동안 물 없이 지내는 것을 놀랍도록 잘 견딘다.",
+            "ko_hl": "견딘다"
+          },
+          {
+            "en": "Patients can develop a tolerance to certain painkillers over time.",
+            "answer": "tolerance",
+            "ko": "환자는 시간이 지나면서 특정 진통제에 내성이 생길 수 있다.",
+            "ko_hl": "내성이"
+          },
+          {
+            "en": "Some crops have been bred for greater tolerance of salty soil.",
+            "answer": "tolerance",
+            "ko": "어떤 작물은 염분이 많은 토양에 더 잘 견디도록 품종이 개량되었다.",
+            "ko_hl": "잘 견디도록"
+          },
+          {
+            "en": "People differ in their tolerance for pain and cold.",
+            "answer": "tolerance",
+            "ko": "사람마다 통증과 추위를 견디는 정도가 다르다.",
+            "ko_hl": "견디는 정도가"
+          },
+          {
+            "en": "Lactose tolerance became common in populations that raised dairy cattle.",
+            "answer": "tolerance",
+            "ko": "젖소를 기른 집단에서는 유당 내성이 흔해졌다.",
+            "ko_hl": "내성이"
+          },
+          {
+            "en": "Regular training gradually increased the runners' tolerance for high altitude.",
+            "answer": "tolerance",
+            "ko": "꾸준한 훈련으로 주자들의 고지대 적응력이 점점 높아졌다.",
+            "ko_hl": "적응력이"
+          }
+        ]
+      }
+    ]
   }
 ]
