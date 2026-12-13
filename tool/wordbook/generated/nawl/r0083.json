@@ -64,16 +64,16 @@
             "ko_hl": "계산"
           },
           {
-            "en": "The decision to merge the two companies was driven by careful financial calculation.",
+            "en": "The decision to merge the two companies came from cold calculation, not loyalty to the workers.",
             "answer": "calculation",
-            "ko": "두 회사를 합병하기로 한 결정은 치밀한 재정적 타산에서 나온 것이었다.",
+            "ko": "두 회사를 합병하기로 한 결정은 노동자에 대한 의리가 아니라 냉정한 타산에서 나온 것이었다.",
             "ko_hl": "타산"
           },
           {
-            "en": "Some animals seem to weigh risks with a surprising degree of calculation before attacking.",
+            "en": "The villain in the play hides his cruel calculation behind polite and charming words.",
             "answer": "calculation",
-            "ko": "어떤 동물들은 공격하기 전에 놀라울 정도로 계산적으로 위험을 따지는 것 같다.",
-            "ko_hl": "계산적으로"
+            "ko": "그 연극의 악당은 예의 바르고 매력적인 말 뒤에 잔인한 속셈을 숨긴다.",
+            "ko_hl": "속셈"
           },
           {
             "en": "Her generosity was genuine and had nothing to do with calculation.",
@@ -82,10 +82,10 @@
             "ko_hl": "계산"
           },
           {
-            "en": "Voters often sense when a candidate's promises come from calculation rather than belief.",
+            "en": "Friends suspected that his sudden kindness was driven by calculation rather than genuine care.",
             "answer": "calculation",
-            "ko": "유권자들은 후보의 공약이 신념이 아닌 타산에서 나온 것일 때 흔히 그것을 알아챈다.",
-            "ko_hl": "타산"
+            "ko": "친구들은 그의 갑작스러운 친절이 진심 어린 배려가 아닌 계산에 따른 것이라고 의심했다.",
+            "ko_hl": "계산"
           }
         ]
       }
@@ -317,8 +317,8 @@
           {
             "en": "Psychologists measured whether each student had a short-term or long-term orientation.",
             "answer": "orientation",
-            "ko": "심리학자들은 각 학생의 시간 관점이 단기적인지 장기적인지 측정했다.",
-            "ko_hl": "시간 관점"
+            "ko": "심리학자들은 각 학생의 관점이 단기적인지 장기적인지 측정했다.",
+            "ko_hl": "관점"
           },
           {
             "en": "The city's economy shifted from an agricultural orientation to a service-based one.",
@@ -753,7 +753,7 @@
             "en": "A flashlight beam revealed bats hanging from the roof of the cave.",
             "answer": "beam",
             "ko": "손전등 불빛에 동굴 천장에 매달린 박쥐들이 드러났다.",
-            "ko_hl": "손전등 불빛에"
+            "ko_hl": "불빛"
           }
         ]
       },
@@ -781,10 +781,10 @@
             "ko_hl": "들보"
           },
           {
-            "en": "Gymnasts must keep perfect balance while performing on the narrow beam.",
+            "en": "Termites had eaten through the wooden beam that held up the porch roof.",
             "answer": "beam",
-            "ko": "체조 선수들은 좁은 평균대 위에서 연기하는 동안 완벽한 균형을 유지해야 한다.",
-            "ko_hl": "평균대"
+            "ko": "흰개미가 현관 지붕을 받치던 나무 들보를 갉아먹어 구멍을 냈다.",
+            "ko_hl": "들보"
           },
           {
             "en": "The cottage still has its original wooden beams across the ceiling.",
@@ -844,8 +844,8 @@
           {
             "en": "Watching the horror film made my pulse race for the entire evening.",
             "answer": "pulse",
-            "ko": "공포 영화를 보고 나서 저녁 내내 심장이 두근거렸다.",
-            "ko_hl": "심장이"
+            "ko": "공포 영화를 보고 나서 저녁 내내 맥박이 빠르게 뛰었다.",
+            "ko_hl": "맥박이"
           }
         ]
       },
@@ -879,10 +879,10 @@
             "ko_hl": "펄스"
           },
           {
-            "en": "The composer built the whole piece around a steady electronic pulse.",
-            "answer": "pulse",
-            "ko": "그 작곡가는 일정한 전자음 박동을 중심으로 곡 전체를 구성했다.",
-            "ko_hl": "박동"
+            "en": "Electric eels release powerful pulses of electricity to stun their prey.",
+            "answer": "pulses",
+            "ko": "전기뱀장어는 강력한 전기 펄스를 방출해 먹이를 기절시킨다.",
+            "ko_hl": "펄스"
           },
           {
             "en": "Each pulse of the laser lasts less than a billionth of a second.",
@@ -1118,10 +1118,10 @@
             "ko_hl": "편지를 주고받았다"
           },
           {
-            "en": "Before email, students took correspondence courses by sending assignments through the mail.",
+            "en": "Keep all correspondence from the housing office until your lease officially ends.",
             "answer": "correspondence",
-            "ko": "이메일이 생기기 전에 학생들은 우편으로 과제를 보내며 통신 강좌를 들었다.",
-            "ko_hl": "통신"
+            "ko": "임대 계약이 공식적으로 끝날 때까지 주택 관리 사무소에서 온 서신은 모두 보관하라.",
+            "ko_hl": "서신"
           },
           {
             "en": "The museum displays the composer's correspondence alongside his handwritten scores.",
@@ -1694,9 +1694,9 @@
             "ko_hl": "중간"
           },
           {
-            "en": "Most voters held views intermediate between the two extreme positions.",
+            "en": "Most survey respondents held views intermediate between the two extreme positions.",
             "answer": "intermediate",
-            "ko": "대부분의 유권자는 두 극단적인 입장 사이의 중간적인 견해를 지녔다.",
+            "ko": "대부분의 설문 응답자는 두 극단적인 입장 사이의 중간적인 견해를 지녔다.",
             "ko_hl": "중간적인"
           }
         ]
@@ -1786,10 +1786,10 @@
             "ko_hl": "전수하는"
           },
           {
-            "en": "Nerve cells use chemicals to support the transmission of signals across tiny gaps.",
+            "en": "The transmission of farming techniques from the Middle East to Europe took thousands of years.",
             "answer": "transmission",
-            "ko": "신경 세포는 화학 물질을 이용해 미세한 틈을 가로질러 신호를 전달한다.",
-            "ko_hl": "전달한다"
+            "ko": "농경 기술이 중동에서 유럽으로 전해지는 데는 수천 년이 걸렸다.",
+            "ko_hl": "전해지는"
           }
         ]
       },
@@ -1856,8 +1856,8 @@
           {
             "en": "A high dose of radiation can damage cells throughout the body.",
             "answer": "dose",
-            "ko": "많은 양의 방사선을 쬐면 몸 곳곳의 세포가 손상될 수 있다.",
-            "ko_hl": "양의"
+            "ko": "높은 선량의 방사선은 몸 곳곳의 세포를 손상시킬 수 있다.",
+            "ko_hl": "선량"
           },
           {
             "en": "Children usually need a smaller dose than adults.",
@@ -1880,8 +1880,8 @@
           {
             "en": "Farmers must apply pesticides in the correct dose to avoid harming bees.",
             "answer": "dose",
-            "ko": "농부들은 벌에게 해를 끼치지 않도록 정확한 양으로 농약을 뿌려야 한다.",
-            "ko_hl": "정확한 양"
+            "ko": "농부들은 벌에게 해를 끼치지 않도록 정확한 용량으로 농약을 뿌려야 한다.",
+            "ko_hl": "용량"
           }
         ]
       },
@@ -2062,10 +2062,10 @@
             "ko_hl": "어미다운"
           },
           {
-            "en": "Many companies now offer paid maternal leave to new mothers.",
+            "en": "Young rats that receive little maternal attention tend to grow up more anxious.",
             "answer": "maternal",
-            "ko": "이제 많은 회사가 갓 엄마가 된 직원에게 유급 출산 휴가를 준다.",
-            "ko_hl": "출산"
+            "ko": "어미의 보살핌을 거의 받지 못한 어린 쥐는 커서 더 불안해하는 경향이 있다.",
+            "ko_hl": "어미의"
           }
         ]
       },

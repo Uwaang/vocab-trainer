@@ -1,0 +1,578 @@
+[
+  {
+    "lemma": "ideology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "belief-system",
+        "ko": "이념, 이데올로기, 사상 체계",
+        "gloss": "a set of ideas and beliefs that shapes how a group sees society",
+        "examples": [
+          {
+            "en": "Historians argue that the ideology of the period shaped how cities were planned.",
+            "answer": "ideology",
+            "ko": "역사가들은 그 시대의 이념이 도시 계획 방식을 형성했다고 주장한다.",
+            "ko_hl": "이념"
+          },
+          {
+            "en": "Each faction in the debate defended its own ideology with equal passion.",
+            "answer": "ideology",
+            "ko": "논쟁의 각 분파는 똑같은 열정으로 자기들의 이데올로기를 옹호했다.",
+            "ko_hl": "이데올로기"
+          },
+          {
+            "en": "Textbooks from that era often carried a hidden ideology about national identity.",
+            "answer": "ideology",
+            "ko": "그 시대의 교과서에는 국가 정체성에 관한 숨은 사상이 담긴 경우가 많았다.",
+            "ko_hl": "사상"
+          },
+          {
+            "en": "Scholars compared how different ideologies explained the causes of poverty.",
+            "answer": "ideologies",
+            "ko": "학자들은 여러 이념이 빈곤의 원인을 어떻게 설명하는지 비교했다.",
+            "ko_hl": "이념"
+          },
+          {
+            "en": "An ideology can survive long after the conditions that produced it have disappeared.",
+            "answer": "ideology",
+            "ko": "하나의 이념은 그것을 낳은 조건이 사라진 뒤에도 오랫동안 살아남을 수 있다.",
+            "ko_hl": "이념"
+          },
+          {
+            "en": "The seminar examined how art was used to spread an official ideology.",
+            "answer": "ideology",
+            "ko": "그 세미나는 예술이 공식 이데올로기를 퍼뜨리는 데 어떻게 이용되었는지 살펴보았다.",
+            "ko_hl": "이데올로기"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sperm",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "reproductive-cell",
+        "ko": "정자",
+        "gloss": "the male reproductive cell that fertilizes an egg",
+        "examples": [
+          {
+            "en": "A single sperm must reach the egg for fertilization to take place.",
+            "answer": "sperm",
+            "ko": "수정이 일어나려면 정자 하나가 난자에 도달해야 한다.",
+            "ko_hl": "정자"
+          },
+          {
+            "en": "Many fish release eggs and sperm directly into the surrounding water.",
+            "answer": "sperm",
+            "ko": "많은 물고기는 난자와 정자를 주변 물속으로 직접 방출한다.",
+            "ko_hl": "정자"
+          },
+          {
+            "en": "Researchers measured how quickly sperm swam through fluids of different thickness.",
+            "answer": "sperm",
+            "ko": "연구자들은 정자가 점도가 다른 액체 속에서 얼마나 빨리 헤엄치는지 측정했다.",
+            "ko_hl": "정자"
+          },
+          {
+            "en": "Some insects can store sperm inside their bodies for many months.",
+            "answer": "sperm",
+            "ko": "어떤 곤충은 몸속에 정자를 여러 달 동안 저장할 수 있다.",
+            "ko_hl": "정자"
+          },
+          {
+            "en": "The biology lecture explained how a sperm cell carries half of the genetic material.",
+            "answer": "sperm",
+            "ko": "생물학 강의는 정자 세포가 어떻게 유전 물질의 절반을 운반하는지 설명했다.",
+            "ko_hl": "정자"
+          },
+          {
+            "en": "Exposure to high temperatures can lower sperm production in many mammals.",
+            "answer": "sperm",
+            "ko": "높은 온도에 노출되면 많은 포유류에서 정자 생성이 줄어들 수 있다.",
+            "ko_hl": "정자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quantitative",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "numerical",
+        "ko": "양적인, 정량적인, 수량의",
+        "gloss": "relating to or measured by amounts and numbers",
+        "examples": [
+          {
+            "en": "The study combined quantitative surveys with long personal interviews.",
+            "answer": "quantitative",
+            "ko": "그 연구는 정량적 설문 조사와 긴 개인 면담을 결합했다.",
+            "ko_hl": "정량적"
+          },
+          {
+            "en": "Chemists need quantitative data to know exactly how much product formed.",
+            "answer": "quantitative",
+            "ko": "화학자들은 생성물이 정확히 얼마나 생겼는지 알기 위해 정량적 자료가 필요하다.",
+            "ko_hl": "정량적"
+          },
+          {
+            "en": "Economists made a quantitative estimate of how much the drought cost farmers.",
+            "answer": "quantitative",
+            "ko": "경제학자들은 가뭄이 농민들에게 끼친 손실을 양적으로 추정했다.",
+            "ko_hl": "양적으로"
+          },
+          {
+            "en": "Students in the program must take at least one course in quantitative methods.",
+            "answer": "quantitative",
+            "ko": "그 과정의 학생들은 정량적 방법론 과목을 적어도 하나 들어야 한다.",
+            "ko_hl": "정량적"
+          },
+          {
+            "en": "The change was not only quantitative but also affected the quality of daily life.",
+            "answer": "quantitative",
+            "ko": "그 변화는 양적인 것에 그치지 않고 일상생활의 질에도 영향을 미쳤다.",
+            "ko_hl": "양적인"
+          },
+          {
+            "en": "Historians rarely had quantitative records of harvests before the eighteenth century.",
+            "answer": "quantitative",
+            "ko": "18세기 이전에 대해 역사가들은 수확량의 수량 기록을 거의 갖고 있지 않았다.",
+            "ko_hl": "수량"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sphere",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "round-object",
+        "ko": "구, 구체, 둥근 물체",
+        "gloss": "a perfectly round solid shape, like a ball",
+        "examples": [
+          {
+            "en": "A soap bubble forms a sphere because that shape needs the least surface area.",
+            "answer": "sphere",
+            "ko": "비눗방울은 표면적이 가장 적게 드는 모양이기 때문에 구를 이룬다.",
+            "ko_hl": "구를"
+          },
+          {
+            "en": "Students calculated the volume of a sphere with a radius of three centimeters.",
+            "answer": "sphere",
+            "ko": "학생들은 반지름이 3센티미터인 구체의 부피를 계산했다.",
+            "ko_hl": "구체"
+          },
+          {
+            "en": "Ancient astronomers imagined the stars fixed on a giant rotating sphere.",
+            "answer": "sphere",
+            "ko": "고대 천문학자들은 별들이 회전하는 거대한 구체에 붙어 있다고 상상했다.",
+            "ko_hl": "구체"
+          },
+          {
+            "en": "The sculptor placed a polished metal sphere at the center of the courtyard.",
+            "answer": "sphere",
+            "ko": "조각가는 안뜰 한가운데에 광택 나는 금속 구를 놓았다.",
+            "ko_hl": "금속 구"
+          },
+          {
+            "en": "Earth is not a perfect sphere but bulges slightly at the equator.",
+            "answer": "sphere",
+            "ko": "지구는 완벽한 구가 아니라 적도 부분이 약간 불룩하다.",
+            "ko_hl": "구가"
+          },
+          {
+            "en": "Tiny glass spheres in road paint reflect headlights back toward drivers.",
+            "answer": "spheres",
+            "ko": "도로 페인트 속의 작은 유리 구슬은 전조등 빛을 운전자 쪽으로 되반사한다.",
+            "ko_hl": "구슬"
+          }
+        ]
+      },
+      {
+        "key": "area",
+        "ko": "영역, 분야, 범위",
+        "gloss": "an area of activity, interest or influence",
+        "examples": [
+          {
+            "en": "Religion and the state were treated as separate spheres in that constitution.",
+            "answer": "spheres",
+            "ko": "그 헌법에서 종교와 국가는 별개의 영역으로 다루어졌다.",
+            "ko_hl": "영역"
+          },
+          {
+            "en": "For centuries, women were excluded from the public sphere of politics and trade.",
+            "answer": "sphere",
+            "ko": "수 세기 동안 여성은 정치와 상업이라는 공적 영역에서 배제되었다.",
+            "ko_hl": "영역"
+          },
+          {
+            "en": "The treaty divided the region into spheres of influence between two empires.",
+            "answer": "spheres",
+            "ko": "그 조약은 그 지역을 두 제국 사이의 세력권으로 나누었다.",
+            "ko_hl": "세력권"
+          },
+          {
+            "en": "Her research moved from economics into the sphere of public health.",
+            "answer": "sphere",
+            "ko": "그녀의 연구는 경제학에서 공중 보건 분야로 옮겨 갔다.",
+            "ko_hl": "분야"
+          },
+          {
+            "en": "The new law reaches into almost every sphere of campus life.",
+            "answer": "sphere",
+            "ko": "새 규정은 캠퍼스 생활의 거의 모든 영역에 영향을 미친다.",
+            "ko_hl": "영역"
+          },
+          {
+            "en": "Technology has changed the private sphere of family life as much as work.",
+            "answer": "sphere",
+            "ko": "기술은 일 못지않게 가정생활이라는 사적 영역도 바꾸어 놓았다.",
+            "ko_hl": "영역"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "instability",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "unsteadiness",
+        "ko": "불안정, 불안정성",
+        "gloss": "the state of being likely to change suddenly or fail",
+        "examples": [
+          {
+            "en": "Years of economic instability made families reluctant to spend their savings.",
+            "answer": "instability",
+            "ko": "수년간의 경제적 불안정 때문에 가정들은 저축한 돈을 쓰기를 꺼렸다.",
+            "ko_hl": "불안정"
+          },
+          {
+            "en": "Engineers traced the bridge's instability to strong winds hitting its deck.",
+            "answer": "instability",
+            "ko": "공학자들은 다리의 불안정성이 상판에 부딪히는 강풍 때문이라는 것을 밝혀냈다.",
+            "ko_hl": "불안정성"
+          },
+          {
+            "en": "Atmospheric instability often leads to thunderstorms on hot afternoons.",
+            "answer": "instability",
+            "ko": "대기 불안정은 더운 오후에 흔히 뇌우로 이어진다.",
+            "ko_hl": "불안정"
+          },
+          {
+            "en": "The empire's collapse was followed by a long period of instability.",
+            "answer": "instability",
+            "ko": "제국이 무너진 뒤에는 오랜 불안정의 시기가 이어졌다.",
+            "ko_hl": "불안정"
+          },
+          {
+            "en": "Some chemical compounds are dangerous because of their instability at room temperature.",
+            "answer": "instability",
+            "ko": "어떤 화합물은 실온에서 불안정하기 때문에 위험하다.",
+            "ko_hl": "불안정하기"
+          },
+          {
+            "en": "Frequent moves can create emotional instability for young children.",
+            "answer": "instability",
+            "ko": "잦은 이사는 어린아이들에게 정서적 불안정을 일으킬 수 있다.",
+            "ko_hl": "불안정"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mediate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "negotiate",
+        "ko": "중재하다, 조정하다",
+        "gloss": "to help two opposing sides reach an agreement",
+        "examples": [
+          {
+            "en": "A neutral country offered to mediate between the two warring kingdoms.",
+            "answer": "mediate",
+            "ko": "한 중립국이 전쟁 중인 두 왕국 사이를 중재하겠다고 나섰다.",
+            "ko_hl": "중재하겠다고"
+          },
+          {
+            "en": "The dean mediated a dispute between the student union and the dining service.",
+            "answer": "mediated",
+            "ko": "학장은 학생회와 식당 운영 측 사이의 분쟁을 중재했다.",
+            "ko_hl": "중재했다"
+          },
+          {
+            "en": "Village elders traditionally mediated conflicts over land and water rights.",
+            "answer": "mediated",
+            "ko": "마을 원로들은 전통적으로 토지와 물 사용권을 둘러싼 갈등을 조정했다.",
+            "ko_hl": "조정했다"
+          },
+          {
+            "en": "A trained counselor can mediate arguments between roommates before they escalate.",
+            "answer": "mediate",
+            "ko": "훈련받은 상담사는 룸메이트 간의 다툼이 커지기 전에 중재할 수 있다.",
+            "ko_hl": "중재할"
+          },
+          {
+            "en": "The union asked an outside expert to mediate the wage negotiations.",
+            "answer": "mediate",
+            "ko": "노조는 외부 전문가에게 임금 협상을 중재해 달라고 요청했다.",
+            "ko_hl": "중재해"
+          },
+          {
+            "en": "Diplomats spent months mediating talks over the shared river.",
+            "answer": "mediating",
+            "ko": "외교관들은 공유 하천을 둘러싼 회담을 중재하는 데 여러 달을 보냈다.",
+            "ko_hl": "중재하는"
+          }
+        ]
+      },
+      {
+        "key": "link",
+        "ko": "매개하다, (영향을) 전달하다",
+        "gloss": "to be the means by which one thing affects another",
+        "examples": [
+          {
+            "en": "Hormones mediate many of the body's responses to stress.",
+            "answer": "mediate",
+            "ko": "호르몬은 스트레스에 대한 신체 반응의 상당 부분을 매개한다.",
+            "ko_hl": "매개한다"
+          },
+          {
+            "en": "The effect of income on health appears to be mediated by access to care.",
+            "answer": "mediated",
+            "ko": "소득이 건강에 미치는 영향은 의료 접근성을 매개로 나타나는 것으로 보인다.",
+            "ko_hl": "매개로"
+          },
+          {
+            "en": "Researchers asked which brain chemicals mediate the feeling of reward.",
+            "answer": "mediate",
+            "ko": "연구자들은 어떤 뇌 화학 물질이 보상감을 매개하는지 물었다.",
+            "ko_hl": "매개하는지"
+          },
+          {
+            "en": "In many cultures, religious rituals mediate the relationship between people and nature.",
+            "answer": "mediate",
+            "ko": "많은 문화에서 종교 의식은 사람과 자연 사이의 관계를 매개한다.",
+            "ko_hl": "매개한다"
+          },
+          {
+            "en": "Our experience of distant events is largely mediated by news reports.",
+            "answer": "mediated",
+            "ko": "먼 곳의 사건에 대한 우리의 경험은 대부분 뉴스 보도를 통해 전달된다.",
+            "ko_hl": "전달된다"
+          },
+          {
+            "en": "Proteins on the cell surface mediate contact between neighboring cells.",
+            "answer": "mediate",
+            "ko": "세포 표면의 단백질은 이웃 세포 사이의 접촉을 매개한다.",
+            "ko_hl": "매개한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "specification",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "requirement",
+        "ko": "명세, 사양, 세부 요구 사항",
+        "gloss": "a detailed description of how something must be made or must work",
+        "examples": [
+          {
+            "en": "The bridge was built according to strict safety specifications.",
+            "answer": "specifications",
+            "ko": "그 다리는 엄격한 안전 사양에 따라 건설되었다.",
+            "ko_hl": "사양"
+          },
+          {
+            "en": "Each part must meet the manufacturer's specification for size and weight.",
+            "answer": "specification",
+            "ko": "각 부품은 크기와 무게에 관한 제조사의 명세를 충족해야 한다.",
+            "ko_hl": "명세"
+          },
+          {
+            "en": "The software team wrote a detailed specification before writing any code.",
+            "answer": "specification",
+            "ko": "소프트웨어 팀은 코드를 작성하기 전에 상세한 명세서를 썼다.",
+            "ko_hl": "명세서"
+          },
+          {
+            "en": "Lab equipment purchased with the grant had to match the original specifications.",
+            "answer": "specifications",
+            "ko": "연구비로 구입한 실험 장비는 원래의 사양과 일치해야 했다.",
+            "ko_hl": "사양"
+          },
+          {
+            "en": "Medieval builders worked without written specifications, relying on experience instead.",
+            "answer": "specifications",
+            "ko": "중세 건축가들은 문서화된 세부 요구 사항 없이 경험에 의존해 작업했다.",
+            "ko_hl": "세부 요구 사항"
+          },
+          {
+            "en": "The new dormitory was designed to the highest energy efficiency specifications.",
+            "answer": "specifications",
+            "ko": "새 기숙사는 최고 수준의 에너지 효율 기준에 맞춰 설계되었다.",
+            "ko_hl": "기준"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "classify",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "categorize",
+        "ko": "분류하다, 구분하다",
+        "gloss": "to arrange things in groups according to shared features",
+        "examples": [
+          {
+            "en": "Biologists classify whales as mammals rather than fish.",
+            "answer": "classify",
+            "ko": "생물학자들은 고래를 어류가 아니라 포유류로 분류한다.",
+            "ko_hl": "분류한다"
+          },
+          {
+            "en": "The library classifies its books by subject rather than by author.",
+            "answer": "classifies",
+            "ko": "그 도서관은 책을 저자가 아니라 주제별로 분류한다.",
+            "ko_hl": "분류한다"
+          },
+          {
+            "en": "Stars are classified according to their temperature and brightness.",
+            "answer": "classified",
+            "ko": "별은 온도와 밝기에 따라 분류된다.",
+            "ko_hl": "분류된다"
+          },
+          {
+            "en": "Early linguists tried to classify languages into large family groups.",
+            "answer": "classify",
+            "ko": "초기 언어학자들은 언어를 큰 어족으로 분류하려 했다.",
+            "ko_hl": "분류하려"
+          },
+          {
+            "en": "About a third of the survey responses could not be classified easily.",
+            "answer": "classified",
+            "ko": "설문 응답의 약 3분의 1은 쉽게 분류할 수 없었다.",
+            "ko_hl": "분류할"
+          },
+          {
+            "en": "Classifying rocks correctly is the first skill taught in the geology course.",
+            "answer": "Classifying",
+            "ko": "암석을 올바르게 분류하는 것은 지질학 수업에서 처음 배우는 기술이다.",
+            "ko_hl": "분류하는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "physician",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "doctor",
+        "ko": "의사, 내과 의사",
+        "gloss": "a medical doctor, especially one who treats illness without surgery",
+        "examples": [
+          {
+            "en": "Patients should consult a physician before starting a new exercise program.",
+            "answer": "physician",
+            "ko": "환자는 새로운 운동 프로그램을 시작하기 전에 의사와 상담해야 한다.",
+            "ko_hl": "의사와"
+          },
+          {
+            "en": "In ancient Greece, physicians began to explain disease through natural causes.",
+            "answer": "physicians",
+            "ko": "고대 그리스에서 의사들은 질병을 자연적 원인으로 설명하기 시작했다.",
+            "ko_hl": "의사들은"
+          },
+          {
+            "en": "Rural areas often struggle to attract enough physicians to meet local needs.",
+            "answer": "physicians",
+            "ko": "농촌 지역은 지역의 수요를 충족할 만큼 의사를 유치하는 데 어려움을 겪곤 한다.",
+            "ko_hl": "의사를"
+          },
+          {
+            "en": "The campus physician recommended rest and plenty of fluids for the flu.",
+            "answer": "physician",
+            "ko": "학교 내과 의사는 독감에 휴식과 충분한 수분 섭취를 권했다.",
+            "ko_hl": "내과 의사"
+          },
+          {
+            "en": "A family physician usually knows a patient's medical history in detail.",
+            "answer": "physician",
+            "ko": "가정의는 보통 환자의 병력을 자세히 알고 있다.",
+            "ko_hl": "가정의"
+          },
+          {
+            "en": "Many physicians now use computer programs to help interpret test results.",
+            "answer": "physicians",
+            "ko": "오늘날 많은 의사가 검사 결과를 해석하는 데 컴퓨터 프로그램을 활용한다.",
+            "ko_hl": "의사가"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "computation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "calculation",
+        "ko": "계산, 연산",
+        "gloss": "the process of calculating, especially by computer",
+        "examples": [
+          {
+            "en": "Modern weather forecasts depend on enormous amounts of computation.",
+            "answer": "computation",
+            "ko": "현대의 일기 예보는 엄청난 양의 연산에 의존한다.",
+            "ko_hl": "연산"
+          },
+          {
+            "en": "Before calculators, sailors performed navigation computations by hand.",
+            "answer": "computations",
+            "ko": "계산기가 나오기 전에 선원들은 항해 계산을 손으로 했다.",
+            "ko_hl": "계산을"
+          },
+          {
+            "en": "The algorithm reduces computation time from several hours to a few seconds.",
+            "answer": "computation",
+            "ko": "그 알고리즘은 연산 시간을 몇 시간에서 몇 초로 줄여 준다.",
+            "ko_hl": "연산"
+          },
+          {
+            "en": "Some researchers describe the brain as a system that performs computation.",
+            "answer": "computation",
+            "ko": "일부 연구자들은 뇌를 연산을 수행하는 체계로 설명한다.",
+            "ko_hl": "연산을"
+          },
+          {
+            "en": "The professor checked each step of the computation for errors.",
+            "answer": "computation",
+            "ko": "교수는 계산의 각 단계에 오류가 있는지 확인했다.",
+            "ko_hl": "계산의"
+          },
+          {
+            "en": "Large computations in astronomy are now shared across many connected computers.",
+            "answer": "computations",
+            "ko": "천문학의 대규모 연산은 이제 연결된 여러 컴퓨터에 나뉘어 처리된다.",
+            "ko_hl": "연산은"
+          }
+        ]
+      }
+    ]
+  }
+]

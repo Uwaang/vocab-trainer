@@ -395,10 +395,10 @@
             "ko_hl": "끊임없이 변하기"
           },
           {
-            "en": "The city grew into a dynamic center of trade during the twelfth century.",
+            "en": "Medieval borders were dynamic, shifting often as kingdoms won and lost territory.",
             "answer": "dynamic",
-            "ko": "그 도시는 12세기 동안 활기차게 변화하는 교역 중심지로 성장했다.",
-            "ko_hl": "활기차게 변화하는"
+            "ko": "중세의 국경은 왕국들이 영토를 얻고 잃으면서 자주 바뀌는 유동적인 것이었다.",
+            "ko_hl": "유동적인"
           },
           {
             "en": "Unlike a static photograph, a video captures the dynamic movement of the dancers.",
@@ -591,9 +591,9 @@
             "ko_hl": "영역"
           },
           {
-            "en": "Once a private hobby, space travel is entering the commercial domain.",
+            "en": "Once run only by governments, space travel is now entering the commercial domain.",
             "answer": "domain",
-            "ko": "한때 사적인 취미였던 우주여행이 상업 분야로 들어서고 있다.",
+            "ko": "한때 정부만 수행하던 우주 비행이 이제 상업 분야로 들어서고 있다.",
             "ko_hl": "분야"
           },
           {
@@ -695,9 +695,9 @@
             "ko_hl": "가리켰지만"
           },
           {
-            "en": "A high fever often denotes a serious infection that needs medical care.",
-            "answer": "denotes",
-            "ko": "고열은 흔히 치료가 필요한 심각한 감염을 나타내는 신호이다.",
+            "en": "A high fever may denote a serious infection that needs medical care.",
+            "answer": "denote",
+            "ko": "고열은 치료가 필요한 심각한 감염을 나타내는 신호일 수 있다.",
             "ko_hl": "나타내는"
           }
         ]
@@ -729,19 +729,19 @@
             "en": "Over centuries, the word underwent a semantic shift from positive to negative.",
             "answer": "semantic",
             "ko": "수 세기에 걸쳐 그 단어는 긍정적인 뜻에서 부정적인 뜻으로 의미 변화를 겪었다.",
-            "ko_hl": "의미 변화"
+            "ko_hl": "의미"
           },
           {
             "en": "Search engines now use semantic analysis to understand what users really want.",
             "answer": "semantic",
             "ko": "검색 엔진은 이제 사용자가 실제로 원하는 것을 파악하기 위해 의미 분석을 사용한다.",
-            "ko_hl": "의미 분석"
+            "ko_hl": "의미"
           },
           {
             "en": "Patients with this brain injury lose semantic knowledge about everyday objects.",
             "answer": "semantic",
             "ko": "이런 뇌 손상을 입은 환자는 일상적인 물건에 관한 의미 지식을 잃는다.",
-            "ko_hl": "의미 지식"
+            "ko_hl": "의미"
           },
           {
             "en": "The debate turned into a semantic argument about how to define freedom.",
@@ -781,10 +781,10 @@
             "ko_hl": "같은 반열"
           },
           {
-            "en": "The town's water quality is on a par with national safety standards.",
+            "en": "The town's small hospital now offers care on a par with large city hospitals.",
             "answer": "par",
-            "ko": "그 마을의 수질은 국가 안전 기준과 맞먹는 수준이다.",
-            "ko_hl": "맞먹는"
+            "ko": "그 마을의 작은 병원은 이제 대도시 병원과 대등한 수준의 진료를 제공한다.",
+            "ko_hl": "대등한"
           },
           {
             "en": "Online courses are not yet on a par with classroom teaching for laboratory skills.",
@@ -1143,9 +1143,9 @@
             "ko_hl": "그래프"
           },
           {
-            "en": "Please label both axes clearly when you draw the graph for your lab report.",
+            "en": "You should label both axes clearly when you draw the graph for your lab report.",
             "answer": "graph",
-            "ko": "실험 보고서에 그래프를 그릴 때는 두 축에 이름을 분명히 붙이세요.",
+            "ko": "실험 보고서에 그래프를 그릴 때는 두 축에 이름을 분명히 붙여야 한다.",
             "ko_hl": "그래프"
           },
           {
@@ -1195,7 +1195,7 @@
             "en": "A correlation between two events does not prove that one causes the other.",
             "answer": "correlation",
             "ko": "두 사건 사이에 상관관계가 있다고 해서 하나가 다른 하나를 일으킨다는 것이 증명되지는 않는다.",
-            "ko_hl": "상관관계가"
+            "ko_hl": "상관관계"
           },
           {
             "en": "There is little correlation between the price of a wine and its taste ratings.",
@@ -1212,7 +1212,7 @@
           {
             "en": "Historians noted a correlation between droughts and periods of political unrest.",
             "answer": "correlation",
-            "ko": "역사학자들은 가뭄과 사회적 불안 시기 사이의 연관성에 주목했다.",
+            "ko": "역사학자들은 가뭄과 정치적 불안 시기 사이의 연관성에 주목했다.",
             "ko_hl": "연관성"
           },
           {
@@ -1244,7 +1244,7 @@
             "en": "Toddlers make rapid linguistic progress between the ages of two and three.",
             "answer": "linguistic",
             "ko": "유아는 두 살에서 세 살 사이에 언어 능력이 빠르게 발달한다.",
-            "ko_hl": "언어 능력"
+            "ko_hl": "언어"
           },
           {
             "en": "Linguistic evidence suggests that the two tribes once shared a common ancestor.",
@@ -1293,7 +1293,7 @@
             "en": "The stomach produces a strong acid that helps break down food.",
             "answer": "acid",
             "ko": "위는 음식물 분해를 돕는 강한 산을 만들어 낸다.",
-            "ko_hl": "산을"
+            "ko_hl": "산"
           },
           {
             "en": "Over centuries, acid in rainwater slowly wore away the marble statues.",
@@ -1305,7 +1305,7 @@
             "en": "Lab students must wear goggles whenever they handle acids.",
             "answer": "acids",
             "ko": "실험 수업 학생들은 산을 다룰 때마다 보안경을 써야 한다.",
-            "ko_hl": "산을"
+            "ko_hl": "산"
           },
           {
             "en": "Proteins are built from smaller units called amino acids.",
@@ -1317,7 +1317,7 @@
             "en": "Early printmakers used acid to etch lines into copper plates.",
             "answer": "acid",
             "ko": "초기 판화가들은 동판에 선을 새기기 위해 산을 사용했다.",
-            "ko_hl": "산을"
+            "ko_hl": "산"
           }
         ]
       }
@@ -1402,8 +1402,8 @@
           {
             "en": "What induced you to choose biology as your major?",
             "answer": "induced",
-            "ko": "무엇 때문에 생물학을 전공으로 선택하게 되었니?",
-            "ko_hl": "선택하게 되었니"
+            "ko": "무엇이 너를 생물학 전공으로 이끌었니?",
+            "ko_hl": "이끌었니"
           },
           {
             "en": "Higher wages failed to induce enough workers to take the night shift.",
@@ -1636,25 +1636,25 @@
             "en": "Plants bend toward light, which acts as a stimulus for their growth.",
             "answer": "stimulus",
             "ko": "식물은 빛 쪽으로 휘는데, 빛이 생장의 자극으로 작용하기 때문이다.",
-            "ko_hl": "자극으로"
+            "ko_hl": "자극"
           },
           {
             "en": "Babies turn their heads toward any new sound or visual stimulus.",
             "answer": "stimulus",
             "ko": "아기는 새로운 소리나 시각적 자극이 있으면 그쪽으로 고개를 돌린다.",
-            "ko_hl": "자극이"
+            "ko_hl": "자극"
           },
           {
             "en": "Pain is a warning stimulus that tells the body to avoid danger.",
             "answer": "stimulus",
             "ko": "통증은 몸에 위험을 피하라고 알려 주는 경고 자극이다.",
-            "ko_hl": "경고 자극"
+            "ko_hl": "자극"
           },
           {
             "en": "Participants pressed a button as soon as each stimulus appeared on the screen.",
             "answer": "stimulus",
             "ko": "참가자들은 화면에 각 자극이 나타나자마자 버튼을 눌렀다.",
-            "ko_hl": "자극이"
+            "ko_hl": "자극"
           }
         ]
       },
@@ -1808,13 +1808,13 @@
             "en": "An electron carries a negative charge, while a proton carries a positive one.",
             "answer": "electron",
             "ko": "전자는 음전하를 띠고 양성자는 양전하를 띤다.",
-            "ko_hl": "전자는"
+            "ko_hl": "전자"
           },
           {
             "en": "Electric current is simply the flow of electrons through a wire.",
             "answer": "electrons",
             "ko": "전류는 단순히 전선을 통한 전자의 흐름이다.",
-            "ko_hl": "전자의"
+            "ko_hl": "전자"
           },
           {
             "en": "When an atom gains an extra electron, it becomes negatively charged.",
@@ -1826,7 +1826,7 @@
             "en": "Metals conduct heat well because their outer electrons move freely.",
             "answer": "electrons",
             "ko": "금속은 바깥 전자가 자유롭게 움직이기 때문에 열을 잘 전달한다.",
-            "ko_hl": "전자가"
+            "ko_hl": "전자"
           },
           {
             "en": "The microscope uses a beam of electrons instead of light to create images.",
@@ -1838,7 +1838,7 @@
             "en": "Early physicists were amazed to discover that the electron is far lighter than an atom.",
             "answer": "electron",
             "ko": "초기 물리학자들은 전자가 원자보다 훨씬 가볍다는 것을 발견하고 놀랐다.",
-            "ko_hl": "전자가"
+            "ko_hl": "전자"
           }
         ]
       }
@@ -2145,7 +2145,7 @@
             "en": "Doctors are bound by law to protect their patients' privacy.",
             "answer": "bound",
             "ko": "의사는 환자의 사생활을 보호할 법적 의무가 있다.",
-            "ko_hl": "의무가"
+            "ko_hl": "의무"
           },
           {
             "en": "Members of the club felt bound to keep the founder's traditions alive.",
@@ -2163,7 +2163,7 @@
             "en": "Students are bound by the honor code not to share exam answers.",
             "answer": "bound",
             "ko": "학생들은 명예 규약에 따라 시험 답을 공유하지 않을 의무가 있다.",
-            "ko_hl": "의무가"
+            "ko_hl": "의무"
           },
           {
             "en": "Medieval peasants were bound to the land and could not leave without permission.",
@@ -2413,8 +2413,8 @@
           {
             "en": "The museum offers audio guides with translation into six languages.",
             "answer": "translation",
-            "ko": "그 박물관은 여섯 개 언어 통역이 제공되는 음성 안내기를 갖추고 있다.",
-            "ko_hl": "통역"
+            "ko": "그 박물관은 여섯 개 언어로 번역된 음성 안내를 제공한다.",
+            "ko_hl": "번역된"
           },
           {
             "en": "Some words, such as names for local foods, have no exact translation.",
@@ -2460,10 +2460,10 @@
             "ko_hl": "표현해 내는"
           },
           {
-            "en": "The translation of election promises into law is often slow.",
+            "en": "The translation of a student's rough notes into a clear essay takes practice.",
             "answer": "translation",
-            "ko": "선거 공약이 법으로 구현되는 과정은 흔히 더디다.",
-            "ko_hl": "구현되는"
+            "ko": "학생이 대충 적은 메모를 명료한 에세이로 옮기는 데는 연습이 필요하다.",
+            "ko_hl": "옮기는"
           }
         ]
       }
@@ -2500,13 +2500,13 @@
             "en": "Water filters use a membrane with tiny holes to remove bacteria.",
             "answer": "membrane",
             "ko": "정수 필터는 미세한 구멍이 있는 막을 이용해 세균을 걸러 낸다.",
-            "ko_hl": "막을"
+            "ko_hl": "막"
           },
           {
             "en": "Bats fly using wings made of a stretched membrane of skin.",
             "answer": "membrane",
             "ko": "박쥐는 피부가 얇게 늘어난 막으로 된 날개로 난다.",
-            "ko_hl": "막으로"
+            "ko_hl": "막"
           },
           {
             "en": "Smoke can irritate the membranes lining the nose and throat.",
