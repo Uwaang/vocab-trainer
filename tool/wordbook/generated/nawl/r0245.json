@@ -2978,5 +2978,146 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "loop",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "circle-shape",
+    "ko": "고리, 고리 모양",
+    "gloss": "a shape made by a line, rope, or path that curves around and crosses itself",
+    "examples": [
+     {
+      "en": "She tied the rope into a loop and hung it over the hook.",
+      "answer": "loop",
+      "ko": "그녀는 밧줄로 고리를 만들어 갈고리에 걸었다.",
+      "ko_hl": "고리를"
+     },
+     {
+      "en": "The hiking trail forms a loop, so you end up back at the parking lot.",
+      "answer": "loop",
+      "ko": "그 등산로는 고리 모양으로 이어져 있어서 결국 주차장으로 돌아오게 된다.",
+      "ko_hl": "고리 모양으로"
+     },
+     {
+      "en": "The river makes a wide loop around the old town before flowing to the sea.",
+      "answer": "loop",
+      "ko": "그 강은 바다로 흘러가기 전에 옛 시가지를 크게 휘돌아 감싼다.",
+      "ko_hl": "크게 휘돌아"
+     },
+     {
+      "en": "Each loop of the wire coil increases the strength of the magnetic field.",
+      "answer": "loop",
+      "ko": "철사 코일의 감긴 고리가 하나 늘 때마다 자기장의 세기가 커진다.",
+      "ko_hl": "감긴 고리가"
+     },
+     {
+      "en": "The pilot flew the small plane in a loop above the crowd.",
+      "answer": "loop",
+      "ko": "조종사는 군중 위에서 소형 비행기를 공중에서 한 바퀴 돌렸다.",
+      "ko_hl": "한 바퀴"
+     },
+     {
+      "en": "Students used a loop of string to measure the distance around the tree.",
+      "answer": "loop",
+      "ko": "학생들은 끈으로 만든 고리를 이용해 나무 둘레를 쟀다.",
+      "ko_hl": "고리를"
+     }
+    ]
+   },
+   {
+    "key": "repeat-cycle",
+    "ko": "(반복되는) 순환, 루프",
+    "gloss": "a process or sequence that repeats, often with results feeding back into it",
+    "examples": [
+     {
+      "en": "Melting ice creates a feedback loop that speeds up global warming.",
+      "answer": "loop",
+      "ko": "얼음이 녹으면 지구 온난화를 가속하는 되먹임 순환이 생긴다.",
+      "ko_hl": "순환이"
+     },
+     {
+      "en": "The program runs a loop that checks the sensor every second.",
+      "answer": "loop",
+      "ko": "그 프로그램은 매초 센서를 확인하는 루프를 실행한다.",
+      "ko_hl": "루프를"
+     },
+     {
+      "en": "The museum plays a short film on a continuous loop in the lobby.",
+      "answer": "loop",
+      "ko": "그 박물관은 로비에서 짧은 영화를 끊임없이 반복 상영한다.",
+      "ko_hl": "반복 상영한다"
+     },
+     {
+      "en": "Anxiety can trap people in a loop of negative thoughts.",
+      "answer": "loop",
+      "ko": "불안은 사람들을 부정적인 생각의 굴레에 가둘 수 있다.",
+      "ko_hl": "굴레에"
+     },
+     {
+      "en": "A coding error caused the software to get stuck in an endless loop.",
+      "answer": "loop",
+      "ko": "코딩 오류 때문에 그 소프트웨어가 무한 반복에 빠졌다.",
+      "ko_hl": "무한 반복에"
+     },
+     {
+      "en": "Musicians often record a short loop of rhythm and build a song on top of it.",
+      "answer": "loop",
+      "ko": "음악가들은 흔히 짧은 리듬 반복 구간을 녹음해 그 위에 곡을 쌓아 올린다.",
+      "ko_hl": "반복 구간을"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "algebra",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "mathematics",
+    "ko": "대수학, 대수",
+    "gloss": "the branch of mathematics that uses letters and symbols to represent numbers",
+    "examples": [
+     {
+      "en": "Students usually begin studying algebra in middle school.",
+      "answer": "algebra",
+      "ko": "학생들은 보통 중학교에서 대수학을 배우기 시작한다.",
+      "ko_hl": "대수학을"
+     },
+     {
+      "en": "The word \"algebra\" comes from the title of a ninth-century Arabic book.",
+      "answer": "algebra",
+      "ko": "\"algebra\"라는 단어는 9세기 아랍어 책의 제목에서 유래했다.",
+      "ko_hl": "\"algebra\"라는 단어는"
+     },
+     {
+      "en": "Basic algebra lets you solve for an unknown number in an equation.",
+      "answer": "algebra",
+      "ko": "기초 대수를 알면 방정식에서 미지수를 구할 수 있다.",
+      "ko_hl": "기초 대수를"
+     },
+     {
+      "en": "Linear algebra is essential for computer graphics and machine learning.",
+      "answer": "algebra",
+      "ko": "선형 대수학은 컴퓨터 그래픽과 기계 학습에 필수적이다.",
+      "ko_hl": "선형 대수학은"
+     },
+     {
+      "en": "Many adults say they never used algebra after leaving school.",
+      "answer": "algebra",
+      "ko": "많은 어른은 학교를 졸업한 뒤 대수를 써 본 적이 한 번도 없다고 말한다.",
+      "ko_hl": "대수를"
+     },
+     {
+      "en": "The tutor helped him understand algebra by connecting equations to everyday shopping problems.",
+      "answer": "algebra",
+      "ko": "개인 교사는 방정식을 일상적인 쇼핑 문제와 연결해 그가 대수를 이해하도록 도왔다.",
+      "ko_hl": "대수를"
+     }
+    ]
+   }
+  ]
  }
 ]
