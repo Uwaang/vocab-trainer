@@ -23,8 +23,8 @@
           {
             "en": "Students under eighteen need parental consent to join the overnight field trip.",
             "answer": "parental",
-            "ko": "18세 미만 학생은 1박 현장 학습에 참여하려면 보호자 동의가 필요하다.",
-            "ko_hl": "보호자"
+            "ko": "18세 미만 학생은 1박 현장 학습에 참여하려면 부모의 동의가 필요하다.",
+            "ko_hl": "부모의"
           },
           {
             "en": "The study measured how parental income affects access to higher education.",
@@ -291,9 +291,9 @@
         "gloss": "without difficulty",
         "examples": [
           {
-            "en": "Sugar dissolves readily in warm water.",
+            "en": "Sugar dissolves readily in warm water but much more slowly in iced tea.",
             "answer": "readily",
-            "ko": "설탕은 따뜻한 물에 쉽게 녹는다.",
+            "ko": "설탕은 따뜻한 물에는 쉽게 녹지만 아이스티에서는 훨씬 더 천천히 녹는다.",
             "ko_hl": "쉽게"
           },
           {
@@ -364,9 +364,9 @@
             "ko_hl": "선뜻"
           },
           {
-            "en": "People readily trust information that confirms what they already believe.",
+            "en": "When she asked for help with the move, her classmates readily gave up their weekend.",
             "answer": "readily",
-            "ko": "사람들은 이미 믿고 있는 것을 확인해 주는 정보를 선뜻 신뢰한다.",
+            "ko": "그녀가 이사를 도와 달라고 부탁하자 반 친구들은 선뜻 주말을 내주었다.",
             "ko_hl": "선뜻"
           }
         ]
@@ -413,10 +413,10 @@
             "ko_hl": "목격자가"
           },
           {
-            "en": "The teacher sat at the back as a silent observer during the student debate.",
-            "answer": "observer",
-            "ko": "학생 토론 중 그 교사는 조용한 참관자로서 뒤쪽에 앉아 있었다.",
-            "ko_hl": "참관자로서"
+            "en": "Good scientists are careful observers who record even small details in their notebooks.",
+            "answer": "observers",
+            "ko": "훌륭한 과학자는 사소한 세부 사항까지 노트에 기록하는 꼼꼼한 관찰자이다.",
+            "ko_hl": "관찰자이다"
           }
         ]
       },
@@ -450,10 +450,10 @@
             "ko_hl": "참관인이"
           },
           {
-            "en": "International observers reported that the ceasefire had largely held.",
+            "en": "Scientific observers on fishing boats record how many protected species are caught by accident.",
             "answer": "observers",
-            "ko": "국제 감시단은 휴전이 대체로 유지되었다고 보고했다.",
-            "ko_hl": "감시단은"
+            "ko": "어선에 승선한 과학 감시원들은 보호종이 실수로 얼마나 잡히는지 기록한다.",
+            "ko_hl": "감시원들은"
           },
           {
             "en": "Observers from neighboring schools attended the exam to confirm it was fair.",
@@ -524,10 +524,10 @@
             "ko_hl": "억제하는"
           },
           {
-            "en": "Cold temperatures cause inhibition of bacterial growth in stored food.",
+            "en": "Refrigeration slows food spoilage through the inhibition of bacterial growth.",
             "answer": "inhibition",
-            "ko": "낮은 온도는 저장 식품 속 세균 증식의 억제를 일으킨다.",
-            "ko_hl": "억제를"
+            "ko": "냉장은 세균 증식을 억제하여 음식이 상하는 것을 늦춘다.",
+            "ko_hl": "억제하여"
           },
           {
             "en": "Shade from taller trees results in the inhibition of seedling growth below.",
@@ -1008,9 +1008,9 @@
             "ko_hl": "강화할"
           },
           {
-            "en": "Advertising often reinforces stereotypes about gender roles.",
+            "en": "Advertising often reinforces stereotypes about gender roles that children absorb from an early age.",
             "answer": "reinforces",
-            "ko": "광고는 흔히 성 역할에 관한 고정관념을 강화한다.",
+            "ko": "광고는 아이들이 어릴 때부터 흡수하는 성 역할 고정관념을 흔히 강화한다.",
             "ko_hl": "강화한다"
           },
           {
@@ -1112,9 +1112,9 @@
             "ko_hl": "통계적으로"
           },
           {
-            "en": "A statistically small sample may give misleading results.",
+            "en": "The two teaching methods produced statistically identical results across all classrooms.",
             "answer": "statistically",
-            "ko": "통계적으로 작은 표본은 오해를 부르는 결과를 낼 수 있다.",
+            "ko": "두 교수법은 모든 교실에서 통계적으로 동일한 결과를 냈다.",
             "ko_hl": "통계적으로"
           },
           {
@@ -1333,10 +1333,10 @@
             "ko_hl": "내용이 빽빽한"
           },
           {
-            "en": "Her poetry is dense with images that reward slow, careful reading.",
+            "en": "Her poetry is dense and allusive, so it rewards slow, careful reading.",
             "answer": "dense",
-            "ko": "그녀의 시는 천천히 주의 깊게 읽을 가치가 있는 이미지로 가득 차 있다.",
-            "ko_hl": "가득 차"
+            "ko": "그녀의 시는 난해하고 암시가 많아서 천천히 주의 깊게 읽을 때 보람이 있다.",
+            "ko_hl": "난해하고"
           },
           {
             "en": "The report was too dense for a general audience, so the authors wrote a summary.",
@@ -1345,10 +1345,10 @@
             "ko_hl": "너무 어려워서"
           },
           {
-            "en": "Each page of the old encyclopedia is dense with tiny print and footnotes.",
+            "en": "Without diagrams, the dense explanation of quantum theory left most first-year students confused.",
             "answer": "dense",
-            "ko": "그 오래된 백과사전의 각 쪽은 작은 글씨와 각주로 빼곡하다.",
-            "ko_hl": "빼곡하다"
+            "ko": "도표가 없었기에 양자 이론에 대한 그 난해한 설명은 대부분의 1학년 학생을 혼란스럽게 했다.",
+            "ko_hl": "난해한"
           }
         ]
       }
@@ -1452,20 +1452,20 @@
       },
       {
         "key": "zero-effect",
-        "ko": "(통계) 영의, 귀무의",
+        "ko": "(연구 결과가) 효과·차이가 없는, 귀무의",
         "gloss": "(in science and statistics) showing no effect or difference",
         "examples": [
           {
             "en": "The null hypothesis states that the new drug has no effect on blood pressure.",
             "answer": "null",
             "ko": "귀무가설은 신약이 혈압에 아무런 영향이 없다고 진술한다.",
-            "ko_hl": "귀무가설은"
+            "ko_hl": "귀무"
           },
           {
             "en": "The researchers could not reject the null hypothesis, so the result was inconclusive.",
             "answer": "null",
-            "ko": "연구자들은 귀무가설을 기각할 수 없어서 결과가 결론을 내리지 못한 상태였다.",
-            "ko_hl": "귀무가설을"
+            "ko": "연구자들은 귀무가설을 기각할 수 없었으므로 결과는 결론을 내리지 못했다.",
+            "ko_hl": "귀무"
           },
           {
             "en": "Journals rarely publish null results, even though they are useful to other scientists.",
@@ -1476,7 +1476,7 @@
           {
             "en": "A null finding can still teach us which ideas do not work.",
             "answer": "null",
-            "ko": "효과가 없다는 결과도 어떤 아이디어가 효과가 없는지 알려 줄 수 있다.",
+            "ko": "효과가 없다는 결과도 어떤 아이디어가 통하지 않는지 알려 줄 수 있다.",
             "ko_hl": "효과가 없다는"
           },
           {
@@ -1551,7 +1551,7 @@
             "en": "The terminal bud at the tip of a branch controls how the branch grows.",
             "answer": "terminal",
             "ko": "가지 끝에 있는 끝눈이 가지의 성장 방식을 조절한다.",
-            "ko_hl": "끝눈이"
+            "ko_hl": "끝눈"
           },
           {
             "en": "The terminal segment of an insect's antenna often carries receptors for smell.",
@@ -1572,16 +1572,16 @@
             "ko_hl": "말단"
           },
           {
-            "en": "The terminal letter of many Latin nouns shows their grammatical case.",
+            "en": "The terminal letters of many Latin nouns show their grammatical case.",
             "answer": "terminal",
-            "ko": "많은 라틴어 명사의 끝 글자는 문법적 격을 나타낸다.",
+            "ko": "많은 라틴어 명사의 끝 글자들은 문법적 격을 나타낸다.",
             "ko_hl": "끝"
           },
           {
-            "en": "Some crafts are in terminal decline as fewer young people learn them.",
+            "en": "The terminal part of the small intestine absorbs vitamin B12 from digested food.",
             "answer": "terminal",
-            "ko": "배우는 젊은이가 줄면서 일부 공예는 돌이킬 수 없는 쇠퇴의 길에 있다.",
-            "ko_hl": "돌이킬 수 없는"
+            "ko": "소장의 끝부분은 소화된 음식에서 비타민 B12를 흡수한다.",
+            "ko_hl": "끝"
           }
         ]
       }
@@ -2242,8 +2242,8 @@
           {
             "en": "Traditional medicine practitioners in the village use herbs gathered from the forest.",
             "answer": "practitioners",
-            "ko": "그 마을의 전통 의술 시술자들은 숲에서 채집한 약초를 사용한다.",
-            "ko_hl": "시술자들은"
+            "ko": "그 마을의 전통 의술 치료사들은 숲에서 채집한 약초를 사용한다.",
+            "ko_hl": "치료사들은"
           }
         ]
       }
@@ -2522,10 +2522,10 @@
             "ko_hl": "화살"
           },
           {
-            "en": "Archaeologists found dozens of bronze arrow heads near the old fortress.",
-            "answer": "arrow",
-            "ko": "고고학자들은 옛 요새 근처에서 청동 화살촉 수십 개를 발견했다.",
-            "ko_hl": "화살촉"
+            "en": "Archaeologists found dozens of broken arrows buried near the walls of the old fortress.",
+            "answer": "arrows",
+            "ko": "고고학자들은 옛 요새의 성벽 근처에 묻힌 부러진 화살 수십 개를 발견했다.",
+            "ko_hl": "화살"
           },
           {
             "en": "An arrow can travel faster than two hundred kilometers an hour.",
@@ -2712,7 +2712,7 @@
             "ko_hl": "해설을"
           },
           {
-            "en": "Live commentary of the soccer match was broadcast on the campus radio station.",
+            "en": "Live commentary on the soccer match was broadcast on the campus radio station.",
             "answer": "commentary",
             "ko": "축구 경기의 실황 중계가 캠퍼스 라디오 방송국에서 방송되었다.",
             "ko_hl": "실황 중계가"

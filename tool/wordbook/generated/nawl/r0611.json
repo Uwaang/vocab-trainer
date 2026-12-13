@@ -1,0 +1,327 @@
+[
+  {
+    "lemma": "gravity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "force",
+        "ko": "중력",
+        "gloss": "the force that pulls objects toward each other, especially toward the earth",
+        "examples": [
+          {
+            "en": "Without gravity, the water in a glass would simply float away.",
+            "answer": "gravity",
+            "ko": "중력이 없다면 컵 속의 물은 그냥 둥둥 떠다닐 것이다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "The moon's gravity pulls on the oceans and creates the daily tides.",
+            "answer": "gravity",
+            "ko": "달의 중력이 바다를 끌어당겨 매일의 조수를 만든다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "Astronauts must exercise daily because weak gravity in orbit weakens their bones.",
+            "answer": "gravity",
+            "ko": "궤도의 약한 중력은 뼈를 약하게 만들기 때문에 우주비행사는 매일 운동해야 한다.",
+            "ko_hl": "중력은"
+          },
+          {
+            "en": "Newton proposed that gravity acts between any two objects that have mass.",
+            "answer": "gravity",
+            "ko": "뉴턴은 질량을 가진 두 물체 사이에 중력이 작용한다고 제안했다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "A ball rolls down the ramp faster as gravity steadily accelerates it.",
+            "answer": "gravity",
+            "ko": "중력이 꾸준히 가속시키면서 공은 경사로를 점점 빨리 굴러 내려간다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "Engineers designed the water system to rely on gravity instead of electric pumps.",
+            "answer": "gravity",
+            "ko": "기술자들은 그 급수 시설이 전기 펌프 대신 중력을 이용하도록 설계했다.",
+            "ko_hl": "중력을"
+          }
+        ]
+      },
+      {
+        "key": "seriousness",
+        "ko": "심각성, 중대함",
+        "gloss": "the serious or worrying nature of a situation",
+        "examples": [
+          {
+            "en": "The students did not fully grasp the gravity of the water shortage until the wells dried up.",
+            "answer": "gravity",
+            "ko": "학생들은 우물이 마를 때까지 물 부족의 심각성을 제대로 깨닫지 못했다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Doctors explained the gravity of the infection to the patient's family.",
+            "answer": "gravity",
+            "ko": "의사들은 환자 가족에게 감염의 심각성을 설명했다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Given the gravity of the error, the journal withdrew the published article.",
+            "answer": "gravity",
+            "ko": "오류가 중대했기 때문에 학술지는 게재된 논문을 철회했다.",
+            "ko_hl": "중대했기"
+          },
+          {
+            "en": "The committee discussed the gravity of the cheating case before deciding on a penalty.",
+            "answer": "gravity",
+            "ko": "위원회는 처벌을 정하기 전에 부정행위 사건의 심각성을 논의했다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Historians still debate the gravity of the famine in that remote region.",
+            "answer": "gravity",
+            "ko": "역사가들은 그 외딴 지역 기근의 심각성을 여전히 논쟁한다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Her quiet tone reflected the gravity of the news she had to deliver.",
+            "answer": "gravity",
+            "ko": "그녀의 조용한 어조에는 전해야 할 소식의 중대함이 묻어 있었다.",
+            "ko_hl": "중대함이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "pole",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "rod",
+        "ko": "막대, 기둥",
+        "gloss": "a long, thin piece of wood or metal, often fixed upright",
+        "examples": [
+          {
+            "en": "Workers set a wooden pole in the ground to hold the tent upright.",
+            "answer": "pole",
+            "ko": "일꾼들은 텐트를 세우기 위해 땅에 나무 막대를 박았다.",
+            "ko_hl": "막대를"
+          },
+          {
+            "en": "The flag hung motionless from the top of the tall metal pole.",
+            "answer": "pole",
+            "ko": "깃발이 높은 금속 깃대 꼭대기에 움직임 없이 걸려 있었다.",
+            "ko_hl": "깃대"
+          },
+          {
+            "en": "Fishermen on the river still use simple bamboo poles and short lines.",
+            "answer": "poles",
+            "ko": "그 강의 어부들은 지금도 단순한 대나무 장대와 짧은 줄을 사용한다.",
+            "ko_hl": "장대"
+          },
+          {
+            "en": "Old telephone poles line the country road for several miles.",
+            "answer": "poles",
+            "ko": "오래된 전신주가 시골길을 따라 몇 마일이나 늘어서 있다.",
+            "ko_hl": "전신주가"
+          },
+          {
+            "en": "The athlete planted her pole and vaulted cleanly over the bar.",
+            "answer": "pole",
+            "ko": "그 선수는 장대를 짚고 가로대를 깔끔하게 넘었다.",
+            "ko_hl": "장대를"
+          },
+          {
+            "en": "Climbing beans need a sturdy pole to wrap their stems around.",
+            "answer": "pole",
+            "ko": "덩굴콩은 줄기를 감을 튼튼한 지지대가 필요하다.",
+            "ko_hl": "지지대가"
+          }
+        ]
+      },
+      {
+        "key": "earth-end",
+        "ko": "(지구의) 극",
+        "gloss": "either of the two points at the top and bottom of the earth's axis",
+        "examples": [
+          {
+            "en": "Explorers raced to become the first to reach the South Pole.",
+            "answer": "Pole",
+            "ko": "탐험가들은 남극에 처음 도달하기 위해 경쟁했다.",
+            "ko_hl": "남극에"
+          },
+          {
+            "en": "Sea ice near the North Pole has shrunk noticeably in recent decades.",
+            "answer": "Pole",
+            "ko": "최근 수십 년 동안 북극 근처의 해빙이 눈에 띄게 줄었다.",
+            "ko_hl": "북극"
+          },
+          {
+            "en": "Near either pole, the sun may stay above the horizon for months.",
+            "answer": "pole",
+            "ko": "어느 쪽 극 근처에서든 해가 몇 달 동안 지평선 위에 머물 수 있다.",
+            "ko_hl": "극"
+          },
+          {
+            "en": "A compass needle points toward the magnetic pole rather than the geographic one.",
+            "answer": "pole",
+            "ko": "나침반 바늘은 지리적 극이 아니라 자극을 가리킨다.",
+            "ko_hl": "자극을"
+          },
+          {
+            "en": "Researchers drilled ice cores near the pole to study ancient climates.",
+            "answer": "pole",
+            "ko": "연구자들은 고대 기후를 연구하기 위해 극지방 근처에서 빙하 코어를 채취했다.",
+            "ko_hl": "극지방"
+          },
+          {
+            "en": "Migrating birds fly from one pole region toward the other each year.",
+            "answer": "pole",
+            "ko": "철새들은 매년 한쪽 극 지역에서 다른 쪽으로 날아간다.",
+            "ko_hl": "극"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "puzzle",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "mystery",
+        "ko": "수수께끼, 난제",
+        "gloss": "something that is hard to understand or explain",
+        "examples": [
+          {
+            "en": "Why some birds migrate at night remains a puzzle for biologists.",
+            "answer": "puzzle",
+            "ko": "어떤 새들이 밤에 이동하는 이유는 생물학자들에게 여전히 수수께끼이다.",
+            "ko_hl": "수수께끼이다"
+          },
+          {
+            "en": "The sudden collapse of the ancient city is still a historical puzzle.",
+            "answer": "puzzle",
+            "ko": "그 고대 도시의 갑작스러운 몰락은 여전히 역사적 수수께끼이다.",
+            "ko_hl": "수수께끼이다"
+          },
+          {
+            "en": "Economists face a puzzle: wages stayed flat while productivity rose.",
+            "answer": "puzzle",
+            "ko": "경제학자들은 생산성이 올랐는데도 임금이 정체된 난제에 직면해 있다.",
+            "ko_hl": "난제에"
+          },
+          {
+            "en": "The origin of the strange radio signal was a puzzle to the astronomers.",
+            "answer": "puzzle",
+            "ko": "그 이상한 전파 신호의 기원은 천문학자들에게 수수께끼였다.",
+            "ko_hl": "수수께끼였다"
+          },
+          {
+            "en": "Solving the puzzle of how bees navigate took decades of careful experiments.",
+            "answer": "puzzle",
+            "ko": "벌이 길을 찾는 방법이라는 난제를 푸는 데 수십 년의 세심한 실험이 필요했다.",
+            "ko_hl": "난제를"
+          },
+          {
+            "en": "Her silence after the meeting was a puzzle to all of her coworkers.",
+            "answer": "puzzle",
+            "ko": "회의 후 그녀의 침묵은 동료 모두에게 수수께끼였다.",
+            "ko_hl": "수수께끼였다"
+          }
+        ]
+      },
+      {
+        "key": "game",
+        "ko": "퍼즐",
+        "gloss": "a game or toy designed to test skill or cleverness",
+        "examples": [
+          {
+            "en": "My grandfather finishes the newspaper crossword puzzle every morning.",
+            "answer": "puzzle",
+            "ko": "할아버지는 매일 아침 신문의 십자말풀이 퍼즐을 다 푼다.",
+            "ko_hl": "퍼즐을"
+          },
+          {
+            "en": "The children spent the rainy afternoon assembling a thousand-piece puzzle.",
+            "answer": "puzzle",
+            "ko": "아이들은 비 오는 오후를 천 조각짜리 퍼즐을 맞추며 보냈다.",
+            "ko_hl": "퍼즐을"
+          },
+          {
+            "en": "Logic puzzles are often used to train reasoning skills in math classes.",
+            "answer": "puzzles",
+            "ko": "논리 퍼즐은 수학 수업에서 추론 능력을 훈련하는 데 자주 쓰인다.",
+            "ko_hl": "퍼즐은"
+          },
+          {
+            "en": "The museum shop sells wooden puzzles shaped like famous buildings.",
+            "answer": "puzzles",
+            "ko": "박물관 기념품점은 유명한 건물 모양의 나무 퍼즐을 판다.",
+            "ko_hl": "퍼즐을"
+          },
+          {
+            "en": "Researchers gave the monkeys a puzzle box with food hidden inside.",
+            "answer": "puzzle",
+            "ko": "연구자들은 원숭이들에게 안에 먹이가 숨겨진 퍼즐 상자를 주었다.",
+            "ko_hl": "퍼즐"
+          },
+          {
+            "en": "Some studies suggest that doing puzzles may help older adults stay mentally active.",
+            "answer": "puzzles",
+            "ko": "일부 연구는 퍼즐을 푸는 것이 노인의 정신 활동 유지에 도움이 될 수 있다고 시사한다.",
+            "ko_hl": "퍼즐을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "respiratory",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "breathing",
+        "ko": "호흡의, 호흡기의",
+        "gloss": "relating to breathing or the organs used for breathing",
+        "examples": [
+          {
+            "en": "Smoke from the fires caused respiratory problems for many residents.",
+            "answer": "respiratory",
+            "ko": "산불 연기는 많은 주민에게 호흡기 질환을 일으켰다.",
+            "ko_hl": "호흡기"
+          },
+          {
+            "en": "The common cold is a mild infection of the upper respiratory tract.",
+            "answer": "respiratory",
+            "ko": "감기는 상기도, 즉 위쪽 호흡기관의 가벼운 감염이다.",
+            "ko_hl": "호흡기관의"
+          },
+          {
+            "en": "Fish have gills instead of lungs as their main respiratory organs.",
+            "answer": "respiratory",
+            "ko": "물고기는 주요 호흡 기관으로 폐 대신 아가미를 가지고 있다.",
+            "ko_hl": "호흡"
+          },
+          {
+            "en": "Athletes trained at high altitude to strengthen their respiratory capacity.",
+            "answer": "respiratory",
+            "ko": "선수들은 호흡 능력을 키우기 위해 고지대에서 훈련했다.",
+            "ko_hl": "호흡"
+          },
+          {
+            "en": "The nurse measured the infant's respiratory rate while it slept.",
+            "answer": "respiratory",
+            "ko": "간호사는 아기가 자는 동안 호흡수를 쟀다.",
+            "ko_hl": "호흡수를"
+          },
+          {
+            "en": "Dust in old textile factories often led to serious respiratory illness among workers.",
+            "answer": "respiratory",
+            "ko": "옛 직물 공장의 먼지는 노동자들 사이에 심각한 호흡기 질환을 자주 일으켰다.",
+            "ko_hl": "호흡기"
+          }
+        ]
+      }
+    ]
+  }
+]
