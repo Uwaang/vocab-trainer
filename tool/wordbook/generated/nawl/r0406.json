@@ -1,0 +1,376 @@
+[
+  {
+    "lemma": "nominal",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "in-name-only",
+        "ko": "명목상의, 이름뿐인",
+        "gloss": "existing in name but not in reality",
+        "examples": [
+          {
+            "en": "The prince remained the nominal ruler, while his advisers made every real decision.",
+            "answer": "nominal",
+            "ko": "왕자는 명목상의 통치자로 남았고, 실제 결정은 모두 조언자들이 내렸다.",
+            "ko_hl": "명목상의"
+          },
+          {
+            "en": "She is the nominal head of the club, but the vice president runs the meetings.",
+            "answer": "nominal",
+            "ko": "그녀는 동아리의 이름뿐인 대표이고, 회의는 부회장이 진행한다.",
+            "ko_hl": "이름뿐인"
+          },
+          {
+            "en": "The colony enjoyed only nominal independence, since foreign troops still controlled its ports.",
+            "answer": "nominal",
+            "ko": "외국 군대가 여전히 항구를 장악했기에 그 식민지는 명목상의 독립만 누렸다.",
+            "ko_hl": "명목상의"
+          },
+          {
+            "en": "Although he was the nominal author, most chapters were drafted by his students.",
+            "answer": "nominal",
+            "ko": "그는 명목상의 저자였지만 대부분의 장은 그의 학생들이 초안을 썼다.",
+            "ko_hl": "명목상의"
+          },
+          {
+            "en": "The committee has nominal authority over the budget but rarely uses it.",
+            "answer": "nominal",
+            "ko": "위원회는 예산에 대해 형식상의 권한을 갖지만 그것을 거의 행사하지 않는다.",
+            "ko_hl": "형식상의"
+          },
+          {
+            "en": "Many members of the society were nominal believers who seldom attended services.",
+            "answer": "nominal",
+            "ko": "그 사회의 많은 구성원은 예배에 거의 참석하지 않는 이름뿐인 신자였다.",
+            "ko_hl": "이름뿐인"
+          }
+        ]
+      },
+      {
+        "key": "very-small",
+        "ko": "(금액이) 아주 적은, 소액의",
+        "gloss": "very small in amount compared with the real value",
+        "examples": [
+          {
+            "en": "Visitors pay a nominal fee of one dollar to enter the botanical garden.",
+            "answer": "nominal",
+            "ko": "방문객은 식물원에 들어가려고 1달러의 소액 입장료를 낸다.",
+            "ko_hl": "소액"
+          },
+          {
+            "en": "The city leased the old warehouse to the artists for a nominal rent.",
+            "answer": "nominal",
+            "ko": "시는 그 오래된 창고를 예술가들에게 아주 적은 임대료로 빌려주었다.",
+            "ko_hl": "아주 적은"
+          },
+          {
+            "en": "Students can borrow laptops from the library for a nominal charge each semester.",
+            "answer": "nominal",
+            "ko": "학생들은 학기마다 얼마 안 되는 요금으로 도서관에서 노트북을 빌릴 수 있다.",
+            "ko_hl": "얼마 안 되는"
+          },
+          {
+            "en": "The workshop is free, though a nominal donation helps cover the cost of materials.",
+            "answer": "nominal",
+            "ko": "워크숍은 무료이지만 약간의 기부금이 재료비를 충당하는 데 도움이 된다.",
+            "ko_hl": "약간의"
+          },
+          {
+            "en": "Farmers sold the surplus grain to neighbors at a nominal price after the harvest.",
+            "answer": "nominal",
+            "ko": "농부들은 수확 후 남은 곡물을 이웃에게 아주 싼 값에 팔았다.",
+            "ko_hl": "아주 싼"
+          },
+          {
+            "en": "Membership costs a nominal sum, so almost anyone in town can afford to join.",
+            "answer": "nominal",
+            "ko": "회비가 소액이어서 마을 사람이라면 거의 누구나 가입할 수 있다.",
+            "ko_hl": "소액이어서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "insert",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "put-in",
+        "ko": "넣다, 끼우다, 삽입하다",
+        "gloss": "to put something into something else",
+        "examples": [
+          {
+            "en": "Insert the key into the lock and turn it gently to the left.",
+            "answer": "Insert",
+            "ko": "열쇠를 자물쇠에 넣고 왼쪽으로 살살 돌려라.",
+            "ko_hl": "넣고"
+          },
+          {
+            "en": "The surgeon inserted a thin tube to drain fluid from the patient's lung.",
+            "answer": "inserted",
+            "ko": "외과의는 환자의 폐에서 체액을 빼내려고 가느다란 관을 삽입했다.",
+            "ko_hl": "삽입했다"
+          },
+          {
+            "en": "Researchers insert tiny tracking devices under the skin of migrating salmon.",
+            "answer": "insert",
+            "ko": "연구자들은 이동하는 연어의 피부 밑에 작은 추적 장치를 삽입한다.",
+            "ko_hl": "삽입한다"
+          },
+          {
+            "en": "He inserted a coin into the machine, but no ticket came out.",
+            "answer": "inserted",
+            "ko": "그는 기계에 동전을 넣었지만 표가 나오지 않았다.",
+            "ko_hl": "넣었지만"
+          },
+          {
+            "en": "Gardeners insert wooden stakes beside young trees to keep them upright.",
+            "answer": "insert",
+            "ko": "정원사들은 어린 나무가 곧게 서도록 옆에 나무 말뚝을 박아 넣는다.",
+            "ko_hl": "박아 넣는다"
+          },
+          {
+            "en": "After inserting the memory card, restart the camera to see your photos.",
+            "answer": "inserting",
+            "ko": "메모리 카드를 끼운 뒤 카메라를 다시 켜면 사진을 볼 수 있다.",
+            "ko_hl": "끼운"
+          }
+        ]
+      },
+      {
+        "key": "add-text",
+        "ko": "(글·문서에) 써넣다, 추가하다",
+        "gloss": "to add words or material into a piece of writing",
+        "examples": [
+          {
+            "en": "The editor inserted a short paragraph explaining the historical background.",
+            "answer": "inserted",
+            "ko": "편집자는 역사적 배경을 설명하는 짧은 단락을 추가했다.",
+            "ko_hl": "추가했다"
+          },
+          {
+            "en": "Please insert your student number at the top of every page of the exam.",
+            "answer": "insert",
+            "ko": "시험지의 모든 쪽 상단에 학번을 써넣어라.",
+            "ko_hl": "써넣어라"
+          },
+          {
+            "en": "The author inserted a footnote to credit the source of the quotation.",
+            "answer": "inserted",
+            "ko": "저자는 인용문의 출처를 밝히려고 각주를 달았다.",
+            "ko_hl": "달았다"
+          },
+          {
+            "en": "Translators sometimes insert brief notes to explain cultural references.",
+            "answer": "insert",
+            "ko": "번역가는 문화적 표현을 설명하려고 때때로 짧은 주석을 덧붙인다.",
+            "ko_hl": "덧붙인다"
+          },
+          {
+            "en": "You can insert a chart into the report to make the data clearer.",
+            "answer": "insert",
+            "ko": "데이터를 더 분명히 보여 주려면 보고서에 도표를 삽입할 수 있다.",
+            "ko_hl": "삽입할"
+          },
+          {
+            "en": "A clause was inserted into the contract to protect the tenants.",
+            "answer": "inserted",
+            "ko": "세입자를 보호하기 위해 계약서에 조항 하나가 추가로 들어갔다.",
+            "ko_hl": "추가로 들어갔다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "reproduction",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "breeding",
+        "ko": "번식, 생식",
+        "gloss": "the process by which living things produce young",
+        "examples": [
+          {
+            "en": "Some plants rely on wind for reproduction, while others depend on insects.",
+            "answer": "reproduction",
+            "ko": "어떤 식물은 번식을 바람에 의존하고, 다른 식물은 곤충에 의존한다.",
+            "ko_hl": "번식을"
+          },
+          {
+            "en": "Bacteria achieve reproduction by simply splitting into two identical cells.",
+            "answer": "reproduction",
+            "ko": "세균은 단순히 두 개의 똑같은 세포로 나뉘어 번식한다.",
+            "ko_hl": "번식한다"
+          },
+          {
+            "en": "Warm water temperatures can disrupt the reproduction of coral reefs.",
+            "answer": "reproduction",
+            "ko": "따뜻한 수온은 산호초의 번식을 방해할 수 있다.",
+            "ko_hl": "번식을"
+          },
+          {
+            "en": "Sexual reproduction mixes genes from two parents, creating greater variety.",
+            "answer": "reproduction",
+            "ko": "유성 생식은 두 부모의 유전자를 섞어 더 큰 다양성을 만든다.",
+            "ko_hl": "생식은"
+          },
+          {
+            "en": "The zoo's breeding program studies the reproduction of endangered tortoises.",
+            "answer": "reproduction",
+            "ko": "그 동물원의 사육 프로그램은 멸종 위기 거북의 번식을 연구한다.",
+            "ko_hl": "번식을"
+          },
+          {
+            "en": "Hormones play a central role in regulating reproduction in mammals.",
+            "answer": "reproduction",
+            "ko": "호르몬은 포유류의 생식을 조절하는 데 핵심적인 역할을 한다.",
+            "ko_hl": "생식을"
+          }
+        ]
+      },
+      {
+        "key": "copy",
+        "ko": "복제, 복제품, 재현",
+        "gloss": "a copy of a work of art or the act of copying",
+        "examples": [
+          {
+            "en": "The painting in the hallway is a reproduction, not the original masterpiece.",
+            "answer": "reproduction",
+            "ko": "복도의 그림은 원작 걸작이 아니라 복제품이다.",
+            "ko_hl": "복제품이다"
+          },
+          {
+            "en": "The museum shop sells high-quality reproductions of ancient Greek vases.",
+            "answer": "reproductions",
+            "ko": "박물관 상점은 고대 그리스 꽃병의 고품질 복제품을 판다.",
+            "ko_hl": "복제품을"
+          },
+          {
+            "en": "Unauthorized reproduction of this textbook is prohibited by copyright law.",
+            "answer": "reproduction",
+            "ko": "이 교재의 무단 복제는 저작권법으로 금지되어 있다.",
+            "ko_hl": "복제는"
+          },
+          {
+            "en": "Early recordings offered poor sound reproduction compared with modern equipment.",
+            "answer": "reproduction",
+            "ko": "초기 녹음은 현대 장비에 비해 소리 재현 품질이 낮았다.",
+            "ko_hl": "재현"
+          },
+          {
+            "en": "The village built a full-size reproduction of a medieval farmhouse for tourists.",
+            "answer": "reproduction",
+            "ko": "그 마을은 관광객을 위해 중세 농가를 실물 크기로 재현한 건물을 지었다.",
+            "ko_hl": "재현한 건물"
+          },
+          {
+            "en": "Accurate color reproduction is essential when printing photographs of artwork.",
+            "answer": "reproduction",
+            "ko": "미술 작품 사진을 인쇄할 때는 정확한 색 재현이 필수다.",
+            "ko_hl": "재현이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dominance",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "control",
+        "ko": "지배, 우세, 우위",
+        "gloss": "the state of having more power or influence than others",
+        "examples": [
+          {
+            "en": "The empire's naval dominance allowed it to control trade across the region.",
+            "answer": "dominance",
+            "ko": "그 제국은 해군의 우위 덕분에 지역 전체의 무역을 장악할 수 있었다.",
+            "ko_hl": "우위"
+          },
+          {
+            "en": "Wolves establish dominance within the pack through posture and growling.",
+            "answer": "dominance",
+            "ko": "늑대는 자세와 으르렁거림으로 무리 안에서 우위를 확립한다.",
+            "ko_hl": "우위를"
+          },
+          {
+            "en": "The team's dominance in the league lasted for nearly a decade.",
+            "answer": "dominance",
+            "ko": "그 팀의 리그 지배는 거의 10년 동안 이어졌다.",
+            "ko_hl": "지배는"
+          },
+          {
+            "en": "Grasses gained dominance on the plains as the climate became drier.",
+            "answer": "dominance",
+            "ko": "기후가 건조해지면서 초원에서 풀이 우세해졌다.",
+            "ko_hl": "우세해졌다"
+          },
+          {
+            "en": "Economists worry about the dominance of a few large firms in the market.",
+            "answer": "dominance",
+            "ko": "경제학자들은 소수 대기업의 시장 지배를 우려한다.",
+            "ko_hl": "지배를"
+          },
+          {
+            "en": "English achieved dominance as a language of science during the twentieth century.",
+            "answer": "dominance",
+            "ko": "영어는 20세기 동안 과학 언어로서 지배적 지위를 얻었다.",
+            "ko_hl": "지배적 지위를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "allocation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "distribution",
+        "ko": "배분, 할당, 할당량",
+        "gloss": "the act of giving out resources for a purpose, or the amount given",
+        "examples": [
+          {
+            "en": "The allocation of research funds is decided by a faculty committee each spring.",
+            "answer": "allocation",
+            "ko": "연구비 배분은 매년 봄 교수 위원회가 결정한다.",
+            "ko_hl": "배분은"
+          },
+          {
+            "en": "Each household received a water allocation of two hundred liters per day.",
+            "answer": "allocation",
+            "ko": "가구마다 하루 200리터의 물이 할당되었다.",
+            "ko_hl": "할당되었다"
+          },
+          {
+            "en": "Efficient allocation of hospital beds became urgent during the outbreak.",
+            "answer": "allocation",
+            "ko": "전염병 유행 기간에 병상의 효율적 배분이 시급해졌다.",
+            "ko_hl": "배분이"
+          },
+          {
+            "en": "The club spent its entire allocation on new equipment for the field trip.",
+            "answer": "allocation",
+            "ko": "동아리는 현장 학습용 새 장비에 할당량 전부를 썼다.",
+            "ko_hl": "할당량"
+          },
+          {
+            "en": "Economists study how markets affect the allocation of scarce resources.",
+            "answer": "allocation",
+            "ko": "경제학자들은 시장이 희소한 자원의 배분에 어떤 영향을 미치는지 연구한다.",
+            "ko_hl": "배분에"
+          },
+          {
+            "en": "Poor time allocation left the students rushing to finish their final project.",
+            "answer": "allocation",
+            "ko": "시간 배분을 잘못해서 학생들은 기말 과제를 끝내느라 허둥댔다.",
+            "ko_hl": "배분을"
+          }
+        ]
+      }
+    ]
+  }
+]

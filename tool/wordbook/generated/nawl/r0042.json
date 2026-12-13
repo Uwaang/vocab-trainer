@@ -2297,5 +2297,655 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "colonial",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "colony",
+        "ko": "식민지의, 식민 (시대)의",
+        "gloss": "relating to a colony or to the period when a country ruled colonies",
+        "examples": [
+          {
+            "en": "Many colonial cities were built around a central square and a church.",
+            "answer": "colonial",
+            "ko": "많은 식민지 도시는 중앙 광장과 교회를 중심으로 건설되었다.",
+            "ko_hl": "식민지"
+          },
+          {
+            "en": "The country gained independence after more than a century of colonial rule.",
+            "answer": "colonial",
+            "ko": "그 나라는 한 세기가 넘는 식민 통치 끝에 독립을 얻었다.",
+            "ko_hl": "식민"
+          },
+          {
+            "en": "Colonial authorities drew borders that ignored existing ethnic and language groups.",
+            "answer": "Colonial",
+            "ko": "식민 당국은 기존의 민족 및 언어 집단을 무시한 채 국경을 그었다.",
+            "ko_hl": "식민"
+          },
+          {
+            "en": "The museum displays furniture from the colonial period in North America.",
+            "answer": "colonial",
+            "ko": "그 박물관은 북아메리카 식민지 시대의 가구를 전시한다.",
+            "ko_hl": "식민지 시대"
+          },
+          {
+            "en": "Colonial trade routes carried sugar, tobacco, and cotton to European ports.",
+            "answer": "Colonial",
+            "ko": "식민지 교역로는 설탕, 담배, 목화를 유럽 항구로 실어 날랐다.",
+            "ko_hl": "식민지"
+          },
+          {
+            "en": "Writers from former colonies often explore the lasting effects of the colonial past.",
+            "answer": "colonial",
+            "ko": "옛 식민지 출신 작가들은 흔히 식민 지배의 과거가 남긴 오랜 영향을 탐구한다.",
+            "ko_hl": "식민 지배"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "phonological",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "sound-system",
+        "ko": "음운의, 음운론적인",
+        "gloss": "relating to the system of sounds in a language",
+        "examples": [
+          {
+            "en": "Children with strong phonological awareness usually learn to read more easily.",
+            "answer": "phonological",
+            "ko": "음운 인식 능력이 뛰어난 아이들은 대개 읽기를 더 쉽게 배운다.",
+            "ko_hl": "음운"
+          },
+          {
+            "en": "Japanese and Korean have different phonological rules for combining consonants.",
+            "answer": "phonological",
+            "ko": "일본어와 한국어는 자음을 결합하는 음운 규칙이 서로 다르다.",
+            "ko_hl": "음운"
+          },
+          {
+            "en": "The linguist recorded elderly speakers to document the dialect's phonological features.",
+            "answer": "phonological",
+            "ko": "그 언어학자는 방언의 음운적 특징을 기록하려고 노년층 화자들의 말을 녹음했다.",
+            "ko_hl": "음운적"
+          },
+          {
+            "en": "Simple rhyming games help preschoolers develop important phonological skills.",
+            "answer": "phonological",
+            "ko": "간단한 운율 놀이는 미취학 아동이 중요한 음운 능력을 키우는 데 도움이 된다.",
+            "ko_hl": "음운"
+          },
+          {
+            "en": "Over time, the language went through phonological changes that made old poems hard to understand.",
+            "answer": "phonological",
+            "ko": "시간이 지나며 그 언어는 음운 변화를 겪어 옛 시를 이해하기 어려워졌다.",
+            "ko_hl": "음운"
+          },
+          {
+            "en": "Some reading difficulties are linked to problems with phonological processing in the brain.",
+            "answer": "phonological",
+            "ko": "일부 읽기 장애는 뇌의 음운 처리 문제와 관련이 있다.",
+            "ko_hl": "음운"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nucleus",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "cell",
+        "ko": "(세포의) 핵, 세포핵",
+        "gloss": "the central part of a living cell that contains its genetic material",
+        "examples": [
+          {
+            "en": "The nucleus controls the cell's growth and reproduction.",
+            "answer": "nucleus",
+            "ko": "핵은 세포의 성장과 번식을 조절한다.",
+            "ko_hl": "핵"
+          },
+          {
+            "en": "Red blood cells in mammals lose their nucleus as they mature.",
+            "answer": "nucleus",
+            "ko": "포유류의 적혈구는 성숙하면서 핵을 잃는다.",
+            "ko_hl": "핵"
+          },
+          {
+            "en": "Under the microscope, each nucleus appeared as a dark spot inside the cell.",
+            "answer": "nucleus",
+            "ko": "현미경으로 보니 각각의 세포핵은 세포 안의 어두운 점처럼 보였다.",
+            "ko_hl": "세포핵"
+          },
+          {
+            "en": "Most of a cell's DNA is stored inside the nucleus.",
+            "answer": "nucleus",
+            "ko": "세포의 DNA 대부분은 핵 속에 저장되어 있다.",
+            "ko_hl": "핵"
+          },
+          {
+            "en": "Some muscle cells contain many nuclei instead of just one.",
+            "answer": "nuclei",
+            "ko": "일부 근육 세포는 핵을 하나가 아니라 여러 개 가지고 있다.",
+            "ko_hl": "핵"
+          },
+          {
+            "en": "Scientists transferred the nucleus of a body cell into an empty egg cell.",
+            "answer": "nucleus",
+            "ko": "과학자들은 체세포에서 꺼낸 세포핵을 비어 있는 난자에 옮겨 넣었다.",
+            "ko_hl": "세포핵"
+          }
+        ]
+      },
+      {
+        "key": "atom",
+        "ko": "원자핵",
+        "gloss": "the positively charged center of an atom, made of protons and neutrons",
+        "examples": [
+          {
+            "en": "Electrons move around the nucleus of an atom at great speed.",
+            "answer": "nucleus",
+            "ko": "전자는 원자핵 주위를 매우 빠르게 돈다.",
+            "ko_hl": "원자핵"
+          },
+          {
+            "en": "Nearly all of an atom's mass is concentrated in its tiny nucleus.",
+            "answer": "nucleus",
+            "ko": "원자 질량의 거의 전부가 아주 작은 원자핵에 집중되어 있다.",
+            "ko_hl": "원자핵"
+          },
+          {
+            "en": "In nuclear fission, a heavy nucleus splits into two lighter ones.",
+            "answer": "nucleus",
+            "ko": "핵분열에서는 무거운 원자핵이 더 가벼운 두 개로 쪼개진다.",
+            "ko_hl": "원자핵"
+          },
+          {
+            "en": "The sun produces energy when hydrogen nuclei fuse to form helium.",
+            "answer": "nuclei",
+            "ko": "태양은 수소 원자핵이 융합해 헬륨이 될 때 에너지를 만든다.",
+            "ko_hl": "원자핵"
+          },
+          {
+            "en": "Early experiments showed that the nucleus carries a positive electric charge.",
+            "answer": "nucleus",
+            "ko": "초기 실험들은 원자핵이 양전하를 띤다는 것을 보여 주었다.",
+            "ko_hl": "원자핵"
+          },
+          {
+            "en": "A carbon nucleus contains six protons and usually six neutrons.",
+            "answer": "nucleus",
+            "ko": "탄소 원자핵에는 양성자 여섯 개와 보통 중성자 여섯 개가 들어 있다.",
+            "ko_hl": "원자핵"
+          }
+        ]
+      },
+      {
+        "key": "core",
+        "ko": "중심, 핵심, 토대",
+        "gloss": "the central and most important part of a group or thing, around which the rest develops",
+        "examples": [
+          {
+            "en": "A small group of dedicated volunteers formed the nucleus of the new club.",
+            "answer": "nucleus",
+            "ko": "헌신적인 자원봉사자 몇 명이 새 동아리의 중심을 이루었다.",
+            "ko_hl": "중심"
+          },
+          {
+            "en": "The collection of a wealthy merchant became the nucleus of the city museum.",
+            "answer": "nucleus",
+            "ko": "한 부유한 상인의 수집품이 시립 박물관의 모체가 되었다.",
+            "ko_hl": "모체"
+          },
+          {
+            "en": "Players from last year's championship team will form the nucleus of this season's squad.",
+            "answer": "nucleus",
+            "ko": "작년 우승 팀 선수들이 이번 시즌 선수단의 핵심을 이룰 것이다.",
+            "ko_hl": "핵심"
+          },
+          {
+            "en": "The old market square remains the nucleus of the town's social life.",
+            "answer": "nucleus",
+            "ko": "옛 시장 광장은 여전히 마을 사회생활의 중심지다.",
+            "ko_hl": "중심지"
+          },
+          {
+            "en": "Her early notes provided the nucleus of what later became a famous novel.",
+            "answer": "nucleus",
+            "ko": "그녀의 초기 메모는 훗날 유명한 소설이 된 작품의 토대가 되었다.",
+            "ko_hl": "토대"
+          },
+          {
+            "en": "The monastery became the nucleus around which a busy medieval town grew.",
+            "answer": "nucleus",
+            "ko": "그 수도원은 번화한 중세 도시가 성장하는 구심점이 되었다.",
+            "ko_hl": "구심점"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "onset",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "beginning",
+        "ko": "시작, 개시, (병의) 발병",
+        "gloss": "the beginning of something, especially something unpleasant",
+        "examples": [
+          {
+            "en": "The onset of winter forced the explorers to return to their base.",
+            "answer": "onset",
+            "ko": "겨울이 시작되자 탐험대는 기지로 돌아가야 했다.",
+            "ko_hl": "시작되자"
+          },
+          {
+            "en": "Early treatment can delay the onset of serious symptoms.",
+            "answer": "onset",
+            "ko": "조기 치료는 심각한 증상이 나타나는 시점을 늦출 수 있다.",
+            "ko_hl": "나타나는 시점"
+          },
+          {
+            "en": "The onset of the rainy season brings floods to the river valley every year.",
+            "answer": "onset",
+            "ko": "우기가 시작되면 해마다 그 강 유역에 홍수가 난다.",
+            "ko_hl": "시작되면"
+          },
+          {
+            "en": "Many students experience stress at the onset of final exams.",
+            "answer": "onset",
+            "ko": "많은 학생이 기말고사가 시작될 무렵 스트레스를 겪는다.",
+            "ko_hl": "시작될 무렵"
+          },
+          {
+            "en": "The onset of the Industrial Revolution changed how families lived and worked.",
+            "answer": "onset",
+            "ko": "산업 혁명의 시작은 가족이 살고 일하는 방식을 바꾸었다.",
+            "ko_hl": "시작"
+          },
+          {
+            "en": "The average age of onset for the disease is around sixty.",
+            "answer": "onset",
+            "ko": "그 병의 평균 발병 연령은 60세 무렵이다.",
+            "ko_hl": "발병"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "integration",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "combining",
+        "ko": "통합, 결합",
+        "gloss": "the process of combining separate parts into a single working whole",
+        "examples": [
+          {
+            "en": "The integration of the two hospital computer systems took nearly a year.",
+            "answer": "integration",
+            "ko": "두 병원 전산 시스템의 통합에는 거의 1년이 걸렸다.",
+            "ko_hl": "통합"
+          },
+          {
+            "en": "The course aims at the integration of theory and practical experience.",
+            "answer": "integration",
+            "ko": "그 강좌는 이론과 실무 경험의 결합을 목표로 한다.",
+            "ko_hl": "결합"
+          },
+          {
+            "en": "Smartphones are a clear example of the integration of many devices into one.",
+            "answer": "integration",
+            "ko": "스마트폰은 여러 기기를 하나로 통합한 분명한 사례다.",
+            "ko_hl": "통합한"
+          },
+          {
+            "en": "The integration of solar power into the national grid poses technical challenges.",
+            "answer": "integration",
+            "ko": "태양광 발전을 국가 전력망에 통합하는 일에는 기술적 과제가 따른다.",
+            "ko_hl": "통합하는"
+          },
+          {
+            "en": "Good essays show the careful integration of evidence from several different sources.",
+            "answer": "integration",
+            "ko": "좋은 에세이는 여러 출처의 근거를 신중하게 종합해 보여 준다.",
+            "ko_hl": "종합해"
+          },
+          {
+            "en": "Economic integration among European countries began with a coal and steel agreement.",
+            "answer": "integration",
+            "ko": "유럽 국가들 사이의 경제 통합은 석탄과 철강에 관한 협정에서 시작되었다.",
+            "ko_hl": "통합"
+          }
+        ]
+      },
+      {
+        "key": "social",
+        "ko": "(사회적) 통합, 융화",
+        "gloss": "the process of people from different groups becoming equal members of one community",
+        "examples": [
+          {
+            "en": "Language classes help the social integration of new immigrants.",
+            "answer": "integration",
+            "ko": "언어 수업은 새로 온 이민자들의 사회적 통합을 돕는다.",
+            "ko_hl": "통합"
+          },
+          {
+            "en": "The court decision led to the integration of public schools in the American South.",
+            "answer": "integration",
+            "ko": "그 법원 판결로 미국 남부 공립 학교의 인종 통합이 이루어졌다.",
+            "ko_hl": "인종 통합"
+          },
+          {
+            "en": "Sports clubs can promote integration between students from different backgrounds.",
+            "answer": "integration",
+            "ko": "스포츠 동아리는 배경이 다른 학생들 사이의 융화를 촉진할 수 있다.",
+            "ko_hl": "융화"
+          },
+          {
+            "en": "Researchers studied the integration of refugees into rural communities.",
+            "answer": "integration",
+            "ko": "연구자들은 난민이 농촌 공동체에 융화되는 과정을 연구했다.",
+            "ko_hl": "융화되는"
+          },
+          {
+            "en": "Full integration of disabled students into regular classrooms requires extra support.",
+            "answer": "integration",
+            "ko": "장애 학생이 일반 교실에 완전히 통합되려면 추가 지원이 필요하다.",
+            "ko_hl": "통합되려면"
+          },
+          {
+            "en": "The city's festival celebrates the integration of many cultures into one community.",
+            "answer": "integration",
+            "ko": "그 도시의 축제는 여러 문화가 하나의 공동체로 어우러진 것을 기념한다.",
+            "ko_hl": "어우러진"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dominant",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "powerful",
+        "ko": "지배적인, 우세한, 주된",
+        "gloss": "more powerful, important, or noticeable than others",
+        "examples": [
+          {
+            "en": "English has become the dominant language of international science.",
+            "answer": "dominant",
+            "ko": "영어는 국제 과학계의 지배적인 언어가 되었다.",
+            "ko_hl": "지배적인"
+          },
+          {
+            "en": "Oak trees are the dominant species in this part of the forest.",
+            "answer": "dominant",
+            "ko": "이 숲의 이 구역에서는 참나무가 우점종이다.",
+            "ko_hl": "우점종"
+          },
+          {
+            "en": "In wolf packs, the dominant pair usually leads the hunt.",
+            "answer": "dominant",
+            "ko": "늑대 무리에서는 보통 우두머리 한 쌍이 사냥을 이끈다.",
+            "ko_hl": "우두머리"
+          },
+          {
+            "en": "Fear of failure was the dominant theme of the student's short film.",
+            "answer": "dominant",
+            "ko": "실패에 대한 두려움이 그 학생 단편 영화의 주된 주제였다.",
+            "ko_hl": "주된"
+          },
+          {
+            "en": "For centuries, Venice was the dominant trading power in the Mediterranean.",
+            "answer": "dominant",
+            "ko": "수 세기 동안 베네치아는 지중해에서 가장 강력한 무역 세력이었다.",
+            "ko_hl": "가장 강력한"
+          },
+          {
+            "en": "Cars remain the dominant form of transport in most suburbs.",
+            "answer": "dominant",
+            "ko": "대부분의 교외 지역에서 자동차는 여전히 주요 교통수단이다.",
+            "ko_hl": "주요"
+          }
+        ]
+      },
+      {
+        "key": "genetics",
+        "ko": "(유전) 우성의",
+        "gloss": "of a gene or trait, appearing in offspring even when inherited from only one parent",
+        "examples": [
+          {
+            "en": "Brown eye color is generally dominant over blue.",
+            "answer": "dominant",
+            "ko": "갈색 눈은 대체로 파란 눈에 대해 우성이다.",
+            "ko_hl": "우성"
+          },
+          {
+            "en": "A dominant gene needs to be inherited from only one parent to show its effect.",
+            "answer": "dominant",
+            "ko": "우성 유전자는 부모 중 한쪽에게서만 물려받아도 효과가 나타난다.",
+            "ko_hl": "우성"
+          },
+          {
+            "en": "Mendel found that the tall trait in pea plants was dominant.",
+            "answer": "dominant",
+            "ko": "멘델은 완두에서 큰 키 형질이 우성이라는 것을 발견했다.",
+            "ko_hl": "우성"
+          },
+          {
+            "en": "Some inherited diseases are caused by a single dominant mutation.",
+            "answer": "dominant",
+            "ko": "일부 유전 질환은 하나의 우성 돌연변이로 생긴다.",
+            "ko_hl": "우성"
+          },
+          {
+            "en": "If one parent carries a dominant allele, each child has at least a fifty percent chance of inheriting it.",
+            "answer": "dominant",
+            "ko": "부모 한쪽이 우성 대립 유전자를 가지고 있으면 각 자녀가 그것을 물려받을 확률은 최소 50퍼센트다.",
+            "ko_hl": "우성"
+          },
+          {
+            "en": "Cattle breeders select dominant traits such as the absence of horns.",
+            "answer": "dominant",
+            "ko": "소 사육자들은 뿔 없음과 같은 우성 형질을 골라 번식시킨다.",
+            "ko_hl": "우성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "pathway",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "path",
+        "ko": "오솔길, 통로, 길",
+        "gloss": "a path or track for people to walk along",
+        "examples": [
+          {
+            "en": "A narrow pathway leads from the library to the science building.",
+            "answer": "pathway",
+            "ko": "좁은 오솔길이 도서관에서 과학관까지 이어진다.",
+            "ko_hl": "오솔길"
+          },
+          {
+            "en": "The gardeners lined the pathway with lavender and small stones.",
+            "answer": "pathway",
+            "ko": "정원사들은 길을 따라 라벤더와 작은 돌을 늘어놓았다.",
+            "ko_hl": "길"
+          },
+          {
+            "en": "Snow had covered the pathway, so hikers followed the red signs on the trees.",
+            "answer": "pathway",
+            "ko": "눈이 길을 덮어 등산객들은 나무에 붙은 빨간 표지를 따라갔다.",
+            "ko_hl": "길"
+          },
+          {
+            "en": "Ancient stone pathways connected the temples on the mountainside.",
+            "answer": "pathways",
+            "ko": "고대의 돌길이 산비탈의 사원들을 이어 주었다.",
+            "ko_hl": "돌길"
+          },
+          {
+            "en": "Please keep the pathway clear so that wheelchairs can pass.",
+            "answer": "pathway",
+            "ko": "휠체어가 지나갈 수 있도록 통로를 비워 둬라.",
+            "ko_hl": "통로"
+          },
+          {
+            "en": "Lights along the pathway make the park safer to walk through at night.",
+            "answer": "pathway",
+            "ko": "산책로를 따라 놓인 조명 덕분에 밤에도 공원을 더 안전하게 걸을 수 있다.",
+            "ko_hl": "산책로"
+          }
+        ]
+      },
+      {
+        "key": "route",
+        "ko": "경로, (어떤 결과로 가는) 길",
+        "gloss": "a series of steps or a route by which something happens or is achieved",
+        "examples": [
+          {
+            "en": "Scientists mapped the chemical pathway that plants use to make sugar.",
+            "answer": "pathway",
+            "ko": "과학자들은 식물이 당을 만드는 데 쓰는 화학적 경로를 밝혀냈다.",
+            "ko_hl": "경로"
+          },
+          {
+            "en": "Pain signals travel along nerve pathways to the brain.",
+            "answer": "pathways",
+            "ko": "통증 신호는 신경 경로를 따라 뇌로 전달된다.",
+            "ko_hl": "경로"
+          },
+          {
+            "en": "The college offers several pathways into a career in nursing.",
+            "answer": "pathways",
+            "ko": "그 대학은 간호직으로 진출하는 여러 경로를 제공한다.",
+            "ko_hl": "경로"
+          },
+          {
+            "en": "Migrating birds follow ancient pathways between their summer and winter homes.",
+            "answer": "pathways",
+            "ko": "철새는 여름 서식지와 겨울 서식지 사이의 오래된 이동 경로를 따라간다.",
+            "ko_hl": "이동 경로"
+          },
+          {
+            "en": "Education has long been seen as a pathway out of poverty.",
+            "answer": "pathway",
+            "ko": "교육은 오랫동안 가난에서 벗어나는 길로 여겨져 왔다.",
+            "ko_hl": "길"
+          },
+          {
+            "en": "The drug works by blocking a pathway that cancer cells need to grow.",
+            "answer": "pathway",
+            "ko": "그 약은 암세포가 자라는 데 필요한 경로를 차단하는 방식으로 작용한다.",
+            "ko_hl": "경로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "coordinate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "organize",
+        "ko": "조정하다, 조율하다, 총괄하다",
+        "gloss": "to organize different people or activities so that they work together effectively",
+        "examples": [
+          {
+            "en": "The student council coordinated the volunteers for the charity fair.",
+            "answer": "coordinated",
+            "ko": "학생회는 자선 바자회의 자원봉사자들을 조율했다.",
+            "ko_hl": "조율했다"
+          },
+          {
+            "en": "Air traffic controllers coordinate the movement of hundreds of planes each hour.",
+            "answer": "coordinate",
+            "ko": "항공 교통 관제사들은 매시간 수백 대의 비행기 이동을 조정한다.",
+            "ko_hl": "조정한다"
+          },
+          {
+            "en": "Ants coordinate their efforts to carry food much larger than themselves.",
+            "answer": "coordinate",
+            "ko": "개미는 자기 몸보다 훨씬 큰 먹이를 나르려고 힘을 합친다.",
+            "ko_hl": "힘을 합친다"
+          },
+          {
+            "en": "The two museums coordinated their schedules to avoid showing the same artist at once.",
+            "answer": "coordinated",
+            "ko": "두 박물관은 같은 화가의 작품을 동시에 전시하지 않도록 일정을 조율했다.",
+            "ko_hl": "조율했다"
+          },
+          {
+            "en": "A central agency was created to coordinate disaster relief across the region.",
+            "answer": "coordinate",
+            "ko": "지역 전체의 재난 구호를 총괄하기 위해 중앙 기관이 설립되었다.",
+            "ko_hl": "총괄하기"
+          },
+          {
+            "en": "Coordinating a group project is difficult when members have different schedules.",
+            "answer": "Coordinating",
+            "ko": "조원들의 일정이 제각각이면 조별 과제를 조율하기가 어렵다.",
+            "ko_hl": "조율하기가"
+          }
+        ]
+      },
+      {
+        "key": "movement",
+        "ko": "(신체 동작을) 협응시키다, 조화시키다",
+        "gloss": "to make different parts of the body move together smoothly",
+        "examples": [
+          {
+            "en": "Young children gradually learn to coordinate their hands and eyes.",
+            "answer": "coordinate",
+            "ko": "어린아이들은 손과 눈을 함께 움직이는 법을 차츰 익힌다.",
+            "ko_hl": "함께 움직이는"
+          },
+          {
+            "en": "Swimmers must coordinate their breathing with their arm strokes.",
+            "answer": "coordinate",
+            "ko": "수영 선수는 호흡을 팔 동작과 조화시켜야 한다.",
+            "ko_hl": "조화시켜야"
+          },
+          {
+            "en": "The cerebellum helps the body coordinate balance and smooth movement.",
+            "answer": "coordinate",
+            "ko": "소뇌는 몸이 균형과 부드러운 움직임을 조율하도록 돕는다.",
+            "ko_hl": "조율하도록"
+          },
+          {
+            "en": "Dancers spend years learning to coordinate complex steps with the music.",
+            "answer": "coordinate",
+            "ko": "무용수들은 복잡한 스텝을 음악과 맞추는 법을 익히는 데 수년을 보낸다.",
+            "ko_hl": "맞추는"
+          },
+          {
+            "en": "After the stroke, he struggled to coordinate the movements of his left leg.",
+            "answer": "coordinate",
+            "ko": "뇌졸중 이후 그는 왼쪽 다리의 움직임을 조절하는 데 어려움을 겪었다.",
+            "ko_hl": "조절하는"
+          },
+          {
+            "en": "Playing the drums requires you to coordinate all four limbs at once.",
+            "answer": "coordinate",
+            "ko": "드럼을 연주하려면 팔다리 네 개를 동시에 협응시켜야 한다.",
+            "ko_hl": "협응시켜야"
+          }
+        ]
+      }
+    ]
   }
 ]

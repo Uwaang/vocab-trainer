@@ -1,0 +1,566 @@
+[
+  {
+    "lemma": "derivative",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "derived-form",
+        "ko": "파생물, 파생어, 파생된 것",
+        "gloss": "something that has developed or been formed from something else",
+        "examples": [
+          {
+            "en": "The word \"happiness\" is a derivative of the adjective \"happy.\"",
+            "answer": "derivative",
+            "ko": "\"happiness\"라는 단어는 형용사 \"happy\"의 파생어이다.",
+            "ko_hl": "파생어"
+          },
+          {
+            "en": "Many modern medicines are derivatives of compounds first found in plants.",
+            "answer": "derivatives",
+            "ko": "많은 현대 의약품은 처음에 식물에서 발견된 화합물의 파생물이다.",
+            "ko_hl": "파생물"
+          },
+          {
+            "en": "Aspirin was developed as a derivative of a substance found in willow bark.",
+            "answer": "derivative",
+            "ko": "아스피린은 버드나무 껍질에 든 물질의 파생물로 개발되었다.",
+            "ko_hl": "파생물"
+          },
+          {
+            "en": "Several popular board games are derivatives of an ancient strategy game.",
+            "answer": "derivatives",
+            "ko": "인기 있는 보드게임 몇 가지는 고대 전략 게임에서 파생된 것이다.",
+            "ko_hl": "파생된 것"
+          },
+          {
+            "en": "Linguists traced the dialect's vocabulary and found many derivatives of older Latin terms.",
+            "answer": "derivatives",
+            "ko": "언어학자들은 그 방언의 어휘를 추적해 오래된 라틴어 용어의 파생어를 많이 찾아냈다.",
+            "ko_hl": "파생어"
+          },
+          {
+            "en": "Gasoline and plastics are both derivatives of crude oil.",
+            "answer": "derivatives",
+            "ko": "휘발유와 플라스틱은 모두 원유의 파생물이다.",
+            "ko_hl": "파생물"
+          }
+        ]
+      },
+      {
+        "key": "math",
+        "ko": "(수학) 도함수, 미분계수",
+        "gloss": "in calculus, a measure of how fast a function changes at a point",
+        "examples": [
+          {
+            "en": "The derivative of a function tells us its rate of change at any point.",
+            "answer": "derivative",
+            "ko": "함수의 도함수는 임의의 지점에서의 변화율을 알려 준다.",
+            "ko_hl": "도함수"
+          },
+          {
+            "en": "In physics class, velocity was described as the derivative of position with respect to time.",
+            "answer": "derivative",
+            "ko": "물리 수업에서 속도는 시간에 대한 위치의 도함수로 설명되었다.",
+            "ko_hl": "도함수"
+          },
+          {
+            "en": "Students learned to calculate the derivative of simple polynomial expressions.",
+            "answer": "derivative",
+            "ko": "학생들은 간단한 다항식의 도함수를 계산하는 법을 배웠다.",
+            "ko_hl": "도함수"
+          },
+          {
+            "en": "When the derivative equals zero, the curve may have reached a peak or a low point.",
+            "answer": "derivative",
+            "ko": "미분계수가 0이 되면 곡선이 최고점이나 최저점에 도달했을 수 있다.",
+            "ko_hl": "미분계수"
+          },
+          {
+            "en": "The second derivative shows whether a graph curves upward or downward.",
+            "answer": "derivative",
+            "ko": "이계 도함수는 그래프가 위로 휘는지 아래로 휘는지를 보여 준다.",
+            "ko_hl": "도함수"
+          },
+          {
+            "en": "Economists use the derivative of a cost function to find the cost of producing one more unit.",
+            "answer": "derivative",
+            "ko": "경제학자들은 비용 함수의 도함수를 이용해 한 단위를 더 생산하는 비용을 구한다.",
+            "ko_hl": "도함수"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "appendix",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "document-section",
+        "ko": "부록",
+        "gloss": "a section of extra information at the end of a book or report",
+        "examples": [
+          {
+            "en": "The full survey questions are included in the appendix at the end of the report.",
+            "answer": "appendix",
+            "ko": "전체 설문 문항은 보고서 끝의 부록에 실려 있다.",
+            "ko_hl": "부록"
+          },
+          {
+            "en": "Readers who want the raw data can consult Appendix B.",
+            "answer": "Appendix",
+            "ko": "원자료를 원하는 독자는 부록 B를 참고하면 된다.",
+            "ko_hl": "부록"
+          },
+          {
+            "en": "The thesis has three appendices containing maps, interview transcripts, and statistical tables.",
+            "answer": "appendices",
+            "ko": "그 논문에는 지도, 인터뷰 녹취록, 통계표를 담은 부록 세 개가 있다.",
+            "ko_hl": "부록"
+          },
+          {
+            "en": "A glossary of technical terms appears in an appendix to the textbook.",
+            "answer": "appendix",
+            "ko": "전문 용어 해설이 교과서의 한 부록에 실려 있다.",
+            "ko_hl": "부록"
+          },
+          {
+            "en": "The author moved the lengthy calculations to an appendix so the main chapters would read smoothly.",
+            "answer": "appendix",
+            "ko": "저자는 본문이 매끄럽게 읽히도록 긴 계산을 부록으로 옮겼다.",
+            "ko_hl": "부록"
+          },
+          {
+            "en": "Please attach your budget breakdown as an appendix to the grant application.",
+            "answer": "appendix",
+            "ko": "예산 내역을 연구비 신청서의 부록으로 첨부해 주십시오.",
+            "ko_hl": "부록"
+          }
+        ]
+      },
+      {
+        "key": "organ",
+        "ko": "(해부) 맹장, 충수",
+        "gloss": "a small tube-shaped organ attached to the large intestine",
+        "examples": [
+          {
+            "en": "Doctors removed her inflamed appendix in an emergency operation.",
+            "answer": "appendix",
+            "ko": "의사들은 응급 수술로 염증이 생긴 그녀의 충수를 제거했다.",
+            "ko_hl": "충수"
+          },
+          {
+            "en": "The appendix is a small pouch connected to the large intestine.",
+            "answer": "appendix",
+            "ko": "충수는 대장에 연결된 작은 주머니이다.",
+            "ko_hl": "충수"
+          },
+          {
+            "en": "Some researchers believe the appendix stores helpful gut bacteria.",
+            "answer": "appendix",
+            "ko": "일부 연구자들은 맹장이 유익한 장내 세균을 저장한다고 본다.",
+            "ko_hl": "맹장"
+          },
+          {
+            "en": "A burst appendix can cause a serious infection throughout the abdomen.",
+            "answer": "appendix",
+            "ko": "맹장이 터지면 복부 전체에 심각한 감염이 생길 수 있다.",
+            "ko_hl": "맹장"
+          },
+          {
+            "en": "Pain in the lower right abdomen is a common sign of a problem with the appendix.",
+            "answer": "appendix",
+            "ko": "오른쪽 아랫배의 통증은 충수에 문제가 생겼다는 흔한 신호이다.",
+            "ko_hl": "충수"
+          },
+          {
+            "en": "Rabbits have a relatively large appendix that helps them digest plant material.",
+            "answer": "appendix",
+            "ko": "토끼는 식물성 물질의 소화를 돕는 비교적 큰 충수를 가지고 있다.",
+            "ko_hl": "충수"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "overview",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "summary",
+        "ko": "개요, 개관",
+        "gloss": "a general description of something without the details",
+        "examples": [
+          {
+            "en": "The first lecture gives an overview of the entire course.",
+            "answer": "overview",
+            "ko": "첫 강의는 강좌 전체의 개요를 제시한다.",
+            "ko_hl": "개요"
+          },
+          {
+            "en": "This chapter provides a brief overview of the history of printing.",
+            "answer": "overview",
+            "ko": "이 장은 인쇄술의 역사를 간략히 개관한다.",
+            "ko_hl": "개관한다"
+          },
+          {
+            "en": "Before the tour, the guide offered a quick overview of the castle's layout.",
+            "answer": "overview",
+            "ko": "견학 전에 안내원은 성의 구조를 간단히 개관해 주었다.",
+            "ko_hl": "개관해"
+          },
+          {
+            "en": "The report opens with an overview and then examines each region in detail.",
+            "answer": "overview",
+            "ko": "보고서는 개요로 시작한 뒤 각 지역을 자세히 살펴본다.",
+            "ko_hl": "개요"
+          },
+          {
+            "en": "New employees receive an overview of company procedures on their first day.",
+            "answer": "overview",
+            "ko": "신입 직원들은 첫날에 회사 절차의 개요를 안내받는다.",
+            "ko_hl": "개요"
+          },
+          {
+            "en": "The website offers a helpful overview of the main types of renewable energy.",
+            "answer": "overview",
+            "ko": "그 웹사이트는 주요 재생 에너지 유형에 대한 유용한 개관을 제공한다.",
+            "ko_hl": "개관"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "diffusion",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "molecules",
+        "ko": "(물리·화학) 확산",
+        "gloss": "the gradual spreading of particles from an area of high concentration to low concentration",
+        "examples": [
+          {
+            "en": "Oxygen enters the blood from the lungs by diffusion.",
+            "answer": "diffusion",
+            "ko": "산소는 확산을 통해 폐에서 혈액으로 들어간다.",
+            "ko_hl": "확산"
+          },
+          {
+            "en": "The diffusion of ink in water is faster when the water is warm.",
+            "answer": "diffusion",
+            "ko": "물속에서 잉크의 확산은 물이 따뜻할 때 더 빠르다.",
+            "ko_hl": "확산"
+          },
+          {
+            "en": "Diffusion explains why the smell of baking bread soon fills the whole house.",
+            "answer": "Diffusion",
+            "ko": "확산은 빵 굽는 냄새가 곧 온 집 안에 퍼지는 이유를 설명해 준다.",
+            "ko_hl": "확산"
+          },
+          {
+            "en": "Small molecules cross the cell membrane through simple diffusion.",
+            "answer": "diffusion",
+            "ko": "작은 분자는 단순 확산을 통해 세포막을 통과한다.",
+            "ko_hl": "확산"
+          },
+          {
+            "en": "In the experiment, students measured the rate of diffusion of dye through a gel.",
+            "answer": "diffusion",
+            "ko": "실험에서 학생들은 젤 속에서 색소가 확산되는 속도를 측정했다.",
+            "ko_hl": "확산되는"
+          },
+          {
+            "en": "Gas exchange in plant leaves depends largely on diffusion through tiny pores.",
+            "answer": "diffusion",
+            "ko": "식물 잎의 기체 교환은 대체로 작은 구멍을 통한 확산에 의존한다.",
+            "ko_hl": "확산"
+          }
+        ]
+      },
+      {
+        "key": "spread",
+        "ko": "(사상·기술·문화의) 전파, 보급",
+        "gloss": "the spread of ideas, technology, or customs among people or places",
+        "examples": [
+          {
+            "en": "The diffusion of printing technology transformed education in Europe.",
+            "answer": "diffusion",
+            "ko": "인쇄 기술의 보급은 유럽의 교육을 바꾸어 놓았다.",
+            "ko_hl": "보급"
+          },
+          {
+            "en": "Anthropologists study the diffusion of farming practices across ancient societies.",
+            "answer": "diffusion",
+            "ko": "인류학자들은 고대 사회들 사이에서 농경 방식이 전파된 과정을 연구한다.",
+            "ko_hl": "전파된"
+          },
+          {
+            "en": "Trade routes enabled the diffusion of religions and languages over vast distances.",
+            "answer": "diffusion",
+            "ko": "교역로 덕분에 종교와 언어가 먼 거리까지 전파될 수 있었다.",
+            "ko_hl": "전파될"
+          },
+          {
+            "en": "The rapid diffusion of mobile phones changed how rural communities share information.",
+            "answer": "diffusion",
+            "ko": "휴대 전화의 빠른 보급은 농촌 공동체가 정보를 나누는 방식을 바꾸었다.",
+            "ko_hl": "보급"
+          },
+          {
+            "en": "Cultural diffusion can be seen in the spread of musical styles between continents.",
+            "answer": "diffusion",
+            "ko": "문화 전파는 대륙 간에 음악 양식이 퍼지는 모습에서 볼 수 있다.",
+            "ko_hl": "전파"
+          },
+          {
+            "en": "Researchers modeled the diffusion of a new teaching method among rural schools.",
+            "answer": "diffusion",
+            "ko": "연구자들은 농촌 학교들 사이에서 새로운 교수법이 확산되는 과정을 모형화했다.",
+            "ko_hl": "확산되는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "specimen",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "sample",
+        "ko": "표본, 견본, 샘플",
+        "gloss": "an example of something, such as a plant, animal, or substance, used for study",
+        "examples": [
+          {
+            "en": "The museum holds over a million insect specimens collected during the last century.",
+            "answer": "specimens",
+            "ko": "그 박물관은 지난 세기에 수집된 백만 점이 넘는 곤충 표본을 소장하고 있다.",
+            "ko_hl": "표본"
+          },
+          {
+            "en": "Each blood specimen was labeled with a code to protect patient privacy.",
+            "answer": "specimen",
+            "ko": "환자의 사생활을 보호하기 위해 각 혈액 검체에 코드가 붙여졌다.",
+            "ko_hl": "검체"
+          },
+          {
+            "en": "The geologist carefully wrapped the rock specimen before shipping it to the lab.",
+            "answer": "specimen",
+            "ko": "지질학자는 실험실로 보내기 전에 암석 표본을 조심스럽게 포장했다.",
+            "ko_hl": "표본"
+          },
+          {
+            "en": "Botanists pressed and dried each plant specimen for the university herbarium.",
+            "answer": "specimen",
+            "ko": "식물학자들은 대학 식물 표본실을 위해 식물 표본을 하나하나 눌러 말렸다.",
+            "ko_hl": "식물 표본을"
+          },
+          {
+            "en": "A well-preserved specimen of the extinct bird was discovered in a private collection.",
+            "answer": "specimen",
+            "ko": "그 멸종된 새의 잘 보존된 표본이 한 개인 소장품에서 발견되었다.",
+            "ko_hl": "표본"
+          },
+          {
+            "en": "Students examined the specimen under a microscope and sketched what they saw.",
+            "answer": "specimen",
+            "ko": "학생들은 현미경으로 그 표본을 관찰하고 본 것을 스케치했다.",
+            "ko_hl": "표본"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "assert",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "state-firmly",
+        "ko": "주장하다, 단언하다",
+        "gloss": "to state firmly that something is true",
+        "examples": [
+          {
+            "en": "The author asserts that early childhood experiences shape adult personality.",
+            "answer": "asserts",
+            "ko": "저자는 어린 시절의 경험이 성인의 성격을 형성한다고 주장한다.",
+            "ko_hl": "주장한다"
+          },
+          {
+            "en": "Some historians assert that the city was founded much earlier than records suggest.",
+            "answer": "assert",
+            "ko": "일부 역사학자들은 그 도시가 기록보다 훨씬 일찍 세워졌다고 주장한다.",
+            "ko_hl": "주장한다"
+          },
+          {
+            "en": "The witness firmly asserted that she had seen the car run the red light.",
+            "answer": "asserted",
+            "ko": "목격자는 그 차가 빨간불에 지나가는 것을 보았다고 단호하게 단언했다.",
+            "ko_hl": "단언했다"
+          },
+          {
+            "en": "It is easy to assert a claim but much harder to prove it with evidence.",
+            "answer": "assert",
+            "ko": "주장을 내세우기는 쉽지만 증거로 증명하기는 훨씬 어렵다.",
+            "ko_hl": "내세우기는"
+          },
+          {
+            "en": "The theory, first asserted in the 1950s, was later confirmed by satellite data.",
+            "answer": "asserted",
+            "ko": "1950년대에 처음 제기된 그 이론은 나중에 위성 자료로 확인되었다.",
+            "ko_hl": "제기된"
+          },
+          {
+            "en": "Her essay asserts that public libraries remain essential in the digital age.",
+            "answer": "asserts",
+            "ko": "그녀의 에세이는 디지털 시대에도 공공 도서관이 여전히 필수적이라고 주장한다.",
+            "ko_hl": "주장한다"
+          }
+        ]
+      },
+      {
+        "key": "claim-authority",
+        "ko": "(권리·권위를) 내세우다, (자신을) 드러내다",
+        "gloss": "to behave in a way that shows your rights, authority, or confidence",
+        "examples": [
+          {
+            "en": "The new manager quickly asserted her authority over the struggling team.",
+            "answer": "asserted",
+            "ko": "새 관리자는 어려움을 겪던 팀에 대해 재빨리 자신의 권위를 내세웠다.",
+            "ko_hl": "내세웠다"
+          },
+          {
+            "en": "Teenagers often assert their independence by making their own choices about clothes.",
+            "answer": "assert",
+            "ko": "십대들은 흔히 옷을 스스로 고르는 것으로 자신의 독립성을 드러낸다.",
+            "ko_hl": "드러낸다"
+          },
+          {
+            "en": "Shy students may need encouragement to assert themselves in group discussions.",
+            "answer": "assert",
+            "ko": "수줍은 학생들은 모둠 토론에서 자기 의견을 내세우도록 격려가 필요할 수 있다.",
+            "ko_hl": "내세우도록"
+          },
+          {
+            "en": "The young wolf began to assert its dominance within the pack.",
+            "answer": "assert",
+            "ko": "어린 늑대는 무리 안에서 자신의 우위를 드러내기 시작했다.",
+            "ko_hl": "드러내기"
+          },
+          {
+            "en": "Over time, the region's distinct culture asserted itself in its art and music.",
+            "answer": "asserted",
+            "ko": "시간이 흐르며 그 지역 고유의 문화가 예술과 음악에서 뚜렷이 드러났다.",
+            "ko_hl": "뚜렷이 드러났다"
+          },
+          {
+            "en": "Tenants asserted their right to a safe home by requesting repairs in writing.",
+            "answer": "asserted",
+            "ko": "세입자들은 서면으로 수리를 요청하며 안전한 집에 살 권리를 내세웠다.",
+            "ko_hl": "내세웠다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "widespread",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "common",
+        "ko": "광범위한, 널리 퍼진",
+        "gloss": "existing or happening in many places or among many people",
+        "examples": [
+          {
+            "en": "The storm caused widespread damage across the coastal region.",
+            "answer": "widespread",
+            "ko": "폭풍은 해안 지역 전역에 광범위한 피해를 입혔다.",
+            "ko_hl": "광범위한"
+          },
+          {
+            "en": "Smartphone use is now widespread even among elderly people.",
+            "answer": "widespread",
+            "ko": "이제 스마트폰 사용은 노인들 사이에서도 널리 퍼져 있다.",
+            "ko_hl": "널리 퍼져"
+          },
+          {
+            "en": "There is widespread agreement among scientists that regular exercise improves health.",
+            "answer": "widespread",
+            "ko": "규칙적인 운동이 건강을 증진한다는 데 과학자들 사이에 폭넓은 합의가 있다.",
+            "ko_hl": "폭넓은"
+          },
+          {
+            "en": "The plant is widespread in temperate forests of the Northern Hemisphere.",
+            "answer": "widespread",
+            "ko": "그 식물은 북반구의 온대림에 널리 분포한다.",
+            "ko_hl": "널리 분포한다"
+          },
+          {
+            "en": "Despite widespread belief, bats are not actually blind.",
+            "answer": "widespread",
+            "ko": "널리 퍼진 믿음과 달리 박쥐는 실제로 눈이 멀지 않았다.",
+            "ko_hl": "널리 퍼진"
+          },
+          {
+            "en": "The new library policy received widespread support from students and faculty.",
+            "answer": "widespread",
+            "ko": "새 도서관 정책은 학생과 교수진으로부터 폭넓은 지지를 받았다.",
+            "ko_hl": "폭넓은"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "competence",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "ability",
+        "ko": "능력, 역량, 적성",
+        "gloss": "the ability to do something well or effectively",
+        "examples": [
+          {
+            "en": "Employers value competence in writing as much as technical knowledge.",
+            "answer": "competence",
+            "ko": "고용주들은 기술 지식만큼 글쓰기 능력도 중요하게 여긴다.",
+            "ko_hl": "능력"
+          },
+          {
+            "en": "The exam is designed to measure students' competence in basic mathematics.",
+            "answer": "competence",
+            "ko": "그 시험은 기초 수학에 대한 학생들의 역량을 측정하도록 설계되었다.",
+            "ko_hl": "역량"
+          },
+          {
+            "en": "Nurses must demonstrate competence before working without supervision.",
+            "answer": "competence",
+            "ko": "간호사는 감독 없이 근무하기 전에 업무 역량을 입증해야 한다.",
+            "ko_hl": "역량"
+          },
+          {
+            "en": "Children gain social competence by playing and cooperating with peers.",
+            "answer": "competence",
+            "ko": "아이들은 또래와 놀고 협력하면서 사회적 능력을 키운다.",
+            "ko_hl": "능력"
+          },
+          {
+            "en": "Linguists distinguish a speaker's language competence from actual performance.",
+            "answer": "competence",
+            "ko": "언어학자들은 화자의 언어 능력을 실제 언어 수행과 구별한다.",
+            "ko_hl": "능력"
+          },
+          {
+            "en": "The pilot's calm competence during the storm reassured the passengers.",
+            "answer": "competence",
+            "ko": "폭풍 속에서 조종사가 보여 준 침착한 역량은 승객들을 안심시켰다.",
+            "ko_hl": "역량"
+          }
+        ]
+      }
+    ]
+  }
+]

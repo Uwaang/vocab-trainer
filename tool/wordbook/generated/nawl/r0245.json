@@ -930,5 +930,655 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "injection",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "shot",
+    "ko": "주사, 주입",
+    "gloss": "the act of putting a drug or liquid into the body with a needle",
+    "examples": [
+     {
+      "en": "The nurse gave the child an injection to protect against measles.",
+      "answer": "injection",
+      "ko": "간호사는 홍역을 예방하기 위해 아이에게 주사를 놓았다.",
+      "ko_hl": "주사를"
+     },
+     {
+      "en": "Some patients with diabetes need daily injections of insulin.",
+      "answer": "injections",
+      "ko": "일부 당뇨병 환자는 매일 인슐린 주사를 맞아야 한다.",
+      "ko_hl": "주사를"
+     },
+     {
+      "en": "The veterinarian treated the injured horse with an injection of painkillers.",
+      "answer": "injection",
+      "ko": "수의사는 다친 말에게 진통제를 주사해 치료했다.",
+      "ko_hl": "주사해"
+     },
+     {
+      "en": "Before modern needles, doctors had few safe methods of injection.",
+      "answer": "injection",
+      "ko": "현대식 주삿바늘이 나오기 전에는 의사들에게 안전한 주입 방법이 거의 없었다.",
+      "ko_hl": "주입 방법이"
+     },
+     {
+      "en": "The vaccine requires two injections given a month apart.",
+      "answer": "injections",
+      "ko": "그 백신은 한 달 간격으로 두 번 접종해야 한다.",
+      "ko_hl": "접종해야"
+     },
+     {
+      "en": "Researchers tested whether a single injection could provide year-long protection.",
+      "answer": "injection",
+      "ko": "연구자들은 단 한 번의 주사로 1년 동안 예방 효과를 얻을 수 있는지 시험했다.",
+      "ko_hl": "주사로"
+     }
+    ]
+   },
+   {
+    "key": "input",
+    "ko": "(자금 등의) 투입, 주입",
+    "gloss": "the addition of money or resources to improve something",
+    "examples": [
+     {
+      "en": "The museum survived thanks to an injection of funds from a private foundation.",
+      "answer": "injection",
+      "ko": "그 박물관은 한 민간 재단의 자금 투입 덕분에 살아남았다.",
+      "ko_hl": "투입"
+     },
+     {
+      "en": "A large injection of cash allowed the startup to hire more engineers.",
+      "answer": "injection",
+      "ko": "대규모 현금 투입 덕분에 그 신생 기업은 엔지니어를 더 채용할 수 있었다.",
+      "ko_hl": "투입"
+     },
+     {
+      "en": "The government announced an injection of capital into the struggling railway system.",
+      "answer": "injection",
+      "ko": "정부는 경영난을 겪는 철도 체계에 자본을 투입하겠다고 발표했다.",
+      "ko_hl": "투입하겠다고"
+     },
+     {
+      "en": "The new coach brought a welcome injection of energy to the team.",
+      "answer": "injection",
+      "ko": "새 코치는 팀에 반가운 활력을 불어넣었다.",
+      "ko_hl": "불어넣었다"
+     },
+     {
+      "en": "Central banks sometimes stimulate the economy through injections of money into the banking system.",
+      "answer": "injections",
+      "ko": "중앙은행은 때때로 은행 체계에 돈을 주입함으로써 경기를 부양한다.",
+      "ko_hl": "주입함으로써"
+     },
+     {
+      "en": "The festival needed an injection of fresh ideas after years of declining attendance.",
+      "answer": "injection",
+      "ko": "그 축제는 수년간 관객이 줄어든 뒤 새로운 아이디어의 수혈이 필요했다.",
+      "ko_hl": "수혈이"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "effectiveness",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "success",
+    "ko": "효과, 유효성, 효율성",
+    "gloss": "the degree to which something produces the intended result",
+    "examples": [
+     {
+      "en": "Scientists are testing the effectiveness of a new malaria vaccine.",
+      "answer": "effectiveness",
+      "ko": "과학자들은 새로운 말라리아 백신의 효과를 시험하고 있다.",
+      "ko_hl": "효과를"
+     },
+     {
+      "en": "The study questioned the effectiveness of homework in improving test scores.",
+      "answer": "effectiveness",
+      "ko": "그 연구는 시험 점수 향상에 숙제가 효과가 있는지에 의문을 제기했다.",
+      "ko_hl": "효과가 있는지에"
+     },
+     {
+      "en": "Teachers evaluated the effectiveness of group projects compared with individual work.",
+      "answer": "effectiveness",
+      "ko": "교사들은 개인 과제와 비교한 조별 과제의 효과성을 평가했다.",
+      "ko_hl": "효과성을"
+     },
+     {
+      "en": "The effectiveness of the sunscreen decreases after a few hours in the water.",
+      "answer": "effectiveness",
+      "ko": "그 자외선 차단제의 효능은 물속에 몇 시간 있으면 떨어진다.",
+      "ko_hl": "효능은"
+     },
+     {
+      "en": "Critics doubted the effectiveness of the new law in reducing traffic accidents.",
+      "answer": "effectiveness",
+      "ko": "비평가들은 교통사고를 줄이는 데 새 법이 실효성이 있는지 의심했다.",
+      "ko_hl": "실효성이"
+     },
+     {
+      "en": "Regular feedback improves the effectiveness of online learning programs.",
+      "answer": "effectiveness",
+      "ko": "정기적인 피드백은 온라인 학습 프로그램의 효과를 높인다.",
+      "ko_hl": "효과를"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "insect",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "bug",
+    "ko": "곤충",
+    "gloss": "a small animal with six legs and a body in three parts",
+    "examples": [
+     {
+      "en": "Bees and butterflies are insects that help pollinate flowering plants.",
+      "answer": "insects",
+      "ko": "벌과 나비는 꽃식물의 수분을 돕는 곤충이다.",
+      "ko_hl": "곤충이다"
+     },
+     {
+      "en": "Ants are social insects that live in highly organized colonies.",
+      "answer": "insects",
+      "ko": "개미는 고도로 조직된 군집 생활을 하는 사회성 곤충이다.",
+      "ko_hl": "곤충이다"
+     },
+     {
+      "en": "Some insects survive the winter by producing chemicals that prevent freezing.",
+      "answer": "insects",
+      "ko": "어떤 곤충은 얼지 않게 해 주는 화학 물질을 만들어 겨울을 난다.",
+      "ko_hl": "곤충은"
+     },
+     {
+      "en": "The biology students collected insects from the pond for their field report.",
+      "answer": "insects",
+      "ko": "생물학과 학생들은 현장 보고서를 쓰려고 연못에서 곤충을 채집했다.",
+      "ko_hl": "곤충을"
+     },
+     {
+      "en": "Many birds depend on insects as their main source of protein during spring.",
+      "answer": "insects",
+      "ko": "많은 새들은 봄철에 곤충을 주요 단백질 공급원으로 삼는다.",
+      "ko_hl": "곤충을"
+     },
+     {
+      "en": "A single insect species can destroy entire crops if it spreads unchecked.",
+      "answer": "insect",
+      "ko": "단 한 종의 곤충이라도 걷잡을 수 없이 퍼지면 농작물 전체를 망칠 수 있다.",
+      "ko_hl": "곤충이라도"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "logical",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "reasoned",
+    "ko": "논리적인, 논리의",
+    "gloss": "following the rules of reasoning; clearly reasoned",
+    "examples": [
+     {
+      "en": "The essay presents a logical argument supported by clear evidence.",
+      "answer": "logical",
+      "ko": "그 에세이는 분명한 증거에 뒷받침된 논리적인 주장을 제시한다.",
+      "ko_hl": "논리적인"
+     },
+     {
+      "en": "Philosophers study the logical structure of arguments to find hidden errors.",
+      "answer": "logical",
+      "ko": "철학자들은 숨겨진 오류를 찾기 위해 논증의 논리 구조를 연구한다.",
+      "ko_hl": "논리 구조를"
+     },
+     {
+      "en": "The detective reached her conclusion through a series of logical steps.",
+      "answer": "logical",
+      "ko": "그 탐정은 일련의 논리적 단계를 거쳐 결론에 도달했다.",
+      "ko_hl": "논리적"
+     },
+     {
+      "en": "Computer circuits perform logical operations such as AND and OR.",
+      "answer": "logical",
+      "ko": "컴퓨터 회로는 AND와 OR 같은 논리 연산을 수행한다.",
+      "ko_hl": "논리 연산을"
+     },
+     {
+      "en": "The lecture was hard to follow because it lacked a logical order.",
+      "answer": "logical",
+      "ko": "그 강의는 논리적인 순서가 없어서 따라가기 힘들었다.",
+      "ko_hl": "논리적인"
+     },
+     {
+      "en": "The puzzle tests a player's ability to think in a logical way under time pressure.",
+      "answer": "logical",
+      "ko": "그 퍼즐은 시간 압박 속에서 논리적으로 사고하는 능력을 시험한다.",
+      "ko_hl": "논리적으로"
+     }
+    ]
+   },
+   {
+    "key": "sensible",
+    "ko": "당연한, 타당한, 합리적인",
+    "gloss": "reasonable or expected given the circumstances",
+    "examples": [
+     {
+      "en": "After years of studying plants, botany was a logical career choice for him.",
+      "answer": "logical",
+      "ko": "수년간 식물을 공부한 그에게 식물학은 당연한 진로 선택이었다.",
+      "ko_hl": "당연한"
+     },
+     {
+      "en": "The logical next step is to repeat the experiment with a larger sample.",
+      "answer": "logical",
+      "ko": "다음으로 해야 할 합당한 단계는 더 큰 표본으로 실험을 반복하는 것이다.",
+      "ko_hl": "합당한"
+     },
+     {
+      "en": "Building the new library near the dormitories seemed the most logical option.",
+      "answer": "logical",
+      "ko": "새 도서관을 기숙사 근처에 짓는 것이 가장 합리적인 선택처럼 보였다.",
+      "ko_hl": "합리적인"
+     },
+     {
+      "en": "It is logical that sales of umbrellas rise during the rainy season.",
+      "answer": "logical",
+      "ko": "장마철에 우산 판매량이 늘어나는 것은 당연한 일이다.",
+      "ko_hl": "당연한"
+     },
+     {
+      "en": "Given the storm warning, canceling the outdoor concert was a logical decision.",
+      "answer": "logical",
+      "ko": "폭풍 경보를 고려하면 야외 콘서트를 취소한 것은 타당한 결정이었다.",
+      "ko_hl": "타당한"
+     },
+     {
+      "en": "There seemed to be no logical reason for the sudden drop in bird populations.",
+      "answer": "logical",
+      "ko": "새 개체 수가 갑자기 줄어든 데에는 납득할 만한 이유가 없어 보였다.",
+      "ko_hl": "납득할 만한"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "calculus",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "mathematics",
+    "ko": "미적분학",
+    "gloss": "the branch of mathematics dealing with rates of change and areas under curves",
+    "examples": [
+     {
+      "en": "Engineering students must complete two semesters of calculus in their first year.",
+      "answer": "calculus",
+      "ko": "공학과 학생들은 1학년 때 두 학기의 미적분학을 이수해야 한다.",
+      "ko_hl": "미적분학을"
+     },
+     {
+      "en": "Newton and Leibniz developed calculus independently in the seventeenth century.",
+      "answer": "calculus",
+      "ko": "뉴턴과 라이프니츠는 17세기에 각자 독립적으로 미적분학을 발전시켰다.",
+      "ko_hl": "미적분학을"
+     },
+     {
+      "en": "Calculus allows physicists to describe how the speed of a falling object changes.",
+      "answer": "Calculus",
+      "ko": "미적분학 덕분에 물리학자들은 떨어지는 물체의 속도가 어떻게 변하는지 기술할 수 있다.",
+      "ko_hl": "미적분학"
+     },
+     {
+      "en": "Economists use calculus to find the production level that maximizes profit.",
+      "answer": "calculus",
+      "ko": "경제학자들은 이윤을 최대화하는 생산량을 찾기 위해 미적분을 사용한다.",
+      "ko_hl": "미적분을"
+     },
+     {
+      "en": "She struggled with calculus until a tutor explained limits using simple diagrams.",
+      "answer": "calculus",
+      "ko": "그녀는 개인 교사가 간단한 도표로 극한을 설명해 주기 전까지 미적분 때문에 애를 먹었다.",
+      "ko_hl": "미적분"
+     },
+     {
+      "en": "A basic knowledge of calculus is helpful for understanding population growth models.",
+      "answer": "calculus",
+      "ko": "미적분학에 대한 기초 지식은 개체군 성장 모형을 이해하는 데 도움이 된다.",
+      "ko_hl": "미적분학에"
+     }
+    ]
+   },
+   {
+    "key": "weighing",
+    "ko": "(복잡한) 계산, 셈법, 판단",
+    "gloss": "a careful weighing of factors before deciding something",
+    "examples": [
+     {
+      "en": "The political calculus behind the decision was difficult for outsiders to understand.",
+      "answer": "calculus",
+      "ko": "그 결정 뒤에 숨은 정치적 셈법은 외부인이 이해하기 어려웠다.",
+      "ko_hl": "셈법은"
+     },
+     {
+      "en": "For many families, the calculus of moving to a city involves both jobs and housing costs.",
+      "answer": "calculus",
+      "ko": "많은 가정에게 도시로 이주할지에 대한 계산에는 일자리와 주거비가 모두 포함된다.",
+      "ko_hl": "계산에는"
+     },
+     {
+      "en": "Rising fuel prices changed the calculus for airlines planning new routes.",
+      "answer": "calculus",
+      "ko": "연료비 상승은 새 노선을 계획하던 항공사들의 판단 기준을 바꾸어 놓았다.",
+      "ko_hl": "판단 기준을"
+     },
+     {
+      "en": "Predators make a constant calculus of energy spent versus food gained.",
+      "answer": "calculus",
+      "ko": "포식자는 소모하는 에너지와 얻는 먹이 사이에서 끊임없이 손익을 계산한다.",
+      "ko_hl": "손익을 계산한다"
+     },
+     {
+      "en": "The moral calculus of the experiment raised questions among the review board.",
+      "answer": "calculus",
+      "ko": "그 실험의 도덕적 득실 판단은 심사 위원회 내에서 의문을 불러일으켰다.",
+      "ko_hl": "득실 판단은"
+     },
+     {
+      "en": "Climate risks are now part of the calculus when insurers set premiums for homes.",
+      "answer": "calculus",
+      "ko": "기후 위험은 이제 보험사가 주택 보험료를 정할 때 고려하는 계산의 일부이다.",
+      "ko_hl": "계산의"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "usage",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "use",
+    "ko": "사용, 이용, 사용량",
+    "gloss": "the act of using something, or the amount used",
+    "examples": [
+     {
+      "en": "Water usage in the city rises sharply during the summer months.",
+      "answer": "usage",
+      "ko": "그 도시의 물 사용량은 여름철에 급격히 증가한다.",
+      "ko_hl": "사용량은"
+     },
+     {
+      "en": "The app tracks electricity usage so that families can find ways to save energy.",
+      "answer": "usage",
+      "ko": "그 앱은 가정이 에너지를 절약할 방법을 찾도록 전기 사용량을 추적한다.",
+      "ko_hl": "사용량을"
+     },
+     {
+      "en": "Heavy usage has worn down the stone steps of the ancient temple.",
+      "answer": "usage",
+      "ko": "많은 사람이 오랫동안 이용한 탓에 고대 사원의 돌계단이 닳았다.",
+      "ko_hl": "이용한"
+     },
+     {
+      "en": "Library staff analyzed computer usage to decide how many machines to replace.",
+      "answer": "usage",
+      "ko": "도서관 직원들은 컴퓨터를 몇 대 교체할지 정하려고 컴퓨터 이용 현황을 분석했다.",
+      "ko_hl": "이용 현황을"
+     },
+     {
+      "en": "Antibiotic usage in farm animals has been linked to resistant bacteria.",
+      "answer": "usage",
+      "ko": "가축에 대한 항생제 사용은 내성균의 출현과 관련이 있는 것으로 알려졌다.",
+      "ko_hl": "사용은"
+     },
+     {
+      "en": "Researchers surveyed students about their daily smartphone usage.",
+      "answer": "usage",
+      "ko": "연구자들은 학생들에게 하루 스마트폰 사용 시간에 관해 설문 조사를 했다.",
+      "ko_hl": "사용 시간에"
+     }
+    ]
+   },
+   {
+    "key": "language-use",
+    "ko": "(언어의) 용법, 어법",
+    "gloss": "the way words are actually used in a language",
+    "examples": [
+     {
+      "en": "Dictionaries record changes in usage as new meanings become common.",
+      "answer": "usage",
+      "ko": "사전은 새로운 의미가 널리 쓰이게 되면 용법의 변화를 기록한다.",
+      "ko_hl": "용법의"
+     },
+     {
+      "en": "The word \"awful\" once meant \"inspiring wonder,\" but modern usage is entirely negative.",
+      "answer": "usage",
+      "ko": "\"awful\"이라는 단어는 한때 \"경외심을 일으키는\"이라는 뜻이었지만 현대 용법은 전적으로 부정적이다.",
+      "ko_hl": "용법은"
+     },
+     {
+      "en": "Style guides help writers make consistent choices about grammar and usage.",
+      "answer": "usage",
+      "ko": "문체 지침서는 작가가 문법과 어법에 관해 일관된 선택을 하도록 돕는다.",
+      "ko_hl": "어법에"
+     },
+     {
+      "en": "In British usage, the ground floor is not counted as the first floor.",
+      "answer": "usage",
+      "ko": "영국식 어법에서는 지상층을 1층으로 세지 않는다.",
+      "ko_hl": "어법에서는"
+     },
+     {
+      "en": "The linguist studied regional usages of common verbs across the country.",
+      "answer": "usages",
+      "ko": "그 언어학자는 전국에 걸쳐 흔한 동사들의 지역별 용법을 연구했다.",
+      "ko_hl": "용법을"
+     },
+     {
+      "en": "Some teachers still object to the usage of \"they\" as a singular pronoun.",
+      "answer": "usage",
+      "ko": "일부 교사들은 아직도 \"they\"를 단수 대명사로 쓰는 용법에 반대한다.",
+      "ko_hl": "용법에"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "longitudinal",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "over-time",
+    "ko": "(연구가) 종단적인, 장기간에 걸친",
+    "gloss": "studying the same subjects repeatedly over a long period",
+    "examples": [
+     {
+      "en": "A longitudinal study followed the same children from birth to age thirty.",
+      "answer": "longitudinal",
+      "ko": "한 종단 연구는 같은 아이들을 출생부터 서른 살까지 추적했다.",
+      "ko_hl": "종단 연구는"
+     },
+     {
+      "en": "Longitudinal data allow researchers to see how attitudes change as people age.",
+      "answer": "Longitudinal",
+      "ko": "종단 자료를 통해 연구자들은 사람들이 나이 들면서 태도가 어떻게 변하는지 볼 수 있다.",
+      "ko_hl": "종단 자료를"
+     },
+     {
+      "en": "The team conducted longitudinal surveys of farmers over two decades.",
+      "answer": "longitudinal",
+      "ko": "그 연구팀은 20년에 걸쳐 농민들을 대상으로 장기 추적 조사를 실시했다.",
+      "ko_hl": "장기 추적"
+     },
+     {
+      "en": "Because the research was not longitudinal, it could not show cause and effect over time.",
+      "answer": "longitudinal",
+      "ko": "그 연구는 장기간에 걸친 것이 아니어서 시간에 따른 인과 관계를 보여 줄 수 없었다.",
+      "ko_hl": "장기간에 걸친"
+     },
+     {
+      "en": "Longitudinal monitoring of the glacier revealed that it had shrunk every year since 1980.",
+      "answer": "Longitudinal",
+      "ko": "그 빙하를 장기간 관측한 결과 1980년 이후 매년 줄어들었다는 사실이 드러났다.",
+      "ko_hl": "장기간 관측한"
+     },
+     {
+      "en": "Funding longitudinal projects is difficult because results may take decades to appear.",
+      "answer": "longitudinal",
+      "ko": "결과가 나오기까지 수십 년이 걸릴 수 있어서 장기 연구 과제에 자금을 대기는 어렵다.",
+      "ko_hl": "장기 연구"
+     }
+    ]
+   },
+   {
+    "key": "lengthwise",
+    "ko": "세로의, 길이 방향의",
+    "gloss": "running along the length of something",
+    "examples": [
+     {
+      "en": "The earthworm moves by contracting its longitudinal muscles.",
+      "answer": "longitudinal",
+      "ko": "지렁이는 세로로 뻗은 근육을 수축시켜 움직인다.",
+      "ko_hl": "세로로 뻗은"
+     },
+     {
+      "en": "Sound travels through air as a longitudinal wave of compressed and expanded regions.",
+      "answer": "longitudinal",
+      "ko": "소리는 압축과 팽창 영역이 이어지는 종파의 형태로 공기 중을 이동한다.",
+      "ko_hl": "종파의"
+     },
+     {
+      "en": "The bridge deck rests on longitudinal beams that run from one end to the other.",
+      "answer": "longitudinal",
+      "ko": "그 다리 상판은 한쪽 끝에서 다른 쪽 끝까지 이어지는 세로 보 위에 놓여 있다.",
+      "ko_hl": "세로 보"
+     },
+     {
+      "en": "A longitudinal cut through the stem shows how water moves upward in the plant.",
+      "answer": "longitudinal",
+      "ko": "줄기를 길이 방향으로 자르면 물이 식물 안에서 어떻게 위로 이동하는지 볼 수 있다.",
+      "ko_hl": "길이 방향으로"
+     },
+     {
+      "en": "Shallow longitudinal grooves run down the surface of each seed.",
+      "answer": "longitudinal",
+      "ko": "각 씨앗의 표면에는 얕은 세로 홈이 길게 나 있다.",
+      "ko_hl": "세로 홈이"
+     },
+     {
+      "en": "The ship's hull was strengthened with extra longitudinal supports.",
+      "answer": "longitudinal",
+      "ko": "그 배의 선체는 추가적인 세로 방향 지지대로 보강되었다.",
+      "ko_hl": "세로 방향"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "neutral",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "impartial",
+    "ko": "중립의, 중립적인",
+    "gloss": "not supporting either side in a conflict or disagreement",
+    "examples": [
+     {
+      "en": "Switzerland famously remained neutral during both of the world wars.",
+      "answer": "neutral",
+      "ko": "스위스는 두 차례 세계 대전 동안 중립을 지켰다.",
+      "ko_hl": "중립을"
+     },
+     {
+      "en": "A neutral mediator helped the two companies settle their dispute.",
+      "answer": "neutral",
+      "ko": "중립적인 중재자가 두 회사의 분쟁 해결을 도왔다.",
+      "ko_hl": "중립적인"
+     },
+     {
+      "en": "Journalists are expected to use neutral language when reporting on elections.",
+      "answer": "neutral",
+      "ko": "기자들은 선거를 보도할 때 중립적인 언어를 사용해야 한다.",
+      "ko_hl": "중립적인"
+     },
+     {
+      "en": "The survey questions were written in neutral terms to avoid influencing the answers.",
+      "answer": "neutral",
+      "ko": "설문 문항은 응답에 영향을 주지 않도록 중립적인 표현으로 작성되었다.",
+      "ko_hl": "중립적인"
+     },
+     {
+      "en": "The referee must stay neutral even when fans shout at her.",
+      "answer": "neutral",
+      "ko": "심판은 팬들이 소리를 질러도 공정하게 중립을 지켜야 한다.",
+      "ko_hl": "중립을"
+     },
+     {
+      "en": "The teacher tried to remain neutral while students debated the topic.",
+      "answer": "neutral",
+      "ko": "학생들이 그 주제로 토론하는 동안 교사는 어느 편도 들지 않으려고 했다.",
+      "ko_hl": "어느 편도 들지 않으려고"
+     }
+    ]
+   },
+   {
+    "key": "no-charge",
+    "ko": "(화학·전기) 중성의",
+    "gloss": "having neither a positive nor a negative charge, or neither acid nor base",
+    "examples": [
+     {
+      "en": "Pure water is chemically neutral, with a pH of seven.",
+      "answer": "neutral",
+      "ko": "순수한 물은 pH가 7로 화학적으로 중성이다.",
+      "ko_hl": "중성이다"
+     },
+     {
+      "en": "Neutrons are particles with a neutral electrical charge.",
+      "answer": "neutral",
+      "ko": "중성자는 전하가 중성인 입자이다.",
+      "ko_hl": "중성인"
+     },
+     {
+      "en": "Gardeners test whether their soil is acidic, neutral, or alkaline before planting.",
+      "answer": "neutral",
+      "ko": "정원사들은 심기 전에 토양이 산성인지, 중성인지, 알칼리성인지 검사한다.",
+      "ko_hl": "중성인지"
+     },
+     {
+      "en": "An atom is neutral when it has equal numbers of protons and electrons.",
+      "answer": "neutral",
+      "ko": "원자는 양성자와 전자의 수가 같을 때 전기적으로 중성이다.",
+      "ko_hl": "중성이다"
+     },
+     {
+      "en": "Adding baking soda can make an acidic solution more neutral.",
+      "answer": "neutral",
+      "ko": "베이킹 소다를 넣으면 산성 용액을 중성에 더 가깝게 만들 수 있다.",
+      "ko_hl": "중성에"
+     },
+     {
+      "en": "The neutral wire in a circuit carries current back to its source.",
+      "answer": "neutral",
+      "ko": "회로의 중성선은 전류를 전원 쪽으로 되돌려 보낸다.",
+      "ko_hl": "중성선은"
+     }
+    ]
+   }
+  ]
  }
 ]

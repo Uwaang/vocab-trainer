@@ -1,0 +1,290 @@
+[
+ {
+  "lemma": "consensus",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "agreement",
+    "ko": "합의, 의견 일치",
+    "gloss": "general agreement among the members of a group",
+    "examples": [
+     {
+      "en": "There is a broad consensus among geologists that the continents slowly drift apart.",
+      "answer": "consensus",
+      "ko": "대륙이 천천히 서로 멀어진다는 데 지질학자들 사이에 폭넓은 합의가 있다.",
+      "ko_hl": "합의"
+     },
+     {
+      "en": "After two hours of discussion, the study group finally reached a consensus on the project topic.",
+      "answer": "consensus",
+      "ko": "두 시간의 토론 끝에 스터디 그룹은 마침내 프로젝트 주제에 대해 의견 일치를 보았다.",
+      "ko_hl": "의견 일치"
+     },
+     {
+      "en": "Historians have not yet arrived at a consensus about the causes of the ancient city's decline.",
+      "answer": "consensus",
+      "ko": "역사학자들은 그 고대 도시가 쇠퇴한 원인에 대해 아직 합의에 이르지 못했다.",
+      "ko_hl": "합의"
+     },
+     {
+      "en": "The scientific consensus holds that regular exercise lowers the risk of heart disease.",
+      "answer": "consensus",
+      "ko": "규칙적인 운동이 심장병 위험을 낮춘다는 것이 과학계의 일치된 견해다.",
+      "ko_hl": "일치된 견해"
+     },
+     {
+      "en": "Decisions in the housing cooperative are made by consensus rather than by majority vote.",
+      "answer": "consensus",
+      "ko": "그 주택 협동조합에서는 다수결이 아니라 합의로 결정을 내린다.",
+      "ko_hl": "합의"
+     },
+     {
+      "en": "Without a clear consensus among the critics, the novel's reputation remained uncertain for decades.",
+      "answer": "consensus",
+      "ko": "비평가들 사이에 뚜렷한 의견 일치가 없어서 그 소설의 평판은 수십 년 동안 불확실했다.",
+      "ko_hl": "의견 일치"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "simplify",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "make-simpler",
+    "ko": "단순화하다, 간소화하다",
+    "gloss": "to make something easier to do or understand",
+    "examples": [
+     {
+      "en": "The teacher simplified the experiment so that younger students could follow each step.",
+      "answer": "simplified",
+      "ko": "교사는 어린 학생들도 각 단계를 따라갈 수 있도록 실험을 단순화했다.",
+      "ko_hl": "단순화했다"
+     },
+     {
+      "en": "Engineers try to simplify the design of a machine to reduce the chance of breakdowns.",
+      "answer": "simplify",
+      "ko": "기술자들은 고장 가능성을 줄이기 위해 기계의 설계를 단순화하려고 한다.",
+      "ko_hl": "단순화하려고"
+     },
+     {
+      "en": "The new online form greatly simplifies the process of registering for classes.",
+      "answer": "simplifies",
+      "ko": "새 온라인 양식은 수강 신청 절차를 크게 간소화한다.",
+      "ko_hl": "간소화한다"
+     },
+     {
+      "en": "Scientific models necessarily simplify reality by ignoring many minor factors.",
+      "answer": "simplify",
+      "ko": "과학적 모형은 많은 사소한 요인을 무시함으로써 현실을 필연적으로 단순화한다.",
+      "ko_hl": "단순화한다"
+     },
+     {
+      "en": "You can simplify the fraction by dividing both numbers by three.",
+      "answer": "simplify",
+      "ko": "두 수를 모두 3으로 나누면 그 분수를 약분해 간단히 할 수 있다.",
+      "ko_hl": "간단히 할"
+     },
+     {
+      "en": "The museum label uses simplified language so that children can understand the painting's history.",
+      "answer": "simplified",
+      "ko": "박물관 설명문은 아이들도 그림의 역사를 이해할 수 있도록 쉽게 풀어 쓴 표현을 사용한다.",
+      "ko_hl": "쉽게 풀어 쓴"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "radius",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "distance",
+    "ko": "반지름, 반경",
+    "gloss": "the distance from the center of a circle to its edge, or a circular area around a point",
+    "examples": [
+     {
+      "en": "To find the area of a circle, multiply pi by the square of the radius.",
+      "answer": "radius",
+      "ko": "원의 넓이를 구하려면 반지름의 제곱에 원주율을 곱한다.",
+      "ko_hl": "반지름"
+     },
+     {
+      "en": "The radius of the wheel is exactly half of its diameter.",
+      "answer": "radius",
+      "ko": "그 바퀴의 반지름은 정확히 지름의 절반이다.",
+      "ko_hl": "반지름"
+     },
+     {
+      "en": "The earthquake was felt by residents within a radius of two hundred kilometers.",
+      "answer": "radius",
+      "ko": "그 지진은 반경 200킬로미터 안의 주민들이 느꼈다.",
+      "ko_hl": "반경"
+     },
+     {
+      "en": "Most students live within a five-mile radius of the campus.",
+      "answer": "radius",
+      "ko": "대부분의 학생은 캠퍼스에서 반경 5마일 이내에 산다.",
+      "ko_hl": "반경"
+     },
+     {
+      "en": "Owls can detect the sound of mice moving within a wide radius in total darkness.",
+      "answer": "radius",
+      "ko": "올빼미는 완전한 어둠 속에서도 넓은 반경 안에서 쥐가 움직이는 소리를 감지할 수 있다.",
+      "ko_hl": "반경"
+     },
+     {
+      "en": "Astronomers estimated the planet's radius by measuring how much light it blocked.",
+      "answer": "radius",
+      "ko": "천문학자들은 그 행성이 빛을 얼마나 가리는지 측정하여 행성의 반지름을 추정했다.",
+      "ko_hl": "반지름"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "artificial",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "man-made",
+    "ko": "인공의, 인위적인",
+    "gloss": "made by people rather than occurring naturally",
+    "examples": [
+     {
+      "en": "The lake was artificial, created in the 1950s when engineers dammed the river.",
+      "answer": "artificial",
+      "ko": "그 호수는 1950년대에 기술자들이 강에 댐을 쌓으면서 만들어진 인공 호수였다.",
+      "ko_hl": "인공"
+     },
+     {
+      "en": "Many processed foods contain artificial colors that make them look more appealing.",
+      "answer": "artificial",
+      "ko": "많은 가공식품에는 더 먹음직스러워 보이게 하는 인공 색소가 들어 있다.",
+      "ko_hl": "인공"
+     },
+     {
+      "en": "The first artificial satellite was launched into orbit in 1957.",
+      "answer": "artificial",
+      "ko": "최초의 인공위성은 1957년에 궤도로 발사되었다.",
+      "ko_hl": "인공"
+     },
+     {
+      "en": "Plants in the greenhouse grow under artificial light during the winter months.",
+      "answer": "artificial",
+      "ko": "온실의 식물은 겨울 몇 달 동안 인공 조명 아래에서 자란다.",
+      "ko_hl": "인공"
+     },
+     {
+      "en": "Critics argued that the border between the two regions was artificial and ignored local communities.",
+      "answer": "artificial",
+      "ko": "비평가들은 두 지역 사이의 경계가 인위적이며 지역 공동체를 무시했다고 주장했다.",
+      "ko_hl": "인위적이며"
+     },
+     {
+      "en": "Artificial limbs have become far lighter and more flexible thanks to new materials.",
+      "answer": "Artificial",
+      "ko": "새로운 소재 덕분에 인공 팔다리는 훨씬 가볍고 유연해졌다.",
+      "ko_hl": "인공"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "harvest",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "gather-crops",
+    "ko": "(농작물을) 수확하다, 거두다",
+    "gloss": "to gather a crop when it is ripe",
+    "examples": [
+     {
+      "en": "Farmers in the region harvest rice in late autumn after the fields dry.",
+      "answer": "harvest",
+      "ko": "그 지역 농부들은 논이 마른 늦가을에 벼를 수확한다.",
+      "ko_hl": "수확한다"
+     },
+     {
+      "en": "The grapes were harvested by hand to avoid damaging the delicate fruit.",
+      "answer": "harvested",
+      "ko": "연약한 열매가 상하지 않도록 포도는 손으로 수확되었다.",
+      "ko_hl": "수확되었다"
+     },
+     {
+      "en": "Ancient Egyptians harvested wheat after the annual flood of the Nile receded.",
+      "answer": "harvested",
+      "ko": "고대 이집트인들은 매년 나일강의 범람이 물러간 뒤에 밀을 거두었다.",
+      "ko_hl": "거두었다"
+     },
+     {
+      "en": "Students in the campus garden harvested enough tomatoes to supply the dining hall for a week.",
+      "answer": "harvested",
+      "ko": "캠퍼스 텃밭의 학생들은 식당에 일주일 동안 공급할 만큼의 토마토를 수확했다.",
+      "ko_hl": "수확했다"
+     },
+     {
+      "en": "Tea leaves are usually harvested in spring, when they have the most flavor.",
+      "answer": "harvested",
+      "ko": "찻잎은 보통 맛이 가장 좋은 봄에 수확된다.",
+      "ko_hl": "수확된다"
+     },
+     {
+      "en": "Harvesting cotton by machine greatly reduced the labor needed on large farms.",
+      "answer": "Harvesting",
+      "ko": "기계로 목화를 수확하는 것은 대규모 농장에 필요한 노동력을 크게 줄였다.",
+      "ko_hl": "수확하는"
+     }
+    ]
+   },
+   {
+    "key": "collect",
+    "ko": "(자원 등을) 채취하다, 모으다",
+    "gloss": "to collect a natural resource, energy, or material for use",
+    "examples": [
+     {
+      "en": "Some buildings harvest rainwater from their roofs to water nearby gardens.",
+      "answer": "harvest",
+      "ko": "어떤 건물은 근처 정원에 물을 주기 위해 지붕에서 빗물을 모은다.",
+      "ko_hl": "모은다"
+     },
+     {
+      "en": "Researchers are developing devices that harvest energy from the vibrations of footsteps.",
+      "answer": "harvest",
+      "ko": "연구자들은 발걸음의 진동에서 에너지를 얻어 모으는 장치를 개발하고 있다.",
+      "ko_hl": "얻어 모으는"
+     },
+     {
+      "en": "Fishing fleets harvested so much cod that the population nearly collapsed.",
+      "answer": "harvested",
+      "ko": "어선단이 대구를 너무 많이 잡아들여 개체 수가 거의 붕괴했다.",
+      "ko_hl": "잡아들여"
+     },
+     {
+      "en": "Timber companies must replant forests after they harvest the trees.",
+      "answer": "harvest",
+      "ko": "목재 회사는 나무를 벌채한 뒤 숲에 다시 나무를 심어야 한다.",
+      "ko_hl": "벌채한"
+     },
+     {
+      "en": "Honey is harvested from hives once the bees have sealed the combs with wax.",
+      "answer": "harvested",
+      "ko": "꿀은 벌들이 밀랍으로 벌집을 봉한 뒤에 벌통에서 채취된다.",
+      "ko_hl": "채취된다"
+     },
+     {
+      "en": "Stem cells can be harvested from umbilical cord blood shortly after birth.",
+      "answer": "harvested",
+      "ko": "줄기세포는 출생 직후 제대혈에서 채취될 수 있다.",
+      "ko_hl": "채취될"
+     }
+    ]
+   }
+  ]
+ }
+]
