@@ -286,5 +286,293 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "suicide",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "self-killing",
+    "ko": "자살",
+    "gloss": "the act of intentionally ending one's own life",
+    "examples": [
+     {
+      "en": "Public health researchers study suicide rates to identify which communities need more support.",
+      "answer": "suicide",
+      "ko": "공중보건 연구자들은 어느 지역사회에 더 많은 지원이 필요한지 파악하기 위해 자살률을 연구한다.",
+      "ko_hl": "자살률"
+     },
+     {
+      "en": "Early sociologists argued that suicide is shaped by social conditions as well as individual factors.",
+      "answer": "suicide",
+      "ko": "초기 사회학자들은 자살이 개인적 요인뿐 아니라 사회적 조건의 영향도 받는다고 주장했다.",
+      "ko_hl": "자살이"
+     },
+     {
+      "en": "Many universities train counselors in suicide prevention as part of their mental health services.",
+      "answer": "suicide",
+      "ko": "많은 대학이 정신건강 서비스의 일환으로 상담사에게 자살 예방 교육을 실시한다.",
+      "ko_hl": "자살"
+     },
+     {
+      "en": "National statistics show that suicide is more common among older men than among older women.",
+      "answer": "suicide",
+      "ko": "국가 통계에 따르면 자살은 노년 여성보다 노년 남성에게서 더 흔하다.",
+      "ko_hl": "자살은"
+     },
+     {
+      "en": "Clinical trials have tested whether follow-up phone calls lower the risk of suicide after hospital discharge.",
+      "answer": "suicide",
+      "ko": "임상 시험에서는 퇴원 후 추적 전화가 자살 위험을 낮추는지 검증했다.",
+      "ko_hl": "자살"
+     },
+     {
+      "en": "Researchers caution that news reports about suicide should avoid describing methods in detail.",
+      "answer": "suicide",
+      "ko": "연구자들은 자살에 관한 보도가 방법을 자세히 묘사하는 것을 피해야 한다고 경고한다.",
+      "ko_hl": "자살에"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "pi",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "circle-constant",
+    "ko": "파이, 원주율",
+    "gloss": "the ratio of a circle's circumference to its diameter, about 3.14",
+    "examples": [
+     {
+      "en": "Pi is roughly 3.14, but its decimal digits continue forever without repeating.",
+      "answer": "Pi",
+      "ko": "파이는 대략 3.14이지만 그 소수점 아래 숫자는 반복 없이 끝없이 이어진다.",
+      "ko_hl": "파이는"
+     },
+     {
+      "en": "Ancient Greek mathematicians estimated pi by drawing polygons inside and outside a circle.",
+      "answer": "pi",
+      "ko": "고대 그리스 수학자들은 원의 안팎에 다각형을 그려 원주율을 추정했다.",
+      "ko_hl": "원주율을"
+     },
+     {
+      "en": "The circumference of any circle equals pi times its diameter.",
+      "answer": "pi",
+      "ko": "모든 원의 둘레는 원주율에 지름을 곱한 값과 같다.",
+      "ko_hl": "원주율에"
+     },
+     {
+      "en": "Computers have calculated pi to trillions of digits, far more than any practical use requires.",
+      "answer": "pi",
+      "ko": "컴퓨터는 원주율을 수조 자리까지 계산했는데, 이는 실제 쓰임에 필요한 것보다 훨씬 많다.",
+      "ko_hl": "원주율을"
+     },
+     {
+      "en": "Engineers usually round pi to a few decimal places when designing pipes and tanks.",
+      "answer": "pi",
+      "ko": "기술자들은 관과 탱크를 설계할 때 보통 원주율을 소수점 몇 자리로 반올림한다.",
+      "ko_hl": "원주율을"
+     },
+     {
+      "en": "Some math clubs celebrate pi on March 14 because the date resembles its first digits.",
+      "answer": "pi",
+      "ko": "어떤 수학 동아리들은 날짜가 원주율의 첫 숫자들과 닮았다는 이유로 3월 14일에 파이를 기념한다.",
+      "ko_hl": "파이를"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "monkey",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "animal",
+    "ko": "원숭이",
+    "gloss": "a primate with a long tail that usually lives in trees",
+    "examples": [
+     {
+      "en": "Some monkeys use their tails like an extra hand to grip branches.",
+      "answer": "monkeys",
+      "ko": "어떤 원숭이는 꼬리를 또 하나의 손처럼 써서 나뭇가지를 붙잡는다.",
+      "ko_hl": "원숭이는"
+     },
+     {
+      "en": "Researchers observed a monkey using a stone to crack open hard nuts.",
+      "answer": "monkey",
+      "ko": "연구자들은 원숭이 한 마리가 돌을 사용해 단단한 견과를 깨는 것을 관찰했다.",
+      "ko_hl": "원숭이"
+     },
+     {
+      "en": "Monkeys living in large groups spend hours each day grooming one another.",
+      "answer": "Monkeys",
+      "ko": "큰 무리를 지어 사는 원숭이들은 매일 몇 시간씩 서로 털을 골라 준다.",
+      "ko_hl": "원숭이들은"
+     },
+     {
+      "en": "Ancient Egyptian art sometimes shows monkeys helping people pick fruit from trees.",
+      "answer": "monkeys",
+      "ko": "고대 이집트 미술에는 원숭이들이 사람들이 나무에서 열매 따는 것을 돕는 모습이 이따금 나타난다.",
+      "ko_hl": "원숭이들이"
+     },
+     {
+      "en": "The zoo built a tall climbing structure so the monkeys could move as they would in a forest.",
+      "answer": "monkeys",
+      "ko": "그 동물원은 원숭이들이 숲에서처럼 움직일 수 있도록 높은 등반 구조물을 지었다.",
+      "ko_hl": "원숭이들이"
+     },
+     {
+      "en": "Unlike apes, most monkeys have tails and smaller bodies.",
+      "answer": "monkeys",
+      "ko": "유인원과 달리 대부분의 원숭이는 꼬리가 있고 몸집이 더 작다.",
+      "ko_hl": "원숭이는"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "habitat",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "natural-home",
+    "ko": "서식지, 서식 환경",
+    "gloss": "the natural environment where a plant or animal normally lives",
+    "examples": [
+     {
+      "en": "Wetlands provide an important habitat for migrating birds.",
+      "answer": "habitat",
+      "ko": "습지는 철새에게 중요한 서식지를 제공한다.",
+      "ko_hl": "서식지를"
+     },
+     {
+      "en": "The loss of forest habitat is the main threat facing many tropical frogs.",
+      "answer": "habitat",
+      "ko": "숲 서식지의 감소는 많은 열대 개구리가 직면한 주된 위협이다.",
+      "ko_hl": "서식지의"
+     },
+     {
+      "en": "Polar bears depend on sea ice as a habitat for hunting seals.",
+      "answer": "habitat",
+      "ko": "북극곰은 바다표범을 사냥하는 서식 환경으로 해빙에 의존한다.",
+      "ko_hl": "서식 환경"
+     },
+     {
+      "en": "Biologists recreated the lizard's natural habitat in the lab, including rocks and heat lamps.",
+      "answer": "habitat",
+      "ko": "생물학자들은 바위와 열등을 포함해 실험실에 그 도마뱀의 자연 서식지를 재현했다.",
+      "ko_hl": "서식지를"
+     },
+     {
+      "en": "Coral reefs are habitats for roughly a quarter of all marine species.",
+      "answer": "habitats",
+      "ko": "산호초는 전체 해양 생물종의 약 4분의 1이 사는 서식지다.",
+      "ko_hl": "서식지다"
+     },
+     {
+      "en": "Volunteers planted native flowers along the campus creek to restore habitats for local bees.",
+      "answer": "habitats",
+      "ko": "자원봉사자들은 지역 벌들의 서식지를 복원하기 위해 캠퍼스 개울가에 토종 꽃을 심었다.",
+      "ko_hl": "서식지를"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "assignment",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "task",
+    "ko": "과제, 임무",
+    "gloss": "a piece of work given to someone as part of their studies or job",
+    "examples": [
+     {
+      "en": "The history assignment asks students to compare two primary sources.",
+      "answer": "assignment",
+      "ko": "그 역사 과제는 학생들에게 두 개의 1차 사료를 비교하도록 요구한다.",
+      "ko_hl": "과제는"
+     },
+     {
+      "en": "Late assignments lose ten percent of their grade for each day they are overdue.",
+      "answer": "assignments",
+      "ko": "늦게 낸 과제는 하루 늦을 때마다 점수의 10퍼센트가 깎인다.",
+      "ko_hl": "과제는"
+     },
+     {
+      "en": "The reporter's first assignment was to cover a small town's annual festival.",
+      "answer": "assignment",
+      "ko": "그 기자의 첫 임무는 작은 마을의 연례 축제를 취재하는 것이었다.",
+      "ko_hl": "임무는"
+     },
+     {
+      "en": "I spent the whole weekend finishing a lab assignment on plant growth.",
+      "answer": "assignment",
+      "ko": "나는 식물 성장에 관한 실험 과제를 끝내느라 주말을 통째로 보냈다.",
+      "ko_hl": "과제를"
+     },
+     {
+      "en": "The professor posts each week's reading assignment on the course website.",
+      "answer": "assignment",
+      "ko": "교수는 매주 읽기 과제를 강의 웹사이트에 올린다.",
+      "ko_hl": "과제를"
+     },
+     {
+      "en": "Soldiers on that assignment spent six months mapping remote mountain roads.",
+      "answer": "assignment",
+      "ko": "그 임무를 맡은 병사들은 외딴 산길의 지도를 만드는 데 여섯 달을 보냈다.",
+      "ko_hl": "임무를"
+     }
+    ]
+   },
+   {
+    "key": "allocation",
+    "ko": "배정, 할당",
+    "gloss": "the act of giving someone a particular role, place, or resource",
+    "examples": [
+     {
+      "en": "The random assignment of participants to groups helps make the experiment fair.",
+      "answer": "assignment",
+      "ko": "참가자를 무작위로 집단에 배정하는 것은 실험을 공정하게 만드는 데 도움이 된다.",
+      "ko_hl": "배정하는"
+     },
+     {
+      "en": "Room assignments for the dormitory are emailed to new students in August.",
+      "answer": "assignments",
+      "ko": "기숙사 방 배정 결과는 8월에 신입생들에게 이메일로 발송된다.",
+      "ko_hl": "배정"
+     },
+     {
+      "en": "The assignment of seats in the theater follows the order in which tickets were bought.",
+      "answer": "assignment",
+      "ko": "극장의 좌석 배정은 표를 산 순서를 따른다.",
+      "ko_hl": "배정은"
+     },
+     {
+      "en": "Careful assignment of tasks among team members prevented duplicated work.",
+      "answer": "assignment",
+      "ko": "팀원 간에 업무를 신중하게 할당하여 중복 작업을 막았다.",
+      "ko_hl": "할당하여"
+     },
+     {
+      "en": "In chemistry, the assignment of each peak in a spectrum to a specific atom takes practice.",
+      "answer": "assignment",
+      "ko": "화학에서 스펙트럼의 각 봉우리를 특정 원자에 대응시키는 일은 연습이 필요하다.",
+      "ko_hl": "대응시키는"
+     },
+     {
+      "en": "The hospital's assignment of nurses to wards changes every month.",
+      "answer": "assignment",
+      "ko": "그 병원의 병동별 간호사 배치는 매달 바뀐다.",
+      "ko_hl": "배치는"
+     }
+    ]
+   }
+  ]
  }
 ]

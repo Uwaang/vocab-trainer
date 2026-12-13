@@ -1481,5 +1481,526 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "thereby",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "as-result",
+        "ko": "그렇게 함으로써, 그 결과",
+        "gloss": "as a result of the action just mentioned",
+        "examples": [
+          {
+            "en": "The city planted thousands of trees, thereby lowering summer temperatures downtown.",
+            "answer": "thereby",
+            "ko": "시는 나무 수천 그루를 심었고, 그렇게 함으로써 도심의 여름 기온을 낮췄다.",
+            "ko_hl": "그렇게 함으로써"
+          },
+          {
+            "en": "Bees carry pollen between flowers, thereby helping plants reproduce.",
+            "answer": "thereby",
+            "ko": "벌은 꽃 사이로 꽃가루를 옮기고, 이를 통해 식물의 번식을 돕는다.",
+            "ko_hl": "이를 통해"
+          },
+          {
+            "en": "The printing press made books cheaper, thereby spreading literacy across Europe.",
+            "answer": "thereby",
+            "ko": "인쇄기는 책값을 낮췄고, 그 결과 유럽 전역에 문해력이 확산되었다.",
+            "ko_hl": "그 결과"
+          },
+          {
+            "en": "Students who review notes daily retain more and thereby reduce stress before exams.",
+            "answer": "thereby",
+            "ko": "매일 필기를 복습하는 학생은 더 많이 기억하고, 그로써 시험 전 스트레스를 줄인다.",
+            "ko_hl": "그로써"
+          },
+          {
+            "en": "The dam controlled seasonal floods and thereby made farming possible year-round.",
+            "answer": "thereby",
+            "ko": "댐은 계절성 홍수를 막았고, 그 덕분에 일 년 내내 농사가 가능해졌다.",
+            "ko_hl": "그 덕분에"
+          },
+          {
+            "en": "Adding salt lowers the freezing point of water, thereby keeping roads clear of ice.",
+            "answer": "thereby",
+            "ko": "소금을 넣으면 물의 어는점이 낮아지고, 그렇게 해서 도로에 얼음이 생기지 않는다.",
+            "ko_hl": "그렇게 해서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "syntax",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "sentence-structure",
+        "ko": "구문, 통사(론), 문장 구조",
+        "gloss": "the rules for arranging words into sentences, or the study of these rules",
+        "examples": [
+          {
+            "en": "English syntax usually places the subject before the verb.",
+            "answer": "syntax",
+            "ko": "영어의 통사 구조는 보통 주어를 동사 앞에 둔다.",
+            "ko_hl": "통사 구조"
+          },
+          {
+            "en": "The poet bent normal syntax to create unusual rhythms.",
+            "answer": "syntax",
+            "ko": "그 시인은 독특한 리듬을 만들기 위해 일반적인 문장 구조를 비틀었다.",
+            "ko_hl": "문장 구조"
+          },
+          {
+            "en": "Children master basic syntax remarkably early, often before the age of four.",
+            "answer": "syntax",
+            "ko": "아이들은 놀랍도록 일찍, 대개 네 살 이전에 기본 구문을 익힌다.",
+            "ko_hl": "구문을"
+          },
+          {
+            "en": "The course covers phonology in the first half and syntax in the second.",
+            "answer": "syntax",
+            "ko": "그 강좌는 전반부에 음운론을, 후반부에 통사론을 다룬다.",
+            "ko_hl": "통사론을"
+          },
+          {
+            "en": "A single missing bracket caused a syntax error in the student's program.",
+            "answer": "syntax",
+            "ko": "괄호 하나가 빠져서 학생의 프로그램에 구문 오류가 생겼다.",
+            "ko_hl": "구문"
+          },
+          {
+            "en": "Translators must adjust the syntax so that the sentence sounds natural.",
+            "answer": "syntax",
+            "ko": "번역가는 문장이 자연스럽게 들리도록 구문을 조정해야 한다.",
+            "ko_hl": "구문을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "defect",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "flaw",
+        "ko": "결함, 결점, 흠",
+        "gloss": "a fault or problem that makes something imperfect",
+        "examples": [
+          {
+            "en": "The factory recalled the heaters because of a defect in the wiring.",
+            "answer": "defect",
+            "ko": "공장은 배선의 결함 때문에 그 난방기를 회수했다.",
+            "ko_hl": "결함"
+          },
+          {
+            "en": "Some birth defects can now be detected long before a baby is born.",
+            "answer": "defects",
+            "ko": "일부 선천적 결함은 이제 아기가 태어나기 훨씬 전에 발견할 수 있다.",
+            "ko_hl": "결함은"
+          },
+          {
+            "en": "Tiny defects in a crystal can change how it conducts electricity.",
+            "answer": "defects",
+            "ko": "결정 안의 미세한 결함은 전기가 전도되는 방식을 바꿀 수 있다.",
+            "ko_hl": "결함은"
+          },
+          {
+            "en": "Critics pointed out a serious defect in the author's argument.",
+            "answer": "defect",
+            "ko": "비평가들은 저자의 논증에 있는 심각한 결점을 지적했다.",
+            "ko_hl": "결점을"
+          },
+          {
+            "en": "Inspectors examined each glass bottle for cracks and other defects.",
+            "answer": "defects",
+            "ko": "검사관들은 유리병마다 금이나 다른 흠이 있는지 살펴보았다.",
+            "ko_hl": "흠이"
+          },
+          {
+            "en": "A genetic defect prevents the body from breaking down certain sugars.",
+            "answer": "defect",
+            "ko": "유전적 결함으로 인해 몸이 특정 당을 분해하지 못한다.",
+            "ko_hl": "결함으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "separation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "dividing",
+        "ko": "분리, 구분",
+        "gloss": "the act or state of dividing things or keeping them apart",
+        "examples": [
+          {
+            "en": "The separation of powers keeps any one branch of government from becoming too strong.",
+            "answer": "separation",
+            "ko": "권력 분립은 정부의 어느 한 부문이 지나치게 강해지는 것을 막는다.",
+            "ko_hl": "분립은"
+          },
+          {
+            "en": "Distillation allows the separation of alcohol from water.",
+            "answer": "separation",
+            "ko": "증류를 통해 알코올을 물에서 분리할 수 있다.",
+            "ko_hl": "분리할"
+          },
+          {
+            "en": "Ocean currents caused the separation of the two populations of fish.",
+            "answer": "separation",
+            "ko": "해류 때문에 두 물고기 개체군이 서로 분리되었다.",
+            "ko_hl": "분리되었다"
+          },
+          {
+            "en": "The museum keeps a clear separation between original works and copies.",
+            "answer": "separation",
+            "ko": "박물관은 원작과 복제품을 명확하게 구분해 둔다.",
+            "ko_hl": "구분해"
+          },
+          {
+            "en": "Recycling only works well when there is careful separation of materials.",
+            "answer": "separation",
+            "ko": "재활용은 재료를 꼼꼼히 분리할 때에만 제대로 효과가 있다.",
+            "ko_hl": "분리할"
+          },
+          {
+            "en": "Continental drift explains the slow separation of South America from Africa.",
+            "answer": "separation",
+            "ko": "대륙 이동설은 남아메리카가 아프리카에서 서서히 떨어져 나간 것을 설명한다.",
+            "ko_hl": "떨어져 나간"
+          }
+        ]
+      },
+      {
+        "key": "apart",
+        "ko": "(사람 사이의) 이별, 떨어져 지냄, 별거",
+        "gloss": "a period of time when people are apart from each other",
+        "examples": [
+          {
+            "en": "Long separations from family were common for sailors in the eighteenth century.",
+            "answer": "separations",
+            "ko": "18세기 선원들에게 가족과 오래 떨어져 지내는 일은 흔했다.",
+            "ko_hl": "떨어져 지내는"
+          },
+          {
+            "en": "Young monkeys showed signs of stress after separation from their mothers.",
+            "answer": "separation",
+            "ko": "어린 원숭이들은 어미와 떨어진 뒤 스트레스 징후를 보였다.",
+            "ko_hl": "떨어진"
+          },
+          {
+            "en": "Some first-year students struggle with separation from friends back home.",
+            "answer": "separation",
+            "ko": "일부 신입생은 고향 친구들과의 이별을 힘들어한다.",
+            "ko_hl": "이별을"
+          },
+          {
+            "en": "The couple agreed to a trial separation before making a final decision.",
+            "answer": "separation",
+            "ko": "그 부부는 최종 결정을 내리기 전에 시험 별거에 합의했다.",
+            "ko_hl": "별거에"
+          },
+          {
+            "en": "Letters were the only comfort during the long wartime separation.",
+            "answer": "separation",
+            "ko": "편지는 전쟁 중 긴 이별 동안 유일한 위안이었다.",
+            "ko_hl": "이별"
+          },
+          {
+            "en": "Psychologists study separation anxiety in toddlers starting daycare.",
+            "answer": "separation",
+            "ko": "심리학자들은 어린이집에 다니기 시작한 유아의 분리 불안을 연구한다.",
+            "ko_hl": "분리"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "convergence",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "coming-together",
+        "ko": "수렴, 한데 모임, 융합",
+        "gloss": "the process of moving toward the same point or becoming similar",
+        "examples": [
+          {
+            "en": "The convergence of two ocean currents creates rich fishing grounds.",
+            "answer": "convergence",
+            "ko": "두 해류가 한데 모이는 곳에 풍부한 어장이 형성된다.",
+            "ko_hl": "한데 모이는"
+          },
+          {
+            "en": "Sharks and dolphins show convergence in body shape despite being unrelated.",
+            "answer": "convergence",
+            "ko": "상어와 돌고래는 서로 관련이 없는데도 몸 형태가 수렴하는 모습을 보인다.",
+            "ko_hl": "수렴하는"
+          },
+          {
+            "en": "Economists noted a convergence in living standards among neighboring countries.",
+            "answer": "convergence",
+            "ko": "경제학자들은 이웃 나라들 사이에 생활 수준이 수렴하는 현상을 주목했다.",
+            "ko_hl": "수렴하는"
+          },
+          {
+            "en": "The festival grew out of a convergence of African and European musical styles.",
+            "answer": "convergence",
+            "ko": "그 축제는 아프리카와 유럽 음악 양식의 융합에서 생겨났다.",
+            "ko_hl": "융합에서"
+          },
+          {
+            "en": "Smartphones represent the convergence of the telephone, camera and computer.",
+            "answer": "convergence",
+            "ko": "스마트폰은 전화기, 카메라, 컴퓨터의 융합을 보여 준다.",
+            "ko_hl": "융합을"
+          },
+          {
+            "en": "Mountains form along zones of convergence where tectonic plates push together.",
+            "answer": "convergence",
+            "ko": "산맥은 지각판이 서로 밀어붙이는 수렴대를 따라 형성된다.",
+            "ko_hl": "수렴대"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sufficiently",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "enough",
+        "ko": "충분히",
+        "gloss": "to an adequate degree; enough",
+        "examples": [
+          {
+            "en": "The water was not sufficiently clean to drink without boiling.",
+            "answer": "sufficiently",
+            "ko": "그 물은 끓이지 않고 마실 만큼 충분히 깨끗하지 않았다.",
+            "ko_hl": "충분히"
+          },
+          {
+            "en": "Once the dough has risen sufficiently, it can go into the oven.",
+            "answer": "sufficiently",
+            "ko": "반죽이 충분히 부풀면 오븐에 넣어도 된다.",
+            "ko_hl": "충분히"
+          },
+          {
+            "en": "Few medieval villages were sufficiently large to support a permanent market.",
+            "answer": "sufficiently",
+            "ko": "상설 시장을 유지할 만큼 충분히 큰 중세 마을은 거의 없었다.",
+            "ko_hl": "충분히"
+          },
+          {
+            "en": "The sample size was sufficiently large to draw reliable conclusions.",
+            "answer": "sufficiently",
+            "ko": "표본 크기는 신뢰할 만한 결론을 내리기에 충분히 컸다.",
+            "ko_hl": "충분히"
+          },
+          {
+            "en": "If a star is sufficiently massive, it may collapse into a black hole.",
+            "answer": "sufficiently",
+            "ko": "별의 질량이 충분히 크면 블랙홀로 붕괴할 수 있다.",
+            "ko_hl": "충분히"
+          },
+          {
+            "en": "Students who are not sufficiently prepared may struggle in the advanced seminar.",
+            "answer": "sufficiently",
+            "ko": "충분히 준비되지 않은 학생은 고급 세미나에서 고전할 수 있다.",
+            "ko_hl": "충분히"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "valid",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "reasonable",
+        "ko": "타당한, 근거 있는",
+        "gloss": "based on sound reasoning or evidence",
+        "examples": [
+          {
+            "en": "The reviewer raised several valid concerns about the study's design.",
+            "answer": "valid",
+            "ko": "심사자는 연구 설계에 대해 몇 가지 타당한 우려를 제기했다.",
+            "ko_hl": "타당한"
+          },
+          {
+            "en": "A valid argument can still reach a false conclusion if its premises are wrong.",
+            "answer": "valid",
+            "ko": "타당한 논증이라도 전제가 틀리면 거짓된 결론에 이를 수 있다.",
+            "ko_hl": "타당한"
+          },
+          {
+            "en": "The test is only valid if it measures what it claims to measure.",
+            "answer": "valid",
+            "ko": "그 검사는 측정한다고 주장하는 것을 실제로 측정할 때에만 타당하다.",
+            "ko_hl": "타당하다"
+          },
+          {
+            "en": "Both historians make valid points about the causes of the revolution.",
+            "answer": "valid",
+            "ko": "두 역사가 모두 혁명의 원인에 대해 근거 있는 주장을 펼친다.",
+            "ko_hl": "근거 있는"
+          },
+          {
+            "en": "Her complaint about the noisy library was perfectly valid.",
+            "answer": "valid",
+            "ko": "시끄러운 도서관에 대한 그녀의 불만은 전적으로 정당했다.",
+            "ko_hl": "정당했다"
+          },
+          {
+            "en": "Results from one small town may not be valid for the whole country.",
+            "answer": "valid",
+            "ko": "작은 마을 한 곳의 결과가 나라 전체에 들어맞지는 않을 수 있다.",
+            "ko_hl": "들어맞지는"
+          }
+        ]
+      },
+      {
+        "key": "legal",
+        "ko": "유효한, 효력 있는",
+        "gloss": "legally or officially acceptable for use",
+        "examples": [
+          {
+            "en": "You need a valid passport to board an international flight.",
+            "answer": "valid",
+            "ko": "국제선 항공기에 탑승하려면 유효한 여권이 필요하다.",
+            "ko_hl": "유효한"
+          },
+          {
+            "en": "The student discount card is valid only during the academic year.",
+            "answer": "valid",
+            "ko": "학생 할인 카드는 학기 중에만 유효하다.",
+            "ko_hl": "유효하다"
+          },
+          {
+            "en": "The contract was not valid because one party had not signed it.",
+            "answer": "valid",
+            "ko": "한쪽 당사자가 서명하지 않았기 때문에 그 계약은 효력이 없었다.",
+            "ko_hl": "효력이"
+          },
+          {
+            "en": "Ancient coins were valid currency only within the territory of their city.",
+            "answer": "valid",
+            "ko": "고대 동전은 발행한 도시의 영토 안에서만 통용되는 화폐였다.",
+            "ko_hl": "통용되는"
+          },
+          {
+            "en": "Visitors must show a valid ticket at the entrance of the gallery.",
+            "answer": "valid",
+            "ko": "방문객은 미술관 입구에서 유효한 입장권을 보여 주어야 한다.",
+            "ko_hl": "유효한"
+          },
+          {
+            "en": "The warranty remains valid for two years after the date of purchase.",
+            "answer": "valid",
+            "ko": "보증은 구입일로부터 2년 동안 유효하다.",
+            "ko_hl": "유효하다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "interface",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "user-system",
+        "ko": "인터페이스, 사용자 화면",
+        "gloss": "the way a user interacts with a computer program or device",
+        "examples": [
+          {
+            "en": "The app's simple interface makes it easy for older adults to use.",
+            "answer": "interface",
+            "ko": "그 앱의 간단한 인터페이스 덕분에 노인들도 쉽게 사용할 수 있다.",
+            "ko_hl": "인터페이스"
+          },
+          {
+            "en": "Designers tested the new interface with students before launching it.",
+            "answer": "interface",
+            "ko": "디자이너들은 출시 전에 학생들과 함께 새 사용자 화면을 시험했다.",
+            "ko_hl": "사용자 화면"
+          },
+          {
+            "en": "Early computers had no graphical interface, only lines of typed commands.",
+            "answer": "interface",
+            "ko": "초기 컴퓨터에는 그래픽 인터페이스가 없고 입력된 명령어 줄만 있었다.",
+            "ko_hl": "인터페이스"
+          },
+          {
+            "en": "A confusing interface can cause pilots to make dangerous mistakes.",
+            "answer": "interface",
+            "ko": "혼란스러운 인터페이스는 조종사가 위험한 실수를 하게 만들 수 있다.",
+            "ko_hl": "인터페이스"
+          },
+          {
+            "en": "The library updated its catalog interface to allow searches by topic.",
+            "answer": "interface",
+            "ko": "도서관은 주제별 검색이 가능하도록 목록 검색 화면을 개선했다.",
+            "ko_hl": "검색 화면"
+          },
+          {
+            "en": "Voice interfaces let users control devices without touching a screen.",
+            "answer": "interfaces",
+            "ko": "음성 인터페이스는 사용자가 화면을 만지지 않고도 기기를 조작하게 해 준다.",
+            "ko_hl": "인터페이스"
+          }
+        ]
+      },
+      {
+        "key": "boundary",
+        "ko": "접점, 경계면",
+        "gloss": "the point or surface where two things or systems meet",
+        "examples": [
+          {
+            "en": "Chemical reactions often take place at the interface between oil and water.",
+            "answer": "interface",
+            "ko": "화학 반응은 흔히 기름과 물의 경계면에서 일어난다.",
+            "ko_hl": "경계면"
+          },
+          {
+            "en": "Her research sits at the interface of biology and computer science.",
+            "answer": "interface",
+            "ko": "그녀의 연구는 생물학과 컴퓨터 과학의 접점에 자리한다.",
+            "ko_hl": "접점"
+          },
+          {
+            "en": "Wetlands form an interface between land and open water.",
+            "answer": "interface",
+            "ko": "습지는 육지와 탁 트인 물 사이의 경계 지대를 이룬다.",
+            "ko_hl": "경계 지대"
+          },
+          {
+            "en": "Friction at the interface of two rock layers can trigger an earthquake.",
+            "answer": "interface",
+            "ko": "두 암석층의 경계면에서 생기는 마찰은 지진을 일으킬 수 있다.",
+            "ko_hl": "경계면"
+          },
+          {
+            "en": "Teachers act as an interface between the school and the community.",
+            "answer": "interface",
+            "ko": "교사는 학교와 지역 사회를 잇는 접점 역할을 한다.",
+            "ko_hl": "접점"
+          },
+          {
+            "en": "The cell membrane is the interface where the cell meets its environment.",
+            "answer": "interface",
+            "ko": "세포막은 세포가 바깥 환경과 만나는 경계면이다.",
+            "ko_hl": "경계면"
+          }
+        ]
+      }
+    ]
   }
 ]

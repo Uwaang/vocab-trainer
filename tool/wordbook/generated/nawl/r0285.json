@@ -562,5 +562,287 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "residual",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "remaining",
+        "ko": "잔여의, 남아 있는",
+        "gloss": "remaining after most of something has gone or been used",
+        "examples": [
+          {
+            "en": "Wash the vegetables well to remove any residual soil.",
+            "answer": "residual",
+            "ko": "채소를 잘 씻어 남아 있는 흙을 모두 제거하라.",
+            "ko_hl": "남아 있는"
+          },
+          {
+            "en": "Residual heat from the oven kept the bread warm for an hour.",
+            "answer": "Residual",
+            "ko": "오븐의 남은 열기가 한 시간 동안 빵을 따뜻하게 유지했다.",
+            "ko_hl": "남은"
+          },
+          {
+            "en": "The patient still felt some residual pain weeks after the surgery.",
+            "answer": "residual",
+            "ko": "환자는 수술 후 몇 주가 지나도 여전히 약간의 잔여 통증을 느꼈다.",
+            "ko_hl": "잔여"
+          },
+          {
+            "en": "Scientists detected residual radiation from the early universe.",
+            "answer": "residual",
+            "ko": "과학자들은 초기 우주에서 남은 복사를 검출했다.",
+            "ko_hl": "남은"
+          },
+          {
+            "en": "Farmers worry that residual pesticides may remain in the soil for years.",
+            "answer": "residual",
+            "ko": "농부들은 잔류 농약이 수년간 토양에 남아 있을지 걱정한다.",
+            "ko_hl": "잔류"
+          },
+          {
+            "en": "After the merger, a residual sense of rivalry persisted between the two departments.",
+            "answer": "residual",
+            "ko": "합병 후에도 두 부서 사이에는 경쟁 의식이 일부 남아 있었다.",
+            "ko_hl": "일부 남아"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fusion",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "combination",
+        "ko": "융합, 결합",
+        "gloss": "the joining of two or more things into one",
+        "examples": [
+          {
+            "en": "The restaurant serves a fusion of Korean and Mexican cooking.",
+            "answer": "fusion",
+            "ko": "그 식당은 한국 요리와 멕시코 요리를 융합한 음식을 낸다.",
+            "ko_hl": "융합한"
+          },
+          {
+            "en": "Jazz arose from a fusion of African rhythms and European harmonies.",
+            "answer": "fusion",
+            "ko": "재즈는 아프리카 리듬과 유럽 화성의 결합에서 생겨났다.",
+            "ko_hl": "결합"
+          },
+          {
+            "en": "The architect's design is a fusion of traditional and modern styles.",
+            "answer": "fusion",
+            "ko": "그 건축가의 설계는 전통 양식과 현대 양식의 융합이다.",
+            "ko_hl": "융합"
+          },
+          {
+            "en": "Fertilization begins with the fusion of a sperm cell and an egg cell.",
+            "answer": "fusion",
+            "ko": "수정은 정자 세포와 난자 세포의 결합으로 시작된다.",
+            "ko_hl": "결합"
+          },
+          {
+            "en": "The bones of a baby's skull undergo fusion during early childhood.",
+            "answer": "fusion",
+            "ko": "아기 두개골의 뼈들은 유아기 동안 서로 붙는 유합 과정을 거친다.",
+            "ko_hl": "유합"
+          },
+          {
+            "en": "The new course is a fusion of biology and computer science.",
+            "answer": "fusion",
+            "ko": "새 강좌는 생물학과 컴퓨터 과학을 결합한 것이다.",
+            "ko_hl": "결합한"
+          }
+        ]
+      },
+      {
+        "key": "nuclear",
+        "ko": "(원자의) 핵융합",
+        "gloss": "the joining of atomic nuclei, which releases large amounts of energy",
+        "examples": [
+          {
+            "en": "The sun produces energy through the fusion of hydrogen into helium.",
+            "answer": "fusion",
+            "ko": "태양은 수소가 헬륨으로 바뀌는 핵융합을 통해 에너지를 만든다.",
+            "ko_hl": "핵융합"
+          },
+          {
+            "en": "Engineers hope nuclear fusion will one day provide nearly limitless clean power.",
+            "answer": "fusion",
+            "ko": "기술자들은 핵융합이 언젠가 거의 무한한 청정 전력을 공급하기를 바란다.",
+            "ko_hl": "핵융합"
+          },
+          {
+            "en": "Fusion requires temperatures of millions of degrees to force nuclei together.",
+            "answer": "Fusion",
+            "ko": "핵융합은 원자핵을 강제로 결합시키기 위해 수백만 도의 온도를 필요로 한다.",
+            "ko_hl": "핵융합"
+          },
+          {
+            "en": "Unlike fission, fusion produces relatively little long-lasting radioactive waste.",
+            "answer": "fusion",
+            "ko": "핵분열과 달리 핵융합은 오래 남는 방사성 폐기물을 비교적 적게 만든다.",
+            "ko_hl": "핵융합"
+          },
+          {
+            "en": "Stars heavier than the sun create heavier elements through fusion in their cores.",
+            "answer": "fusion",
+            "ko": "태양보다 무거운 별들은 중심부의 핵융합으로 더 무거운 원소를 만든다.",
+            "ko_hl": "핵융합"
+          },
+          {
+            "en": "The research reactor sustained fusion for only a few seconds.",
+            "answer": "fusion",
+            "ko": "그 연구용 원자로는 핵융합을 단 몇 초 동안만 유지했다.",
+            "ko_hl": "핵융합"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "conservation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "protection",
+        "ko": "(자연·자원의) 보존, 보호",
+        "gloss": "the protection of nature, wildlife, or historic objects from harm",
+        "examples": [
+          {
+            "en": "Wildlife conservation programs have helped the panda population recover.",
+            "answer": "conservation",
+            "ko": "야생 동물 보호 프로그램은 판다 개체 수 회복에 도움이 되었다.",
+            "ko_hl": "보호"
+          },
+          {
+            "en": "The wetland is now a conservation area where hunting is forbidden.",
+            "answer": "conservation",
+            "ko": "그 습지는 이제 사냥이 금지된 보존 지역이다.",
+            "ko_hl": "보존"
+          },
+          {
+            "en": "Art conservation experts spent months restoring the faded painting.",
+            "answer": "conservation",
+            "ko": "미술품 보존 전문가들이 바랜 그림을 복원하는 데 몇 달을 보냈다.",
+            "ko_hl": "보존"
+          },
+          {
+            "en": "Students in the conservation club plant native trees every spring.",
+            "answer": "conservation",
+            "ko": "자연 보호 동아리 학생들은 봄마다 토종 나무를 심는다.",
+            "ko_hl": "자연 보호"
+          },
+          {
+            "en": "Marine conservation efforts focus on protecting coral reefs from damage.",
+            "answer": "conservation",
+            "ko": "해양 보전 활동은 산호초를 훼손으로부터 지키는 데 초점을 둔다.",
+            "ko_hl": "보전"
+          },
+          {
+            "en": "Local volunteers raise money for the conservation of the old town hall.",
+            "answer": "conservation",
+            "ko": "지역 자원봉사자들은 옛 시청 건물의 보존을 위해 모금한다.",
+            "ko_hl": "보존"
+          }
+        ]
+      },
+      {
+        "key": "saving",
+        "ko": "(에너지·자원의) 절약",
+        "gloss": "the careful use of a resource so it is not wasted",
+        "examples": [
+          {
+            "en": "Energy conservation can lower household bills significantly.",
+            "answer": "conservation",
+            "ko": "에너지 절약은 가정의 공과금을 크게 줄일 수 있다.",
+            "ko_hl": "절약"
+          },
+          {
+            "en": "During the drought, the city urged residents to practice water conservation.",
+            "answer": "conservation",
+            "ko": "가뭄 동안 시는 주민들에게 물을 아껴 쓰라고 촉구했다.",
+            "ko_hl": "아껴 쓰라고"
+          },
+          {
+            "en": "Turning off unused lights is a simple form of energy conservation.",
+            "answer": "conservation",
+            "ko": "쓰지 않는 전등을 끄는 것은 간단한 에너지 절약 방법이다.",
+            "ko_hl": "절약"
+          },
+          {
+            "en": "Fuel conservation became a priority when oil prices rose sharply.",
+            "answer": "conservation",
+            "ko": "유가가 급등하자 연료 절약이 우선 과제가 되었다.",
+            "ko_hl": "절약"
+          },
+          {
+            "en": "Desert plants show remarkable water conservation by closing their pores during the day.",
+            "answer": "conservation",
+            "ko": "사막 식물은 낮 동안 기공을 닫아 물을 놀랍도록 잘 아낀다.",
+            "ko_hl": "아낀다"
+          },
+          {
+            "en": "The campus reduced its electricity use through a conservation campaign.",
+            "answer": "conservation",
+            "ko": "캠퍼스는 절약 캠페인을 통해 전기 사용량을 줄였다.",
+            "ko_hl": "절약"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "constrain",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "limit",
+        "ko": "제한하다, 제약하다",
+        "gloss": "to limit what someone or something can do",
+        "examples": [
+          {
+            "en": "A lack of funding constrained the scope of the research project.",
+            "answer": "constrained",
+            "ko": "자금 부족이 연구 프로젝트의 범위를 제한했다.",
+            "ko_hl": "제한했다"
+          },
+          {
+            "en": "Small cities are often constrained by limited space for new housing.",
+            "answer": "constrained",
+            "ko": "작은 도시들은 흔히 새 주택을 지을 공간이 부족해 제약을 받는다.",
+            "ko_hl": "제약을 받는다"
+          },
+          {
+            "en": "Strict deadlines may constrain students' creativity in their projects.",
+            "answer": "constrain",
+            "ko": "엄격한 마감 기한은 학생들이 과제에서 발휘하는 창의성을 제한할 수 있다.",
+            "ko_hl": "제한할"
+          },
+          {
+            "en": "The growth of the tree was constrained by the rocky soil.",
+            "answer": "constrained",
+            "ko": "그 나무의 성장은 바위투성이 땅 때문에 제약을 받았다.",
+            "ko_hl": "제약을 받았다"
+          },
+          {
+            "en": "Ancient builders were constrained by the materials available nearby.",
+            "answer": "constrained",
+            "ko": "고대 건축가들은 근처에서 구할 수 있는 재료에 제약을 받았다.",
+            "ko_hl": "제약을 받았다"
+          },
+          {
+            "en": "Physical laws constrain how large a land animal can become.",
+            "answer": "constrain",
+            "ko": "물리 법칙은 육상 동물이 얼마나 커질 수 있는지를 제한한다.",
+            "ko_hl": "제한한다"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -1,0 +1,707 @@
+[
+  {
+    "lemma": "parental",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-parents",
+        "ko": "부모의, 부모로서의",
+        "gloss": "relating to a parent or parents",
+        "examples": [
+          {
+            "en": "Parental involvement in homework tends to improve children's attitudes toward school.",
+            "answer": "Parental",
+            "ko": "숙제에 대한 부모의 관여는 학교에 대한 아이들의 태도를 개선하는 경향이 있다.",
+            "ko_hl": "부모의"
+          },
+          {
+            "en": "Many bird species share parental duties, with both adults feeding the chicks.",
+            "answer": "parental",
+            "ko": "많은 조류 종은 부모로서의 의무를 나누어, 암수가 모두 새끼에게 먹이를 준다.",
+            "ko_hl": "부모로서의"
+          },
+          {
+            "en": "Students under eighteen need parental consent to join the overnight field trip.",
+            "answer": "parental",
+            "ko": "18세 미만 학생은 1박 현장 학습에 참여하려면 보호자 동의가 필요하다.",
+            "ko_hl": "보호자"
+          },
+          {
+            "en": "The study measured how parental income affects access to higher education.",
+            "answer": "parental",
+            "ko": "그 연구는 부모의 소득이 고등 교육 접근성에 어떤 영향을 미치는지 측정했다.",
+            "ko_hl": "부모의"
+          },
+          {
+            "en": "In some fish, parental care ends as soon as the eggs hatch.",
+            "answer": "parental",
+            "ko": "일부 어류에서는 알이 부화하자마자 어미의 보살핌이 끝난다.",
+            "ko_hl": "어미의"
+          },
+          {
+            "en": "The novel explores the tension between parental expectations and a young artist's dreams.",
+            "answer": "parental",
+            "ko": "그 소설은 부모의 기대와 젊은 예술가의 꿈 사이의 갈등을 탐구한다.",
+            "ko_hl": "부모의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ritual",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "ceremony",
+        "ko": "의식, 의례",
+        "gloss": "a formal ceremony performed in a fixed order, often religious or traditional",
+        "examples": [
+          {
+            "en": "Ancient Egyptians performed elaborate rituals to prepare the dead for the afterlife.",
+            "answer": "rituals",
+            "ko": "고대 이집트인들은 죽은 자를 사후 세계에 대비시키기 위해 정교한 의식을 거행했다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Anthropologists recorded the harvest ritual that the village held every autumn.",
+            "answer": "ritual",
+            "ko": "인류학자들은 그 마을이 매년 가을 치르던 수확 의례를 기록했다.",
+            "ko_hl": "의례를"
+          },
+          {
+            "en": "Coming-of-age rituals mark the transition from childhood to adulthood in many cultures.",
+            "answer": "rituals",
+            "ko": "많은 문화에서 성년 의식은 어린 시절에서 성인기로의 전환을 표시한다.",
+            "ko_hl": "의식은"
+          },
+          {
+            "en": "The ritual involved chanting, dancing, and offering food to the ancestors.",
+            "answer": "ritual",
+            "ko": "그 의례에는 노래하듯 읊조리기, 춤, 조상에게 음식을 바치는 일이 포함되었다.",
+            "ko_hl": "의례에는"
+          },
+          {
+            "en": "Archaeologists believe the stone circle was used for seasonal rituals.",
+            "answer": "rituals",
+            "ko": "고고학자들은 그 환상 열석이 계절 의식에 사용되었다고 믿는다.",
+            "ko_hl": "의식에"
+          },
+          {
+            "en": "Wedding rituals vary widely, but most involve some public exchange of promises.",
+            "answer": "rituals",
+            "ko": "결혼 의식은 매우 다양하지만 대부분 공개적인 약속 교환을 포함한다.",
+            "ko_hl": "의식은"
+          }
+        ]
+      },
+      {
+        "key": "routine",
+        "ko": "(습관적으로 하는) 일상적 행동, 습관",
+        "gloss": "an action someone always does in the same way and at the same time",
+        "examples": [
+          {
+            "en": "My morning ritual includes a cup of tea and ten minutes of quiet reading.",
+            "answer": "ritual",
+            "ko": "나의 아침 습관에는 차 한 잔과 10분간의 조용한 독서가 포함된다.",
+            "ko_hl": "습관에는"
+          },
+          {
+            "en": "Before every exam, she followed the same ritual of reviewing her notes twice.",
+            "answer": "ritual",
+            "ko": "시험 전마다 그녀는 노트를 두 번 복습하는 똑같은 습관을 따랐다.",
+            "ko_hl": "습관을"
+          },
+          {
+            "en": "Bedtime rituals such as reading aloud help young children fall asleep more easily.",
+            "answer": "rituals",
+            "ko": "소리 내어 책 읽기 같은 잠자리 습관은 어린아이가 더 쉽게 잠들도록 돕는다.",
+            "ko_hl": "습관은"
+          },
+          {
+            "en": "Many athletes have a pre-game ritual that helps them focus and stay calm.",
+            "answer": "ritual",
+            "ko": "많은 운동선수는 집중하고 침착함을 유지하는 데 도움이 되는 경기 전 루틴이 있다.",
+            "ko_hl": "루틴이"
+          },
+          {
+            "en": "Sunday dinner with the whole family had become a weekly ritual in their house.",
+            "answer": "ritual",
+            "ko": "온 가족이 함께하는 일요일 저녁 식사는 그 집의 주간 행사가 되어 있었다.",
+            "ko_hl": "주간 행사가"
+          },
+          {
+            "en": "Checking email first thing at work is a ritual that many office employees share.",
+            "answer": "ritual",
+            "ko": "출근하자마자 이메일을 확인하는 것은 많은 사무직 직원이 공유하는 습관이다.",
+            "ko_hl": "습관이다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fertility",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "reproduction",
+        "ko": "생식력, 출산율",
+        "gloss": "the ability to produce young; the rate at which people have children",
+        "examples": [
+          {
+            "en": "Fertility rates have fallen sharply in many industrialized countries since the 1960s.",
+            "answer": "Fertility",
+            "ko": "1960년대 이후 많은 산업 국가에서 출산율이 급격히 떨어졌다.",
+            "ko_hl": "출산율이"
+          },
+          {
+            "en": "Exposure to certain chemicals can reduce fertility in frogs and other amphibians.",
+            "answer": "fertility",
+            "ko": "특정 화학 물질에 노출되면 개구리와 다른 양서류의 생식력이 떨어질 수 있다.",
+            "ko_hl": "생식력이"
+          },
+          {
+            "en": "Demographers link lower fertility to greater access to education for women.",
+            "answer": "fertility",
+            "ko": "인구학자들은 낮은 출산율을 여성의 교육 접근성 확대와 연결한다.",
+            "ko_hl": "출산율을"
+          },
+          {
+            "en": "Farmers select breeding cattle partly on the basis of their fertility.",
+            "answer": "fertility",
+            "ko": "농부들은 부분적으로 생식 능력을 기준으로 번식용 소를 고른다.",
+            "ko_hl": "생식 능력을"
+          },
+          {
+            "en": "Female fertility generally declines gradually after the mid-thirties.",
+            "answer": "fertility",
+            "ko": "여성의 가임력은 일반적으로 30대 중반 이후 점차 감소한다.",
+            "ko_hl": "가임력은"
+          },
+          {
+            "en": "Ancient statues of round female figures may have been symbols of fertility.",
+            "answer": "fertility",
+            "ko": "둥근 여성 형상의 고대 조각상들은 다산의 상징이었을지도 모른다.",
+            "ko_hl": "다산의"
+          }
+        ]
+      },
+      {
+        "key": "soil-richness",
+        "ko": "(토양의) 비옥함, 비옥도",
+        "gloss": "the ability of land to grow plants well",
+        "examples": [
+          {
+            "en": "Annual floods once restored the fertility of the fields along the Nile.",
+            "answer": "fertility",
+            "ko": "해마다 일어나는 홍수는 한때 나일강 유역 들판의 비옥함을 회복시켰다.",
+            "ko_hl": "비옥함을"
+          },
+          {
+            "en": "Rotating crops helps maintain soil fertility without heavy use of fertilizers.",
+            "answer": "fertility",
+            "ko": "윤작은 비료를 많이 쓰지 않고도 토양의 비옥도를 유지하는 데 도움이 된다.",
+            "ko_hl": "비옥도를"
+          },
+          {
+            "en": "Volcanic ash greatly increases the fertility of the surrounding land.",
+            "answer": "fertility",
+            "ko": "화산재는 주변 토지의 비옥도를 크게 높인다.",
+            "ko_hl": "비옥도를"
+          },
+          {
+            "en": "Tropical rainforest soils often have surprisingly low fertility because heavy rain washes nutrients away.",
+            "answer": "fertility",
+            "ko": "폭우가 양분을 씻어 내기 때문에 열대 우림 토양은 의외로 비옥도가 낮은 경우가 많다.",
+            "ko_hl": "비옥도가"
+          },
+          {
+            "en": "The gardeners tested the fertility of the campus plot before planting vegetables.",
+            "answer": "fertility",
+            "ko": "정원사들은 채소를 심기 전에 캠퍼스 텃밭의 비옥도를 검사했다.",
+            "ko_hl": "비옥도를"
+          },
+          {
+            "en": "Earthworms improve fertility by mixing organic matter into the soil.",
+            "answer": "fertility",
+            "ko": "지렁이는 유기물을 흙에 섞어 토양을 비옥하게 만든다.",
+            "ko_hl": "비옥하게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "adjacent",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "next-to",
+        "ko": "인접한, 가까운",
+        "gloss": "next to or very near something else",
+        "examples": [
+          {
+            "en": "The library is adjacent to the main dining hall on the north side of campus.",
+            "answer": "adjacent",
+            "ko": "도서관은 캠퍼스 북쪽의 주 식당 건물에 인접해 있다.",
+            "ko_hl": "인접해"
+          },
+          {
+            "en": "Fire spread quickly from the warehouse to the adjacent buildings.",
+            "answer": "adjacent",
+            "ko": "불은 창고에서 인접한 건물들로 빠르게 번졌다.",
+            "ko_hl": "인접한"
+          },
+          {
+            "en": "In a rectangle, adjacent sides meet at a right angle.",
+            "answer": "adjacent",
+            "ko": "직사각형에서 이웃한 변은 직각으로 만난다.",
+            "ko_hl": "이웃한"
+          },
+          {
+            "en": "The researchers compared the forest with the adjacent farmland to measure bird diversity.",
+            "answer": "adjacent",
+            "ko": "연구자들은 조류 다양성을 측정하기 위해 그 숲과 인접한 농지를 비교했다.",
+            "ko_hl": "인접한"
+          },
+          {
+            "en": "Our hotel room had an adjacent balcony with a view of the harbor.",
+            "answer": "adjacent",
+            "ko": "우리 호텔 방에는 항구가 보이는 바로 옆 발코니가 있었다.",
+            "ko_hl": "바로 옆"
+          },
+          {
+            "en": "Coastal towns and the adjacent waters often depend on the same fishing economy.",
+            "answer": "adjacent",
+            "ko": "해안 마을과 인접 해역은 흔히 같은 어업 경제에 의존한다.",
+            "ko_hl": "인접"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "readily",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "easily",
+        "ko": "쉽게, 손쉽게",
+        "gloss": "without difficulty",
+        "examples": [
+          {
+            "en": "Sugar dissolves readily in warm water.",
+            "answer": "readily",
+            "ko": "설탕은 따뜻한 물에 쉽게 녹는다.",
+            "ko_hl": "쉽게"
+          },
+          {
+            "en": "Fresh vegetables are not readily available in remote mountain villages during winter.",
+            "answer": "readily",
+            "ko": "외딴 산골 마을에서는 겨울에 신선한 채소를 쉽게 구할 수 없다.",
+            "ko_hl": "쉽게"
+          },
+          {
+            "en": "Copper readily conducts electricity, which makes it ideal for wiring.",
+            "answer": "readily",
+            "ko": "구리는 전기를 잘 전도해서 배선에 이상적이다.",
+            "ko_hl": "잘"
+          },
+          {
+            "en": "The data are readily accessible through the university's online archive.",
+            "answer": "readily",
+            "ko": "그 자료는 대학의 온라인 기록 보관소를 통해 손쉽게 이용할 수 있다.",
+            "ko_hl": "손쉽게"
+          },
+          {
+            "en": "Young children readily pick up the accent of the people around them.",
+            "answer": "readily",
+            "ko": "어린아이는 주변 사람들의 억양을 쉽게 익힌다.",
+            "ko_hl": "쉽게"
+          },
+          {
+            "en": "These early tools were made from materials that were readily found nearby.",
+            "answer": "readily",
+            "ko": "이 초기 도구들은 근처에서 손쉽게 발견되는 재료로 만들어졌다.",
+            "ko_hl": "손쉽게"
+          }
+        ]
+      },
+      {
+        "key": "willingly",
+        "ko": "선뜻, 기꺼이",
+        "gloss": "quickly and without hesitation or unwillingness",
+        "examples": [
+          {
+            "en": "The professor readily agreed to extend the deadline after the power outage.",
+            "answer": "readily",
+            "ko": "정전 사태 후 교수는 마감 기한 연장에 선뜻 동의했다.",
+            "ko_hl": "선뜻"
+          },
+          {
+            "en": "She readily admitted that her first hypothesis had been wrong.",
+            "answer": "readily",
+            "ko": "그녀는 자신의 첫 가설이 틀렸다는 것을 순순히 인정했다.",
+            "ko_hl": "순순히"
+          },
+          {
+            "en": "Most volunteers readily accepted the extra shifts during the festival.",
+            "answer": "readily",
+            "ko": "대부분의 자원봉사자는 축제 기간의 추가 근무를 기꺼이 받아들였다.",
+            "ko_hl": "기꺼이"
+          },
+          {
+            "en": "Local farmers readily shared their knowledge with the visiting botanists.",
+            "answer": "readily",
+            "ko": "지역 농부들은 방문한 식물학자들과 자신들의 지식을 기꺼이 나누었다.",
+            "ko_hl": "기꺼이"
+          },
+          {
+            "en": "He readily offered to drive his neighbor to the hospital.",
+            "answer": "readily",
+            "ko": "그는 이웃을 병원까지 태워 주겠다고 선뜻 나섰다.",
+            "ko_hl": "선뜻"
+          },
+          {
+            "en": "People readily trust information that confirms what they already believe.",
+            "answer": "readily",
+            "ko": "사람들은 이미 믿고 있는 것을 확인해 주는 정보를 선뜻 신뢰한다.",
+            "ko_hl": "선뜻"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "observer",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "watcher",
+        "ko": "관찰자, 목격자",
+        "gloss": "a person who watches or notices something",
+        "examples": [
+          {
+            "en": "To a casual observer, the two species of beetle look almost identical.",
+            "answer": "observer",
+            "ko": "무심한 관찰자에게는 그 두 종의 딱정벌레가 거의 똑같아 보인다.",
+            "ko_hl": "관찰자에게는"
+          },
+          {
+            "en": "Trained observers counted the birds at each site at dawn.",
+            "answer": "observers",
+            "ko": "훈련된 관찰자들이 새벽에 각 지점의 새를 셌다.",
+            "ko_hl": "관찰자들이"
+          },
+          {
+            "en": "An observer on the ground would have seen the comet as a bright streak of light.",
+            "answer": "observer",
+            "ko": "지상의 관찰자라면 그 혜성을 밝은 빛줄기로 보았을 것이다.",
+            "ko_hl": "관찰자라면"
+          },
+          {
+            "en": "In relativity, the measured time depends on the motion of the observer.",
+            "answer": "observer",
+            "ko": "상대성 이론에서 측정되는 시간은 관찰자의 운동에 따라 달라진다.",
+            "ko_hl": "관찰자의"
+          },
+          {
+            "en": "Several observers reported hearing a loud noise before the bridge collapsed.",
+            "answer": "observers",
+            "ko": "여러 목격자가 다리가 무너지기 전에 큰 소리를 들었다고 진술했다.",
+            "ko_hl": "목격자가"
+          },
+          {
+            "en": "The teacher sat at the back as a silent observer during the student debate.",
+            "answer": "observer",
+            "ko": "학생 토론 중 그 교사는 조용한 참관자로서 뒤쪽에 앉아 있었다.",
+            "ko_hl": "참관자로서"
+          }
+        ]
+      },
+      {
+        "key": "monitor",
+        "ko": "(회의 등의) 참관인, 옵서버",
+        "gloss": "a person sent to attend an event officially and report on it without taking part",
+        "examples": [
+          {
+            "en": "The conference allowed two observers from each member organization to attend the sessions.",
+            "answer": "observers",
+            "ko": "그 회의는 각 회원 단체에서 참관인 두 명이 회의에 참석하도록 허용했다.",
+            "ko_hl": "참관인"
+          },
+          {
+            "en": "Independent observers were invited to monitor the counting of the votes in the student union.",
+            "answer": "observers",
+            "ko": "학생회 개표를 감시하도록 독립적인 참관인들이 초청되었다.",
+            "ko_hl": "참관인들이"
+          },
+          {
+            "en": "The country holds observer status in the regional trade organization but cannot vote.",
+            "answer": "observer",
+            "ko": "그 나라는 지역 무역 기구에서 옵서버 지위를 갖고 있지만 투표할 수는 없다.",
+            "ko_hl": "옵서버"
+          },
+          {
+            "en": "An observer from the funding agency sat in on the project review meeting.",
+            "answer": "observer",
+            "ko": "연구비 지원 기관의 참관인이 프로젝트 검토 회의에 참석했다.",
+            "ko_hl": "참관인이"
+          },
+          {
+            "en": "International observers reported that the ceasefire had largely held.",
+            "answer": "observers",
+            "ko": "국제 감시단은 휴전이 대체로 유지되었다고 보고했다.",
+            "ko_hl": "감시단은"
+          },
+          {
+            "en": "Observers from neighboring schools attended the exam to confirm it was fair.",
+            "answer": "Observers",
+            "ko": "이웃 학교의 참관인들이 시험이 공정한지 확인하기 위해 참석했다.",
+            "ko_hl": "참관인들이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inhibition",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "self-restraint",
+        "ko": "(심리적) 억제, 거리낌",
+        "gloss": "a feeling of embarrassment or worry that stops you from acting naturally",
+        "examples": [
+          {
+            "en": "Acting classes help shy students lose their inhibitions on stage.",
+            "answer": "inhibitions",
+            "ko": "연기 수업은 수줍은 학생들이 무대에서 거리낌을 떨치도록 돕는다.",
+            "ko_hl": "거리낌을"
+          },
+          {
+            "en": "Young children speak a new language with little inhibition, so they practice more.",
+            "answer": "inhibition",
+            "ko": "어린아이는 거리낌 없이 새 언어를 말하기 때문에 더 많이 연습한다.",
+            "ko_hl": "거리낌"
+          },
+          {
+            "en": "Alcohol lowers inhibitions and can lead people to take foolish risks.",
+            "answer": "inhibitions",
+            "ko": "알코올은 자제력을 떨어뜨려 사람들이 어리석은 위험을 무릅쓰게 할 수 있다.",
+            "ko_hl": "자제력을"
+          },
+          {
+            "en": "Dancing in a dark room, she felt free of her usual inhibitions.",
+            "answer": "inhibitions",
+            "ko": "어두운 방에서 춤을 추며 그녀는 평소의 망설임에서 벗어난 기분을 느꼈다.",
+            "ko_hl": "망설임에서"
+          },
+          {
+            "en": "Social inhibition makes some people avoid asking questions in large lectures.",
+            "answer": "inhibition",
+            "ko": "사회적 위축 때문에 어떤 사람들은 대형 강의에서 질문하기를 피한다.",
+            "ko_hl": "위축"
+          },
+          {
+            "en": "The artist painted without inhibition, mixing colors that others considered clashing.",
+            "answer": "inhibition",
+            "ko": "그 화가는 남들이 어울리지 않는다고 여기는 색을 섞으며 거침없이 그림을 그렸다.",
+            "ko_hl": "거침없이"
+          }
+        ]
+      },
+      {
+        "key": "blocking",
+        "ko": "(작용·성장의) 억제, 저해",
+        "gloss": "the process of slowing or preventing a biological or chemical activity",
+        "examples": [
+          {
+            "en": "The drug works through inhibition of an enzyme that the virus needs to copy itself.",
+            "answer": "inhibition",
+            "ko": "그 약은 바이러스가 자기 복제에 필요로 하는 효소를 억제하는 방식으로 작용한다.",
+            "ko_hl": "억제하는"
+          },
+          {
+            "en": "Cold temperatures cause inhibition of bacterial growth in stored food.",
+            "answer": "inhibition",
+            "ko": "낮은 온도는 저장 식품 속 세균 증식의 억제를 일으킨다.",
+            "ko_hl": "억제를"
+          },
+          {
+            "en": "Shade from taller trees results in the inhibition of seedling growth below.",
+            "answer": "inhibition",
+            "ko": "더 큰 나무의 그늘은 그 아래 묘목 성장의 저해로 이어진다.",
+            "ko_hl": "저해로"
+          },
+          {
+            "en": "Researchers observed strong inhibition of the reaction when salt was added.",
+            "answer": "inhibition",
+            "ko": "연구자들은 소금을 넣었을 때 반응이 강하게 억제되는 것을 관찰했다.",
+            "ko_hl": "억제되는"
+          },
+          {
+            "en": "Feedback inhibition stops a cell from producing more of a substance than it needs.",
+            "answer": "inhibition",
+            "ko": "되먹임 억제는 세포가 필요 이상으로 어떤 물질을 만들지 못하게 한다.",
+            "ko_hl": "억제는"
+          },
+          {
+            "en": "Some plants release chemicals that cause inhibition of germination in nearby seeds.",
+            "answer": "inhibition",
+            "ko": "어떤 식물은 주변 씨앗의 발아를 저해하는 화학 물질을 내보낸다.",
+            "ko_hl": "저해하는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "questionnaire",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "survey-form",
+        "ko": "설문지, 질문지",
+        "gloss": "a written set of questions given to many people to collect information",
+        "examples": [
+          {
+            "en": "Participants completed a short questionnaire about their sleep habits.",
+            "answer": "questionnaire",
+            "ko": "참가자들은 수면 습관에 관한 짧은 설문지를 작성했다.",
+            "ko_hl": "설문지를"
+          },
+          {
+            "en": "The questionnaire was translated into four languages for the international study.",
+            "answer": "questionnaire",
+            "ko": "그 설문지는 국제 연구를 위해 네 개 언어로 번역되었다.",
+            "ko_hl": "설문지는"
+          },
+          {
+            "en": "Nearly half of the questionnaires were returned incomplete.",
+            "answer": "questionnaires",
+            "ko": "설문지의 거의 절반이 미완성 상태로 회수되었다.",
+            "ko_hl": "설문지의"
+          },
+          {
+            "en": "Patients fill out a health questionnaire before their first appointment.",
+            "answer": "questionnaire",
+            "ko": "환자들은 첫 진료 전에 건강 문진표를 작성한다.",
+            "ko_hl": "문진표를"
+          },
+          {
+            "en": "The museum used an online questionnaire to learn what visitors enjoyed most.",
+            "answer": "questionnaire",
+            "ko": "박물관은 방문객이 무엇을 가장 즐겼는지 알기 위해 온라인 설문지를 활용했다.",
+            "ko_hl": "설문지를"
+          },
+          {
+            "en": "A well-designed questionnaire avoids questions that push people toward a particular answer.",
+            "answer": "questionnaire",
+            "ko": "잘 설계된 질문지는 사람들을 특정 답으로 유도하는 질문을 피한다.",
+            "ko_hl": "질문지는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "generalization",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "broad-statement",
+        "ko": "일반화, 일반론",
+        "gloss": "a general statement or conclusion based on limited facts or examples",
+        "examples": [
+          {
+            "en": "It is a generalization to say that all teenagers dislike reading.",
+            "answer": "generalization",
+            "ko": "모든 십대가 독서를 싫어한다고 말하는 것은 일반화이다.",
+            "ko_hl": "일반화이다"
+          },
+          {
+            "en": "Scientists avoid broad generalizations when their sample is small.",
+            "answer": "generalizations",
+            "ko": "과학자들은 표본이 작을 때 폭넓은 일반화를 피한다.",
+            "ko_hl": "일반화를"
+          },
+          {
+            "en": "His essay relied on sweeping generalizations rather than specific evidence.",
+            "answer": "generalizations",
+            "ko": "그의 에세이는 구체적인 증거보다 지나친 일반론에 의존했다.",
+            "ko_hl": "일반론에"
+          },
+          {
+            "en": "Darwin's generalization about natural selection came from years of careful observation.",
+            "answer": "generalization",
+            "ko": "자연 선택에 관한 다윈의 일반화는 수년간의 세심한 관찰에서 나왔다.",
+            "ko_hl": "일반화는"
+          },
+          {
+            "en": "Stereotypes are harmful generalizations about whole groups of people.",
+            "answer": "generalizations",
+            "ko": "고정관념은 집단 전체에 대한 해로운 일반화이다.",
+            "ko_hl": "일반화이다"
+          },
+          {
+            "en": "Children learn grammar partly through generalization, which explains errors like \"goed.\"",
+            "answer": "generalization",
+            "ko": "아이들은 부분적으로 일반화를 통해 문법을 배우는데, 이것이 'goed' 같은 오류를 설명해 준다.",
+            "ko_hl": "일반화를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "qualitative",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "non-numerical",
+        "ko": "질적인, 정성적인",
+        "gloss": "relating to qualities or characteristics rather than to numbers or amounts",
+        "examples": [
+          {
+            "en": "The researchers conducted qualitative interviews to understand how students felt about online classes.",
+            "answer": "qualitative",
+            "ko": "연구자들은 학생들이 온라인 수업을 어떻게 느끼는지 이해하기 위해 질적 인터뷰를 실시했다.",
+            "ko_hl": "질적"
+          },
+          {
+            "en": "Qualitative data such as diaries can reveal motives that surveys miss.",
+            "answer": "Qualitative",
+            "ko": "일기 같은 질적 자료는 설문 조사가 놓치는 동기를 드러낼 수 있다.",
+            "ko_hl": "질적"
+          },
+          {
+            "en": "A qualitative test showed that the sample contained iron, but not how much.",
+            "answer": "qualitative",
+            "ko": "정성 검사로 시료에 철이 들어 있다는 것은 알았지만 양은 알지 못했다.",
+            "ko_hl": "정성"
+          },
+          {
+            "en": "There is a qualitative difference between memorizing facts and truly understanding them.",
+            "answer": "qualitative",
+            "ko": "사실을 암기하는 것과 진정으로 이해하는 것 사이에는 질적인 차이가 있다.",
+            "ko_hl": "질적인"
+          },
+          {
+            "en": "The historian combined qualitative sources, like letters, with census statistics.",
+            "answer": "qualitative",
+            "ko": "그 역사가는 편지 같은 질적 자료를 인구 조사 통계와 결합했다.",
+            "ko_hl": "질적"
+          },
+          {
+            "en": "Early weather reports were largely qualitative, describing skies as fair or stormy.",
+            "answer": "qualitative",
+            "ko": "초기 일기 예보는 하늘을 맑음이나 폭풍으로 묘사하는 등 대체로 정성적이었다.",
+            "ko_hl": "정성적이었다"
+          }
+        ]
+      }
+    ]
+  }
+]
