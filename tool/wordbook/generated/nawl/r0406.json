@@ -372,5 +372,698 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "lung",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "organ",
+        "ko": "폐, 허파",
+        "gloss": "one of the two organs in the chest used for breathing",
+        "examples": [
+          {
+            "en": "Air travels down the windpipe and fills the tiny sacs of the lungs.",
+            "answer": "lungs",
+            "ko": "공기는 기관을 따라 내려가 폐의 작은 주머니들을 채운다.",
+            "ko_hl": "폐의"
+          },
+          {
+            "en": "Whales must surface regularly because they breathe air with lungs, not gills.",
+            "answer": "lungs",
+            "ko": "고래는 아가미가 아니라 허파로 공기를 호흡하기 때문에 주기적으로 수면에 올라와야 한다.",
+            "ko_hl": "허파로"
+          },
+          {
+            "en": "Long exposure to coal dust can permanently damage a miner's lungs.",
+            "answer": "lungs",
+            "ko": "석탄 가루에 오래 노출되면 광부의 폐가 영구적으로 손상될 수 있다.",
+            "ko_hl": "폐가"
+          },
+          {
+            "en": "The doctor listened to her lungs with a stethoscope during the checkup.",
+            "answer": "lungs",
+            "ko": "의사는 검진 중에 청진기로 그녀의 폐 소리를 들었다.",
+            "ko_hl": "폐 소리를"
+          },
+          {
+            "en": "Swimming strengthens the lungs and improves overall endurance.",
+            "answer": "lungs",
+            "ko": "수영은 폐를 튼튼하게 하고 전반적인 지구력을 높인다.",
+            "ko_hl": "폐를"
+          },
+          {
+            "en": "Frogs absorb oxygen through their skin as well as through a simple lung.",
+            "answer": "lung",
+            "ko": "개구리는 단순한 허파뿐 아니라 피부로도 산소를 흡수한다.",
+            "ko_hl": "허파"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "productive",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "achieving-much",
+        "ko": "생산적인, 성과가 많은",
+        "gloss": "achieving or producing a lot of useful results",
+        "examples": [
+          {
+            "en": "The meeting was short but productive, and we agreed on a clear plan.",
+            "answer": "productive",
+            "ko": "회의는 짧았지만 생산적이었고 우리는 분명한 계획에 합의했다.",
+            "ko_hl": "생산적이었고"
+          },
+          {
+            "en": "Many students feel most productive in the early morning before classes begin.",
+            "answer": "productive",
+            "ko": "많은 학생은 수업이 시작되기 전 이른 아침에 가장 능률이 오른다고 느낀다.",
+            "ko_hl": "능률이 오른다고"
+          },
+          {
+            "en": "Taking short breaks can make workers more productive over a long day.",
+            "answer": "productive",
+            "ko": "짧은 휴식은 긴 하루 동안 노동자를 더 생산적으로 만들 수 있다.",
+            "ko_hl": "생산적으로"
+          },
+          {
+            "en": "The composer had an especially productive decade, writing nine symphonies.",
+            "answer": "productive",
+            "ko": "그 작곡가는 교향곡 아홉 곡을 쓰며 특히 성과가 많은 10년을 보냈다.",
+            "ko_hl": "성과가 많은"
+          },
+          {
+            "en": "A productive discussion requires everyone to listen as well as speak.",
+            "answer": "productive",
+            "ko": "생산적인 토론을 하려면 모두가 말할 뿐 아니라 들어야 한다.",
+            "ko_hl": "생산적인"
+          },
+          {
+            "en": "Arguing about blame is rarely productive when a project has already failed.",
+            "answer": "productive",
+            "ko": "프로젝트가 이미 실패했을 때 책임을 따지는 것은 좀처럼 득이 되지 않는다.",
+            "ko_hl": "득이 되지"
+          }
+        ]
+      },
+      {
+        "key": "fertile",
+        "ko": "(토지 등이) 생산력이 높은, 비옥한",
+        "gloss": "producing large amounts of crops or goods",
+        "examples": [
+          {
+            "en": "The river valley contains some of the most productive farmland in the country.",
+            "answer": "productive",
+            "ko": "그 강 유역에는 나라에서 가장 비옥한 농지 일부가 있다.",
+            "ko_hl": "비옥한"
+          },
+          {
+            "en": "Cold, nutrient-rich currents make these coastal waters highly productive fishing grounds.",
+            "answer": "productive",
+            "ko": "차갑고 영양분이 풍부한 해류 덕분에 이 연안은 생산력이 매우 높은 어장이 된다.",
+            "ko_hl": "생산력이 매우 높은"
+          },
+          {
+            "en": "Volcanic ash eventually turns into productive soil for coffee and fruit trees.",
+            "answer": "productive",
+            "ko": "화산재는 결국 커피나무와 과일나무가 잘 자라는 기름진 흙이 된다.",
+            "ko_hl": "기름진"
+          },
+          {
+            "en": "The old mine was productive for decades before its copper ran out.",
+            "answer": "productive",
+            "ko": "그 오래된 광산은 구리가 바닥나기 전까지 수십 년 동안 산출량이 많았다.",
+            "ko_hl": "산출량이 많았다"
+          },
+          {
+            "en": "Wetlands are among the most biologically productive ecosystems on Earth.",
+            "answer": "productive",
+            "ko": "습지는 지구에서 생물학적 생산성이 가장 높은 생태계에 속한다.",
+            "ko_hl": "생산성이 가장 높은"
+          },
+          {
+            "en": "Crop rotation keeps fields productive without heavy use of fertilizer.",
+            "answer": "productive",
+            "ko": "돌려짓기는 비료를 많이 쓰지 않고도 밭의 생산력을 유지해 준다.",
+            "ko_hl": "생산력을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "decay",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "rot",
+        "ko": "썩다, 부패하다, 붕괴하다",
+        "gloss": "to break down slowly through natural processes",
+        "examples": [
+          {
+            "en": "Fallen leaves decay on the forest floor and return nutrients to the soil.",
+            "answer": "decay",
+            "ko": "떨어진 잎은 숲 바닥에서 썩어 흙에 양분을 돌려준다.",
+            "ko_hl": "썩어"
+          },
+          {
+            "en": "Sugar feeds bacteria that cause teeth to decay over time.",
+            "answer": "decay",
+            "ko": "설탕은 시간이 지나며 이를 썩게 하는 세균의 먹이가 된다.",
+            "ko_hl": "썩게"
+          },
+          {
+            "en": "The wooden pier had decayed so badly that it was closed to the public.",
+            "answer": "decayed",
+            "ko": "나무 부두가 너무 심하게 썩어서 일반인 출입이 금지되었다.",
+            "ko_hl": "썩어서"
+          },
+          {
+            "en": "Radioactive elements decay into more stable forms at predictable rates.",
+            "answer": "decay",
+            "ko": "방사성 원소는 예측 가능한 속도로 더 안정한 형태로 붕괴한다.",
+            "ko_hl": "붕괴한다"
+          },
+          {
+            "en": "Archaeologists found few textiles because cloth decays quickly in wet ground.",
+            "answer": "decays",
+            "ko": "천은 젖은 땅에서 빨리 부패하기 때문에 고고학자들은 직물을 거의 찾지 못했다.",
+            "ko_hl": "부패하기"
+          },
+          {
+            "en": "Decaying fruit attracts flies and gives off a strong sour smell.",
+            "answer": "Decaying",
+            "ko": "썩어 가는 과일은 파리를 꾀고 강한 시큼한 냄새를 풍긴다.",
+            "ko_hl": "썩어 가는"
+          }
+        ]
+      },
+      {
+        "key": "decline",
+        "ko": "쇠퇴하다, 낡아 허물어지다",
+        "gloss": "to become gradually weaker or worse in condition",
+        "examples": [
+          {
+            "en": "The once grand theater decayed after the town's factories closed.",
+            "answer": "decayed",
+            "ko": "마을의 공장들이 문을 닫은 뒤 한때 웅장했던 극장은 쇠락했다.",
+            "ko_hl": "쇠락했다"
+          },
+          {
+            "en": "Without maintenance, the city's bridges and roads began to decay.",
+            "answer": "decay",
+            "ko": "유지 보수를 하지 않자 도시의 다리와 도로가 낡아 허물어지기 시작했다.",
+            "ko_hl": "낡아 허물어지기"
+          },
+          {
+            "en": "Historians debate why the ancient trading cities slowly decayed.",
+            "answer": "decayed",
+            "ko": "역사학자들은 고대 무역 도시들이 왜 서서히 쇠퇴했는지 논쟁한다.",
+            "ko_hl": "쇠퇴했는지"
+          },
+          {
+            "en": "Memories of the event decayed as the years went by.",
+            "answer": "decayed",
+            "ko": "세월이 흐르면서 그 사건에 대한 기억은 희미해졌다.",
+            "ko_hl": "희미해졌다"
+          },
+          {
+            "en": "The decaying neighborhood was revived when young artists moved in.",
+            "answer": "decaying",
+            "ko": "쇠락해 가던 동네는 젊은 예술가들이 이사 오면서 되살아났다.",
+            "ko_hl": "쇠락해 가던"
+          },
+          {
+            "en": "Social ties in the village decayed as families moved to distant cities.",
+            "answer": "decayed",
+            "ko": "가족들이 먼 도시로 떠나면서 마을의 사회적 유대는 약해졌다.",
+            "ko_hl": "약해졌다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "conscious",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "aware",
+        "ko": "의식하는, 알고 있는",
+        "gloss": "noticing or knowing about something",
+        "examples": [
+          {
+            "en": "She was conscious of the audience watching her every move on stage.",
+            "answer": "conscious",
+            "ko": "그녀는 무대 위에서 관객이 자신의 모든 동작을 지켜보고 있음을 의식했다.",
+            "ko_hl": "의식했다"
+          },
+          {
+            "en": "Shoppers are becoming more conscious of the environmental cost of packaging.",
+            "answer": "conscious",
+            "ko": "소비자들은 포장의 환경적 비용을 점점 더 의식하고 있다.",
+            "ko_hl": "의식하고"
+          },
+          {
+            "en": "He was conscious that his accent sometimes made him hard to understand.",
+            "answer": "conscious",
+            "ko": "그는 자신의 억양 때문에 가끔 알아듣기 어렵다는 것을 알고 있었다.",
+            "ko_hl": "알고 있었다"
+          },
+          {
+            "en": "Health-conscious students often choose the salad bar in the cafeteria.",
+            "answer": "conscious",
+            "ko": "건강을 신경 쓰는 학생들은 구내식당에서 흔히 샐러드 바를 고른다.",
+            "ko_hl": "신경 쓰는"
+          },
+          {
+            "en": "Teachers should be conscious of how much homework they assign each week.",
+            "answer": "conscious",
+            "ko": "교사는 매주 내 주는 숙제의 양을 의식해야 한다.",
+            "ko_hl": "의식해야"
+          },
+          {
+            "en": "Becoming conscious of a bad habit is the first step toward changing it.",
+            "answer": "conscious",
+            "ko": "나쁜 습관을 자각하는 것이 그것을 바꾸는 첫걸음이다.",
+            "ko_hl": "자각하는"
+          }
+        ]
+      },
+      {
+        "key": "awake",
+        "ko": "의식이 있는, 깨어 있는",
+        "gloss": "awake and able to see, hear and think",
+        "examples": [
+          {
+            "en": "The patient remained conscious throughout the minor operation on his hand.",
+            "answer": "conscious",
+            "ko": "환자는 손의 간단한 수술 내내 의식이 있었다.",
+            "ko_hl": "의식이 있었다"
+          },
+          {
+            "en": "After the fall, the climber was conscious but unable to move his leg.",
+            "answer": "conscious",
+            "ko": "추락 후 등반가는 의식은 있었지만 다리를 움직일 수 없었다.",
+            "ko_hl": "의식은 있었지만"
+          },
+          {
+            "en": "Doctors check whether an injured person is conscious before moving them.",
+            "answer": "conscious",
+            "ko": "의사는 다친 사람을 옮기기 전에 그 사람이 의식이 있는지 확인한다.",
+            "ko_hl": "의식이 있는지"
+          },
+          {
+            "en": "Some animals sleep with half the brain while the other half stays conscious.",
+            "answer": "conscious",
+            "ko": "어떤 동물은 뇌의 절반으로 자고 나머지 절반은 깨어 있다.",
+            "ko_hl": "깨어 있다"
+          },
+          {
+            "en": "She was barely conscious when the paramedics arrived at the scene.",
+            "answer": "conscious",
+            "ko": "구급대원이 현장에 도착했을 때 그녀는 겨우 의식이 붙어 있었다.",
+            "ko_hl": "의식이 붙어 있었다"
+          },
+          {
+            "en": "Anesthesia ensures that patients are not conscious during major surgery.",
+            "answer": "conscious",
+            "ko": "마취는 큰 수술 동안 환자가 의식이 없도록 해 준다.",
+            "ko_hl": "의식이 없도록"
+          }
+        ]
+      },
+      {
+        "key": "deliberate",
+        "ko": "의도적인, 의식적인",
+        "gloss": "done with intention and awareness",
+        "examples": [
+          {
+            "en": "She made a conscious effort to speak more slowly during her presentation.",
+            "answer": "conscious",
+            "ko": "그녀는 발표하는 동안 더 천천히 말하려고 의식적으로 노력했다.",
+            "ko_hl": "의식적으로"
+          },
+          {
+            "en": "Choosing a simple palette was a conscious decision by the painter.",
+            "answer": "conscious",
+            "ko": "단순한 색조를 고른 것은 화가의 의도적인 결정이었다.",
+            "ko_hl": "의도적인"
+          },
+          {
+            "en": "Most of our daily actions are habits rather than conscious choices.",
+            "answer": "conscious",
+            "ko": "우리의 일상 행동 대부분은 의식적인 선택이라기보다 습관이다.",
+            "ko_hl": "의식적인"
+          },
+          {
+            "en": "The architects made a conscious attempt to blend the library into the hillside.",
+            "answer": "conscious",
+            "ko": "건축가들은 도서관을 언덕과 어우러지게 하려고 의도적으로 시도했다.",
+            "ko_hl": "의도적으로"
+          },
+          {
+            "en": "It takes conscious practice to replace an old typing habit with a better one.",
+            "answer": "conscious",
+            "ko": "오래된 타자 습관을 더 나은 것으로 바꾸려면 의식적인 연습이 필요하다.",
+            "ko_hl": "의식적인"
+          },
+          {
+            "en": "The company's shift toward local suppliers was a conscious strategy, not an accident.",
+            "answer": "conscious",
+            "ko": "회사가 지역 공급업체로 전환한 것은 우연이 아니라 의도된 전략이었다.",
+            "ko_hl": "의도된"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "thickness",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "depth",
+        "ko": "두께, 굵기",
+        "gloss": "the distance between the two sides of something",
+        "examples": [
+          {
+            "en": "The thickness of the ice must be measured before anyone skates on the lake.",
+            "answer": "thickness",
+            "ko": "누구든 호수에서 스케이트를 타기 전에 얼음 두께를 재야 한다.",
+            "ko_hl": "두께를"
+          },
+          {
+            "en": "Tree rings vary in thickness depending on how much rain fell each year.",
+            "answer": "thickness",
+            "ko": "나이테는 해마다 내린 비의 양에 따라 두께가 다르다.",
+            "ko_hl": "두께가"
+          },
+          {
+            "en": "The wall has a thickness of nearly two meters at its base.",
+            "answer": "thickness",
+            "ko": "그 성벽은 밑부분 두께가 거의 2미터에 이른다.",
+            "ko_hl": "두께가"
+          },
+          {
+            "en": "Scientists track changes in the thickness of the ozone layer every year.",
+            "answer": "thickness",
+            "ko": "과학자들은 매년 오존층 두께의 변화를 추적한다.",
+            "ko_hl": "두께의"
+          },
+          {
+            "en": "Adjust the thickness of the line in the drawing program to make it bolder.",
+            "answer": "thickness",
+            "ko": "선을 더 굵게 하려면 그림 프로그램에서 선의 굵기를 조절하라.",
+            "ko_hl": "굵기를"
+          },
+          {
+            "en": "The pages of the old book differ in thickness because they were made by hand.",
+            "answer": "thickness",
+            "ko": "그 옛 책의 종이는 손으로 만들어져 두께가 제각각이다.",
+            "ko_hl": "두께가"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "transmit",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "send-signal",
+        "ko": "(신호·정보를) 전송하다, 송신하다",
+        "gloss": "to send electronic signals or information from one place to another",
+        "examples": [
+          {
+            "en": "The satellite transmits images of the storm to stations on the ground.",
+            "answer": "transmits",
+            "ko": "인공위성은 폭풍 영상을 지상 기지국에 전송한다.",
+            "ko_hl": "전송한다"
+          },
+          {
+            "en": "Radio towers transmit signals that can travel hundreds of kilometers.",
+            "answer": "transmit",
+            "ko": "전파탑은 수백 킬로미터를 이동할 수 있는 신호를 송신한다.",
+            "ko_hl": "송신한다"
+          },
+          {
+            "en": "The sensors transmitted temperature data every ten minutes during the experiment.",
+            "answer": "transmitted",
+            "ko": "실험 동안 센서는 10분마다 온도 데이터를 보냈다.",
+            "ko_hl": "보냈다"
+          },
+          {
+            "en": "Fiber-optic cables transmit information as pulses of light.",
+            "answer": "transmit",
+            "ko": "광섬유 케이블은 정보를 빛의 펄스 형태로 전달한다.",
+            "ko_hl": "전달한다"
+          },
+          {
+            "en": "The lecture was transmitted live to students at three other campuses.",
+            "answer": "transmitted",
+            "ko": "그 강의는 다른 세 캠퍼스의 학생들에게 실시간으로 송출되었다.",
+            "ko_hl": "송출되었다"
+          },
+          {
+            "en": "A tiny chip in the collar transmits the dog's location to its owner's phone.",
+            "answer": "transmits",
+            "ko": "목걸이 속 작은 칩이 개의 위치를 주인의 휴대폰으로 전송한다.",
+            "ko_hl": "전송한다"
+          }
+        ]
+      },
+      {
+        "key": "spread",
+        "ko": "(병을) 옮기다, 전염시키다",
+        "gloss": "to pass a disease from one person or animal to another",
+        "examples": [
+          {
+            "en": "Mosquitoes transmit malaria when they bite and feed on human blood.",
+            "answer": "transmit",
+            "ko": "모기는 사람을 물어 피를 빨 때 말라리아를 옮긴다.",
+            "ko_hl": "옮긴다"
+          },
+          {
+            "en": "The virus is transmitted mainly through droplets from coughs and sneezes.",
+            "answer": "transmitted",
+            "ko": "그 바이러스는 주로 기침과 재채기 비말을 통해 전염된다.",
+            "ko_hl": "전염된다"
+          },
+          {
+            "en": "Washing hands reduces the chance of transmitting germs to others.",
+            "answer": "transmitting",
+            "ko": "손을 씻으면 다른 사람에게 병균을 옮길 가능성이 줄어든다.",
+            "ko_hl": "옮길"
+          },
+          {
+            "en": "Some diseases can be transmitted from animals to humans through contaminated water.",
+            "answer": "transmitted",
+            "ko": "어떤 질병은 오염된 물을 통해 동물에서 사람으로 전파될 수 있다.",
+            "ko_hl": "전파될"
+          },
+          {
+            "en": "Ticks transmit several infections to deer, pets and hikers.",
+            "answer": "transmit",
+            "ko": "진드기는 사슴, 반려동물, 등산객에게 여러 감염병을 옮긴다.",
+            "ko_hl": "옮긴다"
+          },
+          {
+            "en": "Researchers are studying how the fungus is transmitted between frog populations.",
+            "answer": "transmitted",
+            "ko": "연구자들은 그 곰팡이가 개구리 개체군 사이에서 어떻게 전염되는지 연구하고 있다.",
+            "ko_hl": "전염되는지"
+          }
+        ]
+      },
+      {
+        "key": "pass-on",
+        "ko": "(지식·가치 등을) 전하다, 물려주다",
+        "gloss": "to pass knowledge, ideas or traits to other people or generations",
+        "examples": [
+          {
+            "en": "Folk songs transmit a community's history from one generation to the next.",
+            "answer": "transmit",
+            "ko": "민요는 한 공동체의 역사를 다음 세대로 전한다.",
+            "ko_hl": "전한다"
+          },
+          {
+            "en": "Parents transmit many of their values to their children without realizing it.",
+            "answer": "transmit",
+            "ko": "부모는 자신도 모르게 많은 가치관을 자녀에게 물려준다.",
+            "ko_hl": "물려준다"
+          },
+          {
+            "en": "Before writing, knowledge was transmitted orally through stories and poems.",
+            "answer": "transmitted",
+            "ko": "문자가 생기기 전에 지식은 이야기와 시를 통해 구전되었다.",
+            "ko_hl": "구전되었다"
+          },
+          {
+            "en": "Genes transmit physical traits such as eye color from parents to offspring.",
+            "answer": "transmit",
+            "ko": "유전자는 눈 색깔 같은 신체적 특징을 부모에게서 자손으로 전달한다.",
+            "ko_hl": "전달한다"
+          },
+          {
+            "en": "Master craftsmen transmitted their techniques to apprentices over many years.",
+            "answer": "transmitted",
+            "ko": "장인들은 여러 해에 걸쳐 도제에게 기술을 전수했다.",
+            "ko_hl": "전수했다"
+          },
+          {
+            "en": "Good teachers transmit their enthusiasm for a subject to their students.",
+            "answer": "transmit",
+            "ko": "좋은 교사는 과목에 대한 열정을 학생들에게 전해 준다.",
+            "ko_hl": "전해 준다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "conceive",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "imagine",
+        "ko": "생각해 내다, 상상하다, 구상하다",
+        "gloss": "to form an idea or plan in the mind",
+        "examples": [
+          {
+            "en": "The engineer conceived the design for the bridge while sketching on a napkin.",
+            "answer": "conceived",
+            "ko": "그 엔지니어는 냅킨에 스케치를 하다가 다리 설계를 구상했다.",
+            "ko_hl": "구상했다"
+          },
+          {
+            "en": "It is hard to conceive of a world without electricity today.",
+            "answer": "conceive",
+            "ko": "오늘날 전기가 없는 세상은 상상하기 어렵다.",
+            "ko_hl": "상상하기"
+          },
+          {
+            "en": "The festival was conceived as a way to bring neighbors together.",
+            "answer": "conceived",
+            "ko": "그 축제는 이웃을 한데 모으는 방법으로 기획되었다.",
+            "ko_hl": "기획되었다"
+          },
+          {
+            "en": "Ancient astronomers conceived of the Earth as the center of the universe.",
+            "answer": "conceived",
+            "ko": "고대 천문학자들은 지구를 우주의 중심으로 생각했다.",
+            "ko_hl": "생각했다"
+          },
+          {
+            "en": "The novelist conceived the plot during a long train journey across the desert.",
+            "answer": "conceived",
+            "ko": "그 소설가는 사막을 가로지르는 긴 기차 여행 중에 줄거리를 떠올렸다.",
+            "ko_hl": "떠올렸다"
+          },
+          {
+            "en": "Few people could conceive how quickly the new technology would spread.",
+            "answer": "conceive",
+            "ko": "새 기술이 얼마나 빨리 퍼질지 짐작할 수 있었던 사람은 거의 없었다.",
+            "ko_hl": "짐작할"
+          }
+        ]
+      },
+      {
+        "key": "become-pregnant",
+        "ko": "임신하다",
+        "gloss": "to become pregnant",
+        "examples": [
+          {
+            "en": "The couple tried for several years before they were able to conceive.",
+            "answer": "conceive",
+            "ko": "그 부부는 여러 해 노력한 끝에 임신할 수 있었다.",
+            "ko_hl": "임신할"
+          },
+          {
+            "en": "Female pandas can conceive only during a few days each spring.",
+            "answer": "conceive",
+            "ko": "암컷 판다는 매년 봄 며칠 동안만 임신할 수 있다.",
+            "ko_hl": "임신할"
+          },
+          {
+            "en": "Doctors explained the factors that affect a woman's ability to conceive.",
+            "answer": "conceive",
+            "ko": "의사들은 여성의 임신 능력에 영향을 미치는 요인들을 설명했다.",
+            "ko_hl": "임신"
+          },
+          {
+            "en": "She conceived her first child shortly after finishing graduate school.",
+            "answer": "conceived",
+            "ko": "그녀는 대학원을 마친 직후 첫아이를 가졌다.",
+            "ko_hl": "가졌다"
+          },
+          {
+            "en": "Some animals delay development so that young conceived in autumn are born in spring.",
+            "answer": "conceived",
+            "ko": "어떤 동물은 발생을 늦춰 가을에 잉태된 새끼가 봄에 태어나게 한다.",
+            "ko_hl": "잉태된"
+          },
+          {
+            "en": "Stress and poor diet can make it harder for some people to conceive.",
+            "answer": "conceive",
+            "ko": "스트레스와 나쁜 식습관은 어떤 사람들에게 임신을 더 어렵게 만들 수 있다.",
+            "ko_hl": "임신을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "offspring",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "young",
+        "ko": "자손, (동물의) 새끼",
+        "gloss": "the children or young of a person, animal or plant",
+        "examples": [
+          {
+            "en": "Sea turtles lay hundreds of eggs, but few offspring survive to adulthood.",
+            "answer": "offspring",
+            "ko": "바다거북은 알을 수백 개 낳지만 성체까지 살아남는 새끼는 거의 없다.",
+            "ko_hl": "새끼는"
+          },
+          {
+            "en": "Many birds feed their offspring until the chicks are ready to fly.",
+            "answer": "offspring",
+            "ko": "많은 새는 새끼가 날 준비가 될 때까지 먹이를 준다.",
+            "ko_hl": "새끼가"
+          },
+          {
+            "en": "Mendel studied how pea plants passed traits to their offspring.",
+            "answer": "offspring",
+            "ko": "멘델은 완두가 형질을 자손에게 어떻게 물려주는지 연구했다.",
+            "ko_hl": "자손에게"
+          },
+          {
+            "en": "The farmer kept careful records of each cow and its offspring.",
+            "answer": "offspring",
+            "ko": "그 농부는 소 한 마리 한 마리와 그 새끼들을 꼼꼼히 기록했다.",
+            "ko_hl": "새끼들을"
+          },
+          {
+            "en": "Wealthy families often left their estates to their eldest offspring.",
+            "answer": "offspring",
+            "ko": "부유한 가문은 흔히 재산을 맏자식에게 물려주었다.",
+            "ko_hl": "맏자식에게"
+          },
+          {
+            "en": "Animals that produce fewer offspring usually invest more care in each one.",
+            "answer": "offspring",
+            "ko": "자손을 적게 낳는 동물은 대개 한 마리 한 마리에 더 많은 보살핌을 쏟는다.",
+            "ko_hl": "자손을"
+          }
+        ]
+      }
+    ]
   }
 ]

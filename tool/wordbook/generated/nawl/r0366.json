@@ -574,5 +574,293 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "replicate",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "repeat-result",
+    "ko": "(실험·결과를) 재현하다",
+    "gloss": "to repeat a study or experiment and obtain the same results",
+    "examples": [
+     {
+      "en": "Other laboratories failed to replicate the surprising results of the original study.",
+      "answer": "replicate",
+      "ko": "다른 실험실들은 원래 연구의 놀라운 결과를 재현하지 못했다.",
+      "ko_hl": "재현하지"
+     },
+     {
+      "en": "A finding becomes more trustworthy once independent teams have replicated it.",
+      "answer": "replicated",
+      "ko": "독립적인 연구팀들이 재현하고 나면 그 발견은 더 신뢰할 만해진다.",
+      "ko_hl": "재현하고"
+     },
+     {
+      "en": "The psychology students tried to replicate a classic memory experiment for their term project.",
+      "answer": "replicate",
+      "ko": "심리학과 학생들은 학기 프로젝트로 고전적인 기억 실험을 재현해 보려고 했다.",
+      "ko_hl": "재현해"
+     },
+     {
+      "en": "Detailed methods sections allow readers to replicate the procedure step by step.",
+      "answer": "replicate",
+      "ko": "상세한 방법 절은 독자가 그 절차를 단계별로 재현할 수 있게 해 준다.",
+      "ko_hl": "재현할"
+     },
+     {
+      "en": "The effect was replicated in three countries with very different school systems.",
+      "answer": "replicated",
+      "ko": "그 효과는 학교 제도가 매우 다른 세 나라에서 재현되었다.",
+      "ko_hl": "재현되었다"
+     },
+     {
+      "en": "Because the sample was so small, the researchers urged others to replicate their survey.",
+      "answer": "replicate",
+      "ko": "표본이 너무 작았기 때문에 연구자들은 다른 이들에게 그들의 조사를 재현해 달라고 촉구했다.",
+      "ko_hl": "재현해"
+     }
+    ]
+   },
+   {
+    "key": "copy",
+    "ko": "복제하다, 그대로 본뜨다",
+    "gloss": "to make an exact copy of something, or to copy itself",
+    "examples": [
+     {
+      "en": "Before a cell divides, its DNA replicates so that each new cell receives a full copy.",
+      "answer": "replicates",
+      "ko": "세포가 분열하기 전에 DNA가 복제되어 새로운 세포 각각이 완전한 사본을 받는다.",
+      "ko_hl": "복제되어"
+     },
+     {
+      "en": "Viruses cannot replicate on their own and must enter a host cell.",
+      "answer": "replicate",
+      "ko": "바이러스는 스스로 증식할 수 없어 숙주 세포 안으로 들어가야 한다.",
+      "ko_hl": "증식할"
+     },
+     {
+      "en": "The architects replicated the original stone carvings using modern materials.",
+      "answer": "replicated",
+      "ko": "건축가들은 현대적인 재료를 사용해 원래의 석조 조각을 그대로 본떴다.",
+      "ko_hl": "그대로 본떴다"
+     },
+     {
+      "en": "Engineers tried to replicate the structure of a gecko's foot to create a strong adhesive.",
+      "answer": "replicate",
+      "ko": "기술자들은 강력한 접착제를 만들기 위해 도마뱀붙이 발의 구조를 모방하려고 했다.",
+      "ko_hl": "모방하려고"
+     },
+     {
+      "en": "The campus café replicated the layout of a traditional Italian coffee bar.",
+      "answer": "replicated",
+      "ko": "그 캠퍼스 카페는 전통적인 이탈리아식 커피 바의 배치를 그대로 옮겨 왔다.",
+      "ko_hl": "그대로 옮겨 왔다"
+     },
+     {
+      "en": "Software can replicate a database across several servers so data is never lost.",
+      "answer": "replicate",
+      "ko": "소프트웨어는 데이터가 절대 손실되지 않도록 데이터베이스를 여러 서버에 복제할 수 있다.",
+      "ko_hl": "복제할"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "mechanical",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "machine",
+    "ko": "기계의, 기계로 작동하는",
+    "gloss": "relating to or operated by machines or moving parts",
+    "examples": [
+     {
+      "en": "The flight was delayed because of a mechanical problem with one of the engines.",
+      "answer": "mechanical",
+      "ko": "엔진 하나에 기계적 결함이 생겨 비행이 지연되었다.",
+      "ko_hl": "기계적"
+     },
+     {
+      "en": "Mechanical clocks keep time using gears and a swinging pendulum.",
+      "answer": "Mechanical",
+      "ko": "기계식 시계는 톱니바퀴와 흔들리는 진자를 이용해 시간을 잰다.",
+      "ko_hl": "기계식"
+     },
+     {
+      "en": "She is studying mechanical engineering because she enjoys designing engines.",
+      "answer": "mechanical",
+      "ko": "그녀는 엔진 설계를 좋아해서 기계공학을 공부하고 있다.",
+      "ko_hl": "기계공학을"
+     },
+     {
+      "en": "Before electricity, factories used water wheels to drive their mechanical looms.",
+      "answer": "mechanical",
+      "ko": "전기가 들어오기 전 공장들은 기계식 직기를 돌리는 데 물레방아를 사용했다.",
+      "ko_hl": "기계식"
+     },
+     {
+      "en": "Chewing is the mechanical stage of digestion that breaks food into smaller pieces.",
+      "answer": "mechanical",
+      "ko": "씹기는 음식을 더 작은 조각으로 부수는 소화의 기계적 단계다.",
+      "ko_hl": "기계적"
+     },
+     {
+      "en": "The old printing press still works, though its mechanical parts need regular oiling.",
+      "answer": "mechanical",
+      "ko": "그 오래된 인쇄기는 아직 작동하지만 기계 부품에 정기적으로 기름을 쳐야 한다.",
+      "ko_hl": "기계"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "disability",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "impairment",
+    "ko": "장애",
+    "gloss": "a physical or mental condition that limits a person's movements, senses, or activities",
+    "examples": [
+     {
+      "en": "The university offers note-taking support for students with a learning disability.",
+      "answer": "disability",
+      "ko": "그 대학은 학습 장애가 있는 학생들에게 필기 지원을 제공한다.",
+      "ko_hl": "장애"
+     },
+     {
+      "en": "Ramps and elevators make public buildings accessible to people with physical disabilities.",
+      "answer": "disabilities",
+      "ko": "경사로와 엘리베이터는 신체 장애가 있는 사람들이 공공건물을 이용할 수 있게 해 준다.",
+      "ko_hl": "장애"
+     },
+     {
+      "en": "Hearing loss is one of the most common disabilities among older adults.",
+      "answer": "disabilities",
+      "ko": "청력 손실은 노인들 사이에서 가장 흔한 장애 중 하나다.",
+      "ko_hl": "장애"
+     },
+     {
+      "en": "Many museums now offer tactile tours for visitors with visual disabilities.",
+      "answer": "disabilities",
+      "ko": "오늘날 많은 박물관은 시각 장애가 있는 관람객을 위해 촉각 관람을 제공한다.",
+      "ko_hl": "장애"
+     },
+     {
+      "en": "The survey measured how often a disability prevents people from finding work.",
+      "answer": "disability",
+      "ko": "그 조사는 장애가 사람들의 구직을 얼마나 자주 가로막는지 측정했다.",
+      "ko_hl": "장애가"
+     },
+     {
+      "en": "Early therapy can reduce the long-term effects of a speech disability in children.",
+      "answer": "disability",
+      "ko": "조기 치료는 아동의 언어 장애가 미치는 장기적 영향을 줄일 수 있다.",
+      "ko_hl": "장애가"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "cattle",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "cows",
+    "ko": "소, (집합적) 가축 소",
+    "gloss": "cows and bulls kept on a farm for meat or milk",
+    "examples": [
+     {
+      "en": "The ranch raises cattle on thousands of acres of open grassland.",
+      "answer": "cattle",
+      "ko": "그 목장은 수천 에이커의 탁 트인 초원에서 소를 기른다.",
+      "ko_hl": "소를"
+     },
+     {
+      "en": "Cattle produce methane during digestion, which contributes to global warming.",
+      "answer": "Cattle",
+      "ko": "소는 소화 과정에서 메탄을 배출하는데, 이는 지구 온난화의 원인이 된다.",
+      "ko_hl": "소는"
+     },
+     {
+      "en": "In many early societies, wealth was measured by the number of cattle a family owned.",
+      "answer": "cattle",
+      "ko": "많은 초기 사회에서 부는 한 가족이 소유한 소의 수로 측정되었다.",
+      "ko_hl": "소의"
+     },
+     {
+      "en": "Herders move their cattle to higher pastures every summer.",
+      "answer": "cattle",
+      "ko": "목동들은 매년 여름 소 떼를 더 높은 목초지로 옮긴다.",
+      "ko_hl": "소 떼를"
+     },
+     {
+      "en": "Dairy cattle need large amounts of water to produce milk.",
+      "answer": "cattle",
+      "ko": "젖소는 우유를 생산하기 위해 많은 양의 물이 필요하다.",
+      "ko_hl": "젖소는"
+     },
+     {
+      "en": "Fences were built along the river to keep cattle from trampling the banks.",
+      "answer": "cattle",
+      "ko": "가축 소가 강둑을 짓밟지 못하도록 강을 따라 울타리가 세워졌다.",
+      "ko_hl": "가축 소가"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "purely",
+  "pos": "adverb",
+  "senses": [
+   {
+    "key": "only",
+    "ko": "순전히, 오로지",
+    "gloss": "only; completely and for no other reason",
+    "examples": [
+     {
+      "en": "The decision to close the library early was purely financial.",
+      "answer": "purely",
+      "ko": "도서관을 일찍 닫기로 한 결정은 순전히 재정적인 것이었다.",
+      "ko_hl": "순전히"
+     },
+     {
+      "en": "We met purely by chance at a bus stop in a foreign city.",
+      "answer": "purely",
+      "ko": "우리는 외국 도시의 버스 정류장에서 순전히 우연히 만났다.",
+      "ko_hl": "순전히"
+     },
+     {
+      "en": "Some birds' bright feathers are not purely decorative but help them attract mates.",
+      "answer": "purely",
+      "ko": "어떤 새들의 화려한 깃털은 단지 장식용이 아니라 짝을 유혹하는 데 도움이 된다.",
+      "ko_hl": "단지"
+     },
+     {
+      "en": "He took the course purely for pleasure, not to earn credits.",
+      "answer": "purely",
+      "ko": "그는 학점을 따려는 것이 아니라 오로지 즐거움을 위해 그 강좌를 들었다.",
+      "ko_hl": "오로지"
+     },
+     {
+      "en": "Early computers were used purely for military and scientific calculations.",
+      "answer": "purely",
+      "ko": "초기 컴퓨터는 오로지 군사 및 과학 계산에만 사용되었다.",
+      "ko_hl": "오로지"
+     },
+     {
+      "en": "The theory is purely speculative because no experiment has tested it yet.",
+      "answer": "purely",
+      "ko": "아직 어떤 실험으로도 검증되지 않았기 때문에 그 이론은 전적으로 추측에 불과하다.",
+      "ko_hl": "전적으로"
+     }
+    ]
+   }
+  ]
  }
 ]

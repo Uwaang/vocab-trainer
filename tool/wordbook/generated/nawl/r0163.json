@@ -1072,7 +1072,7 @@
             "en": "Ancient Egyptian scribes wrote most fractions as sums of simpler ones.",
             "answer": "fractions",
             "ko": "고대 이집트 서기관들은 대부분의 분수를 더 단순한 분수들의 합으로 썼다.",
-            "ko_hl": "대부분의 분수를"
+            "ko_hl": "분수를"
           },
           {
             "en": "Cooking with measuring cups is a practical way to learn about fractions.",
@@ -1375,10 +1375,10 @@
             "ko_hl": "도표"
           },
           {
-            "en": "The engineer diagrammed the circuit before building the first prototype.",
-            "answer": "diagrammed",
-            "ko": "엔지니어는 첫 시제품을 만들기 전에 회로를 도식으로 그렸다.",
-            "ko_hl": "도식으로"
+            "en": "The flow diagram on the board showed each stage of the water cycle.",
+            "answer": "diagram",
+            "ko": "칠판의 흐름도는 물 순환의 각 단계를 보여 주었다.",
+            "ko_hl": "흐름도"
           }
         ]
       }
@@ -1998,6 +1998,435 @@
             "answer": "interface",
             "ko": "세포막은 세포가 바깥 환경과 만나는 경계면이다.",
             "ko_hl": "경계면"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "radiation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "energy-emission",
+        "ko": "방사선, 복사, 방사",
+        "gloss": "energy sent out as waves or particles, such as heat, light or X-rays",
+        "examples": [
+          {
+            "en": "Thick concrete walls protect hospital workers from radiation.",
+            "answer": "radiation",
+            "ko": "두꺼운 콘크리트 벽은 병원 직원들을 방사선으로부터 보호한다.",
+            "ko_hl": "방사선으로부터"
+          },
+          {
+            "en": "Ultraviolet radiation from the sun can damage unprotected skin.",
+            "answer": "radiation",
+            "ko": "태양에서 오는 자외선 복사는 보호되지 않은 피부를 손상시킬 수 있다.",
+            "ko_hl": "복사는"
+          },
+          {
+            "en": "The Earth loses heat to space mainly through infrared radiation.",
+            "answer": "radiation",
+            "ko": "지구는 주로 적외선 복사를 통해 우주로 열을 잃는다.",
+            "ko_hl": "복사를"
+          },
+          {
+            "en": "Radiation therapy is used to shrink tumors before surgery.",
+            "answer": "Radiation",
+            "ko": "방사선 치료는 수술 전에 종양을 줄이는 데 쓰인다.",
+            "ko_hl": "방사선"
+          },
+          {
+            "en": "Early scientists who studied radiation often suffered from its harmful effects.",
+            "answer": "radiation",
+            "ko": "방사선을 연구한 초기 과학자들은 그 해로운 영향에 시달리는 경우가 많았다.",
+            "ko_hl": "방사선을"
+          },
+          {
+            "en": "Astronomers detect faint radiation left over from the early universe.",
+            "answer": "radiation",
+            "ko": "천문학자들은 초기 우주에서 남겨진 희미한 복사를 탐지한다.",
+            "ko_hl": "복사를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "vertical",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "upright",
+        "ko": "수직의, 세로의",
+        "gloss": "standing or pointing straight up, at a right angle to the ground",
+        "examples": [
+          {
+            "en": "Climbers spent three days on the vertical face of the cliff.",
+            "answer": "vertical",
+            "ko": "등반가들은 절벽의 수직 암벽에서 사흘을 보냈다.",
+            "ko_hl": "수직"
+          },
+          {
+            "en": "The chart's vertical axis shows the average temperature for each month.",
+            "answer": "vertical",
+            "ko": "그래프의 세로축은 각 달의 평균 기온을 나타낸다.",
+            "ko_hl": "세로축"
+          },
+          {
+            "en": "Gothic cathedrals emphasize vertical lines that draw the eye upward.",
+            "answer": "vertical",
+            "ko": "고딕 성당은 시선을 위로 이끄는 수직선을 강조한다.",
+            "ko_hl": "수직선"
+          },
+          {
+            "en": "Some farms now grow lettuce in vertical stacks inside warehouses.",
+            "answer": "vertical",
+            "ko": "일부 농장은 이제 창고 안에서 세로로 층층이 쌓아 상추를 기른다.",
+            "ko_hl": "세로로"
+          },
+          {
+            "en": "Woodpeckers cling to vertical tree trunks using their stiff tail feathers.",
+            "answer": "vertical",
+            "ko": "딱따구리는 뻣뻣한 꼬리 깃털을 이용해 수직으로 선 나무줄기에 매달린다.",
+            "ko_hl": "수직으로"
+          },
+          {
+            "en": "A plumb line hangs straight down to show whether a wall is truly vertical.",
+            "answer": "vertical",
+            "ko": "다림추는 곧게 아래로 늘어져 벽이 정말 수직인지 보여 준다.",
+            "ko_hl": "수직인지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "embed",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "fix-firmly",
+        "ko": "박다, 끼워 넣다, 묻다",
+        "gloss": "to fix something firmly inside a surrounding mass",
+        "examples": [
+          {
+            "en": "Fossils were embedded in layers of limestone along the riverbank.",
+            "answer": "embedded",
+            "ko": "강둑을 따라 석회암층 속에 화석이 박혀 있었다.",
+            "ko_hl": "박혀"
+          },
+          {
+            "en": "Engineers embed steel bars in concrete to make it stronger.",
+            "answer": "embed",
+            "ko": "공학자들은 콘크리트를 더 튼튼하게 하려고 그 안에 철근을 박아 넣는다.",
+            "ko_hl": "박아 넣는다"
+          },
+          {
+            "en": "A tiny chip embedded under the skin helps owners identify lost pets.",
+            "answer": "embedded",
+            "ko": "피부 아래 심어진 작은 칩은 주인이 잃어버린 반려동물을 찾는 데 도움이 된다.",
+            "ko_hl": "심어진"
+          },
+          {
+            "en": "The artist embedded fragments of colored glass in the wet plaster.",
+            "answer": "embedded",
+            "ko": "그 예술가는 젖은 회반죽에 색유리 조각을 끼워 넣었다.",
+            "ko_hl": "끼워 넣었다"
+          },
+          {
+            "en": "Seeds can stay embedded in frozen soil for thousands of years.",
+            "answer": "embedded",
+            "ko": "씨앗은 얼어붙은 흙 속에 수천 년 동안 묻혀 있을 수 있다.",
+            "ko_hl": "묻혀"
+          },
+          {
+            "en": "Designers can embed videos directly into the online course pages.",
+            "answer": "embed",
+            "ko": "디자이너는 온라인 강의 페이지에 동영상을 바로 삽입할 수 있다.",
+            "ko_hl": "삽입할"
+          }
+        ]
+      },
+      {
+        "key": "make-part",
+        "ko": "(사상·가치 등을) 깊이 뿌리내리게 하다",
+        "gloss": "to make an idea or practice a deep, lasting part of something",
+        "examples": [
+          {
+            "en": "Respect for elders is deeply embedded in many Asian cultures.",
+            "answer": "embedded",
+            "ko": "어른에 대한 존경은 많은 아시아 문화에 깊이 뿌리내려 있다.",
+            "ko_hl": "뿌리내려"
+          },
+          {
+            "en": "The school aims to embed critical thinking in every subject.",
+            "answer": "embed",
+            "ko": "그 학교는 모든 과목에 비판적 사고를 녹여 넣는 것을 목표로 한다.",
+            "ko_hl": "녹여 넣는"
+          },
+          {
+            "en": "Gender roles were embedded in the laws of the period.",
+            "answer": "embedded",
+            "ko": "그 시대의 법에는 성 역할이 깊이 새겨져 있었다.",
+            "ko_hl": "새겨져"
+          },
+          {
+            "en": "Language learning is embedded in social interaction from the first days of life.",
+            "answer": "embedded",
+            "ko": "언어 학습은 생애 첫날부터 사회적 상호작용 속에 자리 잡고 있다.",
+            "ko_hl": "자리 잡고"
+          },
+          {
+            "en": "Researchers embedded themselves in the village to understand daily routines.",
+            "answer": "embedded",
+            "ko": "연구자들은 일상의 흐름을 이해하기 위해 그 마을 생활 속으로 깊이 들어갔다.",
+            "ko_hl": "깊이 들어갔다"
+          },
+          {
+            "en": "Once a habit is embedded, it becomes very difficult to change.",
+            "answer": "embedded",
+            "ko": "습관은 일단 몸에 배면 바꾸기가 매우 어렵다.",
+            "ko_hl": "몸에 배면"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "utility",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "usefulness",
+        "ko": "유용성, 효용",
+        "gloss": "the quality of being useful",
+        "examples": [
+          {
+            "en": "Critics questioned the utility of memorizing dates without understanding events.",
+            "answer": "utility",
+            "ko": "비평가들은 사건을 이해하지 않고 날짜만 외우는 것의 유용성에 의문을 제기했다.",
+            "ko_hl": "유용성에"
+          },
+          {
+            "en": "Economists define utility as the satisfaction people gain from a product.",
+            "answer": "utility",
+            "ko": "경제학자들은 효용을 사람들이 어떤 상품에서 얻는 만족으로 정의한다.",
+            "ko_hl": "효용을"
+          },
+          {
+            "en": "The new test has limited utility for diagnosing early-stage disease.",
+            "answer": "utility",
+            "ko": "새 검사는 초기 질병을 진단하는 데 유용성이 제한적이다.",
+            "ko_hl": "유용성이"
+          },
+          {
+            "en": "Ancient tools were valued for their utility rather than their beauty.",
+            "answer": "utility",
+            "ko": "고대 도구는 아름다움보다 쓸모 때문에 가치가 있었다.",
+            "ko_hl": "쓸모"
+          },
+          {
+            "en": "The researchers demonstrated the practical utility of the new material in construction.",
+            "answer": "utility",
+            "ko": "연구자들은 건축에서 새 소재의 실용성을 입증했다.",
+            "ko_hl": "실용성을"
+          },
+          {
+            "en": "A utility knife is a small tool designed for many everyday tasks.",
+            "answer": "utility",
+            "ko": "다용도 칼은 여러 일상 작업에 쓰도록 만든 작은 도구이다.",
+            "ko_hl": "다용도"
+          }
+        ]
+      },
+      {
+        "key": "public-service",
+        "ko": "공공 서비스(전기·수도·가스 등), 공익 사업",
+        "gloss": "a basic service such as electricity, water or gas supplied to the public",
+        "examples": [
+          {
+            "en": "Rent for the apartment does not include utilities such as water and electricity.",
+            "answer": "utilities",
+            "ko": "아파트 임대료에는 수도나 전기 같은 공공요금이 포함되지 않는다.",
+            "ko_hl": "공공요금이"
+          },
+          {
+            "en": "The storm damaged utility lines across the entire county.",
+            "answer": "utility",
+            "ko": "폭풍으로 군 전역의 전력·통신선이 파손되었다.",
+            "ko_hl": "전력·통신선이"
+          },
+          {
+            "en": "The local utility plans to build a large solar farm next year.",
+            "answer": "utility",
+            "ko": "지역 공익 사업체는 내년에 대규모 태양광 발전 단지를 지을 계획이다.",
+            "ko_hl": "공익 사업체"
+          },
+          {
+            "en": "Students in shared houses often split their monthly utility bills.",
+            "answer": "utility",
+            "ko": "공동 주택에 사는 학생들은 매달 공과금을 나누어 내는 경우가 많다.",
+            "ko_hl": "공과금을"
+          },
+          {
+            "en": "Cities in the nineteenth century began to treat water as a public utility.",
+            "answer": "utility",
+            "ko": "19세기 도시들은 물을 공공 서비스로 다루기 시작했다.",
+            "ko_hl": "공공 서비스로"
+          },
+          {
+            "en": "Workers dug carefully to avoid hitting underground utility pipes.",
+            "answer": "utility",
+            "ko": "작업자들은 지하의 수도·가스관을 건드리지 않도록 조심스럽게 땅을 팠다.",
+            "ko_hl": "수도·가스관을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "complement",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "go-well",
+        "ko": "보완하다, 보충하다, 잘 어울리다",
+        "gloss": "to add to something in a way that improves it or makes it complete",
+        "examples": [
+          {
+            "en": "The lab sessions complement the lectures by giving students hands-on practice.",
+            "answer": "complement",
+            "ko": "실험 시간은 학생들에게 직접 해 볼 기회를 주어 강의를 보완한다.",
+            "ko_hl": "보완한다"
+          },
+          {
+            "en": "A light white sauce complements the delicate flavor of the fish.",
+            "answer": "complements",
+            "ko": "가벼운 화이트 소스는 생선의 섬세한 맛과 잘 어울린다.",
+            "ko_hl": "잘 어울린다"
+          },
+          {
+            "en": "The two researchers have skills that complement each other perfectly.",
+            "answer": "complement",
+            "ko": "두 연구자는 서로를 완벽하게 보완하는 능력을 지니고 있다.",
+            "ko_hl": "보완하는"
+          },
+          {
+            "en": "Solar and wind power complement each other because they peak at different times.",
+            "answer": "complement",
+            "ko": "태양광과 풍력은 최대 발전 시간대가 달라 서로를 보완한다.",
+            "ko_hl": "보완한다"
+          },
+          {
+            "en": "The museum's new wing was designed to complement the original building.",
+            "answer": "complement",
+            "ko": "박물관의 새 별관은 원래 건물과 조화를 이루도록 설계되었다.",
+            "ko_hl": "조화를 이루도록"
+          },
+          {
+            "en": "Interviews were used to complement the data collected in the survey.",
+            "answer": "complement",
+            "ko": "설문 조사로 수집한 자료를 보충하기 위해 면담이 활용되었다.",
+            "ko_hl": "보충하기"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "leaf",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "plant-part",
+        "ko": "잎, 나뭇잎",
+        "gloss": "a flat, usually green part of a plant that grows from a stem",
+        "examples": [
+          {
+            "en": "Most photosynthesis takes place in the cells of the leaf.",
+            "answer": "leaf",
+            "ko": "광합성은 대부분 잎의 세포에서 일어난다.",
+            "ko_hl": "잎의"
+          },
+          {
+            "en": "In autumn, the leaves of maples turn bright red and orange.",
+            "answer": "leaves",
+            "ko": "가을이면 단풍나무 잎이 선명한 빨간색과 주황색으로 변한다.",
+            "ko_hl": "잎이"
+          },
+          {
+            "en": "Caterpillars can eat several times their own weight in leaves each day.",
+            "answer": "leaves",
+            "ko": "애벌레는 날마다 자기 몸무게의 몇 배에 이르는 나뭇잎을 먹을 수 있다.",
+            "ko_hl": "나뭇잎을"
+          },
+          {
+            "en": "Desert plants often have tiny leaves to reduce the loss of water.",
+            "answer": "leaves",
+            "ko": "사막 식물은 수분 손실을 줄이기 위해 아주 작은 잎을 가진 경우가 많다.",
+            "ko_hl": "잎을"
+          },
+          {
+            "en": "Tea is made by drying and processing the leaves of a single plant species.",
+            "answer": "leaves",
+            "ko": "차는 한 식물 종의 잎을 말리고 가공해서 만든다.",
+            "ko_hl": "잎을"
+          },
+          {
+            "en": "A fallen leaf floated slowly down the stream past the library.",
+            "answer": "leaf",
+            "ko": "떨어진 나뭇잎 하나가 도서관 옆 개울을 따라 천천히 떠내려갔다.",
+            "ko_hl": "나뭇잎"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "verbal",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "words",
+        "ko": "언어의, 말의, 구두의",
+        "gloss": "relating to words or spoken rather than written or physical",
+        "examples": [
+          {
+            "en": "The study compared verbal and nonverbal signs of nervousness.",
+            "answer": "verbal",
+            "ko": "그 연구는 긴장했을 때 나타나는 말의 신호와 몸짓 신호를 비교했다.",
+            "ko_hl": "말의"
+          },
+          {
+            "en": "Children with strong verbal skills often learn to read early.",
+            "answer": "verbal",
+            "ko": "언어 능력이 뛰어난 아이들은 흔히 글을 일찍 깨친다.",
+            "ko_hl": "언어 능력이"
+          },
+          {
+            "en": "The two parties reached a verbal agreement but never signed a contract.",
+            "answer": "verbal",
+            "ko": "양측은 구두 합의에 이르렀지만 끝내 계약서에 서명하지 않았다.",
+            "ko_hl": "구두"
+          },
+          {
+            "en": "The coach gave the team clear verbal instructions before the game.",
+            "answer": "verbal",
+            "ko": "코치는 경기 전에 선수들에게 말로 분명한 지시를 내렸다.",
+            "ko_hl": "말로"
+          },
+          {
+            "en": "Verbal abuse can leave lasting psychological harm even without physical violence.",
+            "answer": "Verbal",
+            "ko": "언어폭력은 신체적 폭력이 없더라도 오래가는 심리적 상처를 남길 수 있다.",
+            "ko_hl": "언어폭력은"
+          },
+          {
+            "en": "The exam has a verbal section that tests vocabulary and reading.",
+            "answer": "verbal",
+            "ko": "그 시험에는 어휘와 독해를 평가하는 언어 영역이 있다.",
+            "ko_hl": "언어 영역"
           }
         ]
       }

@@ -844,5 +844,573 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "virtue",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "goodness",
+        "ko": "미덕, 덕목",
+        "gloss": "a good moral quality in a person",
+        "examples": [
+          {
+            "en": "Many ancient philosophers considered honesty the most important virtue.",
+            "answer": "virtue",
+            "ko": "많은 고대 철학자들은 정직을 가장 중요한 미덕으로 여겼다.",
+            "ko_hl": "미덕"
+          },
+          {
+            "en": "Patience is a virtue that teachers need every day.",
+            "answer": "virtue",
+            "ko": "인내는 교사에게 매일 필요한 덕목이다.",
+            "ko_hl": "덕목"
+          },
+          {
+            "en": "The fable teaches children the virtue of sharing with others.",
+            "answer": "virtue",
+            "ko": "그 우화는 아이들에게 남과 나누는 미덕을 가르친다.",
+            "ko_hl": "미덕"
+          },
+          {
+            "en": "In the novel, the hero's courage and loyalty are his greatest virtues.",
+            "answer": "virtues",
+            "ko": "그 소설에서 주인공의 용기와 충성심은 그의 가장 큰 덕목이다.",
+            "ko_hl": "덕목"
+          },
+          {
+            "en": "Confucian thought places great emphasis on the virtue of respect for elders.",
+            "answer": "virtue",
+            "ko": "유교 사상은 어른을 공경하는 덕목을 크게 강조한다.",
+            "ko_hl": "덕목"
+          },
+          {
+            "en": "Medieval paintings often showed virtues and vices as human figures.",
+            "answer": "virtues",
+            "ko": "중세 회화는 미덕과 악덕을 흔히 사람의 모습으로 그렸다.",
+            "ko_hl": "미덕"
+          }
+        ]
+      },
+      {
+        "key": "advantage",
+        "ko": "장점, 이점; (by virtue of) ~덕분에",
+        "gloss": "an advantage or useful quality of something",
+        "examples": [
+          {
+            "en": "The main virtue of this method is that it requires no special equipment.",
+            "answer": "virtue",
+            "ko": "이 방법의 주된 장점은 특별한 장비가 필요 없다는 것이다.",
+            "ko_hl": "장점"
+          },
+          {
+            "en": "Bicycles have the virtue of being both cheap and environmentally friendly.",
+            "answer": "virtue",
+            "ko": "자전거는 저렴하면서도 환경친화적이라는 이점이 있다.",
+            "ko_hl": "이점"
+          },
+          {
+            "en": "The plan's simplicity is its greatest virtue.",
+            "answer": "virtue",
+            "ko": "그 계획의 단순함이 가장 큰 장점이다.",
+            "ko_hl": "장점"
+          },
+          {
+            "en": "She won the scholarship by virtue of her outstanding research record.",
+            "answer": "virtue",
+            "ko": "그녀는 뛰어난 연구 실적 덕분에 장학금을 받았다.",
+            "ko_hl": "덕분에"
+          },
+          {
+            "en": "Small classes have the virtue of allowing more discussion between students.",
+            "answer": "virtue",
+            "ko": "소규모 수업은 학생 간 토론이 더 많아진다는 이점이 있다.",
+            "ko_hl": "이점"
+          },
+          {
+            "en": "By virtue of its location, the port town became a center of trade.",
+            "answer": "virtue",
+            "ko": "그 항구 도시는 위치 덕분에 무역의 중심지가 되었다.",
+            "ko_hl": "덕분에"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "differentiate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "distinguish",
+        "ko": "구별하다, 구분하다",
+        "gloss": "to see or show the difference between things",
+        "examples": [
+          {
+            "en": "Young children sometimes cannot differentiate between fantasy and reality.",
+            "answer": "differentiate",
+            "ko": "어린아이들은 때때로 상상과 현실을 구별하지 못한다.",
+            "ko_hl": "구별하지"
+          },
+          {
+            "en": "Doctors use blood tests to differentiate a viral infection from a bacterial one.",
+            "answer": "differentiate",
+            "ko": "의사들은 혈액 검사로 바이러스 감염과 세균 감염을 구별한다.",
+            "ko_hl": "구별한다"
+          },
+          {
+            "en": "Some birds differentiate their own eggs from others by subtle markings.",
+            "answer": "differentiate",
+            "ko": "어떤 새들은 미세한 무늬로 자기 알과 다른 알을 구분한다.",
+            "ko_hl": "구분한다"
+          },
+          {
+            "en": "Good writers differentiate clearly between facts and opinions.",
+            "answer": "differentiate",
+            "ko": "훌륭한 작가는 사실과 의견을 분명히 구분한다.",
+            "ko_hl": "구분한다"
+          },
+          {
+            "en": "What differentiates this phone from older models is its longer battery life.",
+            "answer": "differentiates",
+            "ko": "이 휴대 전화를 이전 모델과 구별해 주는 것은 더 긴 배터리 수명이다.",
+            "ko_hl": "구별해"
+          },
+          {
+            "en": "The experiment tested whether bees can differentiate between shapes.",
+            "answer": "differentiate",
+            "ko": "그 실험은 벌이 모양을 구별할 수 있는지를 시험했다.",
+            "ko_hl": "구별할"
+          }
+        ]
+      },
+      {
+        "key": "specialize",
+        "ko": "(세포·조직 등이) 분화하다",
+        "gloss": "of cells or tissues, to develop into a specialized type",
+        "examples": [
+          {
+            "en": "Stem cells can differentiate into many kinds of tissue.",
+            "answer": "differentiate",
+            "ko": "줄기세포는 여러 종류의 조직으로 분화할 수 있다.",
+            "ko_hl": "분화할"
+          },
+          {
+            "en": "As the embryo grows, its cells differentiate into nerve, muscle, and skin.",
+            "answer": "differentiate",
+            "ko": "배아가 자라면서 세포들은 신경, 근육, 피부로 분화한다.",
+            "ko_hl": "분화한다"
+          },
+          {
+            "en": "Researchers learned which signals cause cells to differentiate in the early embryo.",
+            "answer": "differentiate",
+            "ko": "연구자들은 초기 배아에서 어떤 신호가 세포를 분화하게 하는지 알아냈다.",
+            "ko_hl": "분화하게"
+          },
+          {
+            "en": "Once a cell has fully differentiated, it usually cannot change into another type.",
+            "answer": "differentiated",
+            "ko": "세포는 일단 완전히 분화하면 대개 다른 유형으로 바뀔 수 없다.",
+            "ko_hl": "분화하면"
+          },
+          {
+            "en": "In plants, cells near the root tip divide quickly before they differentiate.",
+            "answer": "differentiate",
+            "ko": "식물에서 뿌리 끝 근처의 세포들은 분화하기 전에 빠르게 분열한다.",
+            "ko_hl": "분화하기"
+          },
+          {
+            "en": "Cancer cells often lose the features of normally differentiated tissue.",
+            "answer": "differentiated",
+            "ko": "암세포는 흔히 정상적으로 분화된 조직의 특징을 잃는다.",
+            "ko_hl": "분화된"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "amino",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "amino-acid",
+        "ko": "(amino acid) 아미노산의",
+        "gloss": "relating to amino acids, the small molecules that make up proteins",
+        "examples": [
+          {
+            "en": "Proteins are long chains made up of amino acids.",
+            "answer": "amino",
+            "ko": "단백질은 아미노산으로 이루어진 긴 사슬이다.",
+            "ko_hl": "아미노산"
+          },
+          {
+            "en": "The human body cannot produce nine essential amino acids on its own.",
+            "answer": "amino",
+            "ko": "인체는 아홉 가지 필수 아미노산을 스스로 만들 수 없다.",
+            "ko_hl": "아미노산"
+          },
+          {
+            "en": "Beans and grains together supply all the amino acids a person needs.",
+            "answer": "amino",
+            "ko": "콩과 곡물을 함께 먹으면 사람에게 필요한 아미노산을 모두 얻을 수 있다.",
+            "ko_hl": "아미노산"
+          },
+          {
+            "en": "A single change in an amino acid can alter how a protein folds.",
+            "answer": "amino",
+            "ko": "아미노산 하나만 바뀌어도 단백질이 접히는 방식이 달라질 수 있다.",
+            "ko_hl": "아미노산"
+          },
+          {
+            "en": "Scientists found amino acids in meteorites that fell to Earth.",
+            "answer": "amino",
+            "ko": "과학자들은 지구에 떨어진 운석에서 아미노산을 발견했다.",
+            "ko_hl": "아미노산"
+          },
+          {
+            "en": "Each three-letter genetic code corresponds to a specific amino acid.",
+            "answer": "amino",
+            "ko": "세 글자로 된 각 유전 암호는 특정 아미노산에 대응한다.",
+            "ko_hl": "아미노산"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "partially",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "partly",
+        "ko": "부분적으로, 일부",
+        "gloss": "to some extent but not completely",
+        "examples": [
+          {
+            "en": "The road was partially blocked by fallen trees after the storm.",
+            "answer": "partially",
+            "ko": "폭풍 후 쓰러진 나무 때문에 도로가 부분적으로 막혔다.",
+            "ko_hl": "부분적으로"
+          },
+          {
+            "en": "The ancient temple has been partially restored by archaeologists.",
+            "answer": "partially",
+            "ko": "그 고대 사원은 고고학자들에 의해 일부 복원되었다.",
+            "ko_hl": "일부"
+          },
+          {
+            "en": "Her success was partially due to luck, but mostly to hard work.",
+            "answer": "partially",
+            "ko": "그녀의 성공은 부분적으로 운 덕분이었지만 대부분은 노력 덕분이었다.",
+            "ko_hl": "부분적으로"
+          },
+          {
+            "en": "The moon was partially hidden behind thin clouds.",
+            "answer": "partially",
+            "ko": "달은 얇은 구름 뒤에 일부 가려져 있었다.",
+            "ko_hl": "일부"
+          },
+          {
+            "en": "Cook the pasta partially before adding it to the sauce.",
+            "answer": "partially",
+            "ko": "파스타를 소스에 넣기 전에 반쯤 익혀 두어라.",
+            "ko_hl": "반쯤"
+          },
+          {
+            "en": "Some people are partially color-blind and cannot tell red from green.",
+            "answer": "partially",
+            "ko": "어떤 사람들은 부분 색맹이어서 빨강과 초록을 구별하지 못한다.",
+            "ko_hl": "부분"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "preliminary",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "initial",
+        "ko": "예비의, 사전의, 초기의",
+        "gloss": "coming before a more important or complete action or event",
+        "examples": [
+          {
+            "en": "Preliminary results suggest that the new drug reduces symptoms.",
+            "answer": "Preliminary",
+            "ko": "예비 결과는 신약이 증상을 줄인다는 것을 시사한다.",
+            "ko_hl": "예비"
+          },
+          {
+            "en": "The team conducted a preliminary survey before planning the full study.",
+            "answer": "preliminary",
+            "ko": "연구팀은 본 연구를 계획하기 전에 사전 조사를 실시했다.",
+            "ko_hl": "사전"
+          },
+          {
+            "en": "Preliminary sketches for the mural were displayed alongside the finished work.",
+            "answer": "Preliminary",
+            "ko": "벽화를 위한 초기 스케치가 완성작 옆에 전시되었다.",
+            "ko_hl": "초기"
+          },
+          {
+            "en": "After a preliminary round, the top ten speakers advanced to the final.",
+            "answer": "preliminary",
+            "ko": "예선을 거친 뒤 상위 열 명의 연사가 결선에 진출했다.",
+            "ko_hl": "예선"
+          },
+          {
+            "en": "Engineers made preliminary measurements of the site before construction began.",
+            "answer": "preliminary",
+            "ko": "기술자들은 공사가 시작되기 전에 부지를 사전 측정했다.",
+            "ko_hl": "사전"
+          },
+          {
+            "en": "These findings are only preliminary and must be confirmed by further research.",
+            "answer": "preliminary",
+            "ko": "이 결과는 아직 잠정적인 것이며 추가 연구로 확인되어야 한다.",
+            "ko_hl": "잠정적인"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "philosophical",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-philosophy",
+        "ko": "철학의, 철학적인",
+        "gloss": "relating to philosophy or to deep questions about life and knowledge",
+        "examples": [
+          {
+            "en": "The course explores philosophical questions about free will and responsibility.",
+            "answer": "philosophical",
+            "ko": "그 강좌는 자유 의지와 책임에 관한 철학적 질문을 탐구한다.",
+            "ko_hl": "철학적"
+          },
+          {
+            "en": "Ancient Greek philosophical texts were preserved and translated by later scholars.",
+            "answer": "philosophical",
+            "ko": "고대 그리스의 철학 문헌은 후대 학자들에 의해 보존되고 번역되었다.",
+            "ko_hl": "철학"
+          },
+          {
+            "en": "The film raises philosophical issues about what it means to be human.",
+            "answer": "philosophical",
+            "ko": "그 영화는 인간이라는 것이 무엇을 의미하는지에 대한 철학적 문제를 제기한다.",
+            "ko_hl": "철학적"
+          },
+          {
+            "en": "Debates over animal rights often rest on philosophical assumptions about consciousness.",
+            "answer": "philosophical",
+            "ko": "동물권에 관한 논쟁은 흔히 의식에 대한 철학적 전제에 기대고 있다.",
+            "ko_hl": "철학적"
+          },
+          {
+            "en": "Students formed a philosophical society that meets every Thursday evening.",
+            "answer": "philosophical",
+            "ko": "학생들은 매주 목요일 저녁에 모이는 철학 동아리를 만들었다.",
+            "ko_hl": "철학 동아리"
+          },
+          {
+            "en": "His novels combine adventure stories with philosophical reflections on time.",
+            "answer": "philosophical",
+            "ko": "그의 소설은 모험 이야기에 시간에 관한 철학적 성찰을 결합한다.",
+            "ko_hl": "철학적"
+          }
+        ]
+      },
+      {
+        "key": "calm",
+        "ko": "(어려움 앞에서) 달관한, 담담한",
+        "gloss": "accepting difficulties calmly, without getting upset",
+        "examples": [
+          {
+            "en": "He was philosophical about losing the match and congratulated his opponent.",
+            "answer": "philosophical",
+            "ko": "그는 경기에서 진 것을 담담하게 받아들이고 상대를 축하했다.",
+            "ko_hl": "담담하게"
+          },
+          {
+            "en": "Farmers tend to be philosophical about weather they cannot control.",
+            "answer": "philosophical",
+            "ko": "농부들은 통제할 수 없는 날씨에 대해 달관한 태도를 보이는 경향이 있다.",
+            "ko_hl": "달관한"
+          },
+          {
+            "en": "She took a philosophical view of the delay and used the time to read.",
+            "answer": "philosophical",
+            "ko": "그녀는 지연을 담담하게 받아들이고 그 시간을 독서에 썼다.",
+            "ko_hl": "담담하게"
+          },
+          {
+            "en": "After the rejection letter arrived, he remained philosophical and applied elsewhere.",
+            "answer": "philosophical",
+            "ko": "불합격 통지를 받은 뒤에도 그는 담담했고 다른 곳에 지원했다.",
+            "ko_hl": "담담했고"
+          },
+          {
+            "en": "Grandmother was philosophical about growing old and rarely complained.",
+            "answer": "philosophical",
+            "ko": "할머니는 늙어 가는 것을 달관한 듯 받아들였고 좀처럼 불평하지 않으셨다.",
+            "ko_hl": "달관한"
+          },
+          {
+            "en": "The coach was surprisingly philosophical after his team's worst defeat of the season.",
+            "answer": "philosophical",
+            "ko": "코치는 시즌 최악의 패배 후에도 놀랄 만큼 초연했다.",
+            "ko_hl": "초연했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "pre",
+    "skip": "A prefix meaning \"before\" rather than a standalone vocabulary word"
+  },
+  {
+    "lemma": "transaction",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "deal",
+        "ko": "거래, (금융) 처리",
+        "gloss": "an act of buying, selling, or exchanging something, especially money",
+        "examples": [
+          {
+            "en": "Every transaction made with the card appears on the monthly statement.",
+            "answer": "transaction",
+            "ko": "카드로 한 모든 거래는 월별 명세서에 나타난다.",
+            "ko_hl": "거래"
+          },
+          {
+            "en": "Online banking lets customers complete transactions at any hour.",
+            "answer": "transactions",
+            "ko": "온라인 뱅킹은 고객이 언제든지 거래를 처리할 수 있게 해 준다.",
+            "ko_hl": "거래"
+          },
+          {
+            "en": "Ancient merchants recorded their transactions on clay tablets.",
+            "answer": "transactions",
+            "ko": "고대 상인들은 자신의 거래를 점토판에 기록했다.",
+            "ko_hl": "거래"
+          },
+          {
+            "en": "The store charges no fee for cash transactions.",
+            "answer": "transactions",
+            "ko": "그 가게는 현금 거래에 수수료를 부과하지 않는다.",
+            "ko_hl": "거래"
+          },
+          {
+            "en": "The sale of the house was a complicated transaction involving three lawyers.",
+            "answer": "transaction",
+            "ko": "그 집의 매매는 변호사 세 명이 관여한 복잡한 거래였다.",
+            "ko_hl": "거래"
+          },
+          {
+            "en": "Economists study how trust lowers the cost of business transactions.",
+            "answer": "transactions",
+            "ko": "경제학자들은 신뢰가 상거래 비용을 어떻게 낮추는지 연구한다.",
+            "ko_hl": "상거래"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "prominent",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "important",
+        "ko": "저명한, 중요한, 두드러진",
+        "gloss": "important and well known",
+        "examples": [
+          {
+            "en": "She became a prominent scientist known for her research on coral reefs.",
+            "answer": "prominent",
+            "ko": "그녀는 산호초 연구로 알려진 저명한 과학자가 되었다.",
+            "ko_hl": "저명한"
+          },
+          {
+            "en": "The festival plays a prominent role in the town's cultural life.",
+            "answer": "prominent",
+            "ko": "그 축제는 마을의 문화생활에서 중요한 역할을 한다.",
+            "ko_hl": "중요한"
+          },
+          {
+            "en": "Several prominent architects submitted designs for the new library.",
+            "answer": "prominent",
+            "ko": "여러 저명한 건축가가 새 도서관 설계안을 제출했다.",
+            "ko_hl": "저명한"
+          },
+          {
+            "en": "Religion was a prominent theme in medieval European art.",
+            "answer": "prominent",
+            "ko": "종교는 중세 유럽 미술의 주요한 주제였다.",
+            "ko_hl": "주요한"
+          },
+          {
+            "en": "The merchant family was prominent in the city for several generations.",
+            "answer": "prominent",
+            "ko": "그 상인 가문은 여러 세대에 걸쳐 그 도시에서 명망이 높았다.",
+            "ko_hl": "명망이 높았다"
+          },
+          {
+            "en": "Environmental issues have become more prominent in public debate.",
+            "answer": "prominent",
+            "ko": "환경 문제는 공적 논의에서 더 두드러지게 되었다.",
+            "ko_hl": "두드러지게"
+          }
+        ]
+      },
+      {
+        "key": "noticeable",
+        "ko": "눈에 띄는, 돌출된",
+        "gloss": "easily seen because of its size or position",
+        "examples": [
+          {
+            "en": "The castle stands in a prominent position on top of the hill.",
+            "answer": "prominent",
+            "ko": "그 성은 언덕 꼭대기의 눈에 띄는 자리에 서 있다.",
+            "ko_hl": "눈에 띄는"
+          },
+          {
+            "en": "The warning sign was placed in a prominent spot near the entrance.",
+            "answer": "prominent",
+            "ko": "경고 표지판은 입구 근처 잘 보이는 곳에 세워졌다.",
+            "ko_hl": "잘 보이는"
+          },
+          {
+            "en": "The statue has a prominent nose and deep-set eyes.",
+            "answer": "prominent",
+            "ko": "그 조각상은 툭 튀어나온 코와 움푹 들어간 눈을 가지고 있다.",
+            "ko_hl": "툭 튀어나온"
+          },
+          {
+            "en": "Owls have prominent ear tufts that are actually just feathers.",
+            "answer": "prominent",
+            "ko": "올빼미에게는 눈에 잘 띄는 귀깃이 있는데 사실 그것은 깃털일 뿐이다.",
+            "ko_hl": "눈에 잘 띄는"
+          },
+          {
+            "en": "The tallest peak is the most prominent feature of the landscape.",
+            "answer": "prominent",
+            "ko": "가장 높은 봉우리는 그 풍경에서 가장 두드러진 지형이다.",
+            "ko_hl": "두드러진"
+          },
+          {
+            "en": "Put the date in a prominent place on the poster so readers notice it.",
+            "answer": "prominent",
+            "ko": "독자가 알아채도록 날짜를 포스터의 눈에 띄는 곳에 넣어라.",
+            "ko_hl": "눈에 띄는"
+          }
+        ]
+      }
+    ]
   }
 ]

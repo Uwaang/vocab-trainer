@@ -600,13 +600,13 @@
             "en": "Insurance companies use statistical tables to estimate how long people will live.",
             "answer": "statistical",
             "ko": "보험 회사는 사람들이 얼마나 오래 살지 추정하기 위해 통계표를 사용한다.",
-            "ko_hl": "통계표"
+            "ko_hl": "통계"
           },
           {
-            "en": "The national statistics office publishes statistical reports on employment every month.",
+            "en": "The city publishes statistical reports on traffic accidents every year.",
             "answer": "statistical",
-            "ko": "국가 통계청은 매달 고용에 관한 보고서를 발표한다.",
-            "ko_hl": "통계청"
+            "ko": "시는 매년 교통사고에 관한 통계 보고서를 발표한다.",
+            "ko_hl": "통계"
           },
           {
             "en": "A single unusual result can be a statistical accident rather than a real pattern.",
@@ -661,7 +661,7 @@
             "en": "Over several centuries, English speakers gradually changed how they pronounced long vowels.",
             "answer": "vowels",
             "ko": "수 세기에 걸쳐 영어 화자들은 장모음을 발음하는 방식을 점차 바꾸었다.",
-            "ko_hl": "장모음"
+            "ko_hl": "모음"
           }
         ]
       }
@@ -925,7 +925,7 @@
             "en": "Without regular practice, language skills can show a noticeable regression.",
             "answer": "regression",
             "ko": "꾸준히 연습하지 않으면 언어 능력이 눈에 띄게 퇴보할 수 있다.",
-            "ko_hl": "퇴보할"
+            "ko_hl": "퇴보"
           },
           {
             "en": "Some historians describe the period as a cultural regression after centuries of progress.",
@@ -986,7 +986,7 @@
             "en": "Computer programs can now assist with the diagnosis of eye diseases from photographs.",
             "answer": "diagnosis",
             "ko": "이제 컴퓨터 프로그램은 사진을 보고 안과 질환을 진단하는 일을 도울 수 있다.",
-            "ko_hl": "진단하는"
+            "ko_hl": "진단"
           }
         ]
       },
@@ -1017,7 +1017,7 @@
             "en": "A correct diagnosis of the problem is the first step toward fixing the computer network.",
             "answer": "diagnosis",
             "ko": "문제를 정확히 진단하는 것이 컴퓨터 네트워크를 고치는 첫걸음이다.",
-            "ko_hl": "진단하는"
+            "ko_hl": "진단"
           },
           {
             "en": "The historian's diagnosis of the empire's decline focused on excessive military spending.",
@@ -1072,7 +1072,7 @@
             "en": "Eyewitness identification of suspects is less reliable than many people assume.",
             "answer": "identification",
             "ko": "목격자가 용의자를 지목하는 것은 많은 사람이 생각하는 것보다 신뢰도가 낮다.",
-            "ko_hl": "지목하는"
+            "ko_hl": "지목"
           },
           {
             "en": "The identification of the gene responsible for the disease took ten years.",
@@ -1152,13 +1152,13 @@
             "en": "The film encourages identification with characters who are usually ignored by society.",
             "answer": "identification",
             "ko": "그 영화는 사회에서 흔히 외면받는 인물들에게 공감하도록 이끈다.",
-            "ko_hl": "공감하도록"
+            "ko_hl": "공감"
           },
           {
             "en": "Strong identification with a profession can make retirement emotionally difficult.",
             "answer": "identification",
             "ko": "직업과 자신을 강하게 동일시하면 은퇴가 정서적으로 힘들어질 수 있다.",
-            "ko_hl": "동일시하면"
+            "ko_hl": "동일시"
           },
           {
             "en": "Immigrants' identification with their new country often grows over several generations.",
@@ -1378,13 +1378,13 @@
           {
             "en": "The size of a bird's brain does not always correlate with its intelligence.",
             "answer": "correlate",
-            "ko": "새의 뇌 크기가 지능과 항상 비례하는 것은 아니다.",
-            "ko_hl": "비례하는"
+            "ko": "새의 뇌 크기가 항상 지능과 상관관계가 있는 것은 아니다.",
+            "ko_hl": "상관관계"
           },
           {
             "en": "Higher ocean temperatures correlated with more frequent coral bleaching.",
             "answer": "correlated",
-            "ko": "해수 온도가 높을수록 산호 백화 현상이 더 자주 일어나는 상관관계가 나타났다.",
+            "ko": "해수 온도 상승은 더 잦은 산호 백화 현상과 상관관계를 보였다.",
             "ko_hl": "상관관계"
           },
           {
@@ -1513,8 +1513,8 @@
           {
             "en": "Ancient myths often explain why humans, unlike the gods, must accept mortality.",
             "answer": "mortality",
-            "ko": "고대 신화는 흔히 인간이 신과 달리 왜 죽음을 피할 수 없는지 설명한다.",
-            "ko_hl": "죽음을 피할 수 없는지"
+            "ko": "고대 신화는 흔히 인간이 신과 달리 왜 유한한 운명을 받아들여야 하는지 설명한다.",
+            "ko_hl": "유한한 운명"
           },
           {
             "en": "Still-life paintings with skulls reminded viewers of their own mortality.",
@@ -1525,8 +1525,8 @@
           {
             "en": "Philosophers have long argued about how awareness of mortality shapes our choices.",
             "answer": "mortality",
-            "ko": "철학자들은 죽음에 대한 자각이 우리의 선택을 어떻게 형성하는지 오랫동안 논쟁해 왔다.",
-            "ko_hl": "죽음"
+            "ko": "철학자들은 삶이 유한하다는 자각이 우리의 선택을 어떻게 형성하는지 오랫동안 논쟁해 왔다.",
+            "ko_hl": "유한하다는"
           },
           {
             "en": "Turning fifty made her think about mortality and what she wanted to leave behind.",
@@ -1678,8 +1678,8 @@
           {
             "en": "A collider smashes each particle into another at nearly the speed of light.",
             "answer": "particle",
-            "ko": "충돌기는 각 입자를 거의 빛의 속도로 다른 입자와 충돌시킨다.",
-            "ko_hl": "각 입자"
+            "ko": "충돌기는 입자들을 거의 빛의 속도로 서로 충돌시킨다.",
+            "ko_hl": "입자"
           }
         ]
       }
@@ -1716,7 +1716,7 @@
             "en": "Some droughts in the region had a duration of more than ten years.",
             "answer": "duration",
             "ko": "그 지역의 일부 가뭄은 10년 넘게 지속되었다.",
-            "ko_hl": "지속되었다"
+            "ko_hl": "지속"
           },
           {
             "en": "Near the poles, the duration of daylight changes dramatically with the seasons.",
@@ -1826,7 +1826,7 @@
             "en": "Mass production made fashionable goods available for consumption by ordinary families.",
             "answer": "consumption",
             "ko": "대량 생산 덕분에 평범한 가정도 유행하는 상품을 소비할 수 있게 되었다.",
-            "ko_hl": "소비할"
+            "ko_hl": "소비"
           }
         ]
       },
@@ -1869,7 +1869,7 @@
             "en": "Regular consumption of fruit and vegetables lowers the risk of several diseases.",
             "answer": "consumption",
             "ko": "과일과 채소를 꾸준히 섭취하면 여러 질병의 위험이 낮아진다.",
-            "ko_hl": "섭취하면"
+            "ko_hl": "섭취"
           }
         ]
       }
@@ -1980,7 +1980,7 @@
             "en": "Some people have a sensitivity to gluten and feel ill after eating bread.",
             "answer": "sensitivity",
             "ko": "어떤 사람들은 글루텐에 민감해서 빵을 먹으면 몸이 아프다.",
-            "ko_hl": "민감해서"
+            "ko_hl": "민감"
           },
           {
             "en": "The new camera sensor has greater sensitivity in low light.",
@@ -2004,7 +2004,7 @@
             "en": "Coral reefs show high sensitivity to even small rises in water temperature.",
             "answer": "sensitivity",
             "ko": "산호초는 수온이 조금만 올라도 매우 민감하게 반응한다.",
-            "ko_hl": "민감하게"
+            "ko_hl": "민감"
           },
           {
             "en": "The high sensitivity of the test means that it rarely misses people with the disease.",
@@ -2181,8 +2181,8 @@
           {
             "en": "Teachers should give explicit feedback so that students know exactly what to improve.",
             "answer": "explicit",
-            "ko": "교사는 학생들이 무엇을 고쳐야 할지 정확히 알 수 있도록 구체적인 피드백을 주어야 한다.",
-            "ko_hl": "구체적인"
+            "ko": "교사는 학생들이 무엇을 고쳐야 할지 정확히 알 수 있도록 명확한 피드백을 주어야 한다.",
+            "ko_hl": "명확한"
           },
           {
             "en": "The author never makes the theme explicit, leaving readers to discover it themselves.",
@@ -2292,7 +2292,7 @@
             "en": "Online jokes spread quickly and undergo constant mutation as users add new details.",
             "answer": "mutation",
             "ko": "온라인 농담은 빠르게 퍼지며 사용자들이 새 내용을 덧붙이면서 끊임없이 변형된다.",
-            "ko_hl": "변형된다"
+            "ko_hl": "변형"
           }
         ]
       }
@@ -2605,13 +2605,13 @@
             "en": "Smartphones are a clear example of the integration of many devices into one.",
             "answer": "integration",
             "ko": "스마트폰은 여러 기기를 하나로 통합한 분명한 사례다.",
-            "ko_hl": "통합한"
+            "ko_hl": "통합"
           },
           {
             "en": "The integration of solar power into the national grid poses technical challenges.",
             "answer": "integration",
             "ko": "태양광 발전을 국가 전력망에 통합하는 일에는 기술적 과제가 따른다.",
-            "ko_hl": "통합하는"
+            "ko_hl": "통합"
           },
           {
             "en": "Good essays show the careful integration of evidence from several different sources.",
@@ -2660,7 +2660,7 @@
             "en": "Full integration of disabled students into regular classrooms requires extra support.",
             "answer": "integration",
             "ko": "장애 학생이 일반 교실에 완전히 통합되려면 추가 지원이 필요하다.",
-            "ko_hl": "통합되려면"
+            "ko_hl": "통합"
           },
           {
             "en": "The city's festival celebrates the integration of many cultures into one community.",
@@ -2880,8 +2880,8 @@
           {
             "en": "Ants coordinate their efforts to carry food much larger than themselves.",
             "answer": "coordinate",
-            "ko": "개미는 자기 몸보다 훨씬 큰 먹이를 나르려고 힘을 합친다.",
-            "ko_hl": "힘을 합친다"
+            "ko": "개미는 자기 몸보다 훨씬 큰 먹이를 나르기 위해 서로의 작업을 조율한다.",
+            "ko_hl": "조율한다"
           },
           {
             "en": "The two museums coordinated their schedules to avoid showing the same artist at once.",
@@ -2911,8 +2911,8 @@
           {
             "en": "Young children gradually learn to coordinate their hands and eyes.",
             "answer": "coordinate",
-            "ko": "어린아이들은 손과 눈을 함께 움직이는 법을 차츰 익힌다.",
-            "ko_hl": "함께 움직이는"
+            "ko": "어린아이들은 손과 눈을 협응시키는 법을 차츰 익힌다.",
+            "ko_hl": "협응시키는"
           },
           {
             "en": "Swimmers must coordinate their breathing with their arm strokes.",

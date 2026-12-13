@@ -892,9 +892,9 @@
         "gloss": "extremely great in amount or degree",
         "examples": [
           {
-            "en": "Teaching young children requires infinite patience.",
+            "en": "Teaching a room full of young children every day requires infinite patience.",
             "answer": "infinite",
-            "ko": "어린아이를 가르치려면 한없는 인내심이 필요하다.",
+            "ko": "매일 어린아이들로 가득한 교실을 가르치려면 한없는 인내심이 필요하다.",
             "ko_hl": "한없는"
           },
           {
@@ -1220,6 +1220,472 @@
             "answer": "notation",
             "ko": "그 교재는 학생들이 혼동하지 않도록 부록에서 기호 사용법을 설명한다.",
             "ko_hl": "기호 사용법을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "probe",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "investigate",
+        "ko": "(철저히) 조사하다, 캐묻다",
+        "gloss": "to try to discover information, especially by asking careful questions or examining closely",
+        "examples": [
+          {
+            "en": "The committee probed the causes of the bridge collapse for over a year.",
+            "answer": "probed",
+            "ko": "위원회는 1년 넘게 다리 붕괴의 원인을 조사했다.",
+            "ko_hl": "조사했다"
+          },
+          {
+            "en": "Journalists probed deeper into the company's financial records.",
+            "answer": "probed",
+            "ko": "기자들은 그 회사의 재무 기록을 더 깊이 파고들었다.",
+            "ko_hl": "파고들었다"
+          },
+          {
+            "en": "The interviewer probed each candidate's reasons for choosing a career in teaching.",
+            "answer": "probed",
+            "ko": "면접관은 각 지원자에게 교직을 택한 이유를 캐물었다.",
+            "ko_hl": "캐물었다"
+          },
+          {
+            "en": "This study probes how sleep affects the way the brain stores memories.",
+            "answer": "probes",
+            "ko": "이 연구는 수면이 뇌의 기억 저장 방식에 어떤 영향을 주는지 탐구한다.",
+            "ko_hl": "탐구한다"
+          },
+          {
+            "en": "Historians continue to probe the reasons behind the sudden decline of the ancient city.",
+            "answer": "probe",
+            "ko": "역사가들은 그 고대 도시가 갑자기 쇠퇴한 이유를 계속 규명하려 한다.",
+            "ko_hl": "규명하려"
+          },
+          {
+            "en": "Good tutors probe a student's answer to find out what they really understand.",
+            "answer": "probe",
+            "ko": "좋은 튜터는 학생이 실제로 무엇을 이해하는지 알아내려고 답을 꼼꼼히 따져 묻는다.",
+            "ko_hl": "따져 묻는다"
+          }
+        ]
+      },
+      {
+        "key": "examine-physically",
+        "ko": "(기구로) 탐사하다, 살피다",
+        "gloss": "to examine or explore something physically, often with a tool or instrument",
+        "examples": [
+          {
+            "en": "The spacecraft will probe the thick atmosphere of Venus.",
+            "answer": "probe",
+            "ko": "그 우주선은 금성의 두꺼운 대기를 탐사할 것이다.",
+            "ko_hl": "탐사할"
+          },
+          {
+            "en": "The dentist probed the tooth gently to check for decay.",
+            "answer": "probed",
+            "ko": "치과의사는 충치가 있는지 보려고 이를 기구로 살살 살폈다.",
+            "ko_hl": "살폈다"
+          },
+          {
+            "en": "Using long sticks, rescuers probed the snow for buried hikers.",
+            "answer": "probed",
+            "ko": "구조대원들은 긴 막대로 눈 속을 찔러 보며 매몰된 등산객을 찾았다.",
+            "ko_hl": "찔러 보며"
+          },
+          {
+            "en": "Birds such as the kiwi probe the soil with their beaks to find worms.",
+            "answer": "probe",
+            "ko": "키위 같은 새는 부리로 흙을 더듬어 벌레를 찾는다.",
+            "ko_hl": "더듬어"
+          },
+          {
+            "en": "Engineers used sensors to probe the old dam for hidden cracks.",
+            "answer": "probe",
+            "ko": "기술자들은 센서를 사용해 오래된 댐에 숨은 균열이 있는지 점검했다.",
+            "ko_hl": "점검했다"
+          },
+          {
+            "en": "Geologists probed the seafloor with sound waves to map buried layers.",
+            "answer": "probed",
+            "ko": "지질학자들은 묻힌 지층을 지도로 그리기 위해 음파로 해저를 탐사했다.",
+            "ko_hl": "탐사했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "migration",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "animals",
+        "ko": "(동물의) 이동, 이주",
+        "gloss": "the seasonal movement of animals from one region to another",
+        "examples": [
+          {
+            "en": "Every autumn, the migration of geese fills the sky above the lake.",
+            "answer": "migration",
+            "ko": "가을마다 기러기들의 이동이 호수 위 하늘을 가득 메운다.",
+            "ko_hl": "이동이"
+          },
+          {
+            "en": "Scientists attach tiny trackers to birds to map their migration routes.",
+            "answer": "migration",
+            "ko": "과학자들은 새의 이동 경로를 지도로 그리려고 작은 추적 장치를 붙인다.",
+            "ko_hl": "이동 경로를"
+          },
+          {
+            "en": "Salmon migration upstream can be blocked by dams.",
+            "answer": "migration",
+            "ko": "연어의 상류 회귀는 댐에 막힐 수 있다.",
+            "ko_hl": "회귀는"
+          },
+          {
+            "en": "Some butterflies complete a migration of thousands of kilometers over several generations.",
+            "answer": "migration",
+            "ko": "어떤 나비는 여러 세대에 걸쳐 수천 킬로미터의 이주를 완수한다.",
+            "ko_hl": "이주를"
+          },
+          {
+            "en": "Changes in day length signal to many animals that migration should begin.",
+            "answer": "migration",
+            "ko": "낮 길이의 변화는 많은 동물에게 이동을 시작할 때라는 신호가 된다.",
+            "ko_hl": "이동을"
+          },
+          {
+            "en": "The documentary follows the great migration of wildebeest across the plains.",
+            "answer": "migration",
+            "ko": "그 다큐멘터리는 평원을 가로지르는 누 떼의 대이동을 따라간다.",
+            "ko_hl": "대이동을"
+          }
+        ]
+      },
+      {
+        "key": "people",
+        "ko": "(사람의) 이주, 이민",
+        "gloss": "the movement of people from one place to another to live or work",
+        "examples": [
+          {
+            "en": "Industrialization caused a mass migration of workers from farms to cities.",
+            "answer": "migration",
+            "ko": "산업화로 노동자들이 농장에서 도시로 대거 이주했다.",
+            "ko_hl": "이주했다"
+          },
+          {
+            "en": "Economists study how migration affects wages in both sending and receiving countries.",
+            "answer": "migration",
+            "ko": "경제학자들은 이주가 송출국과 수용국 모두의 임금에 미치는 영향을 연구한다.",
+            "ko_hl": "이주가"
+          },
+          {
+            "en": "Ancient human migration out of Africa spread our species across the world.",
+            "answer": "migration",
+            "ko": "고대 인류의 아프리카 밖 이주로 우리 종은 전 세계로 퍼졌다.",
+            "ko_hl": "이주로"
+          },
+          {
+            "en": "The census recorded steady migration toward coastal regions during the last decade.",
+            "answer": "migration",
+            "ko": "인구 조사는 지난 10년 동안 해안 지역으로 인구가 꾸준히 이동했다고 기록했다.",
+            "ko_hl": "이동했다고"
+          },
+          {
+            "en": "Many folk songs tell stories of hardship and hope during migration to a new land.",
+            "answer": "migration",
+            "ko": "많은 민요는 새 땅으로 이주하는 동안의 고난과 희망을 이야기한다.",
+            "ko_hl": "이주하는"
+          },
+          {
+            "en": "Seasonal migration for harvest work is common in many rural areas.",
+            "answer": "migration",
+            "ko": "추수 일을 위한 계절성 이주는 여러 농촌 지역에서 흔하다.",
+            "ko_hl": "이주는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mathematical",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-math",
+        "ko": "수학의, 수학적인",
+        "gloss": "relating to or using mathematics",
+        "examples": [
+          {
+            "en": "Newton developed new mathematical tools to describe the motion of planets.",
+            "answer": "mathematical",
+            "ko": "뉴턴은 행성의 운동을 기술하기 위해 새로운 수학적 도구를 개발했다.",
+            "ko_hl": "수학적"
+          },
+          {
+            "en": "The model uses a mathematical equation to predict population growth.",
+            "answer": "mathematical",
+            "ko": "그 모델은 인구 증가를 예측하려고 수학 방정식을 사용한다.",
+            "ko_hl": "수학"
+          },
+          {
+            "en": "Many students find mathematical proofs difficult in their first year.",
+            "answer": "mathematical",
+            "ko": "많은 학생이 1학년 때 수학 증명을 어려워한다.",
+            "ko_hl": "수학"
+          },
+          {
+            "en": "Music and architecture both rely on mathematical patterns such as symmetry and ratio.",
+            "answer": "mathematical",
+            "ko": "음악과 건축은 모두 대칭과 비율 같은 수학적 패턴에 의존한다.",
+            "ko_hl": "수학적"
+          },
+          {
+            "en": "Early astronomers kept careful records but lacked the mathematical methods to explain them.",
+            "answer": "mathematical",
+            "ko": "초기 천문학자들은 꼼꼼히 기록했지만 그것을 설명할 수학적 방법은 부족했다.",
+            "ko_hl": "수학적"
+          },
+          {
+            "en": "Children develop basic mathematical skills by counting objects during play.",
+            "answer": "mathematical",
+            "ko": "아이들은 놀이 중에 물건을 세면서 기초 수리 능력을 기른다.",
+            "ko_hl": "수리"
+          }
+        ]
+      },
+      {
+        "key": "exact",
+        "ko": "(수학적으로) 정확한, 확실한",
+        "gloss": "very exact or certain, as in mathematics",
+        "examples": [
+          {
+            "en": "The dancers moved across the stage with mathematical precision.",
+            "answer": "mathematical",
+            "ko": "무용수들은 수학처럼 정밀하게 무대를 가로질렀다.",
+            "ko_hl": "수학처럼"
+          },
+          {
+            "en": "There is a mathematical certainty that the experiment will fail without a power supply.",
+            "answer": "mathematical",
+            "ko": "전원이 없으면 그 실험은 틀림없이 실패할 것이다.",
+            "ko_hl": "틀림없이"
+          },
+          {
+            "en": "The garden was laid out with mathematical regularity, every row perfectly straight.",
+            "answer": "mathematical",
+            "ko": "그 정원은 모든 줄이 반듯하게 자로 잰 듯 규칙적으로 배치되었다.",
+            "ko_hl": "자로 잰 듯"
+          },
+          {
+            "en": "Her schedule was planned with mathematical exactness, down to the minute.",
+            "answer": "mathematical",
+            "ko": "그녀의 일정은 분 단위까지 한 치의 오차 없이 짜여 있었다.",
+            "ko_hl": "한 치의 오차 없이"
+          },
+          {
+            "en": "Ants arrange their nest chambers with almost mathematical order.",
+            "answer": "mathematical",
+            "ko": "개미는 거의 계산된 듯한 질서로 둥지의 방들을 배치한다.",
+            "ko_hl": "계산된 듯한"
+          },
+          {
+            "en": "Given the team's injuries, winning the title was a mathematical impossibility.",
+            "answer": "mathematical",
+            "ko": "팀의 부상 상황을 고려하면 우승은 산술적으로 불가능했다.",
+            "ko_hl": "산술적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "likelihood",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "probability",
+        "ko": "가능성, 공산",
+        "gloss": "the chance that something will happen",
+        "examples": [
+          {
+            "en": "Regular exercise reduces the likelihood of developing heart disease.",
+            "answer": "likelihood",
+            "ko": "규칙적인 운동은 심장병에 걸릴 가능성을 줄인다.",
+            "ko_hl": "가능성을"
+          },
+          {
+            "en": "Forecasters said there was a high likelihood of snow by the weekend.",
+            "answer": "likelihood",
+            "ko": "기상 예보관들은 주말까지 눈이 올 가능성이 높다고 말했다.",
+            "ko_hl": "가능성이"
+          },
+          {
+            "en": "In all likelihood, the ancient tools were made by the region's first farmers.",
+            "answer": "likelihood",
+            "ko": "십중팔구 그 고대 도구들은 그 지역 최초의 농민들이 만들었을 것이다.",
+            "ko_hl": "십중팔구"
+          },
+          {
+            "en": "Students who attend office hours have a greater likelihood of passing the course.",
+            "answer": "likelihood",
+            "ko": "교수 면담 시간에 찾아가는 학생은 그 과목을 통과할 확률이 더 높다.",
+            "ko_hl": "확률이"
+          },
+          {
+            "en": "The likelihood of an earthquake along this fault is difficult to estimate.",
+            "answer": "likelihood",
+            "ko": "이 단층을 따라 지진이 일어날 확률은 추정하기 어렵다.",
+            "ko_hl": "확률은"
+          },
+          {
+            "en": "Planting several crop types lowers the likelihood that a single pest destroys the harvest.",
+            "answer": "likelihood",
+            "ko": "여러 작물을 심으면 해충 하나가 수확을 망칠 공산이 줄어든다.",
+            "ko_hl": "공산이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "comparable",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "similar",
+        "ko": "비슷한, 비교할 만한, 필적하는",
+        "gloss": "similar in size, amount, or quality, so that a comparison is reasonable",
+        "examples": [
+          {
+            "en": "The two universities have comparable tuition fees and student numbers.",
+            "answer": "comparable",
+            "ko": "두 대학은 등록금과 학생 수가 비슷하다.",
+            "ko_hl": "비슷하다"
+          },
+          {
+            "en": "No other ancient city had a water system comparable to Rome's.",
+            "answer": "comparable",
+            "ko": "다른 어떤 고대 도시도 로마에 필적하는 상수도 체계를 갖추지 못했다.",
+            "ko_hl": "필적하는"
+          },
+          {
+            "en": "The new vaccine produced results comparable with those of the older one.",
+            "answer": "comparable",
+            "ko": "새 백신은 기존 백신과 대등한 결과를 냈다.",
+            "ko_hl": "대등한"
+          },
+          {
+            "en": "Workers in comparable jobs should receive similar pay.",
+            "answer": "comparable",
+            "ko": "비슷한 일을 하는 노동자는 비슷한 수준의 임금을 받아야 한다.",
+            "ko_hl": "비슷한 일을"
+          },
+          {
+            "en": "A blue whale's heart is roughly comparable in size to a small car.",
+            "answer": "comparable",
+            "ko": "대왕고래의 심장은 크기가 작은 자동차와 거의 맞먹는다.",
+            "ko_hl": "맞먹는다"
+          },
+          {
+            "en": "To make the data comparable, the researchers converted all prices to the same currency.",
+            "answer": "comparable",
+            "ko": "자료를 비교할 수 있게 하려고 연구진은 모든 가격을 같은 통화로 환산했다.",
+            "ko_hl": "비교할 수 있게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "magnitude",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "size",
+        "ko": "(엄청난) 규모, 크기, 중요성",
+        "gloss": "the great size, extent, or importance of something",
+        "examples": [
+          {
+            "en": "Few people understood the magnitude of the problem until the river dried up.",
+            "answer": "magnitude",
+            "ko": "강이 말라붙기 전까지 그 문제의 심각한 규모를 이해한 사람은 거의 없었다.",
+            "ko_hl": "규모를"
+          },
+          {
+            "en": "The magnitude of the pyramids still amazes visitors today.",
+            "answer": "magnitude",
+            "ko": "피라미드의 거대한 크기는 오늘날에도 방문객들을 놀라게 한다.",
+            "ko_hl": "크기는"
+          },
+          {
+            "en": "A project of this magnitude requires years of careful planning.",
+            "answer": "magnitude",
+            "ko": "이만한 규모의 사업에는 수년간의 신중한 계획이 필요하다.",
+            "ko_hl": "규모의"
+          },
+          {
+            "en": "The physicist calculated both the direction and magnitude of the force.",
+            "answer": "magnitude",
+            "ko": "물리학자는 그 힘의 방향과 크기를 모두 계산했다.",
+            "ko_hl": "크기를"
+          },
+          {
+            "en": "The two estimates differ by an order of magnitude, one being ten times larger.",
+            "answer": "magnitude",
+            "ko": "두 추정치는 한 자릿수만큼 차이가 나서 하나가 다른 것의 열 배이다.",
+            "ko_hl": "자릿수만큼"
+          },
+          {
+            "en": "Students were surprised by the magnitude of change in the city over one century.",
+            "answer": "magnitude",
+            "ko": "학생들은 한 세기 동안 그 도시가 겪은 변화의 폭에 놀랐다.",
+            "ko_hl": "폭에"
+          }
+        ]
+      },
+      {
+        "key": "earthquake-star",
+        "ko": "(지진의) 규모, (별의) 등급",
+        "gloss": "a number measuring the strength of an earthquake or the brightness of a star",
+        "examples": [
+          {
+            "en": "An earthquake of magnitude 7.1 struck the coast early in the morning.",
+            "answer": "magnitude",
+            "ko": "이른 아침 해안에 규모 7.1의 지진이 발생했다.",
+            "ko_hl": "규모"
+          },
+          {
+            "en": "Each step up in magnitude means the ground shakes about ten times more.",
+            "answer": "magnitude",
+            "ko": "지진 규모가 한 단계 올라갈 때마다 땅의 흔들림은 약 열 배 커진다.",
+            "ko_hl": "규모가"
+          },
+          {
+            "en": "Stars of the sixth magnitude are barely visible to the naked eye.",
+            "answer": "magnitude",
+            "ko": "6등급 별은 맨눈으로 겨우 보인다.",
+            "ko_hl": "6등급"
+          },
+          {
+            "en": "Seismologists revised the magnitude of the earthquake after collecting more data.",
+            "answer": "magnitude",
+            "ko": "지진학자들은 자료를 더 모은 뒤 그 지진의 규모를 수정했다.",
+            "ko_hl": "규모를"
+          },
+          {
+            "en": "Ancient astronomers sorted visible stars into six classes of magnitude by brightness.",
+            "answer": "magnitude",
+            "ko": "고대 천문학자들은 눈에 보이는 별을 밝기에 따라 여섯 등급으로 나누었다.",
+            "ko_hl": "등급으로"
+          },
+          {
+            "en": "Most small-magnitude earthquakes go unnoticed by people living nearby.",
+            "answer": "magnitude",
+            "ko": "규모가 작은 지진은 대부분 근처 주민들이 알아채지 못한다.",
+            "ko_hl": "규모가"
           }
         ]
       }
