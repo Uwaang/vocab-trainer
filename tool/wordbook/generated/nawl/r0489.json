@@ -1248,5 +1248,336 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "scholarship",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "grant",
+        "ko": "장학금",
+        "gloss": "money given to a student to help pay for their education",
+        "examples": [
+          {
+            "en": "She won a full scholarship to study marine biology abroad.",
+            "answer": "scholarship",
+            "ko": "그녀는 해외에서 해양 생물학을 공부할 전액 장학금을 받았다.",
+            "ko_hl": "장학금"
+          },
+          {
+            "en": "The foundation offers scholarships to students from rural areas.",
+            "answer": "scholarships",
+            "ko": "그 재단은 농촌 출신 학생들에게 장학금을 제공한다.",
+            "ko_hl": "장학금"
+          },
+          {
+            "en": "Without the scholarship, he could not have afforded tuition.",
+            "answer": "scholarship",
+            "ko": "장학금이 없었다면 그는 등록금을 감당할 수 없었을 것이다.",
+            "ko_hl": "장학금"
+          },
+          {
+            "en": "Applicants for the music scholarship must submit a recorded performance.",
+            "answer": "scholarship",
+            "ko": "음악 장학금 지원자는 연주 녹음을 제출해야 한다.",
+            "ko_hl": "장학금"
+          },
+          {
+            "en": "Many athletes attend college on sports scholarships.",
+            "answer": "scholarships",
+            "ko": "많은 운동선수가 체육 특기 장학금을 받고 대학에 다닌다.",
+            "ko_hl": "장학금"
+          },
+          {
+            "en": "The scholarship covers housing as well as books and fees.",
+            "answer": "scholarship",
+            "ko": "그 장학금은 책값과 수업료뿐 아니라 주거비도 지원한다.",
+            "ko_hl": "장학금"
+          }
+        ]
+      },
+      {
+        "key": "academic-study",
+        "ko": "학문, 학식, 학술 연구",
+        "gloss": "serious academic study and the knowledge it produces",
+        "examples": [
+          {
+            "en": "Recent scholarship has changed how historians view the medieval period.",
+            "answer": "scholarship",
+            "ko": "최근의 학술 연구는 역사가들이 중세를 보는 시각을 바꾸어 놓았다.",
+            "ko_hl": "학술 연구"
+          },
+          {
+            "en": "The professor was respected for the depth of her scholarship.",
+            "answer": "scholarship",
+            "ko": "그 교수는 깊은 학식으로 존경받았다.",
+            "ko_hl": "학식"
+          },
+          {
+            "en": "Good scholarship requires careful reading of original sources.",
+            "answer": "scholarship",
+            "ko": "훌륭한 학문은 원전을 꼼꼼히 읽는 것을 요구한다.",
+            "ko_hl": "학문"
+          },
+          {
+            "en": "The journal publishes new scholarship on ancient languages.",
+            "answer": "scholarship",
+            "ko": "그 학술지는 고대 언어에 관한 새로운 연구 성과를 싣는다.",
+            "ko_hl": "연구 성과"
+          },
+          {
+            "en": "Feminist scholarship brought attention to women writers who had been forgotten.",
+            "answer": "scholarship",
+            "ko": "여성주의 학계의 연구는 잊혔던 여성 작가들에게 관심을 불러일으켰다.",
+            "ko_hl": "학계의 연구"
+          },
+          {
+            "en": "The library supports scholarship by giving researchers access to rare manuscripts.",
+            "answer": "scholarship",
+            "ko": "그 도서관은 연구자에게 희귀 필사본 열람을 허용해 학술 활동을 지원한다.",
+            "ko_hl": "학술 활동"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sodium",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "element",
+        "ko": "나트륨",
+        "gloss": "a soft silver-white chemical element found in salt",
+        "examples": [
+          {
+            "en": "Table salt is made of sodium and chlorine.",
+            "answer": "sodium",
+            "ko": "식탁용 소금은 나트륨과 염소로 이루어져 있다.",
+            "ko_hl": "나트륨"
+          },
+          {
+            "en": "Processed foods often contain far more sodium than fresh ones.",
+            "answer": "sodium",
+            "ko": "가공식품에는 신선한 식품보다 나트륨이 훨씬 많이 들어 있는 경우가 많다.",
+            "ko_hl": "나트륨"
+          },
+          {
+            "en": "Pure sodium reacts violently when it touches water.",
+            "answer": "sodium",
+            "ko": "순수한 나트륨은 물에 닿으면 격렬하게 반응한다.",
+            "ko_hl": "나트륨"
+          },
+          {
+            "en": "Nerve cells use sodium to send electrical signals.",
+            "answer": "sodium",
+            "ko": "신경 세포는 전기 신호를 보내는 데 나트륨을 이용한다.",
+            "ko_hl": "나트륨"
+          },
+          {
+            "en": "Old street lamps glowed orange because they contained sodium vapor.",
+            "answer": "sodium",
+            "ko": "옛 가로등은 나트륨 증기가 들어 있어 주황색으로 빛났다.",
+            "ko_hl": "나트륨"
+          },
+          {
+            "en": "Doctors advise people with high blood pressure to limit sodium.",
+            "answer": "sodium",
+            "ko": "의사들은 고혈압 환자에게 나트륨 섭취를 제한하라고 권한다.",
+            "ko_hl": "나트륨"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "predominantly",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "mainly",
+        "ko": "주로, 대부분",
+        "gloss": "mostly; mainly",
+        "examples": [
+          {
+            "en": "The island's population is predominantly employed in fishing.",
+            "answer": "predominantly",
+            "ko": "그 섬의 주민은 주로 어업에 종사한다.",
+            "ko_hl": "주로"
+          },
+          {
+            "en": "The forest is predominantly made up of pine and birch.",
+            "answer": "predominantly",
+            "ko": "그 숲은 대부분 소나무와 자작나무로 이루어져 있다.",
+            "ko_hl": "대부분"
+          },
+          {
+            "en": "Early cinema audiences were predominantly working-class city dwellers.",
+            "answer": "predominantly",
+            "ko": "초기 영화 관객은 주로 노동자 계층의 도시 거주자였다.",
+            "ko_hl": "주로"
+          },
+          {
+            "en": "The course attracts predominantly first-year students.",
+            "answer": "predominantly",
+            "ko": "그 강좌에는 주로 1학년 학생들이 몰린다.",
+            "ko_hl": "주로"
+          },
+          {
+            "en": "Desert plants are predominantly active at night when it is cooler.",
+            "answer": "predominantly",
+            "ko": "사막 식물은 주로 더 서늘한 밤에 활동한다.",
+            "ko_hl": "주로"
+          },
+          {
+            "en": "The region's economy was predominantly agricultural until the 1950s.",
+            "answer": "predominantly",
+            "ko": "그 지역 경제는 1950년대까지 대체로 농업 중심이었다.",
+            "ko_hl": "대체로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "oscillation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "swing",
+        "ko": "진동, 왕복 운동, 변동",
+        "gloss": "a regular movement back and forth, or a repeated change between two states",
+        "examples": [
+          {
+            "en": "Each oscillation of the pendulum takes exactly two seconds.",
+            "answer": "oscillation",
+            "ko": "그 진자의 한 번 진동에는 정확히 2초가 걸린다.",
+            "ko_hl": "진동"
+          },
+          {
+            "en": "The bridge was closed after engineers noticed dangerous oscillations in high wind.",
+            "answer": "oscillations",
+            "ko": "기술자들이 강풍 속에서 위험한 흔들림을 발견한 뒤 그 다리는 폐쇄되었다.",
+            "ko_hl": "흔들림"
+          },
+          {
+            "en": "Ocean temperatures show a natural oscillation over several years.",
+            "answer": "oscillation",
+            "ko": "해수 온도는 몇 년에 걸친 자연적인 변동을 보인다.",
+            "ko_hl": "변동"
+          },
+          {
+            "en": "A quartz crystal's steady oscillation keeps a watch accurate.",
+            "answer": "oscillation",
+            "ko": "수정 결정의 일정한 진동이 시계를 정확하게 유지한다.",
+            "ko_hl": "진동"
+          },
+          {
+            "en": "The novel's mood shows an oscillation between hope and despair.",
+            "answer": "oscillation",
+            "ko": "그 소설의 분위기는 희망과 절망 사이를 오간다.",
+            "ko_hl": "오간다"
+          },
+          {
+            "en": "Sound is produced by the rapid oscillation of air molecules.",
+            "answer": "oscillation",
+            "ko": "소리는 공기 분자의 빠른 진동으로 생긴다.",
+            "ko_hl": "진동"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "impulse",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "urge",
+        "ko": "충동",
+        "gloss": "a sudden strong wish to do something without thinking first",
+        "examples": [
+          {
+            "en": "He bought the expensive jacket on impulse and regretted it later.",
+            "answer": "impulse",
+            "ko": "그는 충동적으로 비싼 재킷을 샀다가 나중에 후회했다.",
+            "ko_hl": "충동적으로"
+          },
+          {
+            "en": "Young children find it hard to control their impulses.",
+            "answer": "impulses",
+            "ko": "어린아이들은 자신의 충동을 다스리기 어려워한다.",
+            "ko_hl": "충동"
+          },
+          {
+            "en": "She resisted the impulse to check her phone during the lecture.",
+            "answer": "impulse",
+            "ko": "그녀는 강의 중에 휴대폰을 보고 싶은 충동을 참았다.",
+            "ko_hl": "충동"
+          },
+          {
+            "en": "Stores place candy near the register to encourage impulse purchases.",
+            "answer": "impulse",
+            "ko": "상점은 충동구매를 부추기려고 계산대 근처에 사탕을 둔다.",
+            "ko_hl": "충동구매"
+          },
+          {
+            "en": "Acting on impulse, the travelers took a detour to the coast.",
+            "answer": "impulse",
+            "ko": "여행자들은 충동적으로 해안으로 길을 돌렸다.",
+            "ko_hl": "충동적으로"
+          },
+          {
+            "en": "Artists sometimes follow a creative impulse without knowing where it will lead.",
+            "answer": "impulse",
+            "ko": "예술가들은 때로 어디로 이어질지 모른 채 창작 충동을 따른다.",
+            "ko_hl": "충동"
+          }
+        ]
+      },
+      {
+        "key": "signal",
+        "ko": "(신경) 자극, 신호, 전기 펄스",
+        "gloss": "a short electrical signal, especially one sent along a nerve",
+        "examples": [
+          {
+            "en": "Nerve impulses travel from the brain to the muscles in milliseconds.",
+            "answer": "impulses",
+            "ko": "신경 자극은 뇌에서 근육까지 수 밀리초 만에 전달된다.",
+            "ko_hl": "신경 자극"
+          },
+          {
+            "en": "The heart beats when an electrical impulse spreads through its walls.",
+            "answer": "impulse",
+            "ko": "전기 자극이 심장 벽을 따라 퍼질 때 심장이 뛴다.",
+            "ko_hl": "전기 자극"
+          },
+          {
+            "en": "Damaged nerves may fail to carry impulses to the hand.",
+            "answer": "impulses",
+            "ko": "손상된 신경은 손으로 신호를 전달하지 못할 수도 있다.",
+            "ko_hl": "신호"
+          },
+          {
+            "en": "The sensor converts light into electrical impulses for the computer.",
+            "answer": "impulses",
+            "ko": "그 센서는 빛을 컴퓨터용 전기 신호로 바꾼다.",
+            "ko_hl": "전기 신호"
+          },
+          {
+            "en": "Pain is felt only after the impulse reaches the brain.",
+            "answer": "impulse",
+            "ko": "통증은 그 자극이 뇌에 도달한 뒤에야 느껴진다.",
+            "ko_hl": "자극"
+          },
+          {
+            "en": "Some fish detect prey by sensing tiny electrical impulses in the water.",
+            "answer": "impulses",
+            "ko": "어떤 물고기는 물속의 미세한 전기 신호를 감지해 먹이를 찾는다.",
+            "ko_hl": "전기 신호"
+          }
+        ]
+      }
+    ]
   }
 ]

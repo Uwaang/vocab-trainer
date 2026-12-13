@@ -231,5 +231,293 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "politically",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "politics",
+        "ko": "정치적으로",
+        "gloss": "in a way that relates to government, power or public affairs",
+        "examples": [
+          {
+            "en": "The ancient city-states were politically independent but shared a common language.",
+            "answer": "politically",
+            "ko": "고대 도시국가들은 정치적으로 독립되어 있었지만 공통의 언어를 썼다.",
+            "ko_hl": "정치적으로"
+          },
+          {
+            "en": "Historians argue that the empire grew politically unstable after its trade routes collapsed.",
+            "answer": "politically",
+            "ko": "역사가들은 교역로가 무너진 뒤 그 제국이 정치적으로 불안정해졌다고 주장한다.",
+            "ko_hl": "정치적으로"
+          },
+          {
+            "en": "The course examines how medieval guilds became politically influential in European towns.",
+            "answer": "politically",
+            "ko": "이 강좌는 중세 길드가 어떻게 유럽 도시에서 정치적 영향력을 갖게 되었는지 살펴본다.",
+            "ko_hl": "정치적"
+          },
+          {
+            "en": "Water rights can be politically sensitive in regions where rivers cross several borders.",
+            "answer": "politically",
+            "ko": "강이 여러 국경을 가로지르는 지역에서는 물 이용권이 정치적으로 민감할 수 있다.",
+            "ko_hl": "정치적으로"
+          },
+          {
+            "en": "Young citizens who join community groups are more likely to become politically engaged.",
+            "answer": "politically",
+            "ko": "지역 공동체 모임에 참여하는 젊은 시민은 정치에 관여하게 될 가능성이 더 높다.",
+            "ko_hl": "정치에"
+          },
+          {
+            "en": "The novel describes a village divided politically and socially after a long civil war.",
+            "answer": "politically",
+            "ko": "그 소설은 긴 내전 이후 정치적·사회적으로 분열된 한 마을을 그린다.",
+            "ko_hl": "정치적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "invasion",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "military-attack",
+        "ko": "침략, 침공",
+        "gloss": "an attack in which an armed force enters another territory",
+        "examples": [
+          {
+            "en": "The castle walls were built to protect the town against invasion from the sea.",
+            "answer": "invasion",
+            "ko": "성벽은 바다로부터의 침략에 맞서 마을을 지키기 위해 세워졌다.",
+            "ko_hl": "침략"
+          },
+          {
+            "en": "Historians still debate why the invasion failed despite the army's large size.",
+            "answer": "invasion",
+            "ko": "역사가들은 군대의 규모가 컸음에도 왜 그 침공이 실패했는지를 여전히 논쟁한다.",
+            "ko_hl": "침공"
+          },
+          {
+            "en": "After the invasion, many farmers abandoned their land and fled to the mountains.",
+            "answer": "invasion",
+            "ko": "침략 이후 많은 농민이 땅을 버리고 산으로 피신했다.",
+            "ko_hl": "침략"
+          },
+          {
+            "en": "Coastal watchtowers gave early warning of an approaching invasion fleet.",
+            "answer": "invasion",
+            "ko": "해안 감시탑은 다가오는 침공 함대를 조기에 경고해 주었다.",
+            "ko_hl": "침공"
+          },
+          {
+            "en": "The epic poem recounts a legendary invasion and the heroes who resisted it.",
+            "answer": "invasion",
+            "ko": "그 서사시는 전설적인 침략과 그에 맞선 영웅들을 이야기한다.",
+            "ko_hl": "침략"
+          },
+          {
+            "en": "Fear of invasion led the kingdom to build a large navy in the sixteenth century.",
+            "answer": "invasion",
+            "ko": "침략에 대한 두려움 때문에 그 왕국은 16세기에 대규모 해군을 건설했다.",
+            "ko_hl": "침략"
+          }
+        ]
+      },
+      {
+        "key": "spread",
+        "ko": "(생물·질병 등의) 침입, 확산",
+        "gloss": "the arrival and spread of something unwanted, such as a species or disease",
+        "examples": [
+          {
+            "en": "The invasion of non-native mussels has clogged water pipes in several lakes.",
+            "answer": "invasion",
+            "ko": "외래종 홍합의 침입으로 여러 호수의 수도관이 막혔다.",
+            "ko_hl": "침입"
+          },
+          {
+            "en": "White blood cells respond quickly to the invasion of bacteria through a wound.",
+            "answer": "invasion",
+            "ko": "백혈구는 상처를 통한 세균의 침입에 빠르게 반응한다.",
+            "ko_hl": "침입"
+          },
+          {
+            "en": "Island birds are especially vulnerable to an invasion of predators such as rats.",
+            "answer": "invasion",
+            "ko": "섬에 사는 새들은 쥐 같은 포식자의 유입에 특히 취약하다.",
+            "ko_hl": "유입"
+          },
+          {
+            "en": "Gardeners watched the slow invasion of weeds into the neglected vegetable beds.",
+            "answer": "invasion",
+            "ko": "정원사들은 방치된 채소밭으로 잡초가 서서히 퍼져 들어오는 것을 지켜보았다.",
+            "ko_hl": "퍼져 들어오는"
+          },
+          {
+            "en": "The study tracked how quickly a plant invasion can alter soil chemistry.",
+            "answer": "invasion",
+            "ko": "그 연구는 식물의 침입이 토양의 화학적 성질을 얼마나 빨리 바꿀 수 있는지 추적했다.",
+            "ko_hl": "침입"
+          },
+          {
+            "en": "Cancer becomes more dangerous once there is invasion of nearby healthy tissue.",
+            "answer": "invasion",
+            "ko": "암은 주변의 건강한 조직으로 침윤이 일어나면 더 위험해진다.",
+            "ko_hl": "침윤"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inevitably",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "unavoidably",
+        "ko": "필연적으로, 불가피하게",
+        "gloss": "in a way that cannot be avoided or prevented",
+        "examples": [
+          {
+            "en": "Rapid population growth inevitably puts pressure on local water supplies.",
+            "answer": "inevitably",
+            "ko": "급격한 인구 증가는 필연적으로 지역의 물 공급에 압박을 가한다.",
+            "ko_hl": "필연적으로"
+          },
+          {
+            "en": "Translations inevitably lose some of the rhythm of the original poem.",
+            "answer": "inevitably",
+            "ko": "번역은 불가피하게 원래 시의 운율 일부를 잃게 된다.",
+            "ko_hl": "불가피하게"
+          },
+          {
+            "en": "When the semester ends, the library inevitably fills with students preparing for exams.",
+            "answer": "inevitably",
+            "ko": "학기 말이 되면 도서관은 어김없이 시험을 준비하는 학생들로 가득 찬다.",
+            "ko_hl": "어김없이"
+          },
+          {
+            "en": "Metal bridges inevitably expand slightly on hot summer days.",
+            "answer": "inevitably",
+            "ko": "금속 다리는 더운 여름날이면 필연적으로 조금씩 팽창한다.",
+            "ko_hl": "필연적으로"
+          },
+          {
+            "en": "Any long journey by sea inevitably involved some risk for early sailors.",
+            "answer": "inevitably",
+            "ko": "초기 선원들에게 긴 항해는 어떤 것이든 불가피하게 어느 정도의 위험을 수반했다.",
+            "ko_hl": "불가피하게"
+          },
+          {
+            "en": "Inevitably, some of the seedlings died before they could be moved outdoors.",
+            "answer": "Inevitably",
+            "ko": "불가피하게도 모종 일부는 밖으로 옮겨지기 전에 죽었다.",
+            "ko_hl": "불가피하게도"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "capitalism",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "economic-system",
+        "ko": "자본주의",
+        "gloss": "an economic system in which private owners control trade and industry for profit",
+        "examples": [
+          {
+            "en": "The rise of industrial capitalism transformed cities across nineteenth-century Europe.",
+            "answer": "capitalism",
+            "ko": "산업 자본주의의 등장은 19세기 유럽 전역의 도시를 변화시켰다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "Economists study how capitalism allocates resources through markets and prices.",
+            "answer": "capitalism",
+            "ko": "경제학자들은 자본주의가 시장과 가격을 통해 자원을 어떻게 배분하는지 연구한다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "The seminar compares capitalism with earlier economic systems such as feudalism.",
+            "answer": "capitalism",
+            "ko": "그 세미나는 자본주의를 봉건제 같은 이전의 경제 체제와 비교한다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "Some historians trace the origins of capitalism to medieval trading cities in Italy.",
+            "answer": "capitalism",
+            "ko": "일부 역사가들은 자본주의의 기원을 이탈리아의 중세 무역 도시에서 찾는다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "Under capitalism, businesses compete for customers by lowering prices or improving products.",
+            "answer": "capitalism",
+            "ko": "자본주의 체제에서 기업은 가격을 낮추거나 제품을 개선해 고객을 놓고 경쟁한다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "The novel portrays factory life during the early years of capitalism in England.",
+            "answer": "capitalism",
+            "ko": "그 소설은 영국 자본주의 초기의 공장 생활을 그린다.",
+            "ko_hl": "자본주의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "expertise",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "skill",
+        "ko": "전문 지식, 전문 기술",
+        "gloss": "special skill or knowledge in a particular field",
+        "examples": [
+          {
+            "en": "The museum hired a conservator with expertise in restoring old oil paintings.",
+            "answer": "expertise",
+            "ko": "박물관은 오래된 유화 복원에 전문 지식이 있는 보존 전문가를 고용했다.",
+            "ko_hl": "전문 지식이"
+          },
+          {
+            "en": "Building the telescope required expertise from engineers, physicists and software designers.",
+            "answer": "expertise",
+            "ko": "그 망원경을 만드는 데는 엔지니어, 물리학자, 소프트웨어 설계자의 전문 기술이 필요했다.",
+            "ko_hl": "전문 기술"
+          },
+          {
+            "en": "Local fishers shared their expertise about tides and currents with the research team.",
+            "answer": "expertise",
+            "ko": "지역 어부들은 조수와 해류에 관한 전문 지식을 연구팀과 공유했다.",
+            "ko_hl": "전문 지식"
+          },
+          {
+            "en": "Her expertise in ancient languages made her a valuable member of the excavation.",
+            "answer": "expertise",
+            "ko": "고대 언어에 대한 그녀의 전문성 덕분에 그녀는 발굴단의 귀중한 일원이 되었다.",
+            "ko_hl": "전문성"
+          },
+          {
+            "en": "The writing center offers students the expertise of experienced tutors.",
+            "answer": "expertise",
+            "ko": "글쓰기 센터는 학생들에게 경험 많은 튜터들의 전문 지식을 제공한다.",
+            "ko_hl": "전문 지식"
+          },
+          {
+            "en": "Fixing the old clock was beyond my expertise, so I took it to a repair shop.",
+            "answer": "expertise",
+            "ko": "낡은 시계를 고치는 일은 내 능력 밖이라서 수리점에 맡겼다.",
+            "ko_hl": "능력"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -256,8 +256,8 @@
      {
       "en": "Researchers are developing devices that harvest energy from the vibrations of footsteps.",
       "answer": "harvest",
-      "ko": "연구자들은 발걸음의 진동에서 에너지를 얻어 모으는 장치를 개발하고 있다.",
-      "ko_hl": "얻어 모으는"
+      "ko": "연구자들은 발걸음의 진동에서 에너지를 모으는 장치를 개발하고 있다.",
+      "ko_hl": "모으는"
      },
      {
       "en": "Fishing fleets harvested so much cod that the population nearly collapsed.",
@@ -300,13 +300,13 @@
       "en": "Public health researchers study suicide rates to identify which communities need more support.",
       "answer": "suicide",
       "ko": "공중보건 연구자들은 어느 지역사회에 더 많은 지원이 필요한지 파악하기 위해 자살률을 연구한다.",
-      "ko_hl": "자살률"
+      "ko_hl": "자살"
      },
      {
       "en": "Early sociologists argued that suicide is shaped by social conditions as well as individual factors.",
       "answer": "suicide",
       "ko": "초기 사회학자들은 자살이 개인적 요인뿐 아니라 사회적 조건의 영향도 받는다고 주장했다.",
-      "ko_hl": "자살이"
+      "ko_hl": "자살"
      },
      {
       "en": "Many universities train counselors in suicide prevention as part of their mental health services.",
@@ -318,7 +318,7 @@
       "en": "National statistics show that suicide is more common among older men than among older women.",
       "answer": "suicide",
       "ko": "국가 통계에 따르면 자살은 노년 여성보다 노년 남성에게서 더 흔하다.",
-      "ko_hl": "자살은"
+      "ko_hl": "자살"
      },
      {
       "en": "Clinical trials have tested whether follow-up phone calls lower the risk of suicide after hospital discharge.",
@@ -330,7 +330,7 @@
       "en": "Researchers caution that news reports about suicide should avoid describing methods in detail.",
       "answer": "suicide",
       "ko": "연구자들은 자살에 관한 보도가 방법을 자세히 묘사하는 것을 피해야 한다고 경고한다.",
-      "ko_hl": "자살에"
+      "ko_hl": "자살"
      }
     ]
    }
@@ -349,37 +349,37 @@
       "en": "Pi is roughly 3.14, but its decimal digits continue forever without repeating.",
       "answer": "Pi",
       "ko": "파이는 대략 3.14이지만 그 소수점 아래 숫자는 반복 없이 끝없이 이어진다.",
-      "ko_hl": "파이는"
+      "ko_hl": "파이"
      },
      {
       "en": "Ancient Greek mathematicians estimated pi by drawing polygons inside and outside a circle.",
       "answer": "pi",
       "ko": "고대 그리스 수학자들은 원의 안팎에 다각형을 그려 원주율을 추정했다.",
-      "ko_hl": "원주율을"
+      "ko_hl": "원주율"
      },
      {
       "en": "The circumference of any circle equals pi times its diameter.",
       "answer": "pi",
       "ko": "모든 원의 둘레는 원주율에 지름을 곱한 값과 같다.",
-      "ko_hl": "원주율에"
+      "ko_hl": "원주율"
      },
      {
       "en": "Computers have calculated pi to trillions of digits, far more than any practical use requires.",
       "answer": "pi",
       "ko": "컴퓨터는 원주율을 수조 자리까지 계산했는데, 이는 실제 쓰임에 필요한 것보다 훨씬 많다.",
-      "ko_hl": "원주율을"
+      "ko_hl": "원주율"
      },
      {
       "en": "Engineers usually round pi to a few decimal places when designing pipes and tanks.",
       "answer": "pi",
       "ko": "기술자들은 관과 탱크를 설계할 때 보통 원주율을 소수점 몇 자리로 반올림한다.",
-      "ko_hl": "원주율을"
+      "ko_hl": "원주율"
      },
      {
       "en": "Some math clubs celebrate pi on March 14 because the date resembles its first digits.",
       "answer": "pi",
       "ko": "어떤 수학 동아리들은 날짜가 원주율의 첫 숫자들과 닮았다는 이유로 3월 14일에 파이를 기념한다.",
-      "ko_hl": "파이를"
+      "ko_hl": "파이"
      }
     ]
    }
@@ -398,7 +398,7 @@
       "en": "Some monkeys use their tails like an extra hand to grip branches.",
       "answer": "monkeys",
       "ko": "어떤 원숭이는 꼬리를 또 하나의 손처럼 써서 나뭇가지를 붙잡는다.",
-      "ko_hl": "원숭이는"
+      "ko_hl": "원숭이"
      },
      {
       "en": "Researchers observed a monkey using a stone to crack open hard nuts.",
@@ -410,25 +410,25 @@
       "en": "Monkeys living in large groups spend hours each day grooming one another.",
       "answer": "Monkeys",
       "ko": "큰 무리를 지어 사는 원숭이들은 매일 몇 시간씩 서로 털을 골라 준다.",
-      "ko_hl": "원숭이들은"
+      "ko_hl": "원숭이들"
      },
      {
       "en": "Ancient Egyptian art sometimes shows monkeys helping people pick fruit from trees.",
       "answer": "monkeys",
       "ko": "고대 이집트 미술에는 원숭이들이 사람들이 나무에서 열매 따는 것을 돕는 모습이 이따금 나타난다.",
-      "ko_hl": "원숭이들이"
+      "ko_hl": "원숭이들"
      },
      {
       "en": "The zoo built a tall climbing structure so the monkeys could move as they would in a forest.",
       "answer": "monkeys",
       "ko": "그 동물원은 원숭이들이 숲에서처럼 움직일 수 있도록 높은 등반 구조물을 지었다.",
-      "ko_hl": "원숭이들이"
+      "ko_hl": "원숭이들"
      },
      {
       "en": "Unlike apes, most monkeys have tails and smaller bodies.",
       "answer": "monkeys",
       "ko": "유인원과 달리 대부분의 원숭이는 꼬리가 있고 몸집이 더 작다.",
-      "ko_hl": "원숭이는"
+      "ko_hl": "원숭이"
      }
     ]
    }
@@ -447,13 +447,13 @@
       "en": "Wetlands provide an important habitat for migrating birds.",
       "answer": "habitat",
       "ko": "습지는 철새에게 중요한 서식지를 제공한다.",
-      "ko_hl": "서식지를"
+      "ko_hl": "서식지"
      },
      {
       "en": "The loss of forest habitat is the main threat facing many tropical frogs.",
       "answer": "habitat",
       "ko": "숲 서식지의 감소는 많은 열대 개구리가 직면한 주된 위협이다.",
-      "ko_hl": "서식지의"
+      "ko_hl": "서식지"
      },
      {
       "en": "Polar bears depend on sea ice as a habitat for hunting seals.",
@@ -465,19 +465,19 @@
       "en": "Biologists recreated the lizard's natural habitat in the lab, including rocks and heat lamps.",
       "answer": "habitat",
       "ko": "생물학자들은 바위와 열등을 포함해 실험실에 그 도마뱀의 자연 서식지를 재현했다.",
-      "ko_hl": "서식지를"
+      "ko_hl": "서식지"
      },
      {
       "en": "Coral reefs are habitats for roughly a quarter of all marine species.",
       "answer": "habitats",
       "ko": "산호초는 전체 해양 생물종의 약 4분의 1이 사는 서식지다.",
-      "ko_hl": "서식지다"
+      "ko_hl": "서식지"
      },
      {
       "en": "Volunteers planted native flowers along the campus creek to restore habitats for local bees.",
       "answer": "habitats",
       "ko": "자원봉사자들은 지역 벌들의 서식지를 복원하기 위해 캠퍼스 개울가에 토종 꽃을 심었다.",
-      "ko_hl": "서식지를"
+      "ko_hl": "서식지"
      }
     ]
    }
@@ -496,37 +496,37 @@
       "en": "The history assignment asks students to compare two primary sources.",
       "answer": "assignment",
       "ko": "그 역사 과제는 학생들에게 두 개의 1차 사료를 비교하도록 요구한다.",
-      "ko_hl": "과제는"
+      "ko_hl": "과제"
      },
      {
       "en": "Late assignments lose ten percent of their grade for each day they are overdue.",
       "answer": "assignments",
       "ko": "늦게 낸 과제는 하루 늦을 때마다 점수의 10퍼센트가 깎인다.",
-      "ko_hl": "과제는"
+      "ko_hl": "과제"
      },
      {
       "en": "The reporter's first assignment was to cover a small town's annual festival.",
       "answer": "assignment",
       "ko": "그 기자의 첫 임무는 작은 마을의 연례 축제를 취재하는 것이었다.",
-      "ko_hl": "임무는"
+      "ko_hl": "임무"
      },
      {
       "en": "I spent the whole weekend finishing a lab assignment on plant growth.",
       "answer": "assignment",
       "ko": "나는 식물 성장에 관한 실험 과제를 끝내느라 주말을 통째로 보냈다.",
-      "ko_hl": "과제를"
+      "ko_hl": "과제"
      },
      {
       "en": "The professor posts each week's reading assignment on the course website.",
       "answer": "assignment",
       "ko": "교수는 매주 읽기 과제를 강의 웹사이트에 올린다.",
-      "ko_hl": "과제를"
+      "ko_hl": "과제"
      },
      {
       "en": "Soldiers on that assignment spent six months mapping remote mountain roads.",
       "answer": "assignment",
       "ko": "그 임무를 맡은 병사들은 외딴 산길의 지도를 만드는 데 여섯 달을 보냈다.",
-      "ko_hl": "임무를"
+      "ko_hl": "임무"
      }
     ]
    },
@@ -551,7 +551,7 @@
       "en": "The assignment of seats in the theater follows the order in which tickets were bought.",
       "answer": "assignment",
       "ko": "극장의 좌석 배정은 표를 산 순서를 따른다.",
-      "ko_hl": "배정은"
+      "ko_hl": "배정"
      },
      {
       "en": "Careful assignment of tasks among team members prevented duplicated work.",
@@ -569,7 +569,7 @@
       "en": "The hospital's assignment of nurses to wards changes every month.",
       "answer": "assignment",
       "ko": "그 병원의 병동별 간호사 배치는 매달 바뀐다.",
-      "ko_hl": "배치는"
+      "ko_hl": "배치"
      }
     ]
    }
@@ -692,7 +692,7 @@
       "en": "She is studying mechanical engineering because she enjoys designing engines.",
       "answer": "mechanical",
       "ko": "그녀는 엔진 설계를 좋아해서 기계공학을 공부하고 있다.",
-      "ko_hl": "기계공학을"
+      "ko_hl": "기계"
      },
      {
       "en": "Before electricity, factories used water wheels to drive their mechanical looms.",
@@ -753,13 +753,13 @@
       "en": "The survey measured how often a disability prevents people from finding work.",
       "answer": "disability",
       "ko": "그 조사는 장애가 사람들의 구직을 얼마나 자주 가로막는지 측정했다.",
-      "ko_hl": "장애가"
+      "ko_hl": "장애"
      },
      {
       "en": "Early therapy can reduce the long-term effects of a speech disability in children.",
       "answer": "disability",
       "ko": "조기 치료는 아동의 언어 장애가 미치는 장기적 영향을 줄일 수 있다.",
-      "ko_hl": "장애가"
+      "ko_hl": "장애"
      }
     ]
    }
@@ -771,14 +771,14 @@
   "senses": [
    {
     "key": "cows",
-    "ko": "소, (집합적) 가축 소",
+    "ko": "소, 소 떼",
     "gloss": "cows and bulls kept on a farm for meat or milk",
     "examples": [
      {
       "en": "The ranch raises cattle on thousands of acres of open grassland.",
       "answer": "cattle",
       "ko": "그 목장은 수천 에이커의 탁 트인 초원에서 소를 기른다.",
-      "ko_hl": "소를"
+      "ko_hl": "소"
      },
      {
       "en": "Cattle produce methane during digestion, which contributes to global warming.",
@@ -796,19 +796,19 @@
       "en": "Herders move their cattle to higher pastures every summer.",
       "answer": "cattle",
       "ko": "목동들은 매년 여름 소 떼를 더 높은 목초지로 옮긴다.",
-      "ko_hl": "소 떼를"
+      "ko_hl": "소 떼"
      },
      {
       "en": "Dairy cattle need large amounts of water to produce milk.",
       "answer": "cattle",
       "ko": "젖소는 우유를 생산하기 위해 많은 양의 물이 필요하다.",
-      "ko_hl": "젖소는"
+      "ko_hl": "젖소"
      },
      {
       "en": "Fences were built along the river to keep cattle from trampling the banks.",
       "answer": "cattle",
-      "ko": "가축 소가 강둑을 짓밟지 못하도록 강을 따라 울타리가 세워졌다.",
-      "ko_hl": "가축 소가"
+      "ko": "소들이 강둑을 짓밟지 못하도록 강을 따라 울타리가 세워졌다.",
+      "ko_hl": "소들"
      }
     ]
    }
@@ -876,7 +876,7 @@
       "en": "There is an obvious contradiction between the witness's two accounts of the accident.",
       "answer": "contradiction",
       "ko": "그 사고에 대한 목격자의 두 진술 사이에는 명백한 모순이 있다.",
-      "ko_hl": "모순이"
+      "ko_hl": "모순"
      },
      {
       "en": "The new fossil data stood in direct contradiction to the accepted timeline of bird evolution.",
@@ -888,13 +888,13 @@
       "en": "Philosophers have long debated the apparent contradiction between free will and determinism.",
       "answer": "contradiction",
       "ko": "철학자들은 자유 의지와 결정론 사이의 겉보기 모순에 대해 오랫동안 논쟁해 왔다.",
-      "ko_hl": "모순에"
+      "ko_hl": "모순"
      },
      {
       "en": "The essay contains several contradictions, so the argument is hard to follow.",
       "answer": "contradictions",
       "ko": "그 에세이에는 여러 모순이 있어서 논지를 따라가기 어렵다.",
-      "ko_hl": "모순이"
+      "ko_hl": "모순"
      },
      {
       "en": "It seems like a contradiction that some deserts receive heavy snow in winter.",
@@ -906,7 +906,7 @@
       "en": "In logic, deriving a contradiction from an assumption proves that the assumption is false.",
       "answer": "contradiction",
       "ko": "논리학에서 어떤 가정으로부터 모순을 이끌어 내면 그 가정이 거짓임이 증명된다.",
-      "ko_hl": "모순을"
+      "ko_hl": "모순"
      }
     ]
    }
@@ -1090,7 +1090,7 @@
       "en": "The researchers applied a statistical correction to account for differences in age.",
       "answer": "correction",
       "ko": "연구자들은 나이 차이를 고려하기 위해 통계적 보정을 적용했다.",
-      "ko_hl": "보정을"
+      "ko_hl": "보정"
      },
      {
       "en": "After the correction of a single typo, the computer program ran without errors.",
@@ -1115,13 +1115,13 @@
       "en": "She majored in linguistics because she was fascinated by how children learn to speak.",
       "answer": "linguistics",
       "ko": "그녀는 아이들이 말을 배우는 방식에 매료되어 언어학을 전공했다.",
-      "ko_hl": "언어학을"
+      "ko_hl": "언어학"
      },
      {
       "en": "Historical linguistics traces how words and sounds change over centuries.",
       "answer": "linguistics",
       "ko": "역사 언어학은 단어와 소리가 수 세기에 걸쳐 어떻게 변하는지 추적한다.",
-      "ko_hl": "언어학은"
+      "ko_hl": "언어학"
      },
      {
       "en": "The introductory linguistics course covers sounds, grammar, and meaning.",
@@ -1133,13 +1133,13 @@
       "en": "Advances in linguistics have helped engineers improve speech recognition software.",
       "answer": "linguistics",
       "ko": "언어학의 발전은 기술자들이 음성 인식 소프트웨어를 개선하는 데 도움을 주었다.",
-      "ko_hl": "언어학의"
+      "ko_hl": "언어학"
      },
      {
       "en": "Field linguistics involves recording speakers of languages that have never been written down.",
       "answer": "linguistics",
       "ko": "현장 언어학은 한 번도 문자로 기록된 적 없는 언어의 화자들을 녹음하는 일을 포함한다.",
-      "ko_hl": "언어학은"
+      "ko_hl": "언어학"
      },
      {
       "en": "Researchers in linguistics compare languages to find features that all human languages share.",
@@ -1164,19 +1164,19 @@
       "en": "Insulin is a hormone that helps cells take in sugar from the blood.",
       "answer": "hormone",
       "ko": "인슐린은 세포가 혈액에서 당을 흡수하도록 돕는 호르몬이다.",
-      "ko_hl": "호르몬이다"
+      "ko_hl": "호르몬"
      },
      {
       "en": "Stress causes the body to release hormones that raise the heart rate.",
       "answer": "hormones",
       "ko": "스트레스는 몸이 심박수를 높이는 호르몬을 분비하게 만든다.",
-      "ko_hl": "호르몬을"
+      "ko_hl": "호르몬"
      },
      {
       "en": "Plant hormones control when seeds sprout and which way roots grow.",
       "answer": "hormones",
       "ko": "식물 호르몬은 씨앗이 언제 싹을 틔우고 뿌리가 어느 방향으로 자랄지를 조절한다.",
-      "ko_hl": "호르몬은"
+      "ko_hl": "호르몬"
      },
      {
       "en": "Changes in hormone levels during adolescence affect sleep patterns.",
@@ -1188,13 +1188,13 @@
       "en": "The hormone melatonin rises in the evening and makes people feel sleepy.",
       "answer": "hormone",
       "ko": "멜라토닌이라는 호르몬은 저녁에 증가해 사람을 졸리게 만든다.",
-      "ko_hl": "호르몬은"
+      "ko_hl": "호르몬"
      },
      {
       "en": "Some fish change sex when hormones shift in response to their social group.",
       "answer": "hormones",
       "ko": "어떤 물고기는 사회 집단에 반응해 호르몬이 변하면 성별이 바뀐다.",
-      "ko_hl": "호르몬이"
+      "ko_hl": "호르몬"
      }
     ]
    }
@@ -1268,7 +1268,7 @@
       "en": "Research ethics require that participants give informed permission before a study begins.",
       "answer": "ethics",
       "ko": "연구 윤리는 연구가 시작되기 전에 참가자가 충분한 설명을 듣고 허락할 것을 요구한다.",
-      "ko_hl": "윤리는"
+      "ko_hl": "윤리"
      },
      {
       "en": "Journalists follow a code of ethics that forbids inventing quotations.",
@@ -1280,19 +1280,19 @@
       "en": "Ancient Greek philosophers made ethics a central part of their teaching.",
       "answer": "ethics",
       "ko": "고대 그리스 철학자들은 윤리학을 가르침의 중심으로 삼았다.",
-      "ko_hl": "윤리학을"
+      "ko_hl": "윤리학"
      },
      {
       "en": "The ethics of testing products on animals remain a subject of debate.",
       "answer": "ethics",
       "ko": "동물을 대상으로 제품을 시험하는 것의 윤리성은 여전히 논쟁거리다.",
-      "ko_hl": "윤리성은"
+      "ko_hl": "윤리성"
      },
      {
-      "en": "A university committee reviews every project for possible problems of ethics.",
+      "en": "The hospital has an ethics committee that advises doctors on difficult treatment decisions.",
       "answer": "ethics",
-      "ko": "대학 위원회는 모든 프로젝트에 윤리적 문제가 없는지 검토한다.",
-      "ko_hl": "윤리적"
+      "ko": "그 병원에는 어려운 치료 결정에 관해 의사들에게 조언하는 윤리 위원회가 있다.",
+      "ko_hl": "윤리"
      }
     ]
    }
@@ -1317,7 +1317,7 @@
       "en": "Scientists measured the accumulation of sediment at the bottom of the lake over a thousand years.",
       "answer": "accumulation",
       "ko": "과학자들은 천 년에 걸친 호수 바닥의 퇴적물 축적량을 측정했다.",
-      "ko_hl": "축적량을"
+      "ko_hl": "축적량"
      },
      {
       "en": "The slow accumulation of plaque in arteries can lead to heart disease.",
@@ -1329,13 +1329,13 @@
       "en": "Economic historians link the rise of cities to the accumulation of wealth from trade.",
       "answer": "accumulation",
       "ko": "경제사학자들은 도시의 성장을 무역을 통한 부의 축적과 연결한다.",
-      "ko_hl": "축적과"
+      "ko_hl": "축적"
      },
      {
       "en": "Learning a language depends on the steady accumulation of vocabulary.",
       "answer": "accumulation",
       "ko": "언어를 배우는 일은 어휘의 꾸준한 축적에 달려 있다.",
-      "ko_hl": "축적에"
+      "ko_hl": "축적"
      },
      {
       "en": "An accumulation of small errors eventually made the old map unreliable.",
@@ -1409,13 +1409,13 @@
       "en": "Researchers must obtain written consent from every participant before the interview.",
       "answer": "consent",
       "ko": "연구자는 면담 전에 모든 참가자로부터 서면 동의를 받아야 한다.",
-      "ko_hl": "동의를"
+      "ko_hl": "동의"
      },
      {
       "en": "Patients have the right to refuse consent for any surgical procedure.",
       "answer": "consent",
       "ko": "환자는 어떤 수술 절차에 대해서도 동의를 거부할 권리가 있다.",
-      "ko_hl": "동의를"
+      "ko_hl": "동의"
      },
      {
       "en": "The photographs cannot be published without the consent of the people in them.",
@@ -1430,10 +1430,10 @@
       "ko_hl": "허락했다"
      },
      {
-      "en": "By mutual consent, the two roommates agreed to share the cost of a new fridge.",
+      "en": "By mutual consent, the two roommates split the cost of a new fridge.",
       "answer": "consent",
-      "ko": "두 룸메이트는 상호 합의로 새 냉장고 비용을 나눠 내기로 했다.",
-      "ko_hl": "합의로"
+      "ko": "두 룸메이트는 상호 합의로 새 냉장고 비용을 나눠 냈다.",
+      "ko_hl": "합의"
      },
      {
       "en": "In many historical societies, marriages were arranged without the bride's consent.",
@@ -1458,19 +1458,19 @@
       "en": "Mussels attach themselves firmly to a rocky substrate on the shore.",
       "answer": "substrate",
       "ko": "홍합은 해안의 바위 바닥에 단단히 달라붙는다.",
-      "ko_hl": "바닥에"
+      "ko_hl": "바닥"
      },
      {
       "en": "The type of substrate on a river bed determines which insects can live there.",
       "answer": "substrate",
       "ko": "강바닥 기층의 종류는 그곳에 어떤 곤충이 살 수 있는지를 결정한다.",
-      "ko_hl": "기층의"
+      "ko_hl": "기층"
      },
      {
       "en": "Mushroom growers use straw as a substrate for cultivating oyster mushrooms.",
       "answer": "substrate",
       "ko": "버섯 재배자들은 느타리버섯을 기르는 배지로 짚을 사용한다.",
-      "ko_hl": "배지로"
+      "ko_hl": "배지"
      },
      {
       "en": "Thin layers of metal are deposited on a glass substrate to make solar cells.",
@@ -1482,13 +1482,13 @@
       "en": "Coral larvae need a hard substrate where they can settle and begin to grow.",
       "answer": "substrate",
       "ko": "산호 유생은 정착해 자라기 시작할 단단한 바탕이 필요하다.",
-      "ko_hl": "바탕이"
+      "ko_hl": "바탕"
      },
      {
       "en": "Some lichens can grow on almost any substrate, from tree bark to bare stone.",
       "answer": "substrate",
       "ko": "어떤 지의류는 나무껍질부터 맨 돌까지 거의 모든 표면에서 자랄 수 있다.",
-      "ko_hl": "표면에서"
+      "ko_hl": "표면"
      }
     ]
    },
@@ -1501,13 +1501,13 @@
       "en": "Each enzyme binds only to a particular substrate, like a key fitting a lock.",
       "answer": "substrate",
       "ko": "각 효소는 열쇠가 자물쇠에 맞듯이 특정한 기질에만 결합한다.",
-      "ko_hl": "기질에만"
+      "ko_hl": "기질"
      },
      {
       "en": "In digestion, starch is the substrate that the enzyme amylase breaks down.",
       "answer": "substrate",
       "ko": "소화 과정에서 녹말은 아밀레이스라는 효소가 분해하는 기질이다.",
-      "ko_hl": "기질이다"
+      "ko_hl": "기질"
      },
      {
       "en": "The reaction slowed once most of the substrate had been converted into product.",
@@ -1519,19 +1519,19 @@
       "en": "Students measured how the reaction rate changed as they added more substrate.",
       "answer": "substrate",
       "ko": "학생들은 기질을 더 넣을수록 반응 속도가 어떻게 변하는지 측정했다.",
-      "ko_hl": "기질을"
+      "ko_hl": "기질"
      },
      {
       "en": "A drug may work by blocking the site where the substrate normally attaches to the enzyme.",
       "answer": "substrate",
       "ko": "어떤 약은 기질이 보통 효소에 붙는 자리를 막는 방식으로 작용한다.",
-      "ko_hl": "기질이"
+      "ko_hl": "기질"
      },
      {
       "en": "Lactose is the substrate of lactase, the enzyme that digests milk sugar.",
       "answer": "substrate",
       "ko": "젖당은 유당을 소화하는 효소인 락테이스의 기질이다.",
-      "ko_hl": "기질이다"
+      "ko_hl": "기질"
      }
     ]
    }
@@ -1602,10 +1602,10 @@
       "ko_hl": "솔직한"
      },
      {
-      "en": "Customers appreciate straightforward explanations of fees without hidden details.",
+      "en": "Patients trust doctors who are straightforward about the risks of a treatment.",
       "answer": "straightforward",
-      "ko": "고객들은 숨겨진 내용 없이 수수료를 숨김없이 설명해 주는 것을 고맙게 여긴다.",
-      "ko_hl": "숨김없이"
+      "ko": "환자들은 치료의 위험에 대해 솔직하게 말하는 의사를 신뢰한다.",
+      "ko_hl": "솔직하게"
      },
      {
       "en": "The coach was straightforward with the team about what they needed to improve.",
@@ -1648,31 +1648,31 @@
       "en": "Sociologists measured housing discrimination by sending identical rental applications with different names.",
       "answer": "discrimination",
       "ko": "사회학자들은 이름만 다른 동일한 임대 신청서를 보내 주거 차별을 측정했다.",
-      "ko_hl": "차별을"
+      "ko_hl": "차별"
      },
      {
       "en": "The museum exhibit traces the history of discrimination faced by immigrant workers.",
       "answer": "discrimination",
       "ko": "그 박물관 전시는 이민 노동자들이 겪은 차별의 역사를 추적한다.",
-      "ko_hl": "차별의"
+      "ko_hl": "차별"
      },
      {
       "en": "Students who experience discrimination at school often report lower motivation.",
       "answer": "discrimination",
       "ko": "학교에서 차별을 경험한 학생들은 흔히 더 낮은 학습 동기를 보고한다.",
-      "ko_hl": "차별을"
+      "ko_hl": "차별"
      },
      {
       "en": "The company introduced blind hiring to reduce discrimination in its selection process.",
       "answer": "discrimination",
       "ko": "그 회사는 선발 과정에서의 차별을 줄이기 위해 블라인드 채용을 도입했다.",
-      "ko_hl": "차별을"
+      "ko_hl": "차별"
      },
      {
       "en": "Older workers sometimes face discrimination when they apply for training programs.",
       "answer": "discrimination",
       "ko": "나이 든 노동자들은 연수 프로그램에 지원할 때 때때로 차별을 당한다.",
-      "ko_hl": "차별을"
+      "ko_hl": "차별"
      }
     ]
    },
@@ -2037,10 +2037,10 @@
       "ko_hl": "외곽"
      },
      {
-      "en": "Peripheral devices such as printers and scanners connect to the computer by cable.",
-      "answer": "Peripheral",
-      "ko": "프린터와 스캐너 같은 주변 기기는 케이블로 컴퓨터에 연결된다.",
-      "ko_hl": "주변"
+      "en": "Trees in the peripheral zone of a forest face stronger winds than those in its interior.",
+      "answer": "peripheral",
+      "ko": "숲의 주변부에 있는 나무들은 숲 안쪽의 나무들보다 더 센 바람을 맞는다.",
+      "ko_hl": "주변부"
      },
      {
       "en": "Plants in the peripheral rows of the field received less water from the sprinklers.",
@@ -2071,31 +2071,31 @@
       "en": "Geologists identify a mineral by testing its hardness, color, and luster.",
       "answer": "mineral",
       "ko": "지질학자들은 경도, 색, 광택을 시험하여 광물을 식별한다.",
-      "ko_hl": "광물을"
+      "ko_hl": "광물"
      },
      {
       "en": "The region became wealthy after valuable minerals were discovered in its hills.",
       "answer": "minerals",
       "ko": "그 지역은 언덕에서 귀중한 광물이 발견된 뒤 부유해졌다.",
-      "ko_hl": "광물이"
+      "ko_hl": "광물"
      },
      {
       "en": "Crystals form when minerals dissolved in water slowly come out of solution.",
       "answer": "minerals",
       "ko": "결정은 물에 녹아 있던 광물 성분이 천천히 용액 밖으로 빠져나올 때 형성된다.",
-      "ko_hl": "광물 성분이"
+      "ko_hl": "광물"
      },
      {
       "en": "The museum's collection includes rare minerals that glow under ultraviolet light.",
       "answer": "minerals",
       "ko": "그 박물관의 소장품에는 자외선 아래에서 빛나는 희귀 광물이 포함되어 있다.",
-      "ko_hl": "광물이"
+      "ko_hl": "광물"
      },
      {
       "en": "Mining companies must restore the land after they extract minerals from it.",
       "answer": "minerals",
       "ko": "광산 회사는 땅에서 광물을 채굴한 뒤 그 땅을 복원해야 한다.",
-      "ko_hl": "광물을"
+      "ko_hl": "광물"
      }
     ]
    },
@@ -2108,37 +2108,37 @@
       "en": "Leafy vegetables are rich in minerals such as iron and magnesium.",
       "answer": "minerals",
       "ko": "잎채소에는 철분과 마그네슘 같은 무기질이 풍부하다.",
-      "ko_hl": "무기질이"
+      "ko_hl": "무기질"
      },
      {
       "en": "Calcium is a mineral that keeps bones and teeth strong.",
       "answer": "mineral",
       "ko": "칼슘은 뼈와 치아를 튼튼하게 유지해 주는 무기질이다.",
-      "ko_hl": "무기질이다"
+      "ko_hl": "무기질"
      },
      {
       "en": "Athletes lose important minerals through sweat during long races.",
       "answer": "minerals",
       "ko": "운동선수들은 장거리 경주 중에 땀을 통해 중요한 미네랄을 잃는다.",
-      "ko_hl": "미네랄을"
+      "ko_hl": "미네랄"
      },
      {
       "en": "Plants absorb minerals from the soil along with water.",
       "answer": "minerals",
       "ko": "식물은 물과 함께 토양에서 무기질을 흡수한다.",
-      "ko_hl": "무기질을"
+      "ko_hl": "무기질"
      },
      {
       "en": "A lack of certain minerals in the diet can cause tiredness and weak muscles.",
       "answer": "minerals",
       "ko": "식단에 특정 무기질이 부족하면 피로와 근육 약화가 생길 수 있다.",
-      "ko_hl": "무기질이"
+      "ko_hl": "무기질"
      },
      {
       "en": "The label lists the vitamins and minerals contained in each serving of cereal.",
       "answer": "minerals",
       "ko": "그 라벨에는 시리얼 1회 제공량에 들어 있는 비타민과 미네랄이 표시되어 있다.",
-      "ko_hl": "미네랄이"
+      "ko_hl": "미네랄"
      }
     ]
    }
@@ -2249,25 +2249,25 @@
       "en": "Engineers tested the reliability of the bridge's sensors in extreme cold.",
       "answer": "reliability",
       "ko": "기술자들은 혹한 속에서 그 다리 센서의 신뢰성을 시험했다.",
-      "ko_hl": "신뢰성을"
+      "ko_hl": "신뢰성"
      },
      {
       "en": "Historians question the reliability of accounts written decades after the events.",
       "answer": "reliability",
       "ko": "역사학자들은 사건이 일어나고 수십 년 뒤에 쓰인 기록의 신뢰성에 의문을 제기한다.",
-      "ko_hl": "신뢰성에"
+      "ko_hl": "신뢰성"
      },
      {
       "en": "A test with high reliability gives similar scores when taken twice.",
       "answer": "reliability",
       "ko": "신뢰도가 높은 시험은 두 번 치러도 비슷한 점수가 나온다.",
-      "ko_hl": "신뢰도가"
+      "ko_hl": "신뢰도"
      },
      {
       "en": "The bus company improved its reliability by adding more vehicles during rush hour.",
       "answer": "reliability",
       "ko": "그 버스 회사는 출퇴근 시간대에 차량을 늘려 운행의 안정성을 높였다.",
-      "ko_hl": "안정성을"
+      "ko_hl": "안정성"
      },
      {
       "en": "Older cars were known for their reliability rather than their speed.",
@@ -2279,7 +2279,7 @@
       "en": "Students should check the reliability of websites before citing them in papers.",
       "answer": "reliability",
       "ko": "학생들은 웹사이트를 논문에 인용하기 전에 그 신뢰성을 확인해야 한다.",
-      "ko_hl": "신뢰성을"
+      "ko_hl": "신뢰성"
      }
     ]
    }
@@ -2295,10 +2295,10 @@
     "gloss": "an animal or plant produced from one cell of another and genetically identical to it",
     "examples": [
      {
-      "en": "The first mammal clone was a sheep born in 1996.",
+      "en": "The first clone of an adult mammal was a sheep born in 1996.",
       "answer": "clone",
-      "ko": "최초의 포유류 복제 생물은 1996년에 태어난 양이었다.",
-      "ko_hl": "복제 생물은"
+      "ko": "성체 포유류로부터 만든 최초의 복제 생물은 1996년에 태어난 양이었다.",
+      "ko_hl": "복제 생물"
      },
      {
       "en": "Many banana plants are clones, so a single disease can spread through them quickly.",
@@ -2310,13 +2310,13 @@
       "en": "A clone shares the same DNA as the animal it was copied from.",
       "answer": "clone",
       "ko": "복제 생물은 원본이 된 동물과 똑같은 DNA를 지닌다.",
-      "ko_hl": "복제 생물은"
+      "ko_hl": "복제 생물"
      },
      {
       "en": "Strawberry plants produce clones of themselves by sending out runners.",
       "answer": "clones",
       "ko": "딸기는 기는줄기를 뻗어 자신과 똑같은 복제 개체를 만든다.",
-      "ko_hl": "복제 개체를"
+      "ko_hl": "복제 개체"
      },
      {
       "en": "Even identical clones can look different if they grow up in different environments.",
@@ -2328,7 +2328,7 @@
       "en": "Gardeners take cuttings to create clones of their favorite rose bushes.",
       "answer": "clones",
       "ko": "정원사들은 꺾꽂이를 해서 아끼는 장미 덤불의 클론을 만든다.",
-      "ko_hl": "클론을"
+      "ko_hl": "클론"
      }
     ]
    }

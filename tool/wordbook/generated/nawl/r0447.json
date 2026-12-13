@@ -1095,5 +1095,287 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "ultimate",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "final",
+        "ko": "궁극적인, 최종적인",
+        "gloss": "happening at the end of a long process",
+        "examples": [
+          {
+            "en": "The ultimate goal of the research is to develop a cheaper vaccine.",
+            "answer": "ultimate",
+            "ko": "그 연구의 궁극적인 목표는 더 저렴한 백신을 개발하는 것이다.",
+            "ko_hl": "궁극적인"
+          },
+          {
+            "en": "Nobody could predict the ultimate outcome of the long experiment.",
+            "answer": "ultimate",
+            "ko": "그 긴 실험의 최종 결과를 아무도 예측할 수 없었다.",
+            "ko_hl": "최종"
+          },
+          {
+            "en": "The ultimate decision about the course schedule rests with the department head.",
+            "answer": "ultimate",
+            "ko": "강의 시간표에 대한 최종적인 결정은 학과장에게 달려 있다.",
+            "ko_hl": "최종적인"
+          },
+          {
+            "en": "Most rivers in this region find their ultimate destination in the Atlantic.",
+            "answer": "ultimate",
+            "ko": "이 지역 강들은 대부분 최종 목적지인 대서양으로 흘러든다.",
+            "ko_hl": "최종"
+          },
+          {
+            "en": "Climbers gave up just before reaching their ultimate objective, the summit.",
+            "answer": "ultimate",
+            "ko": "등반가들은 최종 목표인 정상에 오르기 직전에 포기했다.",
+            "ko_hl": "최종 목표"
+          },
+          {
+            "en": "Ultimate success in learning a language depends on daily practice.",
+            "answer": "Ultimate",
+            "ko": "언어 학습에서 궁극적으로 성공하느냐는 매일의 연습에 달려 있다.",
+            "ko_hl": "궁극적으로"
+          }
+        ]
+      },
+      {
+        "key": "fundamental",
+        "ko": "근본적인, 최고의",
+        "gloss": "being the most basic or the greatest of its kind",
+        "examples": [
+          {
+            "en": "The sun is the ultimate source of energy for almost all life on Earth.",
+            "answer": "ultimate",
+            "ko": "태양은 지구상 거의 모든 생명체에게 근본적인 에너지원이다.",
+            "ko_hl": "근본적인"
+          },
+          {
+            "en": "Philosophers have long asked about the ultimate nature of reality.",
+            "answer": "ultimate",
+            "ko": "철학자들은 오랫동안 실재의 궁극적 본질에 대해 물어 왔다.",
+            "ko_hl": "궁극적"
+          },
+          {
+            "en": "Running a marathon in the desert is seen as the ultimate test of endurance.",
+            "answer": "ultimate",
+            "ko": "사막에서 마라톤을 하는 것은 지구력의 최고 시험으로 여겨진다.",
+            "ko_hl": "최고"
+          },
+          {
+            "en": "Scientists are still searching for the ultimate cause of the disease.",
+            "answer": "ultimate",
+            "ko": "과학자들은 아직 그 병의 근본 원인을 찾고 있다.",
+            "ko_hl": "근본"
+          },
+          {
+            "en": "For many travelers, seeing the northern lights is the ultimate experience.",
+            "answer": "ultimate",
+            "ko": "많은 여행자에게 오로라를 보는 것은 최고의 경험이다.",
+            "ko_hl": "최고의"
+          },
+          {
+            "en": "In that culture, the elders held ultimate authority over village disputes.",
+            "answer": "ultimate",
+            "ko": "그 문화에서는 마을 분쟁에 대해 원로들이 최고 권한을 가졌다.",
+            "ko_hl": "최고 권한"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dictionary",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "word-book",
+        "ko": "사전",
+        "gloss": "a book or online resource listing words with their meanings",
+        "examples": [
+          {
+            "en": "Look up any unfamiliar words in a dictionary while you read.",
+            "answer": "dictionary",
+            "ko": "읽는 동안 낯선 단어는 사전에서 찾아보아라.",
+            "ko_hl": "사전"
+          },
+          {
+            "en": "The first major English dictionary took its author nine years to complete.",
+            "answer": "dictionary",
+            "ko": "최초의 주요 영어 사전은 저자가 완성하는 데 9년이 걸렸다.",
+            "ko_hl": "사전"
+          },
+          {
+            "en": "Most students now use online dictionaries instead of printed ones.",
+            "answer": "dictionaries",
+            "ko": "이제 대부분의 학생은 종이 사전 대신 온라인 사전을 쓴다.",
+            "ko_hl": "온라인 사전"
+          },
+          {
+            "en": "New words are added to the dictionary every year as language changes.",
+            "answer": "dictionary",
+            "ko": "언어가 변하면서 해마다 새 단어가 사전에 추가된다.",
+            "ko_hl": "사전"
+          },
+          {
+            "en": "A medical dictionary explains terms that ordinary dictionaries leave out.",
+            "answer": "dictionaries",
+            "ko": "의학 사전은 일반 사전에서 빠진 용어를 설명해 준다.",
+            "ko_hl": "일반 사전"
+          },
+          {
+            "en": "The linguist compiled a dictionary of a language spoken by only a few hundred people.",
+            "answer": "dictionary",
+            "ko": "그 언어학자는 수백 명만 쓰는 언어의 사전을 편찬했다.",
+            "ko_hl": "사전"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "constitution",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "basic-law",
+        "ko": "헌법, 정관",
+        "gloss": "the set of basic laws or principles by which a country or organization is governed",
+        "examples": [
+          {
+            "en": "The new constitution guaranteed freedom of speech to all citizens.",
+            "answer": "constitution",
+            "ko": "새 헌법은 모든 시민에게 언론의 자유를 보장했다.",
+            "ko_hl": "헌법"
+          },
+          {
+            "en": "Changing the constitution usually requires a large majority vote.",
+            "answer": "constitution",
+            "ko": "헌법을 바꾸려면 대개 압도적 다수의 찬성이 필요하다.",
+            "ko_hl": "헌법"
+          },
+          {
+            "en": "The student club wrote a constitution that sets out how officers are elected.",
+            "answer": "constitution",
+            "ko": "그 학생 동아리는 임원 선출 방식을 정한 회칙을 만들었다.",
+            "ko_hl": "회칙"
+          },
+          {
+            "en": "Some countries have no single written constitution.",
+            "answer": "constitution",
+            "ko": "어떤 나라에는 하나로 성문화된 헌법이 없다.",
+            "ko_hl": "헌법"
+          },
+          {
+            "en": "Legal scholars debate how the constitution should be interpreted today.",
+            "answer": "constitution",
+            "ko": "법학자들은 오늘날 헌법을 어떻게 해석해야 하는지 논쟁한다.",
+            "ko_hl": "헌법"
+          },
+          {
+            "en": "The original constitution of the society is kept in the university archive.",
+            "answer": "constitution",
+            "ko": "그 학회의 최초 정관은 대학 기록 보관소에 보관되어 있다.",
+            "ko_hl": "정관"
+          }
+        ]
+      },
+      {
+        "key": "physical-health",
+        "ko": "체질, 체격",
+        "gloss": "the general health and strength of a person's body",
+        "examples": [
+          {
+            "en": "She had a strong constitution and rarely caught a cold.",
+            "answer": "constitution",
+            "ko": "그녀는 체질이 튼튼해서 감기에 거의 걸리지 않았다.",
+            "ko_hl": "체질"
+          },
+          {
+            "en": "Only explorers with a tough constitution survived the polar winter.",
+            "answer": "constitution",
+            "ko": "강인한 체질을 지닌 탐험가들만이 극지의 겨울을 견뎌 냈다.",
+            "ko_hl": "체질"
+          },
+          {
+            "en": "The child's weak constitution made him vulnerable to infections.",
+            "answer": "constitution",
+            "ko": "그 아이는 몸이 약한 체질이라 감염에 취약했다.",
+            "ko_hl": "체질"
+          },
+          {
+            "en": "Doctors once believed that a cold bath each morning improved one's constitution.",
+            "answer": "constitution",
+            "ko": "의사들은 한때 매일 아침 찬물 목욕을 하면 체질이 좋아진다고 믿었다.",
+            "ko_hl": "체질"
+          },
+          {
+            "en": "Long sea voyages tested even the strongest constitutions.",
+            "answer": "constitutions",
+            "ko": "긴 항해는 가장 강한 체력을 지닌 사람들마저 시험에 들게 했다.",
+            "ko_hl": "체력"
+          },
+          {
+            "en": "Some breeds of sheep have a hardy constitution suited to mountain weather.",
+            "answer": "constitution",
+            "ko": "어떤 양 품종은 산악 날씨에 맞는 강인한 체질을 갖고 있다.",
+            "ko_hl": "체질"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "acceleration",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "speeding-up",
+        "ko": "가속, 가속도, 가속화",
+        "gloss": "an increase in speed or in the rate of something",
+        "examples": [
+          {
+            "en": "The acceleration of the car pressed the passengers back into their seats.",
+            "answer": "acceleration",
+            "ko": "차가 가속하자 승객들의 몸이 좌석 뒤로 밀렸다.",
+            "ko_hl": "가속하자"
+          },
+          {
+            "en": "Near the Earth's surface, the acceleration due to gravity is about 9.8 meters per second squared.",
+            "answer": "acceleration",
+            "ko": "지표면 근처에서 중력 가속도는 약 9.8m/s²이다.",
+            "ko_hl": "가속도"
+          },
+          {
+            "en": "Economists noted an acceleration in price increases during the winter.",
+            "answer": "acceleration",
+            "ko": "경제학자들은 겨울 동안 물가 상승이 가속화되었다는 점에 주목했다.",
+            "ko_hl": "가속화되었다는"
+          },
+          {
+            "en": "Sports cars are often compared by their acceleration from zero to one hundred kilometers per hour.",
+            "answer": "acceleration",
+            "ko": "스포츠카는 흔히 시속 0에서 100킬로미터까지의 가속 성능으로 비교된다.",
+            "ko_hl": "가속 성능"
+          },
+          {
+            "en": "Some scientists warn of an acceleration in the melting of polar ice.",
+            "answer": "acceleration",
+            "ko": "일부 과학자들은 극지방 얼음이 녹는 속도가 빨라지고 있다고 경고한다.",
+            "ko_hl": "속도가 빨라지고"
+          },
+          {
+            "en": "Astronauts train in machines that simulate the strong acceleration of a rocket launch.",
+            "answer": "acceleration",
+            "ko": "우주 비행사들은 로켓 발사 때의 강한 가속을 재현하는 기계에서 훈련한다.",
+            "ko_hl": "가속"
+          }
+        ]
+      }
+    ]
   }
 ]

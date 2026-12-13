@@ -490,7 +490,7 @@
             "en": "Ultraviolet rays from the sun can damage unprotected skin.",
             "answer": "rays",
             "ko": "태양의 자외선은 보호되지 않은 피부를 손상시킬 수 있다.",
-            "ko_hl": "선은"
+            "ko_hl": "자외선"
           },
           {
             "en": "A prism bends rays of white light and separates them into colors.",
@@ -499,10 +499,10 @@
             "ko_hl": "광선"
           },
           {
-            "en": "Doctors use X-rays to check whether a bone is broken.",
+            "en": "A magnifying glass can focus the sun's rays onto a single bright point.",
             "answer": "rays",
-            "ko": "의사들은 뼈가 부러졌는지 확인하려고 엑스선을 사용한다.",
-            "ko_hl": "선을"
+            "ko": "돋보기는 햇빛의 광선을 밝은 한 점으로 모을 수 있다.",
+            "ko_hl": "광선"
           },
           {
             "en": "Cosmic rays from distant galaxies constantly strike the upper atmosphere.",
@@ -699,6 +699,435 @@
             "answer": "primer",
             "ko": "새 자원봉사자들은 조류 개체 수 조사의 기본 규칙을 설명하는 안내서를 받는다.",
             "ko_hl": "안내서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "grasp",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "understand",
+        "ko": "이해하다, 파악하다",
+        "gloss": "to understand something, especially something difficult",
+        "examples": [
+          {
+            "en": "Many students struggle to grasp the basic ideas of calculus at first.",
+            "answer": "grasp",
+            "ko": "많은 학생들은 처음에 미적분의 기본 개념을 이해하는 데 어려움을 겪는다.",
+            "ko_hl": "이해하는"
+          },
+          {
+            "en": "It took the scientists years to grasp the true cause of the disease.",
+            "answer": "grasp",
+            "ko": "과학자들이 그 병의 진짜 원인을 파악하는 데 수년이 걸렸다.",
+            "ko_hl": "파악하는"
+          },
+          {
+            "en": "Children quickly grasped the rules of the new board game.",
+            "answer": "grasped",
+            "ko": "아이들은 새 보드게임의 규칙을 빠르게 이해했다.",
+            "ko_hl": "이해했다"
+          },
+          {
+            "en": "Early explorers failed to grasp how vast the Pacific Ocean really was.",
+            "answer": "grasp",
+            "ko": "초기 탐험가들은 태평양이 실제로 얼마나 광대한지 깨닫지 못했다.",
+            "ko_hl": "깨닫지"
+          },
+          {
+            "en": "Once you grasp the pattern, the puzzle becomes much easier to solve.",
+            "answer": "grasp",
+            "ko": "일단 패턴을 파악하면 그 퍼즐은 훨씬 쉽게 풀린다.",
+            "ko_hl": "파악하면"
+          },
+          {
+            "en": "Readers may not fully grasp the poem's meaning without knowing its historical background.",
+            "answer": "grasp",
+            "ko": "독자는 역사적 배경을 모르면 그 시의 의미를 온전히 이해하지 못할 수도 있다.",
+            "ko_hl": "이해하지"
+          }
+        ]
+      },
+      {
+        "key": "hold",
+        "ko": "꽉 쥐다, 움켜잡다",
+        "gloss": "to take and hold something firmly with the hand",
+        "examples": [
+          {
+            "en": "The climber grasped the rope tightly as she reached the top of the cliff.",
+            "answer": "grasped",
+            "ko": "그 등반가는 절벽 꼭대기에 이르자 밧줄을 꽉 움켜잡았다.",
+            "ko_hl": "움켜잡았다"
+          },
+          {
+            "en": "Newborn babies instinctively grasp any finger placed in their palm.",
+            "answer": "grasp",
+            "ko": "신생아는 손바닥에 닿은 손가락을 본능적으로 꽉 쥔다.",
+            "ko_hl": "꽉 쥔다"
+          },
+          {
+            "en": "Monkeys use their tails to grasp branches while they feed.",
+            "answer": "grasp",
+            "ko": "원숭이는 먹이를 먹는 동안 꼬리로 나뭇가지를 움켜잡는다.",
+            "ko_hl": "움켜잡는다"
+          },
+          {
+            "en": "He grasped the railing to steady himself on the icy stairs.",
+            "answer": "grasped",
+            "ko": "그는 얼어붙은 계단에서 몸을 가누려고 난간을 꽉 붙잡았다.",
+            "ko_hl": "꽉 붙잡았다"
+          },
+          {
+            "en": "The robotic hand can grasp an egg without cracking its shell.",
+            "answer": "grasp",
+            "ko": "그 로봇 손은 껍데기를 깨뜨리지 않고 달걀을 쥘 수 있다.",
+            "ko_hl": "쥘"
+          },
+          {
+            "en": "Grasping the handle with both hands, she pulled the heavy door open.",
+            "answer": "Grasping",
+            "ko": "그녀는 두 손으로 손잡이를 움켜쥐고 무거운 문을 당겨 열었다.",
+            "ko_hl": "움켜쥐고"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "terminology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "terms",
+        "ko": "용어, 전문 용어",
+        "gloss": "the special words used in a particular subject",
+        "examples": [
+          {
+            "en": "Medical terminology can be confusing for patients without a science background.",
+            "answer": "terminology",
+            "ko": "의학 용어는 과학 지식이 없는 환자에게 혼란스러울 수 있다.",
+            "ko_hl": "용어"
+          },
+          {
+            "en": "The first chapter introduces the basic terminology of music theory.",
+            "answer": "terminology",
+            "ko": "첫 장은 음악 이론의 기본 용어를 소개한다.",
+            "ko_hl": "용어"
+          },
+          {
+            "en": "Legal documents use precise terminology to avoid any misunderstanding.",
+            "answer": "terminology",
+            "ko": "법률 문서는 오해를 피하기 위해 정확한 용어를 사용한다.",
+            "ko_hl": "용어"
+          },
+          {
+            "en": "Each field of science develops its own terminology over time.",
+            "answer": "terminology",
+            "ko": "각 과학 분야는 시간이 흐르며 고유한 전문 용어를 발전시킨다.",
+            "ko_hl": "전문 용어"
+          },
+          {
+            "en": "The glossary at the back explains the sailing terminology used in the novel.",
+            "answer": "terminology",
+            "ko": "책 뒤의 용어집은 소설에 쓰인 항해 용어를 설명한다.",
+            "ko_hl": "항해 용어"
+          },
+          {
+            "en": "Students should learn the correct terminology before writing their lab reports.",
+            "answer": "terminology",
+            "ko": "학생들은 실험 보고서를 쓰기 전에 정확한 용어를 익혀야 한다.",
+            "ko_hl": "용어"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "vegetation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "plants",
+        "ko": "초목, 식물",
+        "gloss": "plants in general, especially those growing in a particular area",
+        "examples": [
+          {
+            "en": "Thick vegetation along the riverbank provides shelter for many birds.",
+            "answer": "vegetation",
+            "ko": "강둑을 따라 우거진 초목은 많은 새들에게 은신처가 된다.",
+            "ko_hl": "초목"
+          },
+          {
+            "en": "Very little vegetation can survive on the windy, rocky mountain summit.",
+            "answer": "vegetation",
+            "ko": "바람이 거세고 바위투성이인 산 정상에서 살아남을 수 있는 식물은 거의 없다.",
+            "ko_hl": "식물"
+          },
+          {
+            "en": "Satellite images show how vegetation changes with the seasons.",
+            "answer": "vegetation",
+            "ko": "위성 사진은 계절에 따라 식생이 어떻게 변하는지 보여 준다.",
+            "ko_hl": "식생"
+          },
+          {
+            "en": "Goats were brought in to clear the dense vegetation from the hillside.",
+            "answer": "vegetation",
+            "ko": "산비탈의 빽빽한 초목을 없애기 위해 염소들이 투입되었다.",
+            "ko_hl": "초목"
+          },
+          {
+            "en": "After the fire, new vegetation began to appear within a few weeks.",
+            "answer": "vegetation",
+            "ko": "화재 후 몇 주 안에 새로운 초목이 나타나기 시작했다.",
+            "ko_hl": "초목"
+          },
+          {
+            "en": "The type of vegetation in a region depends largely on rainfall and temperature.",
+            "answer": "vegetation",
+            "ko": "한 지역의 식생 유형은 주로 강수량과 기온에 따라 달라진다.",
+            "ko_hl": "식생"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "triangle",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "shape",
+        "ko": "삼각형",
+        "gloss": "a flat shape with three straight sides and three angles",
+        "examples": [
+          {
+            "en": "The angles inside any triangle always add up to 180 degrees.",
+            "answer": "triangle",
+            "ko": "어떤 삼각형이든 내각의 합은 항상 180도다.",
+            "ko_hl": "삼각형"
+          },
+          {
+            "en": "Ancient builders used triangles to make their roof frames strong and stable.",
+            "answer": "triangles",
+            "ko": "고대 건축가들은 지붕 골조를 튼튼하고 안정되게 하려고 삼각형을 사용했다.",
+            "ko_hl": "삼각형"
+          },
+          {
+            "en": "The children cut paper into triangles to make colorful flags for the fair.",
+            "answer": "triangles",
+            "ko": "아이들은 축제에 쓸 알록달록한 깃발을 만들려고 종이를 삼각형으로 잘랐다.",
+            "ko_hl": "삼각형"
+          },
+          {
+            "en": "Draw a triangle connecting the three cities on the map.",
+            "answer": "triangle",
+            "ko": "지도 위의 세 도시를 잇는 삼각형을 그려라.",
+            "ko_hl": "삼각형"
+          },
+          {
+            "en": "A traffic sign shaped like a triangle usually warns drivers of danger ahead.",
+            "answer": "triangle",
+            "ko": "삼각형 모양의 교통 표지판은 보통 운전자에게 앞의 위험을 경고한다.",
+            "ko_hl": "삼각형"
+          },
+          {
+            "en": "The painter arranged the three figures in a triangle to balance the composition.",
+            "answer": "triangle",
+            "ko": "화가는 구도의 균형을 잡기 위해 세 인물을 삼각형 형태로 배치했다.",
+            "ko_hl": "삼각형"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "traditionally",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "custom",
+        "ko": "전통적으로, 관례상",
+        "gloss": "according to custom or long-established practice",
+        "examples": [
+          {
+            "en": "Rice has traditionally been the main food in many parts of Asia.",
+            "answer": "traditionally",
+            "ko": "쌀은 아시아 여러 지역에서 전통적으로 주식이었다.",
+            "ko_hl": "전통적으로"
+          },
+          {
+            "en": "Wedding cakes are traditionally white in many Western countries.",
+            "answer": "traditionally",
+            "ko": "많은 서구 국가에서 웨딩 케이크는 관례적으로 흰색이다.",
+            "ko_hl": "관례적으로"
+          },
+          {
+            "en": "Traditionally, the oldest son inherited the family farm.",
+            "answer": "Traditionally",
+            "ko": "전통적으로 맏아들이 집안 농장을 물려받았다.",
+            "ko_hl": "전통적으로"
+          },
+          {
+            "en": "Folk songs were traditionally passed down orally rather than written down.",
+            "answer": "traditionally",
+            "ko": "민요는 전통적으로 기록되기보다는 입으로 전해졌다.",
+            "ko_hl": "전통적으로"
+          },
+          {
+            "en": "Universities have traditionally relied on lectures as the main teaching method.",
+            "answer": "traditionally",
+            "ko": "대학은 전통적으로 강의를 주된 교수 방법으로 삼아 왔다.",
+            "ko_hl": "전통적으로"
+          },
+          {
+            "en": "The festival is traditionally held on the first full moon of the new year.",
+            "answer": "traditionally",
+            "ko": "그 축제는 예로부터 새해 첫 보름달에 열린다.",
+            "ko_hl": "예로부터"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "execute",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "carry-out",
+        "ko": "실행하다, 수행하다",
+        "gloss": "to carry out a plan, order, or task",
+        "examples": [
+          {
+            "en": "The team executed the experiment exactly as the protocol described.",
+            "answer": "executed",
+            "ko": "그 팀은 실험 계획서에 기술된 그대로 실험을 수행했다.",
+            "ko_hl": "수행했다"
+          },
+          {
+            "en": "A good strategy is useless if no one can execute it properly.",
+            "answer": "execute",
+            "ko": "좋은 전략도 아무도 제대로 실행할 수 없다면 쓸모가 없다.",
+            "ko_hl": "실행할"
+          },
+          {
+            "en": "The computer executes millions of instructions every second.",
+            "answer": "executes",
+            "ko": "컴퓨터는 매초 수백만 개의 명령을 실행한다.",
+            "ko_hl": "실행한다"
+          },
+          {
+            "en": "The gymnast executed a difficult routine without a single mistake.",
+            "answer": "executed",
+            "ko": "그 체조 선수는 어려운 연기를 한 번의 실수도 없이 해냈다.",
+            "ko_hl": "해냈다"
+          },
+          {
+            "en": "Ancient engineers executed the canal project using only simple tools.",
+            "answer": "executed",
+            "ko": "고대 기술자들은 간단한 도구만으로 그 운하 사업을 실행했다.",
+            "ko_hl": "실행했다"
+          },
+          {
+            "en": "The student council planned the event well but executed it poorly.",
+            "answer": "executed",
+            "ko": "학생회는 행사를 잘 계획했지만 실행은 서툴렀다.",
+            "ko_hl": "실행은"
+          }
+        ]
+      },
+      {
+        "key": "kill",
+        "ko": "처형하다",
+        "gloss": "to kill someone as a legal punishment",
+        "examples": [
+          {
+            "en": "In medieval Europe, people could be executed for crimes such as theft.",
+            "answer": "executed",
+            "ko": "중세 유럽에서는 절도 같은 범죄로 처형될 수 있었다.",
+            "ko_hl": "처형될"
+          },
+          {
+            "en": "The rebel leader was captured and executed by the king's soldiers.",
+            "answer": "executed",
+            "ko": "그 반란 지도자는 왕의 병사들에게 붙잡혀 처형되었다.",
+            "ko_hl": "처형되었다"
+          },
+          {
+            "en": "Historians debate how many prisoners were executed during the revolution.",
+            "answer": "executed",
+            "ko": "역사가들은 혁명 기간에 얼마나 많은 죄수가 처형되었는지 논쟁한다.",
+            "ko_hl": "처형되었는지"
+          },
+          {
+            "en": "The court ordered that the traitor be executed at dawn.",
+            "answer": "executed",
+            "ko": "법정은 그 반역자를 새벽에 처형하라고 명령했다.",
+            "ko_hl": "처형하라고"
+          },
+          {
+            "en": "Ancient laws allowed rulers to execute anyone accused of treason.",
+            "answer": "execute",
+            "ko": "고대 법은 통치자가 반역 혐의자를 누구든 처형할 수 있게 했다.",
+            "ko_hl": "처형할"
+          },
+          {
+            "en": "The play tells the story of a poet who was wrongly executed centuries ago.",
+            "answer": "executed",
+            "ko": "그 연극은 수백 년 전 억울하게 처형된 한 시인의 이야기를 다룬다.",
+            "ko_hl": "처형된"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "intensive",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "concentrated",
+        "ko": "집중적인, 강도 높은",
+        "gloss": "involving a lot of effort or activity in a short time",
+        "examples": [
+          {
+            "en": "She took an intensive Spanish course before studying abroad.",
+            "answer": "intensive",
+            "ko": "그녀는 유학 가기 전에 스페인어 집중 과정을 들었다.",
+            "ko_hl": "집중"
+          },
+          {
+            "en": "The patient was moved to the intensive care unit after surgery.",
+            "answer": "intensive",
+            "ko": "그 환자는 수술 후 집중 치료실로 옮겨졌다.",
+            "ko_hl": "집중"
+          },
+          {
+            "en": "Building the bridge required months of intensive planning.",
+            "answer": "intensive",
+            "ko": "다리를 건설하는 데 몇 달간의 집중적인 계획이 필요했다.",
+            "ko_hl": "집중적인"
+          },
+          {
+            "en": "Intensive farming produces high yields but can exhaust the soil.",
+            "answer": "Intensive",
+            "ko": "집약적 농업은 수확량이 많지만 토양을 고갈시킬 수 있다.",
+            "ko_hl": "집약적"
+          },
+          {
+            "en": "After weeks of intensive training, the rescue dogs were ready for real searches.",
+            "answer": "intensive",
+            "ko": "몇 주간의 강도 높은 훈련 끝에 구조견들은 실제 수색에 나설 준비가 되었다.",
+            "ko_hl": "강도 높은"
+          },
+          {
+            "en": "The research involves intensive study of a small number of families.",
+            "answer": "intensive",
+            "ko": "그 연구는 소수 가족에 대한 집중적인 조사를 포함한다.",
+            "ko_hl": "집중적인"
           }
         ]
       }
