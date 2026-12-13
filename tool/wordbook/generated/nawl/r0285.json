@@ -2213,10 +2213,10 @@
             "ko_hl": "구분하면"
           },
           {
-            "en": "Social differentiation increased as early cities developed specialized jobs.",
+            "en": "The differentiation of fact from rumor became harder as messages spread online.",
             "answer": "differentiation",
-            "ko": "초기 도시에서 전문 직업이 생겨나면서 사회적 분화가 커졌다.",
-            "ko_hl": "분화"
+            "ko": "메시지가 온라인으로 퍼지면서 사실과 소문을 구별하기가 더 어려워졌다.",
+            "ko_hl": "구별하기가"
           }
         ]
       },
@@ -2444,6 +2444,245 @@
             "answer": "minimize",
             "ko": "친구들은 때때로 우리를 위로하려고 우리의 걱정을 별것 아닌 일로 치부한다.",
             "ko_hl": "별것 아닌 일로 치부한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "selective",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "choosing-carefully",
+        "ko": "선택적인, 까다롭게 고르는",
+        "gloss": "careful about choosing only certain people or things",
+        "examples": [
+          {
+            "en": "The university is highly selective and admits only a small share of applicants.",
+            "answer": "selective",
+            "ko": "그 대학은 입학 기준이 매우 까다로워 지원자 중 소수만 받아들인다.",
+            "ko_hl": "까다로워"
+          },
+          {
+            "en": "Some birds are selective about where they build their nests.",
+            "answer": "selective",
+            "ko": "어떤 새들은 둥지를 지을 장소를 까다롭게 고른다.",
+            "ko_hl": "까다롭게"
+          },
+          {
+            "en": "Be selective when choosing sources for your research paper.",
+            "answer": "selective",
+            "ko": "연구 논문의 자료를 고를 때는 신중하게 가려 뽑아라.",
+            "ko_hl": "가려 뽑아라"
+          },
+          {
+            "en": "Koalas are selective eaters that feed on only a few kinds of leaves.",
+            "answer": "selective",
+            "ko": "코알라는 몇 가지 잎만 먹는 편식이 심한 동물이다.",
+            "ko_hl": "편식이 심한"
+          },
+          {
+            "en": "The gallery is selective and shows only a handful of new artists each year.",
+            "answer": "selective",
+            "ko": "그 화랑은 선별에 엄격해서 매년 소수의 신진 작가만 전시한다.",
+            "ko_hl": "선별에 엄격해서"
+          },
+          {
+            "en": "Shoppers have become more selective about the products they buy.",
+            "answer": "selective",
+            "ko": "소비자들은 구매하는 제품을 더 깐깐하게 고르게 되었다.",
+            "ko_hl": "깐깐하게"
+          }
+        ]
+      },
+      {
+        "key": "affecting-some",
+        "ko": "선택적인, 일부에만 작용하는",
+        "gloss": "affecting or involving only certain things or parts, not all",
+        "examples": [
+          {
+            "en": "Farmers bred cattle through selective breeding to produce more milk.",
+            "answer": "selective",
+            "ko": "농부들은 우유를 더 많이 생산하도록 선택적 교배로 소를 길러 냈다.",
+            "ko_hl": "선택적"
+          },
+          {
+            "en": "This herbicide is selective, killing weeds without harming the crop.",
+            "answer": "selective",
+            "ko": "이 제초제는 선택적으로 작용하여 작물에 해를 주지 않고 잡초만 죽인다.",
+            "ko_hl": "선택적으로"
+          },
+          {
+            "en": "People have selective memories and often forget events that upset them.",
+            "answer": "selective",
+            "ko": "사람들은 기억이 선택적이어서 마음을 상하게 한 일을 자주 잊는다.",
+            "ko_hl": "선택적이어서"
+          },
+          {
+            "en": "Selective attention lets us focus on one voice in a noisy room.",
+            "answer": "Selective",
+            "ko": "선택적 주의 덕분에 우리는 시끄러운 방에서 한 사람의 목소리에 집중할 수 있다.",
+            "ko_hl": "선택적"
+          },
+          {
+            "en": "Critics complained about the selective use of data in the report.",
+            "answer": "selective",
+            "ko": "비평가들은 보고서가 자료를 선택적으로 사용했다고 불평했다.",
+            "ko_hl": "선택적으로"
+          },
+          {
+            "en": "The cell membrane is selective, allowing only certain molecules to pass.",
+            "answer": "selective",
+            "ko": "세포막은 선택적이어서 특정 분자만 통과시킨다.",
+            "ko_hl": "선택적이어서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "availability",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "accessibility",
+        "ko": "이용 가능성, 입수 가능성",
+        "gloss": "the fact that something can be obtained or used",
+        "examples": [
+          {
+            "en": "The availability of clean water is essential for public health.",
+            "answer": "availability",
+            "ko": "깨끗한 물을 구할 수 있는지는 공중 보건에 필수적이다.",
+            "ko_hl": "구할 수 있는지는"
+          },
+          {
+            "en": "Food availability determines how many deer the forest can support.",
+            "answer": "availability",
+            "ko": "먹이의 양이 숲이 부양할 수 있는 사슴의 수를 결정한다.",
+            "ko_hl": "먹이의 양이"
+          },
+          {
+            "en": "The availability of online courses has changed how adults continue their education.",
+            "answer": "availability",
+            "ko": "온라인 강좌를 이용할 수 있게 되면서 성인들이 교육을 이어 가는 방식이 바뀌었다.",
+            "ko_hl": "이용할 수 있게"
+          },
+          {
+            "en": "Please check the availability of rooms before booking the conference.",
+            "answer": "availability",
+            "ko": "학회를 예약하기 전에 객실이 남아 있는지 확인해 주십시오.",
+            "ko_hl": "남아 있는지"
+          },
+          {
+            "en": "The professor posted her availability for office hours on the course website.",
+            "answer": "availability",
+            "ko": "교수는 강좌 웹사이트에 면담 가능 시간을 게시했다.",
+            "ko_hl": "가능 시간"
+          },
+          {
+            "en": "Ancient settlements grew where the availability of fertile land was greatest.",
+            "answer": "availability",
+            "ko": "고대 정착지는 비옥한 땅을 가장 쉽게 얻을 수 있는 곳에서 성장했다.",
+            "ko_hl": "쉽게 얻을 수 있는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "depict",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "portray",
+        "ko": "묘사하다, 그리다",
+        "gloss": "to show or describe someone or something in art, words, or film",
+        "examples": [
+          {
+            "en": "The mural depicts farmers harvesting rice in the early morning.",
+            "answer": "depicts",
+            "ko": "그 벽화는 이른 아침에 벼를 수확하는 농부들을 그리고 있다.",
+            "ko_hl": "그리고 있다"
+          },
+          {
+            "en": "Ancient Egyptian art often depicted gods with animal heads.",
+            "answer": "depicted",
+            "ko": "고대 이집트 미술은 흔히 동물 머리를 한 신들을 묘사했다.",
+            "ko_hl": "묘사했다"
+          },
+          {
+            "en": "The documentary depicts daily life on a remote island.",
+            "answer": "depicts",
+            "ko": "그 다큐멘터리는 외딴섬의 일상생활을 묘사한다.",
+            "ko_hl": "묘사한다"
+          },
+          {
+            "en": "The novel depicts the main character as both brave and deeply lonely.",
+            "answer": "depicts",
+            "ko": "그 소설은 주인공을 용감하면서도 몹시 외로운 인물로 그린다.",
+            "ko_hl": "그린다"
+          },
+          {
+            "en": "Early maps often depicted unknown lands as home to strange creatures.",
+            "answer": "depicted",
+            "ko": "초기 지도는 미지의 땅을 흔히 기이한 생물이 사는 곳으로 묘사했다.",
+            "ko_hl": "묘사했다"
+          },
+          {
+            "en": "The scene depicted on the vase shows athletes competing in a race.",
+            "answer": "depicted",
+            "ko": "꽃병에 그려진 장면은 경주에서 겨루는 운동선수들을 보여 준다.",
+            "ko_hl": "그려진"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cue",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "signal",
+        "ko": "신호, 단서, 계기",
+        "gloss": "a signal for someone to do something, or a sign that helps you understand something",
+        "examples": [
+          {
+            "en": "The actor waited for his cue before walking onto the stage.",
+            "answer": "cue",
+            "ko": "배우는 무대로 걸어 나가기 전에 자기 신호를 기다렸다.",
+            "ko_hl": "신호"
+          },
+          {
+            "en": "Babies learn to read facial cues long before they can speak.",
+            "answer": "cues",
+            "ko": "아기들은 말을 하기 훨씬 전부터 얼굴 표정의 단서를 읽는 법을 배운다.",
+            "ko_hl": "단서"
+          },
+          {
+            "en": "Shorter days act as a cue for many birds to begin migrating.",
+            "answer": "cue",
+            "ko": "짧아지는 낮은 많은 새에게 이동을 시작하라는 신호 역할을 한다.",
+            "ko_hl": "신호"
+          },
+          {
+            "en": "Drivers rely on visual cues such as road signs and lane markings.",
+            "answer": "cues",
+            "ko": "운전자들은 도로 표지판과 차선 같은 시각적 단서에 의존한다.",
+            "ko_hl": "단서"
+          },
+          {
+            "en": "The teacher's raised hand was a cue for the class to be quiet.",
+            "answer": "cue",
+            "ko": "선생님이 손을 드는 것은 학생들에게 조용히 하라는 신호였다.",
+            "ko_hl": "신호"
+          },
+          {
+            "en": "Smell can serve as a powerful memory cue, bringing back childhood scenes.",
+            "answer": "cue",
+            "ko": "냄새는 어린 시절 장면을 되살리는 강력한 기억의 단서가 될 수 있다.",
+            "ko_hl": "단서"
           }
         ]
       }

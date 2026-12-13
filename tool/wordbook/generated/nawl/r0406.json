@@ -2389,5 +2389,330 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "articulate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "express",
+        "ko": "(생각을) 분명히 표현하다, 명확히 말하다",
+        "gloss": "to express ideas or feelings clearly in words",
+        "examples": [
+          {
+            "en": "Young children often struggle to articulate why they feel upset.",
+            "answer": "articulate",
+            "ko": "어린아이들은 왜 속상한지 말로 표현하는 데 흔히 어려움을 겪는다.",
+            "ko_hl": "말로 표현하는"
+          },
+          {
+            "en": "The essay clearly articulates the author's view of urban planning.",
+            "answer": "articulates",
+            "ko": "그 에세이는 도시 계획에 대한 저자의 견해를 분명히 드러낸다.",
+            "ko_hl": "분명히 드러낸다"
+          },
+          {
+            "en": "Good scientists can articulate complex findings in simple language.",
+            "answer": "articulate",
+            "ko": "훌륭한 과학자는 복잡한 연구 결과를 쉬운 말로 명확히 설명할 수 있다.",
+            "ko_hl": "명확히 설명할"
+          },
+          {
+            "en": "The committee failed to articulate a clear goal for the new program.",
+            "answer": "articulate",
+            "ko": "위원회는 새 프로그램의 분명한 목표를 제시하지 못했다.",
+            "ko_hl": "제시하지"
+          },
+          {
+            "en": "He finally articulated the frustration that many students had felt for months.",
+            "answer": "articulated",
+            "ko": "그는 많은 학생이 몇 달 동안 느껴 온 답답함을 마침내 말로 표현했다.",
+            "ko_hl": "말로 표현했다"
+          },
+          {
+            "en": "Writing in a journal helps people articulate their goals and worries.",
+            "answer": "articulate",
+            "ko": "일기를 쓰면 자신의 목표와 걱정을 분명하게 표현하는 데 도움이 된다.",
+            "ko_hl": "분명하게 표현하는"
+          }
+        ]
+      },
+      {
+        "key": "pronounce",
+        "ko": "또렷하게 발음하다",
+        "gloss": "to pronounce words clearly and distinctly",
+        "examples": [
+          {
+            "en": "Actors practice tongue twisters to articulate every syllable on stage.",
+            "answer": "articulate",
+            "ko": "배우들은 무대에서 모든 음절을 또렷하게 발음하려고 잰말놀이를 연습한다.",
+            "ko_hl": "또렷하게 발음하려고"
+          },
+          {
+            "en": "Speech therapists help patients articulate sounds after an injury.",
+            "answer": "articulate",
+            "ko": "언어 치료사는 부상 후 환자가 소리를 정확히 발음하도록 돕는다.",
+            "ko_hl": "정확히 발음하도록"
+          },
+          {
+            "en": "The announcer articulated each station name slowly for the passengers.",
+            "answer": "articulated",
+            "ko": "안내 방송원은 승객들을 위해 역 이름을 하나하나 천천히 또박또박 발음했다.",
+            "ko_hl": "또박또박 발음했다"
+          },
+          {
+            "en": "Language learners often find it hard to articulate unfamiliar vowel sounds.",
+            "answer": "articulate",
+            "ko": "언어 학습자는 익숙하지 않은 모음을 발음하기 어려워하는 경우가 많다.",
+            "ko_hl": "발음하기"
+          },
+          {
+            "en": "Singers must articulate consonants clearly so the audience can follow the lyrics.",
+            "answer": "articulate",
+            "ko": "가수는 관객이 가사를 알아들을 수 있도록 자음을 또렷이 발음해야 한다.",
+            "ko_hl": "또렷이 발음해야"
+          },
+          {
+            "en": "With a cold, she could barely articulate the words of her speech.",
+            "answer": "articulate",
+            "ko": "감기에 걸려 그녀는 연설 내용을 제대로 발음하기도 힘들었다.",
+            "ko_hl": "제대로 발음하기도"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "donor",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "giver",
+        "ko": "기부자, 기증자, 헌혈자",
+        "gloss": "a person or group that gives money, blood or an organ",
+        "examples": [
+          {
+            "en": "An anonymous donor paid for the new science building on campus.",
+            "answer": "donor",
+            "ko": "익명의 기부자가 캠퍼스의 새 과학관 건립 비용을 냈다.",
+            "ko_hl": "기부자가"
+          },
+          {
+            "en": "Blood donors must wait several weeks between donations.",
+            "answer": "donors",
+            "ko": "헌혈자는 헌혈 사이에 몇 주를 기다려야 한다.",
+            "ko_hl": "헌혈자는"
+          },
+          {
+            "en": "The patient waited two years for a kidney from a suitable donor.",
+            "answer": "donor",
+            "ko": "그 환자는 적합한 기증자의 신장을 2년 동안 기다렸다.",
+            "ko_hl": "기증자의"
+          },
+          {
+            "en": "The museum's ancient pottery collection came from a single private donor.",
+            "answer": "donor",
+            "ko": "박물관의 고대 도자기 소장품은 한 개인 기증자에게서 왔다.",
+            "ko_hl": "기증자에게서"
+          },
+          {
+            "en": "International donors provided funds to rebuild schools after the earthquake.",
+            "answer": "donors",
+            "ko": "지진 후 국제 원조 기관들이 학교 재건 자금을 제공했다.",
+            "ko_hl": "원조 기관들이"
+          },
+          {
+            "en": "Hospitals encourage people to register as organ donors.",
+            "answer": "donors",
+            "ko": "병원은 사람들에게 장기 기증자로 등록하라고 권한다.",
+            "ko_hl": "기증자로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "flux",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "change",
+        "ko": "끊임없는 변화, 유동",
+        "gloss": "continuous change and instability",
+        "examples": [
+          {
+            "en": "The fashion industry is in constant flux as styles change each season.",
+            "answer": "flux",
+            "ko": "패션 산업은 계절마다 스타일이 바뀌면서 끊임없이 변화한다.",
+            "ko_hl": "끊임없이 변화한다"
+          },
+          {
+            "en": "Language is always in flux, with new words appearing every year.",
+            "answer": "flux",
+            "ko": "언어는 해마다 새로운 단어가 생겨나며 늘 변화하고 있다.",
+            "ko_hl": "변화하고"
+          },
+          {
+            "en": "The course schedule remained in flux until the first week of the semester.",
+            "answer": "flux",
+            "ko": "강의 시간표는 학기 첫 주까지 계속 유동적이었다.",
+            "ko_hl": "유동적이었다"
+          },
+          {
+            "en": "Coastlines are in a state of flux, shaped by tides, storms and erosion.",
+            "answer": "flux",
+            "ko": "해안선은 조수, 폭풍, 침식에 의해 모양이 잡히며 계속 변하는 상태에 있다.",
+            "ko_hl": "계속 변하는"
+          },
+          {
+            "en": "The region's borders were in flux for centuries after the empire fell.",
+            "answer": "flux",
+            "ko": "제국이 무너진 뒤 그 지역의 경계는 수 세기 동안 유동적이었다.",
+            "ko_hl": "유동적이었다"
+          },
+          {
+            "en": "Scientific theories are in flux as new evidence emerges.",
+            "answer": "flux",
+            "ko": "과학 이론은 새로운 증거가 나타남에 따라 변해 간다.",
+            "ko_hl": "변해 간다"
+          }
+        ]
+      },
+      {
+        "key": "flow",
+        "ko": "(물리) 흐름, 유량",
+        "gloss": "the rate of flow of energy, particles or fluid through an area",
+        "examples": [
+          {
+            "en": "Scientists measured the flux of heat escaping from the volcano's crater.",
+            "answer": "flux",
+            "ko": "과학자들은 화산 분화구에서 빠져나가는 열의 흐름을 측정했다.",
+            "ko_hl": "흐름을"
+          },
+          {
+            "en": "A stronger magnetic flux passes through the coil when the magnet moves closer.",
+            "answer": "flux",
+            "ko": "자석이 가까워지면 코일을 통과하는 자기 선속이 더 강해진다.",
+            "ko_hl": "자기 선속이"
+          },
+          {
+            "en": "Solar panels convert the flux of sunlight into electrical energy.",
+            "answer": "flux",
+            "ko": "태양 전지판은 햇빛의 흐름을 전기 에너지로 바꾼다.",
+            "ko_hl": "흐름을"
+          },
+          {
+            "en": "Ocean sensors track the flux of carbon between the air and the sea.",
+            "answer": "flux",
+            "ko": "해양 센서는 대기와 바다 사이의 탄소 이동량을 추적한다.",
+            "ko_hl": "이동량을"
+          },
+          {
+            "en": "The flux of particles from the sun increases during solar storms.",
+            "answer": "flux",
+            "ko": "태양 폭풍 동안에는 태양에서 오는 입자의 유입량이 늘어난다.",
+            "ko_hl": "유입량이"
+          },
+          {
+            "en": "Engineers calculated the water flux through the dam's gates each hour.",
+            "answer": "flux",
+            "ko": "기술자들은 댐 수문을 통과하는 시간당 유량을 계산했다.",
+            "ko_hl": "유량을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mobility",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "movement",
+        "ko": "이동성, 움직임",
+        "gloss": "the ability to move or travel easily",
+        "examples": [
+          {
+            "en": "Physical therapy helped restore mobility to her injured knee.",
+            "answer": "mobility",
+            "ko": "물리 치료 덕분에 그녀의 다친 무릎이 다시 잘 움직이게 되었다.",
+            "ko_hl": "잘 움직이게"
+          },
+          {
+            "en": "Wheels greatly increased the mobility of early farming communities.",
+            "answer": "mobility",
+            "ko": "바퀴는 초기 농경 공동체의 이동성을 크게 높였다.",
+            "ko_hl": "이동성을"
+          },
+          {
+            "en": "Many older adults use canes or scooters to maintain their mobility.",
+            "answer": "mobility",
+            "ko": "많은 노인은 거동을 유지하려고 지팡이나 전동 스쿠터를 사용한다.",
+            "ko_hl": "거동을"
+          },
+          {
+            "en": "Bicycles offer students cheap mobility around a large campus.",
+            "answer": "mobility",
+            "ko": "자전거는 학생들이 넓은 캠퍼스를 싸게 돌아다닐 수 있는 이동 수단이 된다.",
+            "ko_hl": "이동 수단이"
+          },
+          {
+            "en": "The mobility of nomadic herders allowed them to follow seasonal grasses.",
+            "answer": "mobility",
+            "ko": "유목민은 이동성이 높아서 계절에 따라 풀을 찾아다닐 수 있었다.",
+            "ko_hl": "이동성이"
+          },
+          {
+            "en": "Stretching every morning improves joint mobility and reduces stiffness.",
+            "answer": "mobility",
+            "ko": "매일 아침 스트레칭을 하면 관절의 가동성이 좋아지고 뻣뻣함이 줄어든다.",
+            "ko_hl": "가동성이"
+          }
+        ]
+      },
+      {
+        "key": "social",
+        "ko": "(사회적·직업적) 이동성",
+        "gloss": "the ability to change social class, job or place of living",
+        "examples": [
+          {
+            "en": "Free public education has long been seen as a path to social mobility.",
+            "answer": "mobility",
+            "ko": "무상 공교육은 오랫동안 사회적 계층 이동의 통로로 여겨져 왔다.",
+            "ko_hl": "계층 이동의"
+          },
+          {
+            "en": "Sociologists compare upward mobility across generations in different countries.",
+            "answer": "mobility",
+            "ko": "사회학자들은 여러 나라에서 세대 간 상향 이동을 비교한다.",
+            "ko_hl": "상향 이동을"
+          },
+          {
+            "en": "Job mobility increased as workers became more willing to change careers.",
+            "answer": "mobility",
+            "ko": "노동자들이 경력을 바꾸는 데 더 적극적이 되면서 직업 이동이 늘었다.",
+            "ko_hl": "직업 이동이"
+          },
+          {
+            "en": "Low social mobility means children tend to stay in their parents' economic class.",
+            "answer": "mobility",
+            "ko": "사회적 이동성이 낮다는 것은 자녀가 부모의 경제 계층에 머무르기 쉽다는 뜻이다.",
+            "ko_hl": "이동성이"
+          },
+          {
+            "en": "Railways increased labor mobility, letting workers move to growing cities.",
+            "answer": "mobility",
+            "ko": "철도는 노동 이동성을 높여 노동자들이 성장하는 도시로 옮겨 갈 수 있게 했다.",
+            "ko_hl": "이동성을"
+          },
+          {
+            "en": "In medieval Europe, mobility between social ranks was very limited.",
+            "answer": "mobility",
+            "ko": "중세 유럽에서는 사회 신분 사이의 이동이 매우 제한적이었다.",
+            "ko_hl": "이동이"
+          }
+        ]
+      }
+    ]
   }
 ]

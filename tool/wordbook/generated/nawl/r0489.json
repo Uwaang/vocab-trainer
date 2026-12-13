@@ -1,0 +1,333 @@
+[
+  {
+    "lemma": "interestingly",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "notably",
+        "ko": "흥미롭게도",
+        "gloss": "used to introduce a fact that is surprising or worth noticing",
+        "examples": [
+          {
+            "en": "Interestingly, the bird population grew after the forest was partly cleared.",
+            "answer": "Interestingly",
+            "ko": "흥미롭게도 숲이 일부 개간된 뒤 새의 개체 수가 늘었다.",
+            "ko_hl": "흥미롭게도"
+          },
+          {
+            "en": "The survey found, interestingly, that older students used the library more often.",
+            "answer": "interestingly",
+            "ko": "조사 결과 흥미롭게도 나이 많은 학생들이 도서관을 더 자주 이용하는 것으로 나타났다.",
+            "ko_hl": "흥미롭게도"
+          },
+          {
+            "en": "Interestingly enough, the ancient recipe called for honey instead of sugar.",
+            "answer": "Interestingly",
+            "ko": "꽤 흥미롭게도 그 옛 요리법에는 설탕 대신 꿀이 쓰였다.",
+            "ko_hl": "흥미롭게도"
+          },
+          {
+            "en": "Many painters of the period, interestingly, never left their home villages.",
+            "answer": "interestingly",
+            "ko": "흥미로운 점은 그 시대의 많은 화가가 고향 마을을 한 번도 떠나지 않았다는 것이다.",
+            "ko_hl": "흥미로운 점은"
+          },
+          {
+            "en": "Interestingly, the two languages share many words despite being unrelated.",
+            "answer": "Interestingly",
+            "ko": "흥미롭게도 두 언어는 서로 무관한데도 많은 단어를 공유한다.",
+            "ko_hl": "흥미롭게도"
+          },
+          {
+            "en": "The cheaper material, interestingly, turned out to be the more durable one.",
+            "answer": "interestingly",
+            "ko": "흥미롭게도 더 싼 재료가 오히려 더 튼튼한 것으로 드러났다.",
+            "ko_hl": "흥미롭게도"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "clarify",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "make-clear",
+        "ko": "명확히 하다, 분명하게 설명하다",
+        "gloss": "to make something easier to understand by explaining it more fully",
+        "examples": [
+          {
+            "en": "The professor clarified the assignment after several students looked confused.",
+            "answer": "clarified",
+            "ko": "몇몇 학생이 혼란스러워하자 교수는 과제를 명확히 설명했다.",
+            "ko_hl": "명확히 설명했다"
+          },
+          {
+            "en": "Could you clarify what you mean by a fair distribution of resources?",
+            "answer": "clarify",
+            "ko": "자원의 공정한 분배가 무슨 뜻인지 분명히 말해 줄 수 있겠는가?",
+            "ko_hl": "분명히 말해"
+          },
+          {
+            "en": "New experiments helped clarify how the enzyme breaks down starch.",
+            "answer": "clarify",
+            "ko": "새로운 실험은 그 효소가 녹말을 분해하는 방식을 밝히는 데 도움이 되었다.",
+            "ko_hl": "밝히는"
+          },
+          {
+            "en": "The museum added labels to clarify the meaning of each symbol on the vase.",
+            "answer": "clarify",
+            "ko": "박물관은 꽃병의 각 상징이 지닌 의미를 분명히 하려고 설명문을 붙였다.",
+            "ko_hl": "분명히 하려고"
+          },
+          {
+            "en": "Writing a summary can clarify your own thinking about a difficult text.",
+            "answer": "clarify",
+            "ko": "요약문을 쓰면 어려운 글에 대한 자신의 생각을 정리할 수 있다.",
+            "ko_hl": "정리할"
+          },
+          {
+            "en": "The updated rules clarify who is responsible for repairs in shared apartments.",
+            "answer": "clarify",
+            "ko": "개정된 규정은 공동 아파트의 수리 책임이 누구에게 있는지 명확히 한다.",
+            "ko_hl": "명확히 한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "grid",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "pattern",
+        "ko": "격자, 격자무늬",
+        "gloss": "a pattern of straight lines crossing each other to form squares",
+        "examples": [
+          {
+            "en": "The old city was built on a grid of straight streets and square blocks.",
+            "answer": "grid",
+            "ko": "그 옛 도시는 곧은 거리와 네모난 구획이 이루는 격자 위에 세워졌다.",
+            "ko_hl": "격자"
+          },
+          {
+            "en": "Students drew a grid over the map to locate each sample site.",
+            "answer": "grid",
+            "ko": "학생들은 각 시료 채취 지점을 찾으려고 지도 위에 격자를 그렸다.",
+            "ko_hl": "격자"
+          },
+          {
+            "en": "Archaeologists divide a dig site into a grid of one-meter squares.",
+            "answer": "grid",
+            "ko": "고고학자들은 발굴지를 1미터 정사각형으로 된 격자로 나눈다.",
+            "ko_hl": "격자"
+          },
+          {
+            "en": "The artist used a pencil grid to copy the small sketch onto a large wall.",
+            "answer": "grid",
+            "ko": "그 화가는 작은 스케치를 큰 벽에 옮기려고 연필로 격자를 그었다.",
+            "ko_hl": "격자"
+          },
+          {
+            "en": "A crossword puzzle is a grid of black and white squares.",
+            "answer": "grid",
+            "ko": "십자말풀이는 검은 칸과 흰 칸으로 이루어진 격자판이다.",
+            "ko_hl": "격자판"
+          },
+          {
+            "en": "Each pixel on the screen occupies one cell of a tiny grid.",
+            "answer": "grid",
+            "ko": "화면의 각 화소는 아주 작은 격자의 한 칸을 차지한다.",
+            "ko_hl": "격자"
+          }
+        ]
+      },
+      {
+        "key": "power-network",
+        "ko": "전력망",
+        "gloss": "a network of cables that carries electricity over a wide area",
+        "examples": [
+          {
+            "en": "Solar farms in the desert feed electricity into the national grid.",
+            "answer": "grid",
+            "ko": "사막의 태양광 발전 단지는 국가 전력망에 전기를 공급한다.",
+            "ko_hl": "전력망"
+          },
+          {
+            "en": "The storm damaged the grid and left thousands of homes without power.",
+            "answer": "grid",
+            "ko": "폭풍이 전력망을 망가뜨려 수천 가구가 정전되었다.",
+            "ko_hl": "전력망"
+          },
+          {
+            "en": "Some remote villages are not connected to any electrical grid.",
+            "answer": "grid",
+            "ko": "일부 외딴 마을은 어떤 전력망에도 연결되어 있지 않다.",
+            "ko_hl": "전력망"
+          },
+          {
+            "en": "Engineers must balance supply and demand on the grid every second.",
+            "answer": "grid",
+            "ko": "기술자들은 매 순간 전력망의 공급과 수요를 맞춰야 한다.",
+            "ko_hl": "전력망"
+          },
+          {
+            "en": "Living off the grid, the family relied on wind turbines and batteries.",
+            "answer": "grid",
+            "ko": "전력망을 쓰지 않고 사는 그 가족은 풍력 발전기와 배터리에 의존했다.",
+            "ko_hl": "전력망"
+          },
+          {
+            "en": "Large batteries can store surplus energy and release it to the grid at night.",
+            "answer": "grid",
+            "ko": "대형 배터리는 남는 에너지를 저장했다가 밤에 전력망으로 보낼 수 있다.",
+            "ko_hl": "전력망"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "curriculum",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "course-content",
+        "ko": "교육 과정, 교과 과정",
+        "gloss": "the subjects and content taught in a school or course",
+        "examples": [
+          {
+            "en": "The school added coding to its curriculum for students aged ten and up.",
+            "answer": "curriculum",
+            "ko": "그 학교는 열 살 이상 학생을 위한 교육 과정에 코딩을 넣었다.",
+            "ko_hl": "교육 과정"
+          },
+          {
+            "en": "Medical students follow a demanding curriculum that includes hospital training.",
+            "answer": "curriculum",
+            "ko": "의대생들은 병원 실습이 포함된 힘든 교과 과정을 이수한다.",
+            "ko_hl": "교과 과정"
+          },
+          {
+            "en": "Teachers met over the summer to revise the history curriculum.",
+            "answer": "curriculum",
+            "ko": "교사들은 여름 동안 모여 역사 교육 과정을 개정했다.",
+            "ko_hl": "교육 과정"
+          },
+          {
+            "en": "Music has long been part of the curriculum in many countries.",
+            "answer": "curriculum",
+            "ko": "많은 나라에서 음악은 오랫동안 교육 과정의 일부였다.",
+            "ko_hl": "교육 과정"
+          },
+          {
+            "en": "The new curriculum places more emphasis on hands-on experiments.",
+            "answer": "curriculum",
+            "ko": "새 교육 과정은 직접 해 보는 실험을 더 강조한다.",
+            "ko_hl": "교육 과정"
+          },
+          {
+            "en": "Critics argue that the curriculum leaves little time for creative writing.",
+            "answer": "curriculum",
+            "ko": "비판자들은 그 교과 과정이 창작 글쓰기에 시간을 거의 남기지 않는다고 주장한다.",
+            "ko_hl": "교과 과정"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "displacement",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "forced-move",
+        "ko": "(사람들의) 강제 이주, 이재",
+        "gloss": "the forced movement of people away from their homes",
+        "examples": [
+          {
+            "en": "The construction of the dam caused the displacement of several farming villages.",
+            "answer": "displacement",
+            "ko": "댐 건설로 여러 농촌 마을 주민이 강제로 이주하게 되었다.",
+            "ko_hl": "강제로 이주하게"
+          },
+          {
+            "en": "Floods and droughts are major drivers of human displacement worldwide.",
+            "answer": "displacement",
+            "ko": "홍수와 가뭄은 전 세계적으로 사람들이 터전을 잃는 주요 원인이다.",
+            "ko_hl": "터전을 잃는"
+          },
+          {
+            "en": "Historians study the displacement of rural workers during industrialization.",
+            "answer": "displacement",
+            "ko": "역사가들은 산업화 시기 농촌 노동자들이 삶터에서 밀려난 일을 연구한다.",
+            "ko_hl": "삶터에서 밀려난"
+          },
+          {
+            "en": "Rising rents led to the displacement of long-time residents from the neighborhood.",
+            "answer": "displacement",
+            "ko": "임대료가 오르면서 오래 살던 주민들이 동네에서 밀려났다.",
+            "ko_hl": "밀려났다"
+          },
+          {
+            "en": "The novel describes a family's displacement after a volcanic eruption.",
+            "answer": "displacement",
+            "ko": "그 소설은 화산 폭발 후 한 가족이 삶터를 잃고 떠도는 과정을 그린다.",
+            "ko_hl": "삶터를 잃고 떠도는"
+          },
+          {
+            "en": "Aid groups try to reduce the hardship caused by sudden displacement.",
+            "answer": "displacement",
+            "ko": "구호 단체들은 갑작스러운 이재로 생기는 고통을 덜어 주려 한다.",
+            "ko_hl": "이재"
+          }
+        ]
+      },
+      {
+        "key": "physics",
+        "ko": "(물리) 변위, 배수량",
+        "gloss": "the distance an object moves from its starting point, or the volume of fluid it pushes aside",
+        "examples": [
+          {
+            "en": "A ship's displacement equals the weight of the water it pushes aside.",
+            "answer": "displacement",
+            "ko": "배의 배수량은 배가 밀어낸 물의 무게와 같다.",
+            "ko_hl": "배수량"
+          },
+          {
+            "en": "The graph shows the displacement of the cart over five seconds.",
+            "answer": "displacement",
+            "ko": "그래프는 5초 동안 수레의 변위를 보여 준다.",
+            "ko_hl": "변위"
+          },
+          {
+            "en": "Displacement measures the straight-line distance from start to finish.",
+            "answer": "Displacement",
+            "ko": "변위는 출발점에서 도착점까지의 직선거리를 잰다.",
+            "ko_hl": "변위"
+          },
+          {
+            "en": "A runner who completes one full lap has a displacement of zero.",
+            "answer": "displacement",
+            "ko": "트랙을 한 바퀴 완주한 주자의 변위는 0이다.",
+            "ko_hl": "변위"
+          },
+          {
+            "en": "Archimedes reportedly used water displacement to measure the volume of a crown.",
+            "answer": "displacement",
+            "ko": "아르키메데스는 물이 넘치는 양으로 왕관의 부피를 쟀다고 전해진다.",
+            "ko_hl": "물이 넘치는 양"
+          },
+          {
+            "en": "Sensors recorded the tiny displacement of the bridge as trucks crossed it.",
+            "answer": "displacement",
+            "ko": "센서는 트럭이 지나갈 때 다리가 미세하게 움직인 변위를 기록했다.",
+            "ko_hl": "변위"
+          }
+        ]
+      }
+    ]
+  }
+]

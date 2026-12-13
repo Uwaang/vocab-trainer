@@ -1904,8 +1904,8 @@
      {
       "en": "Firefighters worked to confine the blaze to a single building.",
       "answer": "confine",
-      "ko": "소방관들은 불길이 건물 한 채를 넘어 번지지 않도록 막으려 애썼다.",
-      "ko_hl": "넘어 번지지 않도록"
+      "ko": "소방관들은 불길을 건물 한 채에 국한시키려고 애썼다.",
+      "ko_hl": "국한시키려고"
      },
      {
       "en": "Early printing was largely confined to religious texts and legal documents.",
@@ -2043,10 +2043,292 @@
       "ko_hl": "주변"
      },
      {
-      "en": "Plants on the peripheral edge of the field received less water from the sprinklers.",
+      "en": "Plants in the peripheral rows of the field received less water from the sprinklers.",
       "answer": "peripheral",
-      "ko": "밭의 가장자리 쪽 식물들은 스프링클러에서 물을 덜 받았다.",
-      "ko_hl": "가장자리 쪽"
+      "ko": "밭의 바깥쪽 줄에 있는 식물들은 스프링클러에서 물을 덜 받았다.",
+      "ko_hl": "바깥쪽"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "mineral",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "rock-substance",
+    "ko": "광물",
+    "gloss": "a natural solid substance, such as quartz or iron ore, that is formed in the earth",
+    "examples": [
+     {
+      "en": "Quartz is one of the most common minerals in the Earth's crust.",
+      "answer": "minerals",
+      "ko": "석영은 지각에서 가장 흔한 광물 가운데 하나다.",
+      "ko_hl": "광물"
+     },
+     {
+      "en": "Geologists identify a mineral by testing its hardness, color, and luster.",
+      "answer": "mineral",
+      "ko": "지질학자들은 경도, 색, 광택을 시험하여 광물을 식별한다.",
+      "ko_hl": "광물을"
+     },
+     {
+      "en": "The region became wealthy after valuable minerals were discovered in its hills.",
+      "answer": "minerals",
+      "ko": "그 지역은 언덕에서 귀중한 광물이 발견된 뒤 부유해졌다.",
+      "ko_hl": "광물이"
+     },
+     {
+      "en": "Crystals form when minerals dissolved in water slowly come out of solution.",
+      "answer": "minerals",
+      "ko": "결정은 물에 녹아 있던 광물 성분이 천천히 용액 밖으로 빠져나올 때 형성된다.",
+      "ko_hl": "광물 성분이"
+     },
+     {
+      "en": "The museum's collection includes rare minerals that glow under ultraviolet light.",
+      "answer": "minerals",
+      "ko": "그 박물관의 소장품에는 자외선 아래에서 빛나는 희귀 광물이 포함되어 있다.",
+      "ko_hl": "광물이"
+     },
+     {
+      "en": "Mining companies must restore the land after they extract minerals from it.",
+      "answer": "minerals",
+      "ko": "광산 회사는 땅에서 광물을 채굴한 뒤 그 땅을 복원해야 한다.",
+      "ko_hl": "광물을"
+     }
+    ]
+   },
+   {
+    "key": "nutrient",
+    "ko": "무기질, 미네랄",
+    "gloss": "a substance such as calcium or iron that the body needs in small amounts",
+    "examples": [
+     {
+      "en": "Leafy vegetables are rich in minerals such as iron and magnesium.",
+      "answer": "minerals",
+      "ko": "잎채소에는 철분과 마그네슘 같은 무기질이 풍부하다.",
+      "ko_hl": "무기질이"
+     },
+     {
+      "en": "Calcium is a mineral that keeps bones and teeth strong.",
+      "answer": "mineral",
+      "ko": "칼슘은 뼈와 치아를 튼튼하게 유지해 주는 무기질이다.",
+      "ko_hl": "무기질이다"
+     },
+     {
+      "en": "Athletes lose important minerals through sweat during long races.",
+      "answer": "minerals",
+      "ko": "운동선수들은 장거리 경주 중에 땀을 통해 중요한 미네랄을 잃는다.",
+      "ko_hl": "미네랄을"
+     },
+     {
+      "en": "Plants absorb minerals from the soil along with water.",
+      "answer": "minerals",
+      "ko": "식물은 물과 함께 토양에서 무기질을 흡수한다.",
+      "ko_hl": "무기질을"
+     },
+     {
+      "en": "A lack of certain minerals in the diet can cause tiredness and weak muscles.",
+      "answer": "minerals",
+      "ko": "식단에 특정 무기질이 부족하면 피로와 근육 약화가 생길 수 있다.",
+      "ko_hl": "무기질이"
+     },
+     {
+      "en": "The label lists the vitamins and minerals contained in each serving of cereal.",
+      "answer": "minerals",
+      "ko": "그 라벨에는 시리얼 1회 제공량에 들어 있는 비타민과 미네랄이 표시되어 있다.",
+      "ko_hl": "미네랄이"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "spontaneous",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "unplanned",
+    "ko": "자발적인, 즉흥적인",
+    "gloss": "done because of a sudden natural impulse, without planning",
+    "examples": [
+     {
+      "en": "The audience burst into spontaneous applause when the pianist finished.",
+      "answer": "spontaneous",
+      "ko": "피아니스트가 연주를 마치자 청중은 자발적으로 박수를 터뜨렸다.",
+      "ko_hl": "자발적으로"
+     },
+     {
+      "en": "Our road trip was spontaneous; we decided to leave only an hour before.",
+      "answer": "spontaneous",
+      "ko": "우리의 자동차 여행은 즉흥적이었다. 우리는 겨우 한 시간 전에 떠나기로 결정했다.",
+      "ko_hl": "즉흥적이었다"
+     },
+     {
+      "en": "Jazz musicians value spontaneous improvisation during live performances.",
+      "answer": "spontaneous",
+      "ko": "재즈 음악가들은 라이브 공연 중의 즉흥 연주를 중시한다.",
+      "ko_hl": "즉흥"
+     },
+     {
+      "en": "The class discussion became more spontaneous once the professor stopped calling on students.",
+      "answer": "spontaneous",
+      "ko": "교수가 학생들을 지명하지 않자 수업 토론이 더 자연스럽게 흘러갔다.",
+      "ko_hl": "자연스럽게"
+     },
+     {
+      "en": "Researchers recorded children's spontaneous speech during free play.",
+      "answer": "spontaneous",
+      "ko": "연구자들은 자유 놀이 중 아이들이 저절로 내뱉는 말을 녹음했다.",
+      "ko_hl": "저절로 내뱉는"
+     },
+     {
+      "en": "The festival began as a spontaneous gathering of local musicians in the town square.",
+      "answer": "spontaneous",
+      "ko": "그 축제는 지역 음악가들이 광장에 자연발생적으로 모인 데서 시작되었다.",
+      "ko_hl": "자연발생적으로"
+     }
+    ]
+   },
+   {
+    "key": "self-occurring",
+    "ko": "(현상이) 자연적으로 일어나는, 저절로 생기는",
+    "gloss": "happening by itself without an external cause",
+    "examples": [
+     {
+      "en": "Piles of damp hay can catch fire through spontaneous combustion.",
+      "answer": "spontaneous",
+      "ko": "축축한 건초 더미는 자연 발화로 불이 붙을 수 있다.",
+      "ko_hl": "자연"
+     },
+     {
+      "en": "Some tumors show spontaneous shrinkage without any treatment.",
+      "answer": "spontaneous",
+      "ko": "어떤 종양은 아무런 치료 없이도 저절로 줄어든다.",
+      "ko_hl": "저절로"
+     },
+     {
+      "en": "In chemistry, a spontaneous reaction proceeds without a continuous supply of outside energy.",
+      "answer": "spontaneous",
+      "ko": "화학에서 자발적 반응은 외부 에너지를 계속 공급하지 않아도 진행된다.",
+      "ko_hl": "자발적"
+     },
+     {
+      "en": "Scientists once believed in the spontaneous generation of maggots from rotting meat.",
+      "answer": "spontaneous",
+      "ko": "과학자들은 한때 썩은 고기에서 구더기가 자연적으로 생겨난다고 믿었다.",
+      "ko_hl": "자연적으로"
+     },
+     {
+      "en": "Radioactive atoms undergo spontaneous decay at a predictable average rate.",
+      "answer": "spontaneous",
+      "ko": "방사성 원자는 예측 가능한 평균 속도로 자연 붕괴한다.",
+      "ko_hl": "자연"
+     },
+     {
+      "en": "Genes can change through spontaneous mutations that occur during cell division.",
+      "answer": "spontaneous",
+      "ko": "유전자는 세포 분열 중에 저절로 일어나는 돌연변이를 통해 변할 수 있다.",
+      "ko_hl": "저절로"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "reliability",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "dependability",
+    "ko": "신뢰성, 신뢰도",
+    "gloss": "the quality of being dependable or of giving consistent results",
+    "examples": [
+     {
+      "en": "Engineers tested the reliability of the bridge's sensors in extreme cold.",
+      "answer": "reliability",
+      "ko": "기술자들은 혹한 속에서 그 다리 센서의 신뢰성을 시험했다.",
+      "ko_hl": "신뢰성을"
+     },
+     {
+      "en": "Historians question the reliability of accounts written decades after the events.",
+      "answer": "reliability",
+      "ko": "역사학자들은 사건이 일어나고 수십 년 뒤에 쓰인 기록의 신뢰성에 의문을 제기한다.",
+      "ko_hl": "신뢰성에"
+     },
+     {
+      "en": "A test with high reliability gives similar scores when taken twice.",
+      "answer": "reliability",
+      "ko": "신뢰도가 높은 시험은 두 번 치러도 비슷한 점수가 나온다.",
+      "ko_hl": "신뢰도가"
+     },
+     {
+      "en": "The bus company improved its reliability by adding more vehicles during rush hour.",
+      "answer": "reliability",
+      "ko": "그 버스 회사는 출퇴근 시간대에 차량을 늘려 운행의 안정성을 높였다.",
+      "ko_hl": "안정성을"
+     },
+     {
+      "en": "Older cars were known for their reliability rather than their speed.",
+      "answer": "reliability",
+      "ko": "예전 자동차들은 속도보다는 잘 고장 나지 않는 것으로 알려져 있었다.",
+      "ko_hl": "잘 고장 나지 않는"
+     },
+     {
+      "en": "Students should check the reliability of websites before citing them in papers.",
+      "answer": "reliability",
+      "ko": "학생들은 웹사이트를 논문에 인용하기 전에 그 신뢰성을 확인해야 한다.",
+      "ko_hl": "신뢰성을"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "clone",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "genetic-copy",
+    "ko": "복제 생물, 클론",
+    "gloss": "an animal or plant produced from one cell of another and genetically identical to it",
+    "examples": [
+     {
+      "en": "The first mammal clone was a sheep born in 1996.",
+      "answer": "clone",
+      "ko": "최초의 포유류 복제 생물은 1996년에 태어난 양이었다.",
+      "ko_hl": "복제 생물은"
+     },
+     {
+      "en": "Many banana plants are clones, so a single disease can spread through them quickly.",
+      "answer": "clones",
+      "ko": "많은 바나나 나무는 복제 개체라서 질병 하나가 순식간에 퍼질 수 있다.",
+      "ko_hl": "복제 개체라서"
+     },
+     {
+      "en": "A clone shares the same DNA as the animal it was copied from.",
+      "answer": "clone",
+      "ko": "복제 생물은 원본이 된 동물과 똑같은 DNA를 지닌다.",
+      "ko_hl": "복제 생물은"
+     },
+     {
+      "en": "Strawberry plants produce clones of themselves by sending out runners.",
+      "answer": "clones",
+      "ko": "딸기는 기는줄기를 뻗어 자신과 똑같은 복제 개체를 만든다.",
+      "ko_hl": "복제 개체를"
+     },
+     {
+      "en": "Even identical clones can look different if they grow up in different environments.",
+      "answer": "clones",
+      "ko": "동일한 클론이라도 서로 다른 환경에서 자라면 다르게 보일 수 있다.",
+      "ko_hl": "클론이라도"
+     },
+     {
+      "en": "Gardeners take cuttings to create clones of their favorite rose bushes.",
+      "answer": "clones",
+      "ko": "정원사들은 꺾꽂이를 해서 아끼는 장미 덤불의 클론을 만든다.",
+      "ko_hl": "클론을"
      }
     ]
    }

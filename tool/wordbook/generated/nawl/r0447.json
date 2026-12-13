@@ -1,0 +1,339 @@
+[
+  {
+    "lemma": "analogy",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "comparison",
+        "ko": "비유, 유추, 유사점",
+        "gloss": "a comparison that explains one thing by showing how it is like another",
+        "examples": [
+          {
+            "en": "The teacher used an analogy between the heart and a water pump to explain circulation.",
+            "answer": "analogy",
+            "ko": "선생님은 혈액 순환을 설명하려고 심장을 물 펌프에 빗댄 비유를 사용했다.",
+            "ko_hl": "비유"
+          },
+          {
+            "en": "Early scientists described the atom by analogy with a tiny solar system.",
+            "answer": "analogy",
+            "ko": "초기 과학자들은 원자를 작은 태양계에 유추하여 설명했다.",
+            "ko_hl": "유추하여"
+          },
+          {
+            "en": "Some critics argue that the analogy between brains and computers is misleading.",
+            "answer": "analogy",
+            "ko": "일부 비평가들은 뇌와 컴퓨터 사이의 유비가 오해를 낳는다고 주장한다.",
+            "ko_hl": "유비"
+          },
+          {
+            "en": "Historians often draw analogies between ancient empires and modern states.",
+            "answer": "analogies",
+            "ko": "역사가들은 흔히 고대 제국과 현대 국가 사이에서 유사점을 찾아낸다.",
+            "ko_hl": "유사점"
+          },
+          {
+            "en": "Her essay relies on a clever analogy comparing memory to a crowded library.",
+            "answer": "analogy",
+            "ko": "그녀의 에세이는 기억을 붐비는 도서관에 견주는 재치 있는 비유에 기대고 있다.",
+            "ko_hl": "비유"
+          },
+          {
+            "en": "The lecturer warned that every analogy breaks down if you push it too far.",
+            "answer": "analogy",
+            "ko": "강사는 어떤 비유든 너무 밀고 나가면 들어맞지 않게 된다고 경고했다.",
+            "ko_hl": "비유"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "plausible",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "believable",
+        "ko": "그럴듯한, 타당해 보이는",
+        "gloss": "seeming reasonable or likely to be true",
+        "examples": [
+          {
+            "en": "The researchers offered a plausible explanation for the sudden drop in bird numbers.",
+            "answer": "plausible",
+            "ko": "연구자들은 새 개체 수가 갑자기 줄어든 데 대해 그럴듯한 설명을 내놓았다.",
+            "ko_hl": "그럴듯한"
+          },
+          {
+            "en": "It seems plausible that the river once flowed through this valley.",
+            "answer": "plausible",
+            "ko": "그 강이 한때 이 계곡을 지나 흘렀다는 것은 타당해 보인다.",
+            "ko_hl": "타당해 보인다"
+          },
+          {
+            "en": "Her excuse for missing the seminar sounded plausible, so the professor accepted it.",
+            "answer": "plausible",
+            "ko": "세미나에 빠진 데 대한 그녀의 변명이 그럴싸하게 들려서 교수는 그것을 받아들였다.",
+            "ko_hl": "그럴싸하게"
+          },
+          {
+            "en": "Only two of the five hypotheses remained plausible after the experiment.",
+            "answer": "plausible",
+            "ko": "실험 후에 다섯 가설 가운데 두 개만이 여전히 설득력이 있었다.",
+            "ko_hl": "설득력이 있었다"
+          },
+          {
+            "en": "A plausible story is not necessarily a true one.",
+            "answer": "plausible",
+            "ko": "그럴듯한 이야기가 반드시 사실인 것은 아니다.",
+            "ko_hl": "그럴듯한"
+          },
+          {
+            "en": "The novel's plot becomes less plausible in the final chapters.",
+            "answer": "plausible",
+            "ko": "그 소설의 줄거리는 마지막 장들에서 개연성이 떨어진다.",
+            "ko_hl": "개연성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nitrogen",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "element",
+        "ko": "질소",
+        "gloss": "a colorless gas that makes up most of the air and is needed by plants",
+        "examples": [
+          {
+            "en": "Nitrogen makes up about seventy-eight percent of the Earth's atmosphere.",
+            "answer": "Nitrogen",
+            "ko": "질소는 지구 대기의 약 78퍼센트를 차지한다.",
+            "ko_hl": "질소"
+          },
+          {
+            "en": "Farmers add nitrogen to the soil to help crops grow faster.",
+            "answer": "nitrogen",
+            "ko": "농부들은 작물이 더 빨리 자라도록 토양에 질소를 보충한다.",
+            "ko_hl": "질소"
+          },
+          {
+            "en": "Certain bacteria in bean roots can capture nitrogen from the air.",
+            "answer": "nitrogen",
+            "ko": "콩 뿌리에 사는 특정 세균은 공기 중의 질소를 고정할 수 있다.",
+            "ko_hl": "질소"
+          },
+          {
+            "en": "Liquid nitrogen is cold enough to freeze a flower in seconds.",
+            "answer": "nitrogen",
+            "ko": "액체 질소는 꽃을 몇 초 만에 얼릴 만큼 차갑다.",
+            "ko_hl": "질소"
+          },
+          {
+            "en": "Too much nitrogen from fertilizer can wash into lakes and harm fish.",
+            "answer": "nitrogen",
+            "ko": "비료에서 나온 과다한 질소가 호수로 흘러들어 물고기에게 해를 줄 수 있다.",
+            "ko_hl": "질소"
+          },
+          {
+            "en": "Food companies often fill snack bags with nitrogen to keep the contents fresh.",
+            "answer": "nitrogen",
+            "ko": "식품 회사들은 내용물을 신선하게 유지하려고 과자 봉지에 흔히 질소를 채운다.",
+            "ko_hl": "질소"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "vein",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "blood-vessel",
+        "ko": "정맥, 혈관",
+        "gloss": "a tube that carries blood back toward the heart",
+        "examples": [
+          {
+            "en": "The nurse found a vein in the patient's arm and drew a blood sample.",
+            "answer": "vein",
+            "ko": "간호사는 환자의 팔에서 정맥을 찾아 혈액 표본을 채취했다.",
+            "ko_hl": "정맥"
+          },
+          {
+            "en": "Veins carry blood back to the heart, while arteries carry it away.",
+            "answer": "Veins",
+            "ko": "정맥은 혈액을 심장으로 되돌려 보내고, 동맥은 혈액을 심장에서 내보낸다.",
+            "ko_hl": "정맥"
+          },
+          {
+            "en": "Valves inside the veins of the legs stop blood from flowing backward.",
+            "answer": "veins",
+            "ko": "다리 정맥 안의 판막은 혈액이 거꾸로 흐르는 것을 막는다.",
+            "ko_hl": "정맥"
+          },
+          {
+            "en": "In cold weather, the veins near the skin narrow to conserve body heat.",
+            "answer": "veins",
+            "ko": "추운 날씨에는 체열을 보존하기 위해 피부 가까이의 혈관이 좁아진다.",
+            "ko_hl": "혈관"
+          },
+          {
+            "en": "The blue color of a vein under the skin is partly an optical effect.",
+            "answer": "vein",
+            "ko": "피부 아래 정맥이 파랗게 보이는 것은 부분적으로 광학적 효과다.",
+            "ko_hl": "정맥"
+          },
+          {
+            "en": "Doctors sometimes use a healthy vein from the leg to repair blocked heart vessels.",
+            "answer": "vein",
+            "ko": "의사들은 막힌 심장 혈관을 고치는 데 다리의 건강한 정맥을 쓰기도 한다.",
+            "ko_hl": "정맥"
+          }
+        ]
+      },
+      {
+        "key": "mineral-layer",
+        "ko": "(광물의) 광맥, 맥",
+        "gloss": "a thin layer of mineral inside rock",
+        "examples": [
+          {
+            "en": "Miners followed a narrow vein of gold deep into the mountain.",
+            "answer": "vein",
+            "ko": "광부들은 좁은 금 광맥을 따라 산속 깊이 들어갔다.",
+            "ko_hl": "광맥"
+          },
+          {
+            "en": "White veins of quartz run through the dark granite of the cliff.",
+            "answer": "veins",
+            "ko": "절벽의 짙은 화강암 사이로 석영의 흰 맥이 지나간다.",
+            "ko_hl": "맥"
+          },
+          {
+            "en": "The town grew rapidly after a rich vein of silver was discovered nearby.",
+            "answer": "vein",
+            "ko": "근처에서 풍부한 은 광맥이 발견된 뒤 그 마을은 빠르게 성장했다.",
+            "ko_hl": "광맥"
+          },
+          {
+            "en": "Geologists believe the copper vein formed when hot fluids cooled inside cracks.",
+            "answer": "vein",
+            "ko": "지질학자들은 그 구리 광맥이 뜨거운 유체가 틈 안에서 식으면서 형성되었다고 본다.",
+            "ko_hl": "광맥"
+          },
+          {
+            "en": "Once the coal vein was exhausted, the mine closed for good.",
+            "answer": "vein",
+            "ko": "석탄 광맥이 바닥나자 그 광산은 영영 문을 닫았다.",
+            "ko_hl": "광맥"
+          },
+          {
+            "en": "Mineral veins often fill fractures that opened during ancient earthquakes.",
+            "answer": "veins",
+            "ko": "광맥은 흔히 고대 지진 때 벌어진 균열을 채우고 있다.",
+            "ko_hl": "광맥"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "controversy",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "dispute",
+        "ko": "논란, 논쟁",
+        "gloss": "public disagreement about something many people have strong opinions on",
+        "examples": [
+          {
+            "en": "The new theory caused considerable controversy among biologists.",
+            "answer": "controversy",
+            "ko": "그 새로운 이론은 생물학자들 사이에 상당한 논란을 일으켰다.",
+            "ko_hl": "논란"
+          },
+          {
+            "en": "The decision to cut down the old oak sparked controversy in the village.",
+            "answer": "controversy",
+            "ko": "오래된 참나무를 베기로 한 결정은 마을에 논란을 불러일으켰다.",
+            "ko_hl": "논란"
+          },
+          {
+            "en": "There is still some controversy over who first invented the telescope.",
+            "answer": "controversy",
+            "ko": "망원경을 누가 처음 발명했는지를 두고 아직도 논쟁이 있다.",
+            "ko_hl": "논쟁"
+          },
+          {
+            "en": "The painting was surrounded by controversy when it was first exhibited.",
+            "answer": "controversy",
+            "ko": "그 그림은 처음 전시되었을 때 논란에 휩싸였다.",
+            "ko_hl": "논란"
+          },
+          {
+            "en": "The scientific controversies of the past often look simple in hindsight.",
+            "answer": "controversies",
+            "ko": "과거의 과학 논쟁들은 돌이켜 보면 흔히 단순해 보인다.",
+            "ko_hl": "논쟁들"
+          },
+          {
+            "en": "The student council tried to avoid controversy by holding an open vote.",
+            "answer": "controversy",
+            "ko": "학생회는 공개 투표를 열어 논란을 피하려고 했다.",
+            "ko_hl": "논란"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "wheat",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "grain",
+        "ko": "밀",
+        "gloss": "a cereal plant whose grain is ground to make flour",
+        "examples": [
+          {
+            "en": "Wheat was one of the first plants that humans learned to farm.",
+            "answer": "Wheat",
+            "ko": "밀은 인류가 처음으로 재배법을 익힌 식물 가운데 하나였다.",
+            "ko_hl": "밀"
+          },
+          {
+            "en": "Most bread is made from flour produced by grinding wheat.",
+            "answer": "wheat",
+            "ko": "대부분의 빵은 밀을 빻아 만든 가루로 만든다.",
+            "ko_hl": "밀"
+          },
+          {
+            "en": "Fields of golden wheat stretched across the plains in late summer.",
+            "answer": "wheat",
+            "ko": "늦여름이면 황금빛 밀밭이 평원 위로 펼쳐졌다.",
+            "ko_hl": "밀밭"
+          },
+          {
+            "en": "A drought last year reduced the region's wheat harvest by a third.",
+            "answer": "wheat",
+            "ko": "작년의 가뭄으로 그 지역의 밀 수확량이 3분의 1 줄었다.",
+            "ko_hl": "밀"
+          },
+          {
+            "en": "Some people cannot digest a protein found in wheat.",
+            "answer": "wheat",
+            "ko": "어떤 사람들은 밀에 들어 있는 단백질을 소화하지 못한다.",
+            "ko_hl": "밀"
+          },
+          {
+            "en": "Ancient traders carried wheat by ship across the Mediterranean Sea.",
+            "answer": "wheat",
+            "ko": "고대 상인들은 배로 지중해를 건너 밀을 실어 날랐다.",
+            "ko_hl": "밀"
+          }
+        ]
+      }
+    ]
+  }
+]
