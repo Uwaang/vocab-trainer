@@ -1733,5 +1733,569 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "behavioral",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "conduct",
+        "ko": "행동의, 행동적인",
+        "gloss": "relating to the way a person or animal acts",
+        "examples": [
+          {
+            "en": "The children's behavioral problems improved after the school introduced longer breaks.",
+            "answer": "behavioral",
+            "ko": "학교가 쉬는 시간을 늘린 뒤 아이들의 행동 문제가 개선되었다.",
+            "ko_hl": "행동"
+          },
+          {
+            "en": "Behavioral studies show that crows can remember individual human faces.",
+            "answer": "Behavioral",
+            "ko": "행동 연구에 따르면 까마귀는 사람의 얼굴을 하나하나 기억할 수 있다.",
+            "ko_hl": "행동"
+          },
+          {
+            "en": "Behavioral economics examines why people often make choices that harm their own interests.",
+            "answer": "Behavioral",
+            "ko": "행동 경제학은 사람들이 왜 자신에게 해로운 선택을 자주 하는지 살펴본다.",
+            "ko_hl": "행동"
+          },
+          {
+            "en": "Zookeepers noticed behavioral changes in the bears as winter approached.",
+            "answer": "behavioral",
+            "ko": "사육사들은 겨울이 다가오자 곰들에게서 행동 변화를 발견했다.",
+            "ko_hl": "행동"
+          },
+          {
+            "en": "The therapist used behavioral techniques to help him overcome his fear of flying.",
+            "answer": "behavioral",
+            "ko": "치료사는 그가 비행 공포를 극복하도록 행동 치료 기법을 사용했다.",
+            "ko_hl": "행동"
+          },
+          {
+            "en": "Sleep loss can lead to behavioral symptoms such as irritability and poor focus.",
+            "answer": "behavioral",
+            "ko": "수면 부족은 짜증이나 집중력 저하 같은 행동상의 증상으로 이어질 수 있다.",
+            "ko_hl": "행동상의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "consumption",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "using",
+        "ko": "소비, 소모",
+        "gloss": "the using up of goods, energy, or resources",
+        "examples": [
+          {
+            "en": "Energy consumption in the dormitories rises sharply during the winter months.",
+            "answer": "consumption",
+            "ko": "기숙사의 에너지 소비는 겨울철에 급격히 늘어난다.",
+            "ko_hl": "소비"
+          },
+          {
+            "en": "Household consumption accounts for a large share of the national economy.",
+            "answer": "consumption",
+            "ko": "가계 소비는 국가 경제에서 큰 비중을 차지한다.",
+            "ko_hl": "소비"
+          },
+          {
+            "en": "The new engine design cut fuel consumption by nearly twenty percent.",
+            "answer": "consumption",
+            "ko": "새 엔진 설계는 연료 소모를 거의 20퍼센트 줄였다.",
+            "ko_hl": "소모"
+          },
+          {
+            "en": "During the Industrial Revolution, coal consumption in Britain increased enormously.",
+            "answer": "consumption",
+            "ko": "산업 혁명기에 영국의 석탄 소비는 엄청나게 늘었다.",
+            "ko_hl": "소비"
+          },
+          {
+            "en": "Water consumption tends to increase as cities grow wealthier.",
+            "answer": "consumption",
+            "ko": "도시가 부유해질수록 물 사용량이 늘어나는 경향이 있다.",
+            "ko_hl": "사용량"
+          },
+          {
+            "en": "Mass production made fashionable goods available for consumption by ordinary families.",
+            "answer": "consumption",
+            "ko": "대량 생산 덕분에 평범한 가정도 유행하는 상품을 소비할 수 있게 되었다.",
+            "ko_hl": "소비할"
+          }
+        ]
+      },
+      {
+        "key": "eating",
+        "ko": "(음식·음료의) 섭취, 식용",
+        "gloss": "the act of eating or drinking something",
+        "examples": [
+          {
+            "en": "Doctors advise limiting the consumption of sugary drinks.",
+            "answer": "consumption",
+            "ko": "의사들은 단 음료의 섭취를 제한하라고 권한다.",
+            "ko_hl": "섭취"
+          },
+          {
+            "en": "The water from this old well is not safe for human consumption.",
+            "answer": "consumption",
+            "ko": "이 오래된 우물의 물은 사람이 마시기에 안전하지 않다.",
+            "ko_hl": "마시기에"
+          },
+          {
+            "en": "Coffee consumption spread across Europe in the seventeenth century.",
+            "answer": "consumption",
+            "ko": "커피 음용은 17세기에 유럽 전역으로 퍼졌다.",
+            "ko_hl": "음용"
+          },
+          {
+            "en": "Rice consumption per person has declined in many Asian countries.",
+            "answer": "consumption",
+            "ko": "많은 아시아 국가에서 1인당 쌀 섭취량이 줄었다.",
+            "ko_hl": "섭취량"
+          },
+          {
+            "en": "Fish caught in the polluted lake were declared unfit for consumption.",
+            "answer": "consumption",
+            "ko": "오염된 호수에서 잡힌 물고기는 식용으로 부적합하다는 판정을 받았다.",
+            "ko_hl": "식용"
+          },
+          {
+            "en": "Regular consumption of fruit and vegetables lowers the risk of several diseases.",
+            "answer": "consumption",
+            "ko": "과일과 채소를 꾸준히 섭취하면 여러 질병의 위험이 낮아진다.",
+            "ko_hl": "섭취하면"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "bilingual",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "person",
+        "ko": "두 언어를 구사하는, 이중 언어 사용의",
+        "gloss": "able to speak two languages well",
+        "examples": [
+          {
+            "en": "Children raised in bilingual families often switch languages without any effort.",
+            "answer": "bilingual",
+            "ko": "이중 언어 가정에서 자란 아이들은 흔히 아무 힘도 들이지 않고 언어를 바꿔 쓴다.",
+            "ko_hl": "이중 언어"
+          },
+          {
+            "en": "She is bilingual in Korean and Spanish because her parents met in Mexico.",
+            "answer": "bilingual",
+            "ko": "그녀는 부모님이 멕시코에서 만났기 때문에 한국어와 스페인어를 둘 다 구사한다.",
+            "ko_hl": "둘 다 구사한다"
+          },
+          {
+            "en": "Some studies suggest that bilingual adults are better at switching between tasks.",
+            "answer": "bilingual",
+            "ko": "일부 연구는 두 언어를 쓰는 성인이 과제 전환을 더 잘한다고 시사한다.",
+            "ko_hl": "두 언어를 쓰는"
+          },
+          {
+            "en": "The hospital hired bilingual nurses to communicate with immigrant patients.",
+            "answer": "bilingual",
+            "ko": "그 병원은 이민자 환자와 소통하기 위해 두 언어를 할 줄 아는 간호사를 채용했다.",
+            "ko_hl": "두 언어를 할 줄 아는"
+          },
+          {
+            "en": "Many educated people in medieval England were bilingual, using both English and French.",
+            "answer": "bilingual",
+            "ko": "중세 잉글랜드의 많은 지식층은 영어와 프랑스어를 함께 쓰는 이중 언어 사용자였다.",
+            "ko_hl": "이중 언어 사용자"
+          },
+          {
+            "en": "Being bilingual gave him an advantage when he applied for jobs abroad.",
+            "answer": "bilingual",
+            "ko": "두 언어에 능통하다는 점은 그가 해외 일자리에 지원할 때 유리하게 작용했다.",
+            "ko_hl": "두 언어에 능통하다는"
+          }
+        ]
+      },
+      {
+        "key": "text",
+        "ko": "두 언어로 된, 이중 언어의",
+        "gloss": "written, printed, or carried out in two languages",
+        "examples": [
+          {
+            "en": "The museum provides bilingual labels in English and Korean for every exhibit.",
+            "answer": "bilingual",
+            "ko": "그 박물관은 모든 전시물에 영어와 한국어 두 언어로 된 설명표를 붙여 둔다.",
+            "ko_hl": "두 언어로 된"
+          },
+          {
+            "en": "Bilingual dictionaries list words in one language alongside their equivalents in another.",
+            "answer": "Bilingual",
+            "ko": "이중 언어 사전은 한 언어의 단어를 다른 언어의 대응어와 나란히 싣는다.",
+            "ko_hl": "이중 언어"
+          },
+          {
+            "en": "Road signs in the region are bilingual because it has two official languages.",
+            "answer": "bilingual",
+            "ko": "그 지역은 공용어가 둘이라서 도로 표지판이 이중 언어로 표기되어 있다.",
+            "ko_hl": "이중 언어로"
+          },
+          {
+            "en": "The school publishes a bilingual newsletter so that all parents can read it.",
+            "answer": "bilingual",
+            "ko": "그 학교는 모든 학부모가 읽을 수 있도록 두 언어로 된 소식지를 발행한다.",
+            "ko_hl": "두 언어로 된"
+          },
+          {
+            "en": "The poet released a bilingual edition with the original text on each left page.",
+            "answer": "bilingual",
+            "ko": "그 시인은 왼쪽 면마다 원문을 실은 대역판 시집을 냈다.",
+            "ko_hl": "대역판"
+          },
+          {
+            "en": "Bilingual education programs teach subjects such as math in two different languages.",
+            "answer": "Bilingual",
+            "ko": "이중 언어 교육 과정은 수학 같은 과목을 서로 다른 두 가지 언어로 가르친다.",
+            "ko_hl": "이중 언어"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sensitivity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "responsiveness",
+        "ko": "민감성, 감도, 예민함",
+        "gloss": "the degree to which something reacts to small changes, stimuli, or substances",
+        "examples": [
+          {
+            "en": "Some people have a sensitivity to gluten and feel ill after eating bread.",
+            "answer": "sensitivity",
+            "ko": "어떤 사람들은 글루텐에 민감해서 빵을 먹으면 몸이 아프다.",
+            "ko_hl": "민감해서"
+          },
+          {
+            "en": "The new camera sensor has greater sensitivity in low light.",
+            "answer": "sensitivity",
+            "ko": "새 카메라 센서는 어두운 곳에서 감도가 더 높다.",
+            "ko_hl": "감도"
+          },
+          {
+            "en": "Owls hunt at night thanks to the remarkable sensitivity of their hearing.",
+            "answer": "sensitivity",
+            "ko": "올빼미는 놀랍도록 예민한 청각 덕분에 밤에 사냥한다.",
+            "ko_hl": "예민한"
+          },
+          {
+            "en": "Sensitivity to light is a common symptom of migraine headaches.",
+            "answer": "Sensitivity",
+            "ko": "빛 과민증은 편두통의 흔한 증상이다.",
+            "ko_hl": "과민증"
+          },
+          {
+            "en": "Coral reefs show high sensitivity to even small rises in water temperature.",
+            "answer": "sensitivity",
+            "ko": "산호초는 수온이 조금만 올라도 매우 민감하게 반응한다.",
+            "ko_hl": "민감하게"
+          },
+          {
+            "en": "The high sensitivity of the test means that it rarely misses people with the disease.",
+            "answer": "sensitivity",
+            "ko": "그 검사는 민감도가 높아 병이 있는 사람을 놓치는 일이 드물다.",
+            "ko_hl": "민감도"
+          }
+        ]
+      },
+      {
+        "key": "awareness",
+        "ko": "세심함, 배려, 감수성",
+        "gloss": "awareness of and care for other people's feelings or cultures",
+        "examples": [
+          {
+            "en": "The counselor handled the students' worries with great sensitivity.",
+            "answer": "sensitivity",
+            "ko": "상담사는 학생들의 걱정을 매우 세심하게 다루었다.",
+            "ko_hl": "세심하게"
+          },
+          {
+            "en": "Working abroad requires sensitivity to local customs and traditions.",
+            "answer": "sensitivity",
+            "ko": "해외에서 일하려면 현지 관습과 전통을 존중하는 감수성이 필요하다.",
+            "ko_hl": "감수성"
+          },
+          {
+            "en": "The novel describes the grief of a small fishing village with remarkable sensitivity.",
+            "answer": "sensitivity",
+            "ko": "그 소설은 작은 어촌의 슬픔을 놀라운 섬세함으로 그려 낸다.",
+            "ko_hl": "섬세함"
+          },
+          {
+            "en": "Teachers received training to improve their cultural sensitivity in diverse classrooms.",
+            "answer": "sensitivity",
+            "ko": "교사들은 다양한 학생이 있는 교실에서 문화적 감수성을 높이는 연수를 받았다.",
+            "ko_hl": "감수성"
+          },
+          {
+            "en": "He showed little sensitivity when he joked about his friend's failed exam.",
+            "answer": "sensitivity",
+            "ko": "그는 친구가 시험에 떨어진 일을 농담거리로 삼아 배려심이 부족함을 드러냈다.",
+            "ko_hl": "배려심"
+          },
+          {
+            "en": "Nurses need both medical skill and sensitivity when speaking with frightened families.",
+            "answer": "sensitivity",
+            "ko": "간호사는 겁먹은 가족과 이야기할 때 의료 기술과 배려를 모두 갖춰야 한다.",
+            "ko_hl": "배려"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "similarity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "likeness",
+        "ko": "유사성, 비슷한 점",
+        "gloss": "the state of being alike, or a way in which things are alike",
+        "examples": [
+          {
+            "en": "There is a striking similarity between the two paintings, though they were made centuries apart.",
+            "answer": "similarity",
+            "ko": "두 그림은 수 세기의 시차를 두고 그려졌지만 놀라울 만큼 비슷하다.",
+            "ko_hl": "비슷하다"
+          },
+          {
+            "en": "Biologists noticed similarities in the bone structure of bats' wings and human hands.",
+            "answer": "similarities",
+            "ko": "생물학자들은 박쥐의 날개와 사람 손의 뼈 구조에서 유사점을 발견했다.",
+            "ko_hl": "유사점"
+          },
+          {
+            "en": "The twins' similarity in handwriting confused even their teachers.",
+            "answer": "similarity",
+            "ko": "쌍둥이의 필체가 너무 비슷해서 선생님들조차 헷갈렸다.",
+            "ko_hl": "비슷해서"
+          },
+          {
+            "en": "Despite some similarities, Spanish and Italian have different grammar rules.",
+            "answer": "similarities",
+            "ko": "약간의 유사성이 있지만 스페인어와 이탈리아어는 문법 규칙이 다르다.",
+            "ko_hl": "유사성"
+          },
+          {
+            "en": "The close similarity of the two essays led the instructor to suspect copying.",
+            "answer": "similarity",
+            "ko": "두 에세이가 매우 비슷하다는 점 때문에 강사는 베끼기를 의심했다.",
+            "ko_hl": "비슷하다는"
+          },
+          {
+            "en": "Shoppers chose the cheaper soup because of its similarity in taste to the original.",
+            "answer": "similarity",
+            "ko": "소비자들은 맛이 원조 제품과 비슷하다는 이유로 더 저렴한 수프를 골랐다.",
+            "ko_hl": "비슷하다는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "optimal",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "best",
+        "ko": "최적의, 가장 알맞은",
+        "gloss": "best or most effective for a particular purpose",
+        "examples": [
+          {
+            "en": "The optimal temperature for growing tomatoes is between 20 and 25 degrees Celsius.",
+            "answer": "optimal",
+            "ko": "토마토를 기르기에 최적의 온도는 섭씨 20도에서 25도 사이다.",
+            "ko_hl": "최적의"
+          },
+          {
+            "en": "Researchers tried to find the optimal dose that worked without side effects.",
+            "answer": "optimal",
+            "ko": "연구자들은 부작용 없이 효과를 내는 최적의 용량을 찾으려 했다.",
+            "ko_hl": "최적의"
+          },
+          {
+            "en": "For optimal results, let the paint dry for twenty-four hours.",
+            "answer": "optimal",
+            "ko": "최상의 결과를 얻으려면 페인트를 24시간 동안 말려라.",
+            "ko_hl": "최상의"
+          },
+          {
+            "en": "Migrating birds choose optimal routes that save energy over long distances.",
+            "answer": "optimal",
+            "ko": "철새는 장거리 비행에서 에너지를 아끼는 최적의 경로를 고른다.",
+            "ko_hl": "최적의"
+          },
+          {
+            "en": "Ten to fifteen minutes is the optimal length for a short class presentation.",
+            "answer": "optimal",
+            "ko": "짧은 수업 발표에는 10분에서 15분이 가장 알맞은 길이다.",
+            "ko_hl": "가장 알맞은"
+          },
+          {
+            "en": "Economists debate the optimal level of taxation for encouraging growth.",
+            "answer": "optimal",
+            "ko": "경제학자들은 성장을 촉진하기 위한 최적의 세율 수준을 두고 논쟁한다.",
+            "ko_hl": "최적의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "explicit",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "clearly-stated",
+        "ko": "명시적인, 분명한",
+        "gloss": "stated clearly and directly, leaving no doubt",
+        "examples": [
+          {
+            "en": "The instructions were explicit: no phones are allowed during the exam.",
+            "answer": "explicit",
+            "ko": "지시 사항은 분명했다. 시험 중에는 휴대 전화를 쓸 수 없다.",
+            "ko_hl": "분명했다"
+          },
+          {
+            "en": "The contract includes an explicit promise to finish the work by June.",
+            "answer": "explicit",
+            "ko": "그 계약서에는 6월까지 공사를 끝내겠다는 명시적인 약속이 담겨 있다.",
+            "ko_hl": "명시적인"
+          },
+          {
+            "en": "Teachers should give explicit feedback so that students know exactly what to improve.",
+            "answer": "explicit",
+            "ko": "교사는 학생들이 무엇을 고쳐야 할지 정확히 알 수 있도록 구체적인 피드백을 주어야 한다.",
+            "ko_hl": "구체적인"
+          },
+          {
+            "en": "The author never makes the theme explicit, leaving readers to discover it themselves.",
+            "answer": "explicit",
+            "ko": "작가는 주제를 결코 드러내 놓고 말하지 않고 독자가 스스로 발견하도록 남겨 둔다.",
+            "ko_hl": "드러내 놓고"
+          },
+          {
+            "en": "Researchers must obtain explicit consent before using participants' personal data.",
+            "answer": "explicit",
+            "ko": "연구자는 참가자의 개인 정보를 쓰기 전에 명시적인 동의를 받아야 한다.",
+            "ko_hl": "명시적인"
+          },
+          {
+            "en": "Grammar can be learned through explicit rules or simply by hearing the language.",
+            "answer": "explicit",
+            "ko": "문법은 명시적 규칙을 통해 배울 수도 있고 그냥 언어를 들으면서 익힐 수도 있다.",
+            "ko_hl": "명시적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mutation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "genetic",
+        "ko": "(유전자의) 돌연변이",
+        "gloss": "a change in the genetic material of a cell or organism",
+        "examples": [
+          {
+            "en": "A single mutation can change the color of a flower's petals.",
+            "answer": "mutation",
+            "ko": "돌연변이 하나로 꽃잎의 색이 바뀔 수 있다.",
+            "ko_hl": "돌연변이"
+          },
+          {
+            "en": "Some mutations help bacteria survive exposure to antibiotics.",
+            "answer": "mutations",
+            "ko": "일부 돌연변이는 세균이 항생제에 노출되어도 살아남도록 돕는다.",
+            "ko_hl": "돌연변이"
+          },
+          {
+            "en": "Doctors discovered that the disease was caused by a mutation in one gene.",
+            "answer": "mutation",
+            "ko": "의사들은 그 병이 한 유전자의 돌연변이 때문에 생긴다는 것을 발견했다.",
+            "ko_hl": "돌연변이"
+          },
+          {
+            "en": "Exposure to strong radiation increases the rate of mutation in cells.",
+            "answer": "mutation",
+            "ko": "강한 방사선에 노출되면 세포의 돌연변이 발생률이 높아진다.",
+            "ko_hl": "돌연변이"
+          },
+          {
+            "en": "Most mutations have no visible effect on an organism's appearance.",
+            "answer": "mutations",
+            "ko": "대부분의 돌연변이는 생물의 겉모습에 눈에 띄는 영향을 주지 않는다.",
+            "ko_hl": "돌연변이"
+          },
+          {
+            "en": "Natural selection acts on the variety created by random mutations over many generations.",
+            "answer": "mutations",
+            "ko": "자연 선택은 여러 세대에 걸친 무작위 돌연변이로 생겨난 다양성에 작용한다.",
+            "ko_hl": "돌연변이"
+          }
+        ]
+      },
+      {
+        "key": "change",
+        "ko": "변화, 변형, 변모",
+        "gloss": "a change in form, nature, or character",
+        "examples": [
+          {
+            "en": "The legend went through many mutations as it passed from village to village.",
+            "answer": "mutations",
+            "ko": "그 전설은 마을에서 마을로 전해지면서 여러 차례 변형을 겪었다.",
+            "ko_hl": "변형"
+          },
+          {
+            "en": "Historians traced the slow mutation of the festival from a harvest ritual into a street party.",
+            "answer": "mutation",
+            "ko": "역사가들은 그 축제가 추수 의례에서 거리 파티로 서서히 변모한 과정을 추적했다.",
+            "ko_hl": "변모한"
+          },
+          {
+            "en": "The word's meaning underwent a strange mutation over three centuries.",
+            "answer": "mutation",
+            "ko": "그 단어의 의미는 3세기에 걸쳐 묘한 변화를 겪었다.",
+            "ko_hl": "변화"
+          },
+          {
+            "en": "Jazz went through several mutations as musicians blended it with other styles.",
+            "answer": "mutations",
+            "ko": "재즈는 음악가들이 다른 양식과 섞으면서 몇 차례 변형을 거쳤다.",
+            "ko_hl": "변형"
+          },
+          {
+            "en": "The architect's original plan suffered so many mutations that it was barely recognizable.",
+            "answer": "mutations",
+            "ko": "그 건축가의 원래 계획은 너무 많이 바뀌어 알아보기 힘들 정도였다.",
+            "ko_hl": "바뀌어"
+          },
+          {
+            "en": "Online jokes spread quickly and undergo constant mutation as users add new details.",
+            "answer": "mutation",
+            "ko": "온라인 농담은 빠르게 퍼지며 사용자들이 새 내용을 덧붙이면서 끊임없이 변형된다.",
+            "ko_hl": "변형된다"
+          }
+        ]
+      }
+    ]
   }
 ]

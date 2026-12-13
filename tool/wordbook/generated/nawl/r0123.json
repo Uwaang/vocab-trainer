@@ -329,8 +329,8 @@
           {
             "en": "Some ancient peoples encoded calendar information in the patterns of knotted strings.",
             "answer": "encoded",
-            "ko": "일부 고대 민족은 매듭 지은 끈의 무늬에 달력 정보를 기록해 담았다.",
-            "ko_hl": "기록해 담았다"
+            "ko": "일부 고대 민족은 매듭 지은 끈의 무늬로 달력 정보를 부호화했다.",
+            "ko_hl": "부호화했다"
           }
         ]
       },
@@ -403,8 +403,8 @@
           {
             "en": "Small discussion groups are designed to facilitate participation from quieter students.",
             "answer": "facilitate",
-            "ko": "소규모 토론 모임은 조용한 학생들의 참여를 돕도록 마련된 것이다.",
-            "ko_hl": "돕도록"
+            "ko": "소규모 토론 모임은 조용한 학생들의 참여를 촉진하도록 마련된 것이다.",
+            "ko_hl": "촉진하도록"
           },
           {
             "en": "Printing facilitated the rapid spread of scientific ideas across Europe.",
@@ -421,8 +421,8 @@
           {
             "en": "Certain proteins facilitate the movement of sugar across the cell membrane.",
             "answer": "facilitate",
-            "ko": "어떤 단백질은 당이 세포막을 통과하는 이동을 돕는다.",
-            "ko_hl": "돕는다"
+            "ko": "어떤 단백질은 당이 세포막을 통과해 이동하는 것을 촉진한다.",
+            "ko_hl": "촉진한다"
           }
         ]
       }
@@ -505,10 +505,10 @@
             "ko_hl": "귀납이"
           },
           {
-            "en": "Mathematicians use induction to prove that a formula holds for every whole number.",
+            "en": "Much traditional weather lore was built by induction from generations of farmers' observations.",
             "answer": "induction",
-            "ko": "수학자들은 공식이 모든 자연수에 대해 성립함을 증명하려고 귀납법을 쓴다.",
-            "ko_hl": "귀납법을"
+            "ko": "전통적인 날씨 속담의 상당수는 여러 세대에 걸친 농부들의 관찰에서 귀납으로 만들어졌다.",
+            "ko_hl": "귀납으로"
           },
           {
             "en": "In the lab report, students explained how induction led them to their hypothesis.",
@@ -636,8 +636,8 @@
           {
             "en": "Early intervention can change the trajectory of a child's language development.",
             "answer": "trajectory",
-            "ko": "조기 개입은 아이의 언어 발달 경로를 바꿀 수 있다.",
-            "ko_hl": "경로를"
+            "ko": "조기 개입은 아이의 언어 발달 흐름을 바꿀 수 있다.",
+            "ko_hl": "흐름을"
           },
           {
             "en": "Temperatures are on an upward trajectory, according to data from hundreds of stations.",
@@ -648,8 +648,8 @@
           {
             "en": "The painter's style followed an unusual trajectory, moving from abstraction back to realism.",
             "answer": "trajectory",
-            "ko": "그 화가의 화풍은 추상에서 다시 사실주의로 돌아가는 특이한 흐름을 밟았다.",
-            "ko_hl": "흐름을"
+            "ko": "그 화가의 화풍은 추상에서 다시 사실주의로 돌아가는 특이한 진로를 밟았다.",
+            "ko_hl": "진로를"
           },
           {
             "en": "Her grades took a steady upward trajectory after she joined a study group.",
@@ -695,10 +695,10 @@
             "ko_hl": "원고를"
           },
           {
-            "en": "The composer's manuscripts show many corrections in the margins.",
-            "answer": "manuscripts",
-            "ko": "그 작곡가의 원고에는 여백에 고친 흔적이 많이 남아 있다.",
-            "ko_hl": "원고에는"
+            "en": "The playwright revised his manuscript three times before the theater accepted it.",
+            "answer": "manuscript",
+            "ko": "그 극작가는 극장이 받아들이기 전까지 원고를 세 번 고쳐 썼다.",
+            "ko_hl": "원고를"
           },
           {
             "en": "My roommate stayed up all night formatting his thesis manuscript.",
@@ -869,8 +869,8 @@
           {
             "en": "A sentence can be perfectly grammatical and still make no sense at all.",
             "answer": "grammatical",
-            "ko": "어떤 문장은 문법에 완벽히 맞으면서도 전혀 말이 안 될 수 있다.",
-            "ko_hl": "문법에 완벽히 맞으면서도"
+            "ko": "어떤 문장은 완벽히 문법에 맞으면서도 전혀 말이 안 될 수 있다.",
+            "ko_hl": "문법에 맞으면서도"
           },
           {
             "en": "His emails were short but always grammatical and polite.",
@@ -885,10 +885,10 @@
             "ko_hl": "문법에 맞는"
           },
           {
-            "en": "Many dialects follow rules that are fully grammatical within their own communities.",
+            "en": "A sentence that sounds wrong to outsiders may be fully grammatical in the speaker's own dialect.",
             "answer": "grammatical",
-            "ko": "많은 방언은 그 공동체 안에서 완전히 문법에 맞는 규칙을 따른다.",
-            "ko_hl": "문법에 맞는"
+            "ko": "외부인에게 틀리게 들리는 문장도 화자 자신의 방언에서는 완전히 문법에 맞을 수 있다.",
+            "ko_hl": "문법에 맞을"
           }
         ]
       }
@@ -1216,10 +1216,10 @@
             "ko_hl": "체계적인"
           },
           {
-            "en": "The report found systematic errors in the way the data had been collected.",
+            "en": "After the earthquake, inspectors made a systematic check of every bridge in the region.",
             "answer": "systematic",
-            "ko": "보고서는 자료 수집 방식에서 체계적인 오류를 발견했다.",
-            "ko_hl": "체계적인"
+            "ko": "지진이 난 뒤 점검반은 그 지역의 모든 다리를 체계적으로 점검했다.",
+            "ko_hl": "체계적으로"
           },
           {
             "en": "Historians describe the systematic destruction of forests to build ships for the navy.",
@@ -1553,10 +1553,10 @@
             "ko_hl": "원뿔처럼"
           },
           {
-            "en": "The child dropped her ice cream cone on the sidewalk.",
+            "en": "The ancient tomb was topped by a stone cone about ten meters high.",
             "answer": "cone",
-            "ko": "아이가 콘 아이스크림을 인도에 떨어뜨렸다.",
-            "ko_hl": "콘"
+            "ko": "그 고대 무덤의 꼭대기에는 높이 약 10미터의 돌 원뿔이 얹혀 있었다.",
+            "ko_hl": "원뿔이"
           }
         ]
       },
@@ -1580,8 +1580,8 @@
           {
             "en": "Children collected fir cones in the park for a craft project.",
             "answer": "cones",
-            "ko": "아이들은 공작 과제를 하려고 공원에서 전나무 열매를 주웠다.",
-            "ko_hl": "열매를"
+            "ko": "아이들은 공작 과제를 하려고 공원에서 전나무 솔방울을 주웠다.",
+            "ko_hl": "솔방울을"
           },
           {
             "en": "The cone of this tree takes two years to mature.",
@@ -1780,10 +1780,10 @@
             "ko_hl": "부상했다"
           },
           {
-            "en": "Cicadas time their emergence from the ground to happen every seventeen years.",
+            "en": "Some cicadas time their emergence from the ground to happen every seventeen years.",
             "answer": "emergence",
-            "ko": "매미는 17년마다 땅 위로 나오도록 시기를 맞춘다.",
-            "ko_hl": "나오도록"
+            "ko": "어떤 매미는 17년마다 땅 위로 출현하도록 시기를 맞춘다.",
+            "ko_hl": "출현하도록"
           },
           {
             "en": "The emergence of online classes changed how many students attend college.",
@@ -1886,8 +1886,8 @@
           {
             "en": "The menu allows the substitution of a salad for fries at no extra cost.",
             "answer": "substitution",
-            "ko": "그 메뉴는 추가 요금 없이 감자튀김을 샐러드로 바꿀 수 있게 해 준다.",
-            "ko_hl": "바꿀 수"
+            "ko": "그 메뉴에서는 추가 요금 없이 감자튀김을 샐러드로 교체할 수 있다.",
+            "ko_hl": "교체할"
           }
         ]
       }
@@ -1982,10 +1982,10 @@
             "ko_hl": "분명히"
           },
           {
-            "en": "No clear pattern was evident in the first year of data.",
+            "en": "No pattern was evident in the first year of data.",
             "answer": "evident",
-            "ko": "첫해 자료에서는 뚜렷한 패턴이 드러나지 않았다.",
-            "ko_hl": "드러나지"
+            "ko": "첫해 자료에서는 어떤 패턴도 뚜렷하게 드러나지 않았다.",
+            "ko_hl": "뚜렷하게"
           }
         ]
       }
@@ -2070,8 +2070,8 @@
           {
             "en": "Some moths escape detection by resting on bark that matches their color.",
             "answer": "detection",
-            "ko": "어떤 나방은 몸 색과 비슷한 나무껍질에 앉아 눈에 띄지 않는다.",
-            "ko_hl": "눈에 띄지"
+            "ko": "어떤 나방은 몸 색과 비슷한 나무껍질에 앉아 천적에게 발견되지 않는다.",
+            "ko_hl": "발견되지"
           },
           {
             "en": "The detection of water on Mars excited planetary scientists.",
@@ -2162,8 +2162,8 @@
           {
             "en": "When the two chemicals interacted, the solution turned bright blue.",
             "answer": "interacted",
-            "ko": "두 화학 물질이 반응하자 용액이 밝은 파란색으로 변했다.",
-            "ko_hl": "반응하자"
+            "ko": "두 화학 물질이 상호 작용하자 용액이 밝은 파란색으로 변했다.",
+            "ko_hl": "상호 작용하자"
           },
           {
             "en": "Light interacts with tiny particles in the air to make the sky look blue.",
@@ -2499,7 +2499,7 @@
           {
             "en": "Good nutrition matters even before conception for a healthy pregnancy.",
             "answer": "conception",
-            "ko": "건강한 출산을 위해서는 수태 전부터 영양이 중요하다.",
+            "ko": "건강한 임신을 위해서는 수태 전부터 영양이 중요하다.",
             "ko_hl": "수태"
           },
           {

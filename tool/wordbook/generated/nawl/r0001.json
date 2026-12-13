@@ -1768,10 +1768,10 @@
             "ko_hl": "매개체"
           },
           {
-            "en": "Rats were long believed to be the vector that spread plague through medieval cities.",
+            "en": "Fleas carried by rats served as the vector that spread plague through medieval cities.",
             "answer": "vector",
-            "ko": "쥐는 오랫동안 중세 도시에 흑사병을 퍼뜨린 매개 동물로 여겨졌다.",
-            "ko_hl": "매개 동물"
+            "ko": "쥐에 붙은 벼룩이 중세 도시에 흑사병을 퍼뜨린 매개체 역할을 했다.",
+            "ko_hl": "매개체"
           },
           {
             "en": "Controlling the insect vector is often cheaper than treating every infected patient.",
@@ -2166,10 +2166,10 @@
             "ko_hl": "의무"
           },
           {
-            "en": "Medieval peasants were bound to the land and could not leave without permission.",
+            "en": "Under the old contract, tenants were bound to repair any damage they caused.",
             "answer": "bound",
-            "ko": "중세 농노는 토지에 묶여 있어 허락 없이는 떠날 수 없었다.",
-            "ko_hl": "묶여"
+            "ko": "예전 계약에 따르면 세입자는 자신이 낸 손상을 수리할 의무가 있었다.",
+            "ko_hl": "의무가 있었다"
           },
           {
             "en": "I felt bound to help my neighbor after she had helped me so often.",
