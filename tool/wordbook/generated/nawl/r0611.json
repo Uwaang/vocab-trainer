@@ -548,9 +548,9 @@
             "ko_hl": "비리를"
           },
           {
-            "en": "Economists study how corruption discourages foreign investment.",
+            "en": "Economists study how corruption discourages foreign investment in poorer regions.",
             "answer": "corruption",
-            "ko": "경제학자들은 부패가 외국인 투자를 어떻게 위축시키는지 연구한다.",
+            "ko": "경제학자들은 부패가 가난한 지역의 외국인 투자를 어떻게 위축시키는지 연구한다.",
             "ko_hl": "부패가"
           }
         ]
@@ -595,6 +595,239 @@
             "answer": "corruption",
             "ko": "어떤 지명은 수 세기에 걸쳐 원래 단어가 점차 변형되면서 바뀌었다.",
             "ko_hl": "변형되면서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "circulate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "flow",
+        "ko": "순환하다, 돌다",
+        "gloss": "to move continuously around a system or area",
+        "examples": [
+          {
+            "en": "Blood circulates through the body roughly once every minute.",
+            "answer": "circulates",
+            "ko": "혈액은 대략 1분에 한 번씩 온몸을 순환한다.",
+            "ko_hl": "순환한다"
+          },
+          {
+            "en": "Ceiling fans help warm air circulate more evenly in winter.",
+            "answer": "circulate",
+            "ko": "천장 선풍기는 겨울에 따뜻한 공기가 더 고르게 돌도록 돕는다.",
+            "ko_hl": "돌도록"
+          },
+          {
+            "en": "Ocean currents circulate heat from the tropics toward the poles.",
+            "answer": "circulate",
+            "ko": "해류는 열을 열대 지방에서 극지방 쪽으로 순환시킨다.",
+            "ko_hl": "순환시킨다"
+          },
+          {
+            "en": "Open the windows so that fresh air can circulate through the room.",
+            "answer": "circulate",
+            "ko": "신선한 공기가 방 안을 돌 수 있도록 창문을 열어라.",
+            "ko_hl": "돌 수"
+          },
+          {
+            "en": "Coolant circulating through the engine keeps it from overheating.",
+            "answer": "circulating",
+            "ko": "엔진 속을 순환하는 냉각수가 엔진의 과열을 막는다.",
+            "ko_hl": "순환하는"
+          },
+          {
+            "en": "Coins circulated widely along the trade routes of the ancient world.",
+            "answer": "circulated",
+            "ko": "동전은 고대 세계의 교역로를 따라 널리 유통되었다.",
+            "ko_hl": "유통되었다"
+          }
+        ]
+      },
+      {
+        "key": "spread",
+        "ko": "(소문·정보 등이) 퍼지다, 돌리다",
+        "gloss": "to spread or pass information among people",
+        "examples": [
+          {
+            "en": "Rumors about the exam began to circulate on campus a week early.",
+            "answer": "circulate",
+            "ko": "시험에 관한 소문이 일주일 전부터 캠퍼스에 퍼지기 시작했다.",
+            "ko_hl": "퍼지기"
+          },
+          {
+            "en": "The professor circulated a draft of the syllabus for comments.",
+            "answer": "circulated",
+            "ko": "교수는 의견을 받으려고 강의 계획서 초안을 돌렸다.",
+            "ko_hl": "돌렸다"
+          },
+          {
+            "en": "Pamphlets circulated quickly once printing presses became common.",
+            "answer": "circulated",
+            "ko": "인쇄기가 흔해지자 소책자가 빠르게 퍼졌다.",
+            "ko_hl": "퍼졌다"
+          },
+          {
+            "en": "A false story about the bridge circulated online for several days.",
+            "answer": "circulated",
+            "ko": "그 다리에 관한 거짓 이야기가 며칠 동안 인터넷에 돌았다.",
+            "ko_hl": "돌았다"
+          },
+          {
+            "en": "The committee will circulate the meeting minutes to all members by Friday.",
+            "answer": "circulate",
+            "ko": "위원회는 금요일까지 회의록을 모든 위원에게 배포할 것이다.",
+            "ko_hl": "배포할"
+          },
+          {
+            "en": "Scientists often circulate early versions of papers among colleagues before publication.",
+            "answer": "circulate",
+            "ko": "과학자들은 출판 전에 논문 초기본을 동료들에게 회람시키는 경우가 많다.",
+            "ko_hl": "회람시키는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "obscure",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "little-known",
+        "ko": "잘 알려지지 않은, 무명의",
+        "gloss": "not well known or not famous",
+        "examples": [
+          {
+            "en": "The poem was written by an obscure monk in the twelfth century.",
+            "answer": "obscure",
+            "ko": "그 시는 12세기의 이름 없는 한 수도사가 썼다.",
+            "ko_hl": "이름 없는"
+          },
+          {
+            "en": "She found the quotation in an obscure journal from the 1920s.",
+            "answer": "obscure",
+            "ko": "그녀는 그 인용문을 1920년대의 잘 알려지지 않은 학술지에서 찾았다.",
+            "ko_hl": "잘 알려지지 않은"
+          },
+          {
+            "en": "The festival celebrates obscure regional dishes that few tourists have tried.",
+            "answer": "obscure",
+            "ko": "그 축제는 관광객이 거의 먹어 보지 못한 생소한 지역 음식을 기린다.",
+            "ko_hl": "생소한"
+          },
+          {
+            "en": "Many great painters died obscure and poor before their work was appreciated.",
+            "answer": "obscure",
+            "ko": "많은 위대한 화가들은 작품이 인정받기 전에 무명으로 가난하게 죽었다.",
+            "ko_hl": "무명으로"
+          },
+          {
+            "en": "The study focused on an obscure species of beetle found on one island.",
+            "answer": "obscure",
+            "ko": "그 연구는 한 섬에서만 발견되는 잘 알려지지 않은 딱정벌레 종에 초점을 맞췄다.",
+            "ko_hl": "잘 알려지지 않은"
+          },
+          {
+            "en": "The band rose from obscure origins to fill large concert halls.",
+            "answer": "obscure",
+            "ko": "그 밴드는 무명 시절을 거쳐 대형 공연장을 가득 채우게 되었다.",
+            "ko_hl": "무명"
+          }
+        ]
+      },
+      {
+        "key": "unclear",
+        "ko": "불분명한, 이해하기 어려운",
+        "gloss": "difficult to understand or not clearly known",
+        "examples": [
+          {
+            "en": "The origins of the custom remain obscure despite years of research.",
+            "answer": "obscure",
+            "ko": "수년간의 연구에도 그 관습의 기원은 여전히 불분명하다.",
+            "ko_hl": "불분명하다"
+          },
+          {
+            "en": "The reasons for the bird's sudden decline are still obscure.",
+            "answer": "obscure",
+            "ko": "그 새가 갑자기 줄어든 이유는 아직 분명하지 않다.",
+            "ko_hl": "분명하지 않다"
+          },
+          {
+            "en": "The contract was written in obscure language that confused most readers.",
+            "answer": "obscure",
+            "ko": "그 계약서는 대부분의 독자를 혼란스럽게 하는 난해한 말로 쓰여 있었다.",
+            "ko_hl": "난해한"
+          },
+          {
+            "en": "For obscure reasons, the experiment worked only on cold mornings.",
+            "answer": "obscure",
+            "ko": "알 수 없는 이유로 그 실험은 추운 아침에만 성공했다.",
+            "ko_hl": "알 수 없는"
+          },
+          {
+            "en": "Philosophers have long criticized the author's obscure writing style.",
+            "answer": "obscure",
+            "ko": "철학자들은 오랫동안 그 저자의 난해한 문체를 비판해 왔다.",
+            "ko_hl": "난해한"
+          },
+          {
+            "en": "How the ancient tool was actually used is still somewhat obscure to archaeologists.",
+            "answer": "obscure",
+            "ko": "그 고대 도구가 실제로 어떻게 쓰였는지는 고고학자들에게 아직 다소 불분명하다.",
+            "ko_hl": "불분명하다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "contradict",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "oppose",
+        "ko": "반박하다, 모순되다",
+        "gloss": "to say or show that something is the opposite of what is true or stated",
+        "examples": [
+          {
+            "en": "The new fossil evidence contradicts the earlier theory about bird evolution.",
+            "answer": "contradicts",
+            "ko": "새로운 화석 증거는 조류 진화에 관한 이전 이론과 모순된다.",
+            "ko_hl": "모순된다"
+          },
+          {
+            "en": "The witness's second statement contradicted her first one.",
+            "answer": "contradicted",
+            "ko": "그 증인의 두 번째 진술은 첫 번째 진술과 모순되었다.",
+            "ko_hl": "모순되었다"
+          },
+          {
+            "en": "It is risky to contradict a professor in front of the whole class.",
+            "answer": "contradict",
+            "ko": "반 전체 앞에서 교수의 말을 반박하는 것은 위험하다.",
+            "ko_hl": "반박하는"
+          },
+          {
+            "en": "The survey results seem to contradict what most people assume about sleep.",
+            "answer": "contradict",
+            "ko": "그 설문 결과는 수면에 대해 대부분의 사람이 생각하는 바와 반대되는 것 같다.",
+            "ko_hl": "반대되는"
+          },
+          {
+            "en": "His actions often contradicted the values he claimed to hold.",
+            "answer": "contradicted",
+            "ko": "그의 행동은 그가 지녔다고 주장한 가치와 자주 어긋났다.",
+            "ko_hl": "어긋났다"
+          },
+          {
+            "en": "No one dared to contradict the old sailor when he described the storm.",
+            "answer": "contradict",
+            "ko": "그 늙은 선원이 폭풍을 묘사할 때 감히 그의 말에 반박하는 사람은 없었다.",
+            "ko_hl": "반박하는"
           }
         ]
       }

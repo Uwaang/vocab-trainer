@@ -1,0 +1,290 @@
+[
+  {
+    "lemma": "irrelevant",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "unrelated",
+        "ko": "무관한, 상관없는",
+        "gloss": "not connected with or important to the matter being discussed",
+        "examples": [
+          {
+            "en": "The judge ruled that the new evidence was irrelevant to the case.",
+            "answer": "irrelevant",
+            "ko": "판사는 새 증거가 그 사건과 무관하다고 판결했다.",
+            "ko_hl": "무관하다고"
+          },
+          {
+            "en": "Many students include irrelevant details that weaken the main argument of their essays.",
+            "answer": "irrelevant",
+            "ko": "많은 학생이 에세이의 주된 논지를 약하게 만드는 상관없는 세부 내용을 넣는다.",
+            "ko_hl": "상관없는"
+          },
+          {
+            "en": "For this experiment, the color of the container is completely irrelevant.",
+            "answer": "irrelevant",
+            "ko": "이 실험에서 용기의 색깔은 전혀 상관이 없다.",
+            "ko_hl": "상관이 없다"
+          },
+          {
+            "en": "Researchers filtered out irrelevant data before running the statistical analysis.",
+            "answer": "irrelevant",
+            "ko": "연구자들은 통계 분석을 실행하기 전에 관련 없는 데이터를 걸러 냈다.",
+            "ko_hl": "관련 없는"
+          },
+          {
+            "en": "Whether the painter was famous at the time is irrelevant to the work's artistic value.",
+            "answer": "irrelevant",
+            "ko": "화가가 당시 유명했는지는 작품의 예술적 가치와 무관하다.",
+            "ko_hl": "무관하다"
+          },
+          {
+            "en": "Old skills can quickly become irrelevant when a new technology replaces them.",
+            "answer": "irrelevant",
+            "ko": "새로운 기술이 대체하면 옛 기술은 금세 쓸모없는 것이 될 수 있다.",
+            "ko_hl": "쓸모없는 것이 될"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mechanic",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "repair-worker",
+        "ko": "정비공, 기계공",
+        "gloss": "a person whose job is repairing engines and machines, especially vehicles",
+        "examples": [
+          {
+            "en": "The mechanic found a leak in the car's cooling system.",
+            "answer": "mechanic",
+            "ko": "정비공은 자동차 냉각 장치에서 새는 곳을 찾아냈다.",
+            "ko_hl": "정비공은"
+          },
+          {
+            "en": "Aircraft mechanics must inspect every engine carefully before each flight.",
+            "answer": "mechanics",
+            "ko": "항공기 정비사들은 매 비행 전에 모든 엔진을 꼼꼼히 점검해야 한다.",
+            "ko_hl": "정비사들은"
+          },
+          {
+            "en": "My uncle trained as a mechanic before opening his own small garage.",
+            "answer": "mechanic",
+            "ko": "삼촌은 자신의 작은 정비소를 열기 전에 정비공 교육을 받았다.",
+            "ko_hl": "정비공"
+          },
+          {
+            "en": "Early railways depended on skilled mechanics to keep steam engines running.",
+            "answer": "mechanics",
+            "ko": "초기 철도는 증기 기관을 계속 돌아가게 하려고 숙련된 기계공에게 의존했다.",
+            "ko_hl": "기계공에게"
+          },
+          {
+            "en": "A good mechanic can often identify a problem just by listening to the engine.",
+            "answer": "mechanic",
+            "ko": "훌륭한 정비공은 엔진 소리를 듣는 것만으로도 문제를 알아낼 때가 많다.",
+            "ko_hl": "정비공은"
+          },
+          {
+            "en": "The farm hired a mechanic to repair its broken tractor during harvest season.",
+            "answer": "mechanic",
+            "ko": "그 농장은 수확기에 고장 난 트랙터를 고치려고 기계공을 고용했다.",
+            "ko_hl": "기계공을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "epidemiology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "disease-study",
+        "ko": "역학(疫學)",
+        "gloss": "the scientific study of how diseases spread and can be controlled in populations",
+        "examples": [
+          {
+            "en": "Epidemiology helps public health officials understand where an outbreak began.",
+            "answer": "Epidemiology",
+            "ko": "역학은 보건 당국이 집단 발병이 어디서 시작되었는지 이해하도록 돕는다.",
+            "ko_hl": "역학은"
+          },
+          {
+            "en": "She earned a master's degree in epidemiology before joining the health department.",
+            "answer": "epidemiology",
+            "ko": "그녀는 보건 부서에 들어가기 전에 역학 석사 학위를 받았다.",
+            "ko_hl": "역학"
+          },
+          {
+            "en": "Modern epidemiology relies heavily on large data sets and statistical models.",
+            "answer": "epidemiology",
+            "ko": "현대 역학은 대규모 데이터와 통계 모형에 크게 의존한다.",
+            "ko_hl": "역학은"
+          },
+          {
+            "en": "A famous early study in epidemiology traced cholera cases to a single water pump.",
+            "answer": "epidemiology",
+            "ko": "역학 분야의 유명한 초기 연구는 콜레라 환자들의 원인을 한 개의 물 펌프로 추적했다.",
+            "ko_hl": "역학"
+          },
+          {
+            "en": "The course introduces the basic methods of epidemiology, such as cohort studies.",
+            "answer": "epidemiology",
+            "ko": "이 강좌는 코호트 연구 같은 역학의 기본 방법을 소개한다.",
+            "ko_hl": "역학의"
+          },
+          {
+            "en": "The epidemiology of heart disease shows clear links to diet and exercise.",
+            "answer": "epidemiology",
+            "ko": "심장병에 대한 역학 조사는 식단 및 운동과의 뚜렷한 관련성을 보여 준다.",
+            "ko_hl": "역학 조사는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dissolve",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "mix-liquid",
+        "ko": "녹다, 용해되다, 녹이다",
+        "gloss": "to mix into a liquid and become part of it, or to make a solid do this",
+        "examples": [
+          {
+            "en": "Sugar dissolves more quickly in hot water than in cold water.",
+            "answer": "dissolves",
+            "ko": "설탕은 찬물보다 뜨거운 물에서 더 빨리 녹는다.",
+            "ko_hl": "녹는다"
+          },
+          {
+            "en": "Rainwater slowly dissolved the limestone and created deep underground caves.",
+            "answer": "dissolved",
+            "ko": "빗물이 석회암을 서서히 녹여 깊은 지하 동굴을 만들었다.",
+            "ko_hl": "녹여"
+          },
+          {
+            "en": "Dissolve the tablet in a glass of water before drinking it.",
+            "answer": "Dissolve",
+            "ko": "마시기 전에 알약을 물 한 컵에 녹여라.",
+            "ko_hl": "녹여라"
+          },
+          {
+            "en": "Oxygen dissolved in seawater allows fish to breathe through their gills.",
+            "answer": "dissolved",
+            "ko": "바닷물에 용해된 산소 덕분에 물고기는 아가미로 숨을 쉴 수 있다.",
+            "ko_hl": "용해된"
+          },
+          {
+            "en": "Salt will not dissolve easily in oil because the two substances do not mix.",
+            "answer": "dissolve",
+            "ko": "두 물질은 섞이지 않기 때문에 소금은 기름에 잘 녹지 않는다.",
+            "ko_hl": "녹지"
+          },
+          {
+            "en": "In the lab, students measured how much salt could dissolve in one liter.",
+            "answer": "dissolve",
+            "ko": "실험실에서 학생들은 1리터에 소금이 얼마나 용해될 수 있는지 측정했다.",
+            "ko_hl": "용해될"
+          }
+        ]
+      },
+      {
+        "key": "end",
+        "ko": "(조직·관계를) 해체하다, 해산하다",
+        "gloss": "to officially end an organization, partnership, or agreement",
+        "examples": [
+          {
+            "en": "The two partners decided to dissolve their business after ten years.",
+            "answer": "dissolve",
+            "ko": "두 동업자는 10년 만에 사업을 정리하기로 했다.",
+            "ko_hl": "정리하기로"
+          },
+          {
+            "en": "The student club was dissolved when too few members remained.",
+            "answer": "dissolved",
+            "ko": "남은 회원이 너무 적어지자 그 학생 동아리는 해체되었다.",
+            "ko_hl": "해체되었다"
+          },
+          {
+            "en": "The medieval guild dissolved once factories began producing goods more cheaply.",
+            "answer": "dissolved",
+            "ko": "공장이 물건을 더 싸게 생산하기 시작하자 그 중세 길드는 해산했다.",
+            "ko_hl": "해산했다"
+          },
+          {
+            "en": "The research committee will be dissolved once its final report is submitted.",
+            "answer": "dissolved",
+            "ko": "연구 위원회는 최종 보고서가 제출되면 해산될 것이다.",
+            "ko_hl": "해산될"
+          },
+          {
+            "en": "The band chose to dissolve the group and pursue separate musical careers.",
+            "answer": "dissolve",
+            "ko": "그 밴드는 그룹을 해체하고 각자의 음악 활동을 하기로 했다.",
+            "ko_hl": "해체하고"
+          },
+          {
+            "en": "A court may dissolve a marriage when both partners formally request it.",
+            "answer": "dissolve",
+            "ko": "부부 양쪽이 공식적으로 요청하면 법원은 혼인 관계를 해소할 수 있다.",
+            "ko_hl": "해소할"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fatigue",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "tiredness",
+        "ko": "피로, 피곤",
+        "gloss": "a feeling of great tiredness in the body or mind",
+        "examples": [
+          {
+            "en": "Long hours of driving can cause fatigue and slow a driver's reactions.",
+            "answer": "fatigue",
+            "ko": "장시간 운전은 피로를 일으키고 운전자의 반응을 느리게 할 수 있다.",
+            "ko_hl": "피로를"
+          },
+          {
+            "en": "The marathon runners showed signs of fatigue after the twentieth kilometer.",
+            "answer": "fatigue",
+            "ko": "마라톤 선수들은 20킬로미터 지점 이후 피로한 기색을 보였다.",
+            "ko_hl": "피로한"
+          },
+          {
+            "en": "Iron deficiency is a common cause of constant fatigue in young adults.",
+            "answer": "fatigue",
+            "ko": "철분 결핍은 젊은 성인에게 나타나는 만성 피로의 흔한 원인이다.",
+            "ko_hl": "피로의"
+          },
+          {
+            "en": "Students often report mental fatigue during the final week of exams.",
+            "answer": "fatigue",
+            "ko": "학생들은 기말고사 마지막 주에 정신적 피로를 자주 호소한다.",
+            "ko_hl": "피로를"
+          },
+          {
+            "en": "Despite her fatigue, the nurse stayed to help with one more patient.",
+            "answer": "fatigue",
+            "ko": "그 간호사는 피곤한데도 환자 한 명을 더 돕기 위해 남았다.",
+            "ko_hl": "피곤한데도"
+          },
+          {
+            "en": "Pilots must rest between flights to prevent fatigue from affecting their judgment.",
+            "answer": "fatigue",
+            "ko": "조종사는 피로가 판단력에 영향을 주지 않도록 비행 사이에 쉬어야 한다.",
+            "ko_hl": "피로가"
+          }
+        ]
+      }
+    ]
+  }
+]

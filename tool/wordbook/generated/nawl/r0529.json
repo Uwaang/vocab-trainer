@@ -1132,5 +1132,385 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "reconstruct",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "rebuild",
+        "ko": "재건하다, 복원하다",
+        "gloss": "to build or form something again after it has been damaged or destroyed",
+        "examples": [
+          {
+            "en": "The town spent ten years reconstructing its harbor after the earthquake.",
+            "answer": "reconstructing",
+            "ko": "그 마을은 지진 이후 항구를 재건하는 데 10년을 보냈다.",
+            "ko_hl": "재건하는"
+          },
+          {
+            "en": "Engineers reconstructed the old bridge using its original stones.",
+            "answer": "reconstructed",
+            "ko": "기술자들은 원래의 돌을 사용해 옛 다리를 복원했다.",
+            "ko_hl": "복원했다"
+          },
+          {
+            "en": "Surgeons can reconstruct a damaged knee joint with tissue from elsewhere in the body.",
+            "answer": "reconstruct",
+            "ko": "외과의는 몸의 다른 부위 조직으로 손상된 무릎 관절을 재건할 수 있다.",
+            "ko_hl": "재건할"
+          },
+          {
+            "en": "The medieval wall was carefully reconstructed for visitors to explore.",
+            "answer": "reconstructed",
+            "ko": "중세 성벽은 방문객들이 둘러볼 수 있도록 세심하게 복원되었다.",
+            "ko_hl": "복원되었다"
+          },
+          {
+            "en": "After the flood, the farmers had to reconstruct their irrigation channels.",
+            "answer": "reconstruct",
+            "ko": "홍수가 지난 뒤 농민들은 관개 수로를 다시 만들어야 했다.",
+            "ko_hl": "다시 만들어야"
+          },
+          {
+            "en": "The theater was reconstructed to look exactly as it did in the sixteenth century.",
+            "answer": "reconstructed",
+            "ko": "그 극장은 16세기 모습과 똑같아 보이도록 재건되었다.",
+            "ko_hl": "재건되었다"
+          }
+        ]
+      },
+      {
+        "key": "piece-together",
+        "ko": "(증거로) 재구성하다",
+        "gloss": "to form an idea of a past event or thing from the available evidence",
+        "examples": [
+          {
+            "en": "Detectives tried to reconstruct the events leading up to the accident.",
+            "answer": "reconstruct",
+            "ko": "형사들은 사고에 이르기까지의 사건들을 재구성하려고 했다.",
+            "ko_hl": "재구성하려고"
+          },
+          {
+            "en": "Scientists reconstructed the dinosaur's appearance from a handful of bones.",
+            "answer": "reconstructed",
+            "ko": "과학자들은 뼈 몇 개로 그 공룡의 모습을 재구성했다.",
+            "ko_hl": "재구성했다"
+          },
+          {
+            "en": "Tree rings help researchers reconstruct rainfall patterns from centuries ago.",
+            "answer": "reconstruct",
+            "ko": "나이테는 연구자들이 수백 년 전의 강수 패턴을 재구성하는 데 도움을 준다.",
+            "ko_hl": "재구성하는"
+          },
+          {
+            "en": "Linguists have reconstructed parts of an ancient language that was never written down.",
+            "answer": "reconstructed",
+            "ko": "언어학자들은 한 번도 기록된 적 없는 고대 언어의 일부를 재구성해 냈다.",
+            "ko_hl": "재구성해"
+          },
+          {
+            "en": "Using old letters, the biographer reconstructed the artist's daily routine.",
+            "answer": "reconstructed",
+            "ko": "전기 작가는 옛 편지들을 이용해 그 화가의 일과를 재구성했다.",
+            "ko_hl": "재구성했다"
+          },
+          {
+            "en": "It is difficult to reconstruct a conversation accurately from memory alone.",
+            "answer": "reconstruct",
+            "ko": "기억만으로 대화를 정확히 되살리기는 어렵다.",
+            "ko_hl": "되살리기는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "broadly",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "generally",
+        "ko": "대체로, 대략",
+        "gloss": "in a general way, without considering details",
+        "examples": [
+          {
+            "en": "Broadly speaking, the results of the two studies agree with each other.",
+            "answer": "Broadly",
+            "ko": "대체로 말하면 두 연구의 결과는 서로 일치한다.",
+            "ko_hl": "대체로"
+          },
+          {
+            "en": "The proposal was broadly supported by students and teachers alike.",
+            "answer": "broadly",
+            "ko": "그 제안은 학생과 교사 모두에게 대체로 지지를 받았다.",
+            "ko_hl": "대체로"
+          },
+          {
+            "en": "Mammals can be broadly divided into three groups based on how they give birth.",
+            "answer": "broadly",
+            "ko": "포유류는 새끼를 낳는 방식에 따라 크게 세 무리로 나눌 수 있다.",
+            "ko_hl": "크게"
+          },
+          {
+            "en": "The novel's plot is broadly similar to that of an older folk tale.",
+            "answer": "broadly",
+            "ko": "그 소설의 줄거리는 옛 민담의 줄거리와 대략 비슷하다.",
+            "ko_hl": "대략"
+          },
+          {
+            "en": "Her findings are broadly consistent with earlier research on sleep.",
+            "answer": "broadly",
+            "ko": "그녀의 연구 결과는 수면에 관한 이전 연구와 대체로 일치한다.",
+            "ko_hl": "대체로"
+          },
+          {
+            "en": "The term is used broadly to describe any tool made from stone.",
+            "answer": "broadly",
+            "ko": "그 용어는 돌로 만든 모든 도구를 가리키는 데 폭넓게 쓰인다.",
+            "ko_hl": "폭넓게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "metabolism",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "body-process",
+        "ko": "신진대사, 물질대사",
+        "gloss": "the chemical processes by which a living thing turns food into energy",
+        "examples": [
+          {
+            "en": "Regular exercise can speed up your metabolism.",
+            "answer": "metabolism",
+            "ko": "규칙적인 운동은 신진대사를 촉진할 수 있다.",
+            "ko_hl": "신진대사"
+          },
+          {
+            "en": "Hummingbirds have an extremely fast metabolism and must feed constantly.",
+            "answer": "metabolism",
+            "ko": "벌새는 신진대사가 매우 빨라서 끊임없이 먹이를 먹어야 한다.",
+            "ko_hl": "신진대사"
+          },
+          {
+            "en": "Cold-blooded animals rely on outside heat because their metabolism produces little warmth.",
+            "answer": "metabolism",
+            "ko": "냉혈 동물은 물질대사로 열을 거의 만들지 못하기 때문에 외부 열에 의존한다.",
+            "ko_hl": "물질대사"
+          },
+          {
+            "en": "Thyroid hormones play a central role in regulating metabolism.",
+            "answer": "metabolism",
+            "ko": "갑상샘 호르몬은 신진대사를 조절하는 데 중심적인 역할을 한다.",
+            "ko_hl": "신진대사"
+          },
+          {
+            "en": "A slower metabolism in old age means the body needs fewer calories.",
+            "answer": "metabolism",
+            "ko": "노년에 대사가 느려진다는 것은 몸에 필요한 열량이 줄어든다는 뜻이다.",
+            "ko_hl": "대사"
+          },
+          {
+            "en": "Some bacteria have a metabolism that works without any oxygen at all.",
+            "answer": "metabolism",
+            "ko": "어떤 세균은 산소가 전혀 없어도 작동하는 물질대사를 한다.",
+            "ko_hl": "물질대사"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "revolutionary",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "radical-change",
+        "ko": "혁명적인, 획기적인",
+        "gloss": "involving or causing a complete and dramatic change",
+        "examples": [
+          {
+            "en": "The printing press was a revolutionary invention that spread knowledge widely.",
+            "answer": "revolutionary",
+            "ko": "인쇄기는 지식을 널리 퍼뜨린 혁명적인 발명품이었다.",
+            "ko_hl": "혁명적인"
+          },
+          {
+            "en": "The scientist's revolutionary theory challenged everything people believed about the universe.",
+            "answer": "revolutionary",
+            "ko": "그 과학자의 획기적인 이론은 사람들이 우주에 대해 믿던 모든 것에 도전했다.",
+            "ko_hl": "획기적인"
+          },
+          {
+            "en": "Antibiotics had a revolutionary effect on the treatment of infections.",
+            "answer": "revolutionary",
+            "ko": "항생제는 감염 치료에 혁명적인 영향을 미쳤다.",
+            "ko_hl": "혁명적인"
+          },
+          {
+            "en": "Her revolutionary approach to teaching put students in charge of their own projects.",
+            "answer": "revolutionary",
+            "ko": "그녀의 혁신적인 교수법은 학생들이 자기 과제를 직접 주도하게 했다.",
+            "ko_hl": "혁신적인"
+          },
+          {
+            "en": "The painter's use of bright, unmixed colors was revolutionary for its time.",
+            "answer": "revolutionary",
+            "ko": "그 화가가 섞지 않은 밝은 색을 쓴 것은 당시로서는 획기적이었다.",
+            "ko_hl": "획기적이었다"
+          },
+          {
+            "en": "Few people realized how revolutionary the telephone would become.",
+            "answer": "revolutionary",
+            "ko": "전화가 얼마나 혁명적인 것이 될지 깨달은 사람은 거의 없었다.",
+            "ko_hl": "혁명적인"
+          }
+        ]
+      },
+      {
+        "key": "revolution",
+        "ko": "혁명의, 혁명에 관한",
+        "gloss": "relating to a political revolution",
+        "examples": [
+          {
+            "en": "The museum displays uniforms worn by soldiers during the revolutionary war.",
+            "answer": "revolutionary",
+            "ko": "그 박물관은 혁명 전쟁 때 병사들이 입었던 군복을 전시한다.",
+            "ko_hl": "혁명"
+          },
+          {
+            "en": "Revolutionary leaders in the eighteenth century often wrote long pamphlets.",
+            "answer": "Revolutionary",
+            "ko": "18세기의 혁명 지도자들은 종종 긴 소책자를 썼다.",
+            "ko_hl": "혁명"
+          },
+          {
+            "en": "The revolutionary government quickly changed the country's calendar and units of measurement.",
+            "answer": "revolutionary",
+            "ko": "혁명 정부는 나라의 달력과 측정 단위를 재빨리 바꾸었다.",
+            "ko_hl": "혁명"
+          },
+          {
+            "en": "Many revolutionary songs from that period are still sung at festivals today.",
+            "answer": "revolutionary",
+            "ko": "그 시기의 많은 혁명가는 오늘날에도 축제에서 불린다.",
+            "ko_hl": "혁명가는"
+          },
+          {
+            "en": "The historian studies how revolutionary groups organized secret meetings.",
+            "answer": "revolutionary",
+            "ko": "그 역사가는 혁명 단체들이 비밀 모임을 어떻게 조직했는지 연구한다.",
+            "ko_hl": "혁명"
+          },
+          {
+            "en": "The novel follows a young printer caught up in revolutionary events in Paris.",
+            "answer": "revolutionary",
+            "ko": "그 소설은 파리의 혁명적 사건에 휘말린 젊은 인쇄공을 따라간다.",
+            "ko_hl": "혁명적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "merge",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "combine",
+        "ko": "합병하다, 합치다, 합쳐지다",
+        "gloss": "to combine or join together to form one thing",
+        "examples": [
+          {
+            "en": "The two small colleges merged to form a single university.",
+            "answer": "merged",
+            "ko": "두 작은 대학이 합쳐져 하나의 종합 대학이 되었다.",
+            "ko_hl": "합쳐져"
+          },
+          {
+            "en": "Where the two rivers merge, the water changes color.",
+            "answer": "merge",
+            "ko": "두 강이 합류하는 곳에서 물빛이 달라진다.",
+            "ko_hl": "합류하는"
+          },
+          {
+            "en": "Drivers must merge carefully when entering the highway.",
+            "answer": "merge",
+            "ko": "운전자는 고속도로에 진입할 때 조심스럽게 차선에 합류해야 한다.",
+            "ko_hl": "합류해야"
+          },
+          {
+            "en": "Over billions of years, small galaxies can merge into larger ones.",
+            "answer": "merge",
+            "ko": "수십억 년에 걸쳐 작은 은하들이 더 큰 은하로 합쳐질 수 있다.",
+            "ko_hl": "합쳐질"
+          },
+          {
+            "en": "The company merged its two research departments to cut costs.",
+            "answer": "merged",
+            "ko": "그 회사는 비용을 줄이려고 두 연구 부서를 통합했다.",
+            "ko_hl": "통합했다"
+          },
+          {
+            "en": "In her paintings, the sea and sky seem to merge into one soft blue.",
+            "answer": "merge",
+            "ko": "그녀의 그림에서는 바다와 하늘이 하나의 부드러운 파란색으로 녹아드는 듯하다.",
+            "ko_hl": "녹아드는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dilemma",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "hard-choice",
+        "ko": "딜레마, 진퇴양난",
+        "gloss": "a situation in which a difficult choice must be made between options",
+        "examples": [
+          {
+            "en": "Doctors face a dilemma when a treatment could help but also cause harm.",
+            "answer": "dilemma",
+            "ko": "치료가 도움이 될 수도 있지만 해를 끼칠 수도 있을 때 의사들은 딜레마에 직면한다.",
+            "ko_hl": "딜레마"
+          },
+          {
+            "en": "The novel's hero faces a moral dilemma between loyalty and honesty.",
+            "answer": "dilemma",
+            "ko": "그 소설의 주인공은 충성과 정직 사이의 도덕적 딜레마에 부딪힌다.",
+            "ko_hl": "딜레마"
+          },
+          {
+            "en": "Farmers in the region face the dilemma of saving water or growing more crops.",
+            "answer": "dilemma",
+            "ko": "그 지역 농민들은 물을 아낄지 작물을 더 키울지의 딜레마에 놓여 있다.",
+            "ko_hl": "딜레마"
+          },
+          {
+            "en": "Choosing between two good job offers put him in a real dilemma.",
+            "answer": "dilemma",
+            "ko": "좋은 일자리 두 곳 중 하나를 고르는 일은 그를 정말 진퇴양난에 빠뜨렸다.",
+            "ko_hl": "진퇴양난"
+          },
+          {
+            "en": "The philosophy seminar discussed a famous dilemma about saving one person or five.",
+            "answer": "dilemma",
+            "ko": "철학 세미나에서는 한 사람을 구할지 다섯 사람을 구할지에 관한 유명한 딜레마를 토론했다.",
+            "ko_hl": "딜레마"
+          },
+          {
+            "en": "Conservationists face a dilemma when an invasive species becomes food for native birds.",
+            "answer": "dilemma",
+            "ko": "침입종이 토종 새의 먹이가 되면 보전론자들은 딜레마에 빠진다.",
+            "ko_hl": "딜레마"
+          }
+        ]
+      }
+    ]
   }
 ]
