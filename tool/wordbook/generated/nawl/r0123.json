@@ -1941,5 +1941,579 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "evident",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "obvious",
+        "ko": "분명한, 명백한, 뚜렷한",
+        "gloss": "easy to see, notice or understand",
+        "examples": [
+          {
+            "en": "It was evident from her smile that she had passed the exam.",
+            "answer": "evident",
+            "ko": "그녀의 미소를 보니 시험에 합격했다는 것이 분명했다.",
+            "ko_hl": "분명했다"
+          },
+          {
+            "en": "The effects of the drought were evident in the dry riverbeds.",
+            "answer": "evident",
+            "ko": "가뭄의 영향은 메마른 강바닥에서 뚜렷하게 드러났다.",
+            "ko_hl": "뚜렷하게"
+          },
+          {
+            "en": "Roman influence is still evident in the languages of southern Europe.",
+            "answer": "evident",
+            "ko": "로마의 영향은 남유럽 언어들에 아직도 뚜렷이 남아 있다.",
+            "ko_hl": "뚜렷이"
+          },
+          {
+            "en": "As the experiment continued, it became evident that the samples were contaminated.",
+            "answer": "evident",
+            "ko": "실험이 계속되면서 표본이 오염되었다는 것이 명백해졌다.",
+            "ko_hl": "명백해졌다"
+          },
+          {
+            "en": "The artist's love of the sea is evident in almost every painting.",
+            "answer": "evident",
+            "ko": "그 화가의 바다 사랑은 거의 모든 그림에서 분명히 보인다.",
+            "ko_hl": "분명히"
+          },
+          {
+            "en": "No clear pattern was evident in the first year of data.",
+            "answer": "evident",
+            "ko": "첫해 자료에서는 뚜렷한 패턴이 드러나지 않았다.",
+            "ko_hl": "드러나지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "conceptual",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-ideas",
+        "ko": "개념적인, 개념의",
+        "gloss": "relating to ideas or concepts rather than concrete things",
+        "examples": [
+          {
+            "en": "The course gives students a conceptual understanding of how markets work.",
+            "answer": "conceptual",
+            "ko": "그 강좌는 학생들에게 시장이 작동하는 방식에 대한 개념적 이해를 제공한다.",
+            "ko_hl": "개념적"
+          },
+          {
+            "en": "Conceptual art values the idea behind a work more than its appearance.",
+            "answer": "Conceptual",
+            "ko": "개념 미술은 작품의 겉모습보다 그 뒤에 있는 생각을 중시한다.",
+            "ko_hl": "개념"
+          },
+          {
+            "en": "The researchers built a conceptual model before collecting any data.",
+            "answer": "conceptual",
+            "ko": "연구자들은 자료를 수집하기 전에 개념 모형을 세웠다.",
+            "ko_hl": "개념"
+          },
+          {
+            "en": "Many students struggle less with calculations than with conceptual questions in physics.",
+            "answer": "conceptual",
+            "ko": "많은 학생은 물리학에서 계산보다 개념적인 문제를 더 어려워한다.",
+            "ko_hl": "개념적인"
+          },
+          {
+            "en": "The architect's early conceptual sketches looked nothing like the final building.",
+            "answer": "conceptual",
+            "ko": "건축가의 초기 개념 스케치는 완공된 건물과 전혀 닮지 않았다.",
+            "ko_hl": "개념"
+          },
+          {
+            "en": "Ancient Greek thinkers made huge conceptual leaps in mathematics.",
+            "answer": "conceptual",
+            "ko": "고대 그리스 사상가들은 수학에서 거대한 개념적 도약을 이루었다.",
+            "ko_hl": "개념적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "detection",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "discovery",
+        "ko": "탐지, 감지, 발견",
+        "gloss": "the act of noticing or discovering something, especially something hidden or hard to see",
+        "examples": [
+          {
+            "en": "Early detection of cancer greatly improves the chances of survival.",
+            "answer": "detection",
+            "ko": "암을 조기에 발견하면 생존 가능성이 크게 높아진다.",
+            "ko_hl": "발견하면"
+          },
+          {
+            "en": "Bats use echoes for the detection of insects in complete darkness.",
+            "answer": "detection",
+            "ko": "박쥐는 완전한 어둠 속에서 반향을 이용해 곤충을 탐지한다.",
+            "ko_hl": "탐지한다"
+          },
+          {
+            "en": "The smoke detection system alerted firefighters within seconds.",
+            "answer": "detection",
+            "ko": "연기 감지 장치가 몇 초 만에 소방관들에게 경보를 보냈다.",
+            "ko_hl": "감지"
+          },
+          {
+            "en": "Some moths escape detection by resting on bark that matches their color.",
+            "answer": "detection",
+            "ko": "어떤 나방은 몸 색과 비슷한 나무껍질에 앉아 눈에 띄지 않는다.",
+            "ko_hl": "눈에 띄지"
+          },
+          {
+            "en": "The detection of water on Mars excited planetary scientists.",
+            "answer": "detection",
+            "ko": "화성에서 물이 탐지되자 행성 과학자들은 흥분했다.",
+            "ko_hl": "탐지되자"
+          },
+          {
+            "en": "Software for plagiarism detection compares essays with millions of online texts.",
+            "answer": "detection",
+            "ko": "표절 탐지 소프트웨어는 에세이를 수백만 개의 온라인 글과 비교한다.",
+            "ko_hl": "탐지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "interact",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "communicate",
+        "ko": "교류하다, 소통하다, 어울리다",
+        "gloss": "to talk or do things with other people",
+        "examples": [
+          {
+            "en": "Teachers noticed that the new student rarely interacted with her classmates.",
+            "answer": "interacted",
+            "ko": "교사들은 새로 온 학생이 반 친구들과 거의 어울리지 않는다는 것을 알아챘다.",
+            "ko_hl": "어울리지"
+          },
+          {
+            "en": "Online forums let students interact with experts from around the world.",
+            "answer": "interact",
+            "ko": "온라인 토론방을 통해 학생들은 세계 각지의 전문가와 교류할 수 있다.",
+            "ko_hl": "교류할"
+          },
+          {
+            "en": "Chimpanzees interact through gestures, sounds and facial expressions.",
+            "answer": "interact",
+            "ko": "침팬지는 몸짓, 소리, 표정으로 서로 소통한다.",
+            "ko_hl": "소통한다"
+          },
+          {
+            "en": "Museum guides are trained to interact with visitors of all ages.",
+            "answer": "interact",
+            "ko": "박물관 안내원들은 모든 연령대의 방문객과 소통하도록 교육받는다.",
+            "ko_hl": "소통하도록"
+          },
+          {
+            "en": "In medieval markets, merchants from distant lands interacted daily.",
+            "answer": "interacted",
+            "ko": "중세 시장에서는 먼 나라에서 온 상인들이 날마다 교류했다.",
+            "ko_hl": "교류했다"
+          },
+          {
+            "en": "Children who interact with pets may develop stronger social skills.",
+            "answer": "interact",
+            "ko": "반려동물과 교감하는 아이는 사회성이 더 발달할 수 있다.",
+            "ko_hl": "교감하는"
+          }
+        ]
+      },
+      {
+        "key": "affect-each-other",
+        "ko": "상호 작용하다, 서로 영향을 주다",
+        "gloss": "of two or more things, to act on or affect each other",
+        "examples": [
+          {
+            "en": "Some medicines interact dangerously when they are taken together.",
+            "answer": "interact",
+            "ko": "어떤 약은 함께 복용하면 위험하게 상호 작용한다.",
+            "ko_hl": "상호 작용한다"
+          },
+          {
+            "en": "Genes and environment interact to shape a person's height.",
+            "answer": "interact",
+            "ko": "유전자와 환경은 서로 영향을 주며 사람의 키를 결정한다.",
+            "ko_hl": "서로 영향을 주며"
+          },
+          {
+            "en": "Scientists study how ocean currents interact with the atmosphere.",
+            "answer": "interact",
+            "ko": "과학자들은 해류가 대기와 어떻게 상호 작용하는지 연구한다.",
+            "ko_hl": "상호 작용하는지"
+          },
+          {
+            "en": "When the two chemicals interacted, the solution turned bright blue.",
+            "answer": "interacted",
+            "ko": "두 화학 물질이 반응하자 용액이 밝은 파란색으로 변했다.",
+            "ko_hl": "반응하자"
+          },
+          {
+            "en": "Light interacts with tiny particles in the air to make the sky look blue.",
+            "answer": "interacts",
+            "ko": "빛이 공기 중의 작은 입자와 상호 작용해 하늘이 파랗게 보인다.",
+            "ko_hl": "상호 작용해"
+          },
+          {
+            "en": "The model shows how prices and wages interact over time.",
+            "answer": "interact",
+            "ko": "그 모형은 물가와 임금이 시간에 따라 어떻게 맞물려 작용하는지 보여 준다.",
+            "ko_hl": "맞물려 작용하는지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "neural",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-nerves",
+        "ko": "신경의, 신경계의",
+        "gloss": "relating to nerves or the nervous system",
+        "examples": [
+          {
+            "en": "Learning a new skill strengthens neural connections in the brain.",
+            "answer": "neural",
+            "ko": "새 기술을 배우면 뇌의 신경 연결이 강화된다.",
+            "ko_hl": "신경"
+          },
+          {
+            "en": "The spinal cord carries neural signals between the brain and the body.",
+            "answer": "neural",
+            "ko": "척수는 뇌와 몸 사이에 신경 신호를 전달한다.",
+            "ko_hl": "신경"
+          },
+          {
+            "en": "Artificial neural networks are loosely based on the structure of the brain.",
+            "answer": "neural",
+            "ko": "인공 신경망은 뇌의 구조를 느슨하게 본떠 만들어졌다.",
+            "ko_hl": "신경망은"
+          },
+          {
+            "en": "Researchers recorded neural activity while the monkeys watched moving dots.",
+            "answer": "neural",
+            "ko": "연구자들은 원숭이가 움직이는 점을 보는 동안 신경 활동을 기록했다.",
+            "ko_hl": "신경"
+          },
+          {
+            "en": "Some birth defects result from problems in early neural development.",
+            "answer": "neural",
+            "ko": "일부 선천적 장애는 초기 신경계 발달의 문제에서 비롯된다.",
+            "ko_hl": "신경계"
+          },
+          {
+            "en": "Octopuses have a large neural system spread throughout their arms.",
+            "answer": "neural",
+            "ko": "문어는 팔 전체에 퍼져 있는 큰 신경계를 지니고 있다.",
+            "ko_hl": "신경계를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "chronic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "long-lasting-illness",
+        "ko": "(병이) 만성의, 만성적인",
+        "gloss": "of an illness, lasting for a long time or keeping coming back",
+        "examples": [
+          {
+            "en": "Chronic back pain is one of the most common reasons people miss work.",
+            "answer": "Chronic",
+            "ko": "만성 요통은 사람들이 결근하는 가장 흔한 이유 중 하나이다.",
+            "ko_hl": "만성"
+          },
+          {
+            "en": "Diabetes is a chronic disease that requires lifelong care.",
+            "answer": "chronic",
+            "ko": "당뇨병은 평생 관리가 필요한 만성 질환이다.",
+            "ko_hl": "만성"
+          },
+          {
+            "en": "Patients with chronic asthma often carry an inhaler everywhere.",
+            "answer": "chronic",
+            "ko": "만성 천식 환자는 흔히 흡입기를 늘 가지고 다닌다.",
+            "ko_hl": "만성"
+          },
+          {
+            "en": "Chronic stress can weaken the immune system over time.",
+            "answer": "Chronic",
+            "ko": "만성적인 스트레스는 시간이 지나면서 면역 체계를 약하게 할 수 있다.",
+            "ko_hl": "만성적인"
+          },
+          {
+            "en": "The dog developed a chronic skin condition that needed daily treatment.",
+            "answer": "chronic",
+            "ko": "그 개는 매일 치료가 필요한 만성 피부 질환에 걸렸다.",
+            "ko_hl": "만성"
+          },
+          {
+            "en": "Researchers are comparing how acute and chronic infections affect the liver.",
+            "answer": "chronic",
+            "ko": "연구자들은 급성 감염과 만성 감염이 간에 미치는 영향을 비교하고 있다.",
+            "ko_hl": "만성"
+          }
+        ]
+      },
+      {
+        "key": "persistent",
+        "ko": "(문제가) 고질적인, 상습적인",
+        "gloss": "of a problem or situation, continuing for a long time and hard to fix",
+        "examples": [
+          {
+            "en": "The city has suffered from a chronic shortage of affordable housing.",
+            "answer": "chronic",
+            "ko": "그 도시는 저렴한 주택의 고질적인 부족에 시달려 왔다.",
+            "ko_hl": "고질적인"
+          },
+          {
+            "en": "Chronic underfunding left the village school without enough textbooks.",
+            "answer": "Chronic",
+            "ko": "고질적인 예산 부족으로 그 마을 학교에는 교과서가 충분하지 않았다.",
+            "ko_hl": "고질적인"
+          },
+          {
+            "en": "The ancient kingdom faced chronic conflict along its northern border.",
+            "answer": "chronic",
+            "ko": "그 고대 왕국은 북쪽 국경에서 끊이지 않는 분쟁을 겪었다.",
+            "ko_hl": "끊이지 않는"
+          },
+          {
+            "en": "My roommate is a chronic procrastinator who starts essays the night before.",
+            "answer": "chronic",
+            "ko": "내 룸메이트는 에세이를 전날 밤에야 시작하는 상습적인 미루기 대장이다.",
+            "ko_hl": "상습적인"
+          },
+          {
+            "en": "Chronic traffic jams prompted the city to build a subway line.",
+            "answer": "Chronic",
+            "ko": "고질적인 교통 체증 때문에 시는 지하철 노선을 건설하게 되었다.",
+            "ko_hl": "고질적인"
+          },
+          {
+            "en": "The region's chronic water problems date back to colonial times.",
+            "answer": "chronic",
+            "ko": "그 지역의 고질적인 물 문제는 식민지 시대로 거슬러 올라간다.",
+            "ko_hl": "고질적인"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "integral",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "essential",
+        "ko": "필수적인, 없어서는 안 될, 불가결한",
+        "gloss": "necessary and important as a part of a whole",
+        "examples": [
+          {
+            "en": "Field trips are an integral part of the geology course.",
+            "answer": "integral",
+            "ko": "현장 답사는 지질학 강좌에서 없어서는 안 될 부분이다.",
+            "ko_hl": "없어서는 안 될"
+          },
+          {
+            "en": "Music was integral to religious ceremonies in ancient Egypt.",
+            "answer": "integral",
+            "ko": "고대 이집트에서 음악은 종교 의식에 필수적인 요소였다.",
+            "ko_hl": "필수적인"
+          },
+          {
+            "en": "Bees play an integral role in the pollination of many crops.",
+            "answer": "integral",
+            "ko": "벌은 많은 작물의 수분에서 불가결한 역할을 한다.",
+            "ko_hl": "불가결한"
+          },
+          {
+            "en": "Feedback from classmates is integral to improving your writing.",
+            "answer": "integral",
+            "ko": "급우들의 피드백은 글쓰기 실력을 높이는 데 꼭 필요하다.",
+            "ko_hl": "꼭 필요하다"
+          },
+          {
+            "en": "The river has always been integral to the town's economy and identity.",
+            "answer": "integral",
+            "ko": "그 강은 언제나 마을의 경제와 정체성에 없어서는 안 될 존재였다.",
+            "ko_hl": "없어서는 안 될"
+          },
+          {
+            "en": "Trust is integral to any successful research partnership.",
+            "answer": "integral",
+            "ko": "신뢰는 성공적인 연구 협력에 필수적이다.",
+            "ko_hl": "필수적이다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "enzyme",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "protein-catalyst",
+        "ko": "효소",
+        "gloss": "a protein produced by living cells that speeds up a chemical reaction",
+        "examples": [
+          {
+            "en": "Enzymes in saliva begin breaking down starch as soon as we chew.",
+            "answer": "Enzymes",
+            "ko": "침 속의 효소는 우리가 씹자마자 녹말을 분해하기 시작한다.",
+            "ko_hl": "효소는"
+          },
+          {
+            "en": "Each enzyme works best within a narrow range of temperatures.",
+            "answer": "enzyme",
+            "ko": "각 효소는 좁은 온도 범위 안에서 가장 잘 작용한다.",
+            "ko_hl": "효소는"
+          },
+          {
+            "en": "Some people lack the enzyme needed to digest milk properly.",
+            "answer": "enzyme",
+            "ko": "어떤 사람들은 우유를 제대로 소화하는 데 필요한 효소가 없다.",
+            "ko_hl": "효소가"
+          },
+          {
+            "en": "Laundry detergents often contain enzymes that remove food stains.",
+            "answer": "enzymes",
+            "ko": "세탁 세제에는 흔히 음식 얼룩을 지우는 효소가 들어 있다.",
+            "ko_hl": "효소가"
+          },
+          {
+            "en": "Cheese makers have used an enzyme from calves' stomachs for centuries.",
+            "answer": "enzyme",
+            "ko": "치즈 제조자들은 수 세기 동안 송아지 위에서 얻은 효소를 써 왔다.",
+            "ko_hl": "효소를"
+          },
+          {
+            "en": "The drug works by blocking an enzyme that the virus needs to multiply.",
+            "answer": "enzyme",
+            "ko": "그 약은 바이러스가 증식하는 데 필요한 효소를 차단해 작용한다.",
+            "ko_hl": "효소를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "conception",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "idea",
+        "ko": "개념, 이해, 생각",
+        "gloss": "an idea or understanding of what something is or should be like",
+        "examples": [
+          {
+            "en": "Medieval people had a very different conception of time than we do.",
+            "answer": "conception",
+            "ko": "중세 사람들은 우리와 매우 다른 시간 개념을 지니고 있었다.",
+            "ko_hl": "개념을"
+          },
+          {
+            "en": "Many students have no clear conception of how much the degree will cost.",
+            "answer": "conception",
+            "ko": "많은 학생은 학위를 따는 데 비용이 얼마나 드는지 분명한 생각이 없다.",
+            "ko_hl": "생각이"
+          },
+          {
+            "en": "Einstein's work transformed our conception of space and gravity.",
+            "answer": "conception",
+            "ko": "아인슈타인의 연구는 공간과 중력에 대한 우리의 이해를 바꾸어 놓았다.",
+            "ko_hl": "이해를"
+          },
+          {
+            "en": "The novel challenges the traditional conception of a hero.",
+            "answer": "conception",
+            "ko": "그 소설은 영웅에 대한 전통적인 관념에 도전한다.",
+            "ko_hl": "관념에"
+          },
+          {
+            "en": "Each culture has its own conception of what makes a good life.",
+            "answer": "conception",
+            "ko": "문화마다 좋은 삶이 무엇인지에 대한 나름의 개념이 있다.",
+            "ko_hl": "개념이"
+          },
+          {
+            "en": "The architect's original conception of the library included a rooftop garden.",
+            "answer": "conception",
+            "ko": "그 건축가가 처음 구상한 도서관에는 옥상 정원이 있었다.",
+            "ko_hl": "구상한"
+          }
+        ]
+      },
+      {
+        "key": "pregnancy",
+        "ko": "수정, 수태, 임신",
+        "gloss": "the moment when an egg is fertilized and a pregnancy begins",
+        "examples": [
+          {
+            "en": "In humans, birth usually occurs about nine months after conception.",
+            "answer": "conception",
+            "ko": "사람의 경우 출산은 보통 수태 후 약 아홉 달 만에 이루어진다.",
+            "ko_hl": "수태"
+          },
+          {
+            "en": "The baby's heart begins to beat a few weeks after conception.",
+            "answer": "conception",
+            "ko": "아기의 심장은 수정 후 몇 주가 지나면 뛰기 시작한다.",
+            "ko_hl": "수정"
+          },
+          {
+            "en": "Some animals delay development for months after conception until conditions improve.",
+            "answer": "conception",
+            "ko": "어떤 동물은 수정 후 환경이 나아질 때까지 몇 달 동안 발달을 미룬다.",
+            "ko_hl": "수정"
+          },
+          {
+            "en": "Doctors estimate the date of conception from the size of the embryo.",
+            "answer": "conception",
+            "ko": "의사들은 배아의 크기로 임신 시점을 추정한다.",
+            "ko_hl": "임신"
+          },
+          {
+            "en": "Good nutrition matters even before conception for a healthy pregnancy.",
+            "answer": "conception",
+            "ko": "건강한 출산을 위해서는 수태 전부터 영양이 중요하다.",
+            "ko_hl": "수태"
+          },
+          {
+            "en": "Elephants carry their young for nearly two years from conception to birth.",
+            "answer": "conception",
+            "ko": "코끼리는 수태부터 출산까지 거의 2년 동안 새끼를 밴다.",
+            "ko_hl": "수태부터"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ex",
+    "skip": "In academic texts mostly a Latin fragment (ex situ, ex post) or prefix; the noun 'former partner' is informal and not academic vocabulary"
   }
 ]

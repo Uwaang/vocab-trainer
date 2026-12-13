@@ -818,9 +818,9 @@
             "ko_hl": "열정적으로"
           },
           {
-            "en": "Her poems express grief with surprising intensity.",
+            "en": "Her poems express grief and loss with surprising intensity.",
             "answer": "intensity",
-            "ko": "그녀의 시는 슬픔을 놀라울 만큼 강렬하게 표현한다.",
+            "ko": "그녀의 시는 슬픔과 상실을 놀라울 만큼 강렬하게 표현한다.",
             "ko_hl": "강렬하게"
           },
           {
@@ -1165,6 +1165,570 @@
             "answer": "identification",
             "ko": "이민자들이 새 나라에 느끼는 소속감은 여러 세대를 거치며 커지는 경우가 많다.",
             "ko_hl": "소속감"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "node",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "network-point",
+        "ko": "노드, 교점, 거점",
+        "gloss": "a point where lines or connections in a network meet",
+        "examples": [
+          {
+            "en": "Each computer in the network acts as a node that passes data to the others.",
+            "answer": "node",
+            "ko": "네트워크의 각 컴퓨터는 다른 컴퓨터에 데이터를 전달하는 노드 역할을 한다.",
+            "ko_hl": "노드"
+          },
+          {
+            "en": "In the diagram, each node represents a person and each line represents a friendship.",
+            "answer": "node",
+            "ko": "그 도표에서 각 교점은 한 사람을, 각 선은 친구 관계를 나타낸다.",
+            "ko_hl": "교점"
+          },
+          {
+            "en": "The railway town grew into an important node in the national transport system.",
+            "answer": "node",
+            "ko": "그 철도 마을은 국가 교통망의 중요한 거점으로 성장했다.",
+            "ko_hl": "거점"
+          },
+          {
+            "en": "If a central node fails, large parts of the power grid can go dark.",
+            "answer": "node",
+            "ko": "중심 연결점이 고장 나면 전력망의 넓은 부분이 정전될 수 있다.",
+            "ko_hl": "연결점"
+          },
+          {
+            "en": "Medieval market towns served as nodes along long-distance trade routes.",
+            "answer": "nodes",
+            "ko": "중세의 시장 도시는 장거리 교역로의 거점 역할을 했다.",
+            "ko_hl": "거점"
+          },
+          {
+            "en": "The software maps the network by sending a test message to every node.",
+            "answer": "node",
+            "ko": "그 소프트웨어는 모든 노드에 시험 메시지를 보내 네트워크 구조를 파악한다.",
+            "ko_hl": "노드"
+          }
+        ]
+      },
+      {
+        "key": "biology",
+        "ko": "(림프)절, (식물 줄기의) 마디",
+        "gloss": "a small lump in the body such as a lymph node, or the point on a plant stem where leaves grow",
+        "examples": [
+          {
+            "en": "Swollen lymph nodes in the neck are often a sign of infection.",
+            "answer": "nodes",
+            "ko": "목의 림프절이 부어 있으면 흔히 감염의 신호다.",
+            "ko_hl": "림프절"
+          },
+          {
+            "en": "New leaves and buds grow from the nodes along a plant's stem.",
+            "answer": "nodes",
+            "ko": "새잎과 싹은 식물 줄기를 따라 난 마디에서 자란다.",
+            "ko_hl": "마디"
+          },
+          {
+            "en": "Bamboo stems are divided into hollow sections by solid nodes.",
+            "answer": "nodes",
+            "ko": "대나무 줄기는 단단한 마디에 의해 속이 빈 여러 칸으로 나뉜다.",
+            "ko_hl": "마디"
+          },
+          {
+            "en": "The surgeon removed a lymph node to check whether the cancer had spread.",
+            "answer": "node",
+            "ko": "외과의는 암이 퍼졌는지 확인하려고 림프절 하나를 떼어 냈다.",
+            "ko_hl": "림프절"
+          },
+          {
+            "en": "Gardeners cut the stem just below a node so the cutting can grow roots.",
+            "answer": "node",
+            "ko": "정원사들은 꺾꽂이 가지가 뿌리를 내릴 수 있도록 마디 바로 아래에서 줄기를 자른다.",
+            "ko_hl": "마디"
+          },
+          {
+            "en": "During the checkup, the doctor gently pressed the nodes under the patient's arm.",
+            "answer": "nodes",
+            "ko": "건강 검진 중에 의사는 환자의 겨드랑이 아래 림프절을 부드럽게 눌러 보았다.",
+            "ko_hl": "림프절"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "partial",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "incomplete",
+        "ko": "부분적인, 일부의",
+        "gloss": "existing only in part; not complete",
+        "examples": [
+          {
+            "en": "The experiment was only a partial success, as two of the samples were contaminated.",
+            "answer": "partial",
+            "ko": "표본 두 개가 오염되어 그 실험은 부분적인 성공에 그쳤다.",
+            "ko_hl": "부분적인"
+          },
+          {
+            "en": "Students who answer part of the question correctly can receive partial credit.",
+            "answer": "partial",
+            "ko": "문제의 일부를 맞게 답한 학생은 부분 점수를 받을 수 있다.",
+            "ko_hl": "부분"
+          },
+          {
+            "en": "A partial eclipse occurs when the moon covers only some of the sun.",
+            "answer": "partial",
+            "ko": "부분 일식은 달이 태양의 일부만 가릴 때 일어난다.",
+            "ko_hl": "부분"
+          },
+          {
+            "en": "The fire caused the partial collapse of the old theater's roof.",
+            "answer": "partial",
+            "ko": "그 화재로 오래된 극장의 지붕이 일부 무너졌다.",
+            "ko_hl": "일부"
+          },
+          {
+            "en": "Paleontologists recovered only a partial skeleton of the ancient whale.",
+            "answer": "partial",
+            "ko": "고생물학자들은 고대 고래의 골격을 일부만 발굴했다.",
+            "ko_hl": "일부"
+          },
+          {
+            "en": "The city made a partial payment to the builder while the work continued.",
+            "answer": "partial",
+            "ko": "시는 공사가 계속되는 동안 건설업체에 대금 일부를 지급했다.",
+            "ko_hl": "일부"
+          }
+        ]
+      },
+      {
+        "key": "fond",
+        "ko": "(partial to) ~을 좋아하는, 선호하는",
+        "gloss": "having a particular liking for something",
+        "examples": [
+          {
+            "en": "My roommate is partial to spicy food and adds chili to everything.",
+            "answer": "partial",
+            "ko": "내 룸메이트는 매운 음식을 좋아해서 모든 음식에 고추를 넣는다.",
+            "ko_hl": "좋아해서"
+          },
+          {
+            "en": "Hummingbirds seem especially partial to red, tube-shaped flowers.",
+            "answer": "partial",
+            "ko": "벌새는 붉은 관 모양의 꽃을 특히 좋아하는 것 같다.",
+            "ko_hl": "좋아하는"
+          },
+          {
+            "en": "I'm rather partial to old mystery novels on rainy weekends.",
+            "answer": "partial",
+            "ko": "나는 비 오는 주말이면 오래된 추리 소설을 꽤 즐겨 읽는다.",
+            "ko_hl": "즐겨"
+          },
+          {
+            "en": "The professor was partial to long walks across campus between lectures.",
+            "answer": "partial",
+            "ko": "그 교수는 강의 사이에 캠퍼스를 오래 걷는 것을 좋아했다.",
+            "ko_hl": "좋아했다"
+          },
+          {
+            "en": "Our cat is partial to sleeping in the sunny spot by the window.",
+            "answer": "partial",
+            "ko": "우리 고양이는 창가의 햇볕 드는 자리에서 자는 것을 좋아한다.",
+            "ko_hl": "좋아한다"
+          },
+          {
+            "en": "Victorian gardeners were partial to exotic plants brought back from distant lands.",
+            "answer": "partial",
+            "ko": "빅토리아 시대 정원사들은 먼 땅에서 들여온 이국적인 식물을 선호했다.",
+            "ko_hl": "선호했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "correlate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "be-related",
+        "ko": "상관관계가 있다, 연관되다",
+        "gloss": "to have a connection in which one thing changes along with another",
+        "examples": [
+          {
+            "en": "Students' sleep hours correlate strongly with their exam performance.",
+            "answer": "correlate",
+            "ko": "학생들의 수면 시간은 시험 성적과 강한 상관관계가 있다.",
+            "ko_hl": "상관관계"
+          },
+          {
+            "en": "In many countries, average income correlates with life expectancy.",
+            "answer": "correlates",
+            "ko": "많은 나라에서 평균 소득은 기대 수명과 상관관계를 보인다.",
+            "ko_hl": "상관관계"
+          },
+          {
+            "en": "The size of a bird's brain does not always correlate with its intelligence.",
+            "answer": "correlate",
+            "ko": "새의 뇌 크기가 지능과 항상 비례하는 것은 아니다.",
+            "ko_hl": "비례하는"
+          },
+          {
+            "en": "Higher ocean temperatures correlated with more frequent coral bleaching.",
+            "answer": "correlated",
+            "ko": "해수 온도가 높을수록 산호 백화 현상이 더 자주 일어나는 상관관계가 나타났다.",
+            "ko_hl": "상관관계"
+          },
+          {
+            "en": "Reading for pleasure in childhood tends to correlate with larger adult vocabularies.",
+            "answer": "correlate",
+            "ko": "어린 시절의 즐거운 독서는 성인기의 더 풍부한 어휘력과 연관되는 경향이 있다.",
+            "ko_hl": "연관되는"
+          },
+          {
+            "en": "Ticket sales correlated closely with the number of sunny days that summer.",
+            "answer": "correlated",
+            "ko": "그해 여름 입장권 판매량은 맑은 날의 수와 밀접하게 연관되었다.",
+            "ko_hl": "연관되었다"
+          }
+        ]
+      },
+      {
+        "key": "relate",
+        "ko": "연관 짓다, 대조하다",
+        "gloss": "to show or examine how two sets of things are connected",
+        "examples": [
+          {
+            "en": "The researchers correlated diet records with blood test results.",
+            "answer": "correlated",
+            "ko": "연구자들은 식단 기록을 혈액 검사 결과와 대조했다.",
+            "ko_hl": "대조했다"
+          },
+          {
+            "en": "Archaeologists correlate layers of soil at different sites to build a timeline.",
+            "answer": "correlate",
+            "ko": "고고학자들은 연대표를 만들기 위해 여러 유적지의 토양층을 서로 대응시킨다.",
+            "ko_hl": "대응시킨다"
+          },
+          {
+            "en": "The study correlates students' attendance records with their final grades.",
+            "answer": "correlates",
+            "ko": "그 연구는 학생들의 출석 기록을 기말 성적과 연관 지어 분석한다.",
+            "ko_hl": "연관 지어"
+          },
+          {
+            "en": "It is difficult to correlate ancient star records with modern astronomical data.",
+            "answer": "correlate",
+            "ko": "고대의 별 기록을 현대 천문 자료와 대조하기는 어렵다.",
+            "ko_hl": "대조하기는"
+          },
+          {
+            "en": "Engineers correlated the vibration readings with the hours when the bridge was busiest.",
+            "answer": "correlated",
+            "ko": "엔지니어들은 진동 측정값을 다리가 가장 붐비는 시간대와 대조해 보았다.",
+            "ko_hl": "대조해"
+          },
+          {
+            "en": "By correlating survey answers with census data, the team located underserved neighborhoods.",
+            "answer": "correlating",
+            "ko": "조사 응답을 인구 조사 자료와 연관 지어 봄으로써 연구팀은 서비스가 부족한 동네를 찾아냈다.",
+            "ko_hl": "연관 지어"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mortality",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "death-rate",
+        "ko": "사망률, 사망자 수",
+        "gloss": "the number or rate of deaths in a population or group",
+        "examples": [
+          {
+            "en": "Infant mortality fell sharply after clean water became widely available.",
+            "answer": "mortality",
+            "ko": "깨끗한 물이 널리 보급된 뒤 영아 사망률이 급격히 떨어졌다.",
+            "ko_hl": "사망률"
+          },
+          {
+            "en": "The new treatment reduced mortality among heart attack patients by a third.",
+            "answer": "mortality",
+            "ko": "새 치료법은 심장 마비 환자의 사망률을 3분의 1만큼 줄였다.",
+            "ko_hl": "사망률"
+          },
+          {
+            "en": "Tree mortality increased dramatically during the long drought.",
+            "answer": "mortality",
+            "ko": "긴 가뭄 동안 나무의 고사율이 급격히 높아졌다.",
+            "ko_hl": "고사율"
+          },
+          {
+            "en": "Historians use church records to estimate mortality during the plague years.",
+            "answer": "mortality",
+            "ko": "역사가들은 흑사병 시기의 사망자 수를 추정하려고 교회 기록을 이용한다.",
+            "ko_hl": "사망자 수"
+          },
+          {
+            "en": "Mortality among young sea turtles is extremely high in their first weeks.",
+            "answer": "Mortality",
+            "ko": "어린 바다거북의 사망률은 생후 처음 몇 주 동안 극도로 높다.",
+            "ko_hl": "사망률"
+          },
+          {
+            "en": "Hot summers in crowded cities can lead to higher mortality among older residents.",
+            "answer": "mortality",
+            "ko": "붐비는 도시의 무더운 여름은 노인 주민의 사망률을 높일 수 있다.",
+            "ko_hl": "사망률"
+          }
+        ]
+      },
+      {
+        "key": "being-mortal",
+        "ko": "죽어야 할 운명, (삶의) 유한성",
+        "gloss": "the state of being certain to die someday",
+        "examples": [
+          {
+            "en": "The poem reflects on human mortality and the shortness of life.",
+            "answer": "mortality",
+            "ko": "그 시는 인간이 언젠가 죽는다는 사실과 삶의 짧음을 성찰한다.",
+            "ko_hl": "언젠가 죽는다는"
+          },
+          {
+            "en": "A serious illness made him aware of his own mortality for the first time.",
+            "answer": "mortality",
+            "ko": "심각한 병을 앓고 나서 그는 처음으로 자신도 죽는 존재임을 깨달았다.",
+            "ko_hl": "죽는 존재"
+          },
+          {
+            "en": "Ancient myths often explain why humans, unlike the gods, must accept mortality.",
+            "answer": "mortality",
+            "ko": "고대 신화는 흔히 인간이 신과 달리 왜 죽음을 피할 수 없는지 설명한다.",
+            "ko_hl": "죽음을 피할 수 없는지"
+          },
+          {
+            "en": "Still-life paintings with skulls reminded viewers of their own mortality.",
+            "answer": "mortality",
+            "ko": "해골이 그려진 정물화는 보는 이에게 자신의 유한함을 일깨웠다.",
+            "ko_hl": "유한함"
+          },
+          {
+            "en": "Philosophers have long argued about how awareness of mortality shapes our choices.",
+            "answer": "mortality",
+            "ko": "철학자들은 죽음에 대한 자각이 우리의 선택을 어떻게 형성하는지 오랫동안 논쟁해 왔다.",
+            "ko_hl": "죽음"
+          },
+          {
+            "en": "Turning fifty made her think about mortality and what she wanted to leave behind.",
+            "answer": "mortality",
+            "ko": "쉰 살이 되자 그녀는 삶의 유한성과 자신이 남기고 싶은 것에 대해 생각하게 되었다.",
+            "ko_hl": "유한성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "antibody",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "immune-protein",
+        "ko": "항체",
+        "gloss": "a protein made by the immune system to recognize and fight a specific germ or substance",
+        "examples": [
+          {
+            "en": "Vaccines train the body to produce antibodies against a particular virus.",
+            "answer": "antibodies",
+            "ko": "백신은 몸이 특정 바이러스에 대한 항체를 만들도록 훈련시킨다.",
+            "ko_hl": "항체"
+          },
+          {
+            "en": "A blood test showed that she still had antibodies from an earlier infection.",
+            "answer": "antibodies",
+            "ko": "혈액 검사에서 그녀에게 이전 감염으로 생긴 항체가 아직 있는 것으로 나타났다.",
+            "ko_hl": "항체"
+          },
+          {
+            "en": "Each antibody fits a specific target, much like a key fits a lock.",
+            "answer": "antibody",
+            "ko": "각 항체는 열쇠가 자물쇠에 맞듯 특정한 표적에 들어맞는다.",
+            "ko_hl": "항체"
+          },
+          {
+            "en": "Newborn babies receive some antibodies from their mothers through breast milk.",
+            "answer": "antibodies",
+            "ko": "신생아는 모유를 통해 어머니에게서 일부 항체를 받는다.",
+            "ko_hl": "항체"
+          },
+          {
+            "en": "Scientists studied antibodies taken from llamas to learn how they block viruses.",
+            "answer": "antibodies",
+            "ko": "과학자들은 라마에게서 얻은 항체가 바이러스를 어떻게 막는지 연구했다.",
+            "ko_hl": "항체"
+          },
+          {
+            "en": "The level of the antibody in his blood dropped gradually over several months.",
+            "answer": "antibody",
+            "ko": "그의 혈액 속 항체 수치는 몇 달에 걸쳐 서서히 떨어졌다.",
+            "ko_hl": "항체"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "temporal",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "time",
+        "ko": "시간의, 시간적인",
+        "gloss": "relating to time or the order of events in time",
+        "examples": [
+          {
+            "en": "The novel moves between three temporal settings: the past, the present, and the future.",
+            "answer": "temporal",
+            "ko": "그 소설은 과거, 현재, 미래라는 세 가지 시간적 배경을 오간다.",
+            "ko_hl": "시간적"
+          },
+          {
+            "en": "Historians must establish the temporal order of events before explaining their causes.",
+            "answer": "temporal",
+            "ko": "역사가는 사건의 원인을 설명하기 전에 사건들의 시간 순서를 밝혀야 한다.",
+            "ko_hl": "시간"
+          },
+          {
+            "en": "The study tracked temporal changes in bird migration over forty years.",
+            "answer": "temporal",
+            "ko": "그 연구는 40년에 걸친 철새 이동의 시간적 변화를 추적했다.",
+            "ko_hl": "시간적"
+          },
+          {
+            "en": "There is a close temporal link between the eruption and the cold summer that followed.",
+            "answer": "temporal",
+            "ko": "화산 폭발과 그 뒤에 이어진 추운 여름 사이에는 밀접한 시간적 연관이 있다.",
+            "ko_hl": "시간적"
+          },
+          {
+            "en": "Music is a temporal art, unfolding moment by moment rather than all at once.",
+            "answer": "temporal",
+            "ko": "음악은 한꺼번에 펼쳐지기보다 순간순간 전개되는 시간 예술이다.",
+            "ko_hl": "시간"
+          },
+          {
+            "en": "Good experiments control both spatial and temporal factors that could affect results.",
+            "answer": "temporal",
+            "ko": "좋은 실험은 결과에 영향을 줄 수 있는 공간적 요인과 시간적 요인을 모두 통제한다.",
+            "ko_hl": "시간적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "particle",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "tiny-piece",
+        "ko": "입자, 미립자, 알갱이",
+        "gloss": "a very small piece or unit of matter",
+        "examples": [
+          {
+            "en": "Dust particles in the air scatter sunlight and make sunsets look red.",
+            "answer": "particles",
+            "ko": "공기 중의 먼지 입자는 햇빛을 산란시켜 노을을 붉게 보이게 한다.",
+            "ko_hl": "입자"
+          },
+          {
+            "en": "Protons and neutrons are made of even smaller particles called quarks.",
+            "answer": "particles",
+            "ko": "양성자와 중성자는 쿼크라는 더 작은 입자로 이루어져 있다.",
+            "ko_hl": "입자"
+          },
+          {
+            "en": "Fine particles from car exhaust can travel deep into the lungs.",
+            "answer": "particles",
+            "ko": "자동차 배기가스의 미세 입자는 폐 깊숙이 들어갈 수 있다.",
+            "ko_hl": "입자"
+          },
+          {
+            "en": "Rivers carry sand particles downstream and deposit them along the coast.",
+            "answer": "particles",
+            "ko": "강은 모래 알갱이를 하류로 운반해 해안을 따라 쌓는다.",
+            "ko_hl": "알갱이"
+          },
+          {
+            "en": "Under the microscope, the ancient paint revealed tiny particles of crushed gemstone.",
+            "answer": "particles",
+            "ko": "현미경으로 보니 그 고대 물감에는 빻은 보석의 아주 작은 입자가 들어 있었다.",
+            "ko_hl": "입자"
+          },
+          {
+            "en": "A collider smashes each particle into another at nearly the speed of light.",
+            "answer": "particle",
+            "ko": "충돌기는 각 입자를 거의 빛의 속도로 다른 입자와 충돌시킨다.",
+            "ko_hl": "각 입자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "duration",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "length-of-time",
+        "ko": "지속 기간, 기간, 지속 시간",
+        "gloss": "the length of time that something lasts",
+        "examples": [
+          {
+            "en": "At this college, the usual duration of a lecture is seventy-five minutes.",
+            "answer": "duration",
+            "ko": "이 대학에서 강의 한 번의 일반적인 길이는 75분이다.",
+            "ko_hl": "길이"
+          },
+          {
+            "en": "Researchers measured the duration of each sleep stage throughout the night.",
+            "answer": "duration",
+            "ko": "연구자들은 밤새 각 수면 단계의 지속 시간을 측정했다.",
+            "ko_hl": "지속 시간"
+          },
+          {
+            "en": "The museum will remain closed for the duration of the renovation.",
+            "answer": "duration",
+            "ko": "박물관은 보수 공사 기간 내내 문을 닫는다.",
+            "ko_hl": "기간"
+          },
+          {
+            "en": "Some droughts in the region had a duration of more than ten years.",
+            "answer": "duration",
+            "ko": "그 지역의 일부 가뭄은 10년 넘게 지속되었다.",
+            "ko_hl": "지속되었다"
+          },
+          {
+            "en": "Near the poles, the duration of daylight changes dramatically with the seasons.",
+            "answer": "duration",
+            "ko": "극지방 근처에서는 낮이 지속되는 시간이 계절에 따라 극적으로 달라진다.",
+            "ko_hl": "지속되는 시간"
+          },
+          {
+            "en": "Doctors adjust both the dose and the duration of the treatment for each patient.",
+            "answer": "duration",
+            "ko": "의사들은 환자마다 약의 용량과 치료 기간을 모두 조절한다.",
+            "ko_hl": "기간"
           }
         ]
       }
