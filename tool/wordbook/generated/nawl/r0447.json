@@ -574,5 +574,244 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "sketch",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "drawing",
+        "ko": "스케치, 밑그림",
+        "gloss": "a quick, simple drawing that shows the main features of something",
+        "examples": [
+          {
+            "en": "The artist made several quick sketches before starting the final painting.",
+            "answer": "sketches",
+            "ko": "그 화가는 최종 그림을 시작하기 전에 빠른 밑그림을 여러 장 그렸다.",
+            "ko_hl": "밑그림"
+          },
+          {
+            "en": "Darwin's notebook contains a famous sketch of a branching tree of life.",
+            "answer": "sketch",
+            "ko": "다윈의 공책에는 가지를 뻗는 생명의 나무를 그린 유명한 스케치가 있다.",
+            "ko_hl": "스케치"
+          },
+          {
+            "en": "The architect handed the clients a rough sketch of the new library.",
+            "answer": "sketch",
+            "ko": "건축가는 의뢰인들에게 새 도서관의 대략적인 스케치를 건넸다.",
+            "ko_hl": "스케치"
+          },
+          {
+            "en": "Field biologists often draw a sketch of each plant they collect.",
+            "answer": "sketch",
+            "ko": "현장 생물학자들은 채집한 식물마다 스케치를 그리는 경우가 많다.",
+            "ko_hl": "스케치"
+          },
+          {
+            "en": "Pencil sketches by the young painter were later sold for high prices.",
+            "answer": "sketches",
+            "ko": "그 젊은 화가의 연필 소묘들은 나중에 높은 가격에 팔렸다.",
+            "ko_hl": "소묘들"
+          },
+          {
+            "en": "The police released a sketch of the suspect based on witness descriptions.",
+            "answer": "sketch",
+            "ko": "경찰은 목격자 진술을 바탕으로 용의자의 몽타주를 공개했다.",
+            "ko_hl": "몽타주"
+          }
+        ]
+      },
+      {
+        "key": "outline",
+        "ko": "개요, 대략적인 설명",
+        "gloss": "a short description giving only the basic facts or ideas",
+        "examples": [
+          {
+            "en": "The professor gave a brief sketch of the history of the field.",
+            "answer": "sketch",
+            "ko": "교수는 그 분야의 역사를 간략히 개괄해 주었다.",
+            "ko_hl": "개괄해"
+          },
+          {
+            "en": "The first chapter offers a sketch of the main arguments of the book.",
+            "answer": "sketch",
+            "ko": "첫 장은 책의 주요 논지를 개략적으로 소개한다.",
+            "ko_hl": "개략적으로"
+          },
+          {
+            "en": "Her biography begins with a short sketch of the author's childhood.",
+            "answer": "sketch",
+            "ko": "그 전기는 작가의 어린 시절을 짧게 묘사하는 대목으로 시작한다.",
+            "ko_hl": "묘사하는"
+          },
+          {
+            "en": "Before the meeting, he prepared a rough sketch of the budget proposal.",
+            "answer": "sketch",
+            "ko": "회의 전에 그는 예산안의 대략적인 개요를 준비했다.",
+            "ko_hl": "개요"
+          },
+          {
+            "en": "This article is only a sketch, and a full study would need more data.",
+            "answer": "sketch",
+            "ko": "이 글은 개요에 불과하며 본격적인 연구에는 더 많은 자료가 필요하다.",
+            "ko_hl": "개요"
+          },
+          {
+            "en": "The guide includes a sketch of local customs for new international students.",
+            "answer": "sketch",
+            "ko": "그 안내서에는 신입 유학생을 위해 지역 관습을 간단히 소개하는 내용이 실려 있다.",
+            "ko_hl": "간단히 소개하는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "justification",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "reason",
+        "ko": "정당한 이유, 정당화, 근거",
+        "gloss": "a good reason or explanation for doing or believing something",
+        "examples": [
+          {
+            "en": "There is no scientific justification for the claim that the drug cures colds.",
+            "answer": "justification",
+            "ko": "그 약이 감기를 낫게 한다는 주장에는 과학적 근거가 없다.",
+            "ko_hl": "근거"
+          },
+          {
+            "en": "The committee asked for a written justification of the extra spending.",
+            "answer": "justification",
+            "ko": "위원회는 추가 지출에 대한 서면 해명을 요구했다.",
+            "ko_hl": "해명"
+          },
+          {
+            "en": "Hunger is sometimes offered as a justification for stealing bread.",
+            "answer": "justification",
+            "ko": "굶주림은 때때로 빵을 훔친 것에 대한 정당화의 이유로 제시된다.",
+            "ko_hl": "정당화"
+          },
+          {
+            "en": "The author spends a whole chapter on the moral justification of punishment.",
+            "answer": "justification",
+            "ko": "저자는 처벌의 도덕적 정당화에 한 장 전체를 할애한다.",
+            "ko_hl": "정당화"
+          },
+          {
+            "en": "With some justification, the students complained that the exam was too long.",
+            "answer": "justification",
+            "ko": "학생들이 시험이 너무 길었다고 불평한 데에는 어느 정도 정당한 이유가 있었다.",
+            "ko_hl": "정당한 이유"
+          },
+          {
+            "en": "Researchers must provide a clear justification for using animals in experiments.",
+            "answer": "justification",
+            "ko": "연구자들은 실험에 동물을 사용하는 데 대한 명확한 타당성을 제시해야 한다.",
+            "ko_hl": "타당성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "lifetime",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "life-span",
+        "ko": "일생, 평생, (사물의) 수명",
+        "gloss": "the length of time that a person lives or that a thing exists or works",
+        "examples": [
+          {
+            "en": "She published more than forty books during her lifetime.",
+            "answer": "lifetime",
+            "ko": "그녀는 일생 동안 마흔 권이 넘는 책을 펴냈다.",
+            "ko_hl": "일생"
+          },
+          {
+            "en": "The average lifetime of a red blood cell is about four months.",
+            "answer": "lifetime",
+            "ko": "적혈구의 평균 수명은 약 4개월이다.",
+            "ko_hl": "수명"
+          },
+          {
+            "en": "Most people will see that comet only once in a lifetime.",
+            "answer": "lifetime",
+            "ko": "대부분의 사람은 그 혜성을 평생에 한 번밖에 보지 못할 것이다.",
+            "ko_hl": "평생"
+          },
+          {
+            "en": "LED bulbs have a much longer lifetime than older light bulbs.",
+            "answer": "lifetime",
+            "ko": "LED 전구는 예전 전구보다 수명이 훨씬 길다.",
+            "ko_hl": "수명"
+          },
+          {
+            "en": "The composer's music was largely ignored in his lifetime.",
+            "answer": "lifetime",
+            "ko": "그 작곡가의 음악은 생전에 대체로 외면당했다.",
+            "ko_hl": "생전"
+          },
+          {
+            "en": "Habits formed in childhood can last a lifetime.",
+            "answer": "lifetime",
+            "ko": "어린 시절에 형성된 습관은 평생 지속될 수 있다.",
+            "ko_hl": "평생"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "binary",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "two-part",
+        "ko": "이진법의, 둘로 이루어진, 이분법적인",
+        "gloss": "using only two digits, 0 and 1, or consisting of two parts or choices",
+        "examples": [
+          {
+            "en": "Computers store all information in binary form, as strings of zeros and ones.",
+            "answer": "binary",
+            "ko": "컴퓨터는 모든 정보를 0과 1의 나열인 이진 형태로 저장한다.",
+            "ko_hl": "이진"
+          },
+          {
+            "en": "In binary code, the number five is written as 101.",
+            "answer": "binary",
+            "ko": "이진 부호에서 숫자 5는 101로 쓴다.",
+            "ko_hl": "이진"
+          },
+          {
+            "en": "A binary star system consists of two stars orbiting each other.",
+            "answer": "binary",
+            "ko": "쌍성계는 서로의 주위를 도는 두 별로 이루어져 있다.",
+            "ko_hl": "쌍성계"
+          },
+          {
+            "en": "The survey forced people into a binary choice between yes and no.",
+            "answer": "binary",
+            "ko": "그 설문은 사람들에게 예와 아니요라는 양자택일을 강요했다.",
+            "ko_hl": "양자택일"
+          },
+          {
+            "en": "Philosophers have long criticized the binary opposition between mind and body.",
+            "answer": "binary",
+            "ko": "철학자들은 정신과 몸 사이의 이분법적 대립을 오래전부터 비판해 왔다.",
+            "ko_hl": "이분법적"
+          },
+          {
+            "en": "Each switch in the circuit has a binary state, either on or off.",
+            "answer": "binary",
+            "ko": "회로의 각 스위치는 켜짐 아니면 꺼짐이라는 두 가지 상태만 가진다.",
+            "ko_hl": "두 가지 상태"
+          }
+        ]
+      }
+    ]
   }
 ]

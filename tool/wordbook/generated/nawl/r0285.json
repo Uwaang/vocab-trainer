@@ -317,8 +317,8 @@
           {
             "en": "Researchers modeled the diffusion of a new teaching method among rural schools.",
             "answer": "diffusion",
-            "ko": "연구자들은 농촌 학교들 사이에서 새로운 교수법이 확산되는 과정을 모형화했다.",
-            "ko_hl": "확산되는"
+            "ko": "연구자들은 농촌 학교들 사이에서 새로운 교수법이 보급되는 과정을 모형화했다.",
+            "ko_hl": "보급되는"
           }
         ]
       }
@@ -352,10 +352,10 @@
             "ko_hl": "표본"
           },
           {
-            "en": "Botanists pressed and dried each plant specimen for the university herbarium.",
+            "en": "Botanists pressed and dried each plant specimen for the university's research collection.",
             "answer": "specimen",
-            "ko": "식물학자들은 대학 식물 표본실을 위해 식물 표본을 하나하나 눌러 말렸다.",
-            "ko_hl": "식물 표본을"
+            "ko": "식물학자들은 대학 연구 소장품으로 쓸 식물 표본을 하나하나 눌러 말렸다.",
+            "ko_hl": "표본"
           },
           {
             "en": "A well-preserved specimen of the extinct bird was discovered in a private collection.",
@@ -397,20 +397,20 @@
           {
             "en": "The witness firmly asserted that she had seen the car run the red light.",
             "answer": "asserted",
-            "ko": "목격자는 그 차가 빨간불에 지나가는 것을 보았다고 단호하게 단언했다.",
-            "ko_hl": "단언했다"
+            "ko": "목격자는 그 차가 빨간불에 지나가는 것을 보았다고 단호하게 주장했다.",
+            "ko_hl": "주장했다"
           },
           {
             "en": "It is easy to assert a claim but much harder to prove it with evidence.",
             "answer": "assert",
-            "ko": "주장을 내세우기는 쉽지만 증거로 증명하기는 훨씬 어렵다.",
-            "ko_hl": "내세우기는"
+            "ko": "어떤 주장을 단언하기는 쉽지만 증거로 증명하기는 훨씬 어렵다.",
+            "ko_hl": "단언하기"
           },
           {
             "en": "The theory, first asserted in the 1950s, was later confirmed by satellite data.",
             "answer": "asserted",
-            "ko": "1950년대에 처음 제기된 그 이론은 나중에 위성 자료로 확인되었다.",
-            "ko_hl": "제기된"
+            "ko": "1950년대에 처음 주장된 그 이론은 나중에 위성 자료로 확인되었다.",
+            "ko_hl": "주장된"
           },
           {
             "en": "Her essay asserts that public libraries remain essential in the digital age.",
@@ -520,7 +520,7 @@
     "senses": [
       {
         "key": "ability",
-        "ko": "능력, 역량, 적성",
+        "ko": "능력, 역량",
         "gloss": "the ability to do something well or effectively",
         "examples": [
           {
@@ -1213,7 +1213,7 @@
             "en": "Students formed a philosophical society that meets every Thursday evening.",
             "answer": "philosophical",
             "ko": "학생들은 매주 목요일 저녁에 모이는 철학 동아리를 만들었다.",
-            "ko_hl": "철학 동아리"
+            "ko_hl": "철학"
           },
           {
             "en": "His novels combine adventure stories with philosophical reflections on time.",
@@ -1432,7 +1432,7 @@
             "en": "Indigenous peoples have lived in the Amazon rainforest for thousands of years.",
             "answer": "Indigenous",
             "ko": "원주민들은 수천 년 동안 아마존 열대 우림에서 살아왔다.",
-            "ko_hl": "원주민들은"
+            "ko_hl": "원주민"
           },
           {
             "en": "The museum displays baskets woven by indigenous artists using traditional methods.",
@@ -1474,14 +1474,14 @@
           {
             "en": "The heavy snowfall rendered the mountain roads impassable.",
             "answer": "rendered",
-            "ko": "폭설로 산길은 통행할 수 없게 되었다.",
-            "ko_hl": "없게 되었다"
+            "ko": "폭설이 산길을 통행할 수 없게 만들었다.",
+            "ko_hl": "만들었다"
           },
           {
             "en": "A single error in the code can render the whole program useless.",
             "answer": "render",
             "ko": "코드의 오류 하나가 프로그램 전체를 쓸모없게 만들 수 있다.",
-            "ko_hl": "쓸모없게 만들"
+            "ko_hl": "만들"
           },
           {
             "en": "The new evidence rendered the old theory obsolete.",
@@ -1492,14 +1492,14 @@
           {
             "en": "The shock of the news rendered him speechless for several minutes.",
             "answer": "rendered",
-            "ko": "그 소식의 충격으로 그는 몇 분 동안 말을 잃었다.",
-            "ko_hl": "말을 잃었다"
+            "ko": "그 소식의 충격은 그를 몇 분 동안 말문이 막히게 만들었다.",
+            "ko_hl": "만들었다"
           },
           {
             "en": "Exposure to extreme heat can render some medicines ineffective.",
             "answer": "render",
-            "ko": "극심한 열에 노출되면 일부 약은 효과가 없어질 수 있다.",
-            "ko_hl": "효과가 없어질"
+            "ko": "극심한 열은 일부 약을 효과가 없게 만들 수 있다.",
+            "ko_hl": "만들"
           },
           {
             "en": "Years of drought had rendered the farmland almost worthless.",
@@ -1627,7 +1627,7 @@
           {
             "en": "The newspaper operates independently of any government agency.",
             "answer": "independently",
-            "ko": "그 신문사는 어떤 정부 기관과도 무관하게 독립적으로 운영된다.",
+            "ko": "그 신문사는 어떤 정부 기관에도 속하지 않고 독립적으로 운영된다.",
             "ko_hl": "독립적으로"
           },
           {
@@ -1904,7 +1904,7 @@
             "en": "Seashells are made mostly of calcium carbonate produced by marine animals.",
             "answer": "calcium",
             "ko": "조개껍데기는 주로 해양 동물이 만든 탄산칼슘으로 이루어져 있다.",
-            "ko_hl": "탄산칼슘"
+            "ko_hl": "칼슘"
           },
           {
             "en": "The body needs vitamin D to absorb calcium efficiently.",
@@ -1983,8 +1983,8 @@
       },
       {
         "key": "exactly",
-        "ko": "엄밀히, 정확히",
-        "gloss": "exactly or precisely, in the narrowest meaning",
+        "ko": "엄밀히, 정확히, 오로지",
+        "gloss": "exactly, or only, in the narrowest sense",
         "examples": [
           {
             "en": "Strictly speaking, a tomato is a fruit rather than a vegetable.",
@@ -2290,7 +2290,7 @@
             "en": "The beach faced temporary closure after high levels of bacteria were found.",
             "answer": "closure",
             "ko": "높은 수치의 세균이 발견된 뒤 그 해변은 일시적으로 폐쇄되었다.",
-            "ko_hl": "폐쇄되었다"
+            "ko_hl": "폐쇄"
           },
           {
             "en": "Parents protested the planned closure of the village school.",
@@ -2302,7 +2302,7 @@
             "en": "The library announced its closure for two weeks of renovation.",
             "answer": "closure",
             "ko": "도서관은 2주간의 보수 공사로 휴관한다고 발표했다.",
-            "ko_hl": "휴관한다고"
+            "ko_hl": "휴관"
           },
           {
             "en": "The closure of the mine changed the economy of the entire valley.",
@@ -2327,7 +2327,7 @@
             "en": "Writing a letter to her old friend helped her reach closure after the argument.",
             "answer": "closure",
             "ko": "옛 친구에게 편지를 쓴 것이 말다툼 후 그녀가 마음을 정리하는 데 도움이 되었다.",
-            "ko_hl": "마음을 정리하는"
+            "ko_hl": "마음을 정리"
           },
           {
             "en": "Readers wanted more closure at the end of the mystery novel.",
@@ -2345,13 +2345,13 @@
             "en": "A final team meeting gave everyone closure after the long project ended.",
             "answer": "closure",
             "ko": "마지막 팀 회의는 긴 프로젝트가 끝난 뒤 모두에게 마무리하는 느낌을 주었다.",
-            "ko_hl": "마무리하는"
+            "ko_hl": "마무리"
           },
           {
             "en": "Without a clear answer, he struggled to find closure for years.",
             "answer": "closure",
             "ko": "분명한 답이 없어서 그는 몇 년 동안 마음을 정리하지 못해 힘들어했다.",
-            "ko_hl": "마음을 정리하지"
+            "ko_hl": "마음을 정리"
           }
         ]
       }
@@ -2431,7 +2431,7 @@
             "en": "Doctors should never minimize a patient's description of pain.",
             "answer": "minimize",
             "ko": "의사는 환자가 설명하는 통증을 결코 대수롭지 않게 여겨서는 안 된다.",
-            "ko_hl": "대수롭지 않게 여겨서는"
+            "ko_hl": "대수롭지 않게 여겨"
           },
           {
             "en": "The report minimized the problem, so nobody took action for years.",
@@ -2502,10 +2502,10 @@
         "gloss": "affecting or involving only certain things or parts, not all",
         "examples": [
           {
-            "en": "Farmers bred cattle through selective breeding to produce more milk.",
-            "answer": "selective",
-            "ko": "농부들은 우유를 더 많이 생산하도록 선택적 교배로 소를 길러 냈다.",
-            "ko_hl": "선택적"
+            "en": "Selective enforcement of the rules made students feel they were treated unfairly.",
+            "answer": "Selective",
+            "ko": "규칙이 선택적으로 적용되자 학생들은 불공평하게 대우받는다고 느꼈다.",
+            "ko_hl": "선택적으로"
           },
           {
             "en": "This herbicide is selective, killing weeds without harming the crop.",
@@ -2554,13 +2554,13 @@
             "en": "The availability of clean water is essential for public health.",
             "answer": "availability",
             "ko": "깨끗한 물을 구할 수 있는지는 공중 보건에 필수적이다.",
-            "ko_hl": "구할 수 있는지는"
+            "ko_hl": "구할 수 있는지"
           },
           {
             "en": "Food availability determines how many deer the forest can support.",
             "answer": "availability",
-            "ko": "먹이의 양이 숲이 부양할 수 있는 사슴의 수를 결정한다.",
-            "ko_hl": "먹이의 양이"
+            "ko": "먹이를 얼마나 얻을 수 있는지가 숲이 부양할 수 있는 사슴의 수를 결정한다.",
+            "ko_hl": "얻을 수 있는지"
           },
           {
             "en": "The availability of online courses has changed how adults continue their education.",
@@ -2645,7 +2645,7 @@
     "senses": [
       {
         "key": "signal",
-        "ko": "신호, 단서, 계기",
+        "ko": "신호, 단서",
         "gloss": "a signal for someone to do something, or a sign that helps you understand something",
         "examples": [
           {

@@ -122,13 +122,13 @@
       "en": "Historians debate whether the colonies sought full independence or simply more autonomy.",
       "answer": "autonomy",
       "ko": "역사가들은 식민지들이 완전한 독립을 원했는지 아니면 단지 더 많은 자치를 원했는지 논쟁한다.",
-      "ko_hl": "자치를"
+      "ko_hl": "자치"
      },
      {
-      "en": "Universities in that country have little autonomy in setting their own budgets.",
+      "en": "The province has little autonomy in setting its own tax rates.",
       "answer": "autonomy",
-      "ko": "그 나라의 대학들은 자체 예산을 정하는 데 자율권이 거의 없다.",
-      "ko_hl": "자율권"
+      "ko": "그 주는 자체 세율을 정하는 데 자치권이 거의 없다.",
+      "ko_hl": "자치권"
      },
      {
       "en": "Indigenous communities have long campaigned for autonomy over their traditional lands.",
@@ -306,7 +306,7 @@
       "en": "The Hebrew alphabet originally recorded only consonants, leaving readers to supply the vowels.",
       "answer": "consonants",
       "ko": "히브리 문자는 원래 자음만 표기했고, 모음은 독자가 채워 읽었다.",
-      "ko_hl": "자음만"
+      "ko_hl": "자음"
      },
      {
       "en": "In fast speech, a final consonant is sometimes dropped entirely.",
@@ -337,13 +337,13 @@
       "en": "She switched her major from chemistry to biology in her second year.",
       "answer": "biology",
       "ko": "그녀는 2학년 때 전공을 화학에서 생물학으로 바꿨다.",
-      "ko_hl": "생물학으로"
+      "ko_hl": "생물학"
      },
      {
       "en": "Marine biology examines organisms that live in oceans and coastal waters.",
       "answer": "biology",
       "ko": "해양 생물학은 바다와 연안 해역에 사는 생물을 연구한다.",
-      "ko_hl": "생물학은"
+      "ko_hl": "생물학"
      },
      {
       "en": "Darwin's theory of evolution transformed the field of biology in the nineteenth century.",
@@ -361,7 +361,7 @@
       "en": "Advances in computing have made it possible to model problems in biology more precisely.",
       "answer": "biology",
       "ko": "컴퓨터 기술의 발전으로 생물학의 문제를 더 정밀하게 모형화할 수 있게 되었다.",
-      "ko_hl": "생물학의"
+      "ko_hl": "생물학"
      },
      {
       "en": "Many high schools now offer an advanced biology course for college credit.",
@@ -398,7 +398,7 @@
       "en": "The researcher studies the reproductive biology of desert tortoises.",
       "answer": "biology",
       "ko": "그 연구자는 사막거북의 번식 생리를 연구한다.",
-      "ko_hl": "생리를"
+      "ko_hl": "생리"
      },
      {
       "en": "Differences in plant biology explain why some crops tolerate drought better than others.",
@@ -453,13 +453,13 @@
       "en": "The best-case scenario would have the bridge reopened by next summer.",
       "answer": "scenario",
       "ko": "가장 좋은 경우를 가정하면 다리는 내년 여름까지 다시 개통될 것이다.",
-      "ko_hl": "경우를"
+      "ko_hl": "경우"
      },
      {
       "en": "Climate researchers compare high-emission and low-emission scenarios to estimate future warming.",
       "answer": "scenarios",
-      "ko": "기후 연구자들은 미래의 온난화를 추정하기 위해 고배출 시나리오와 저배출 시나리오를 비교한다.",
-      "ko_hl": "저배출 시나리오"
+      "ko": "기후 연구자들은 미래의 온난화를 추정하기 위해 고배출과 저배출 시나리오를 비교한다.",
+      "ko_hl": "시나리오"
      }
     ]
    },
@@ -471,8 +471,8 @@
      {
       "en": "The screenwriter spent months revising the scenario before filming began.",
       "answer": "scenario",
-      "ko": "그 시나리오 작가는 촬영이 시작되기 전 몇 달 동안 각본을 고쳤다.",
-      "ko_hl": "각본을"
+      "ko": "그 작가는 촬영이 시작되기 전 몇 달 동안 각본을 고쳤다.",
+      "ko_hl": "각본"
      },
      {
       "en": "Early silent films were often shot from a brief scenario rather than a full script.",
@@ -484,25 +484,25 @@
       "en": "The opera's scenario was adapted from a popular folk tale.",
       "answer": "scenario",
       "ko": "그 오페라의 줄거리는 널리 알려진 민담을 각색한 것이다.",
-      "ko_hl": "줄거리는"
+      "ko_hl": "줄거리"
      },
      {
       "en": "Students in the drama class wrote a short scenario for their final performance.",
       "answer": "scenario",
       "ko": "연극 수업 학생들은 기말 공연을 위한 짧은 극본을 썼다.",
-      "ko_hl": "극본을"
+      "ko_hl": "극본"
      },
      {
       "en": "The director rejected the first scenario because its ending felt too predictable.",
       "answer": "scenario",
       "ko": "감독은 결말이 너무 뻔하다는 이유로 첫 번째 각본을 거절했다.",
-      "ko_hl": "각본을"
+      "ko_hl": "각본"
      },
      {
       "en": "Each scenario submitted to the film festival had to be under twenty pages.",
       "answer": "scenario",
       "ko": "영화제에 제출되는 각 시나리오는 20쪽 이하여야 했다.",
-      "ko_hl": "시나리오는"
+      "ko_hl": "시나리오"
      }
     ]
    }
@@ -533,13 +533,13 @@
       "en": "The loan was made conditional upon the country reforming its banking system.",
       "answer": "conditional",
       "ko": "그 차관은 그 나라가 은행 제도를 개혁한다는 조건으로 제공되었다.",
-      "ko_hl": "조건으로"
+      "ko_hl": "조건"
      },
      {
-      "en": "Plants show conditional flowering that depends on day length and temperature.",
+      "en": "Funding for the second year is conditional on the success of the pilot study.",
       "answer": "conditional",
-      "ko": "식물은 낮의 길이와 기온에 따라 달라지는 조건적 개화를 보인다.",
-      "ko_hl": "조건적"
+      "ko": "2년 차 연구비 지원은 예비 연구의 성공 여부에 달려 있다.",
+      "ko_hl": "달려 있다"
      },
      {
       "en": "The merger received conditional approval from the regulators.",
@@ -557,8 +557,8 @@
    },
    {
     "key": "grammar",
-    "ko": "(문법) 조건을 나타내는, 조건법의",
-    "gloss": "in grammar, expressing a condition, often with \"if\"",
+    "ko": "(문법·논리) 조건을 나타내는, 조건법의",
+    "gloss": "in grammar, logic or programming, expressing a condition, often with \"if\"",
     "examples": [
      {
       "en": "The sentence \"If it rains, we will stay inside\" is a conditional sentence.",
@@ -588,13 +588,13 @@
       "en": "In logic, a conditional statement is false only when its premise is true and its conclusion false.",
       "answer": "conditional",
       "ko": "논리학에서 조건 명제는 전제가 참이고 결론이 거짓일 때만 거짓이다.",
-      "ko_hl": "조건 명제는"
+      "ko_hl": "조건 명제"
      },
      {
       "en": "The teacher asked us to rewrite each sentence using a conditional form.",
       "answer": "conditional",
       "ko": "선생님은 각 문장을 조건 형태로 바꿔 쓰라고 하셨다.",
-      "ko_hl": "조건 형태로"
+      "ko_hl": "조건 형태"
      }
     ]
    }
@@ -622,22 +622,22 @@
       "ko_hl": "상반되는"
      },
      {
-      "en": "Despite warnings to the contrary, many hikers left the marked trail.",
+      "en": "Several witnesses gave accounts contrary to the official report of the shipwreck.",
       "answer": "contrary",
-      "ko": "그러지 말라는 경고에도 불구하고 많은 등산객이 표시된 등산로를 벗어났다.",
-      "ko_hl": "그러지 말라는"
+      "ko": "여러 목격자가 그 난파 사고에 관한 공식 보고서와 상반되는 진술을 했다.",
+      "ko_hl": "상반되는"
      },
      {
       "en": "The two historians reached contrary interpretations of the same letters.",
       "answer": "contrary",
       "ko": "두 역사가는 같은 편지들에 대해 정반대의 해석을 내놓았다.",
-      "ko_hl": "정반대의"
+      "ko_hl": "정반대"
      },
      {
-      "en": "On the contrary, the experiment showed that the treatment had no effect.",
+      "en": "The two diets had contrary effects on the blood sugar levels of the mice.",
       "answer": "contrary",
-      "ko": "오히려 그 실험은 해당 치료법이 아무 효과도 없다는 것을 보여 주었다.",
-      "ko_hl": "오히려"
+      "ko": "두 식단은 생쥐의 혈당 수치에 정반대의 영향을 미쳤다.",
+      "ko_hl": "정반대"
      },
      {
       "en": "Any policy contrary to the university's honor code will be reviewed by the committee.",
@@ -662,7 +662,7 @@
       "en": "The course is divided into discrete units that can be taken in any order.",
       "answer": "discrete",
       "ko": "그 강좌는 어떤 순서로든 들을 수 있는 별개의 단원들로 나뉘어 있다.",
-      "ko_hl": "별개의"
+      "ko_hl": "별개"
      },
      {
       "en": "Light is emitted in discrete packets of energy called photons.",
@@ -711,13 +711,13 @@
       "en": "The professor moved the seminar to a larger classroom because so many students enrolled.",
       "answer": "classroom",
       "ko": "수강생이 너무 많아서 교수는 세미나를 더 큰 강의실로 옮겼다.",
-      "ko_hl": "강의실로"
+      "ko_hl": "강의실"
      },
      {
       "en": "Many schools now install air filters in every classroom to improve air quality.",
       "answer": "classroom",
       "ko": "요즘 많은 학교가 공기 질을 개선하기 위해 모든 교실에 공기 정화 장치를 설치한다.",
-      "ko_hl": "교실에"
+      "ko_hl": "교실"
      },
      {
       "en": "In the nineteenth century, a single classroom often held students of all ages.",
@@ -729,19 +729,19 @@
       "en": "Research shows that classroom temperature can affect how well students concentrate.",
       "answer": "classroom",
       "ko": "연구에 따르면 교실 온도는 학생들의 집중도에 영향을 줄 수 있다.",
-      "ko_hl": "교실 온도는"
+      "ko_hl": "교실 온도"
      },
      {
       "en": "The chemistry classrooms are located on the third floor of the science building.",
       "answer": "classrooms",
       "ko": "화학 강의실들은 과학관 3층에 있다.",
-      "ko_hl": "강의실들은"
+      "ko_hl": "강의실들"
      },
      {
       "en": "Teachers arranged the classroom so that students could easily work in small groups.",
       "answer": "classroom",
       "ko": "교사들은 학생들이 소그룹으로 쉽게 활동할 수 있도록 교실을 배치했다.",
-      "ko_hl": "교실을"
+      "ko_hl": "교실"
      }
     ]
    },
@@ -754,37 +754,37 @@
       "en": "Video games are increasingly used as a classroom tool for teaching history.",
       "answer": "classroom",
       "ko": "비디오 게임은 역사를 가르치는 수업 도구로 점점 더 많이 활용되고 있다.",
-      "ko_hl": "수업 도구로"
+      "ko_hl": "수업 도구"
      },
      {
       "en": "Classroom experience is required before a teacher can apply for a license.",
       "answer": "Classroom",
       "ko": "교사 자격증을 신청하려면 수업 경험이 필요하다.",
-      "ko_hl": "수업 경험이"
+      "ko_hl": "수업 경험"
      },
      {
       "en": "Classroom learning alone may not prepare nurses for emergencies in a real hospital.",
       "answer": "Classroom",
       "ko": "학교 수업만으로는 간호사가 실제 병원의 응급 상황에 대비하기 어려울 수 있다.",
-      "ko_hl": "학교 수업만으로는"
+      "ko_hl": "학교 수업"
      },
      {
       "en": "The study compared online courses with traditional classroom instruction.",
       "answer": "classroom",
       "ko": "그 연구는 온라인 강좌와 전통적인 교실 수업을 비교했다.",
-      "ko_hl": "교실 수업을"
+      "ko_hl": "교실 수업"
      },
      {
       "en": "Good classroom management helps teachers spend more time on actual teaching.",
       "answer": "classroom",
       "ko": "수업 운영을 잘하면 교사가 실제 가르치는 일에 더 많은 시간을 쓸 수 있다.",
-      "ko_hl": "수업 운영을"
+      "ko_hl": "수업 운영"
      },
      {
       "en": "Several classroom activities encourage children to ask questions about nature.",
       "answer": "classroom",
       "ko": "몇몇 수업 활동은 아이들이 자연에 대해 질문하도록 북돋운다.",
-      "ko_hl": "수업 활동은"
+      "ko_hl": "수업 활동"
      }
     ]
    }
@@ -815,7 +815,7 @@
       "en": "The researchers measured morphological changes in leaves exposed to strong wind.",
       "answer": "morphological",
       "ko": "연구자들은 강한 바람에 노출된 잎의 형태 변화를 측정했다.",
-      "ko_hl": "형태 변화를"
+      "ko_hl": "형태 변화"
      },
      {
       "en": "Island lizards often show morphological differences from their mainland relatives.",
@@ -833,7 +833,7 @@
       "en": "The study tracked morphological development in fish embryos over several days.",
       "answer": "morphological",
       "ko": "그 연구는 며칠에 걸쳐 물고기 배아의 형태 발달을 추적했다.",
-      "ko_hl": "형태 발달을"
+      "ko_hl": "형태 발달"
      }
     ]
    },
@@ -876,7 +876,7 @@
       "en": "Software for spell checking must handle morphological variation such as plurals and prefixes.",
       "answer": "morphological",
       "ko": "맞춤법 검사 소프트웨어는 복수형이나 접두사 같은 어형 변화를 처리해야 한다.",
-      "ko_hl": "어형 변화를"
+      "ko_hl": "어형 변화"
      }
     ]
    }
@@ -901,25 +901,25 @@
       "en": "Fish detect movement in the water using a lateral line along their bodies.",
       "answer": "lateral",
       "ko": "물고기는 몸을 따라 나 있는 옆줄을 이용해 물의 움직임을 감지한다.",
-      "ko_hl": "옆줄을"
+      "ko_hl": "옆줄"
      },
      {
       "en": "The engineers reinforced the tower against lateral forces from strong winds.",
       "answer": "lateral",
       "ko": "기술자들은 강풍으로 인한 수평 방향의 힘에 견디도록 탑을 보강했다.",
-      "ko_hl": "수평 방향의"
+      "ko_hl": "수평 방향"
      },
      {
-      "en": "A lateral move within the company gave her new responsibilities but no higher salary.",
+      "en": "The doctor examined a lateral view of the knee on the X-ray.",
       "answer": "lateral",
-      "ko": "회사 내 수평 이동으로 그녀는 새로운 책임을 맡았지만 급여는 오르지 않았다.",
-      "ko_hl": "수평 이동으로"
+      "ko": "의사는 엑스레이로 무릎을 옆에서 찍은 측면 사진을 살펴보았다.",
+      "ko_hl": "측면"
      },
      {
       "en": "The roots spread in a lateral direction rather than growing straight down.",
       "answer": "lateral",
       "ko": "뿌리는 곧게 아래로 자라는 대신 옆 방향으로 퍼진다.",
-      "ko_hl": "옆 방향으로"
+      "ko_hl": "옆 방향"
      },
      {
       "en": "Crabs are famous for their lateral movement across the sand.",
@@ -944,13 +944,13 @@
       "en": "The nurse gave the child an injection to protect against measles.",
       "answer": "injection",
       "ko": "간호사는 홍역을 예방하기 위해 아이에게 주사를 놓았다.",
-      "ko_hl": "주사를"
+      "ko_hl": "주사"
      },
      {
       "en": "Some patients with diabetes need daily injections of insulin.",
       "answer": "injections",
       "ko": "일부 당뇨병 환자는 매일 인슐린 주사를 맞아야 한다.",
-      "ko_hl": "주사를"
+      "ko_hl": "주사"
      },
      {
       "en": "The veterinarian treated the injured horse with an injection of painkillers.",
@@ -962,7 +962,7 @@
       "en": "Before modern needles, doctors had few safe methods of injection.",
       "answer": "injection",
       "ko": "현대식 주삿바늘이 나오기 전에는 의사들에게 안전한 주입 방법이 거의 없었다.",
-      "ko_hl": "주입 방법이"
+      "ko_hl": "주입 방법"
      },
      {
       "en": "The vaccine requires two injections given a month apart.",
@@ -974,7 +974,7 @@
       "en": "Researchers tested whether a single injection could provide year-long protection.",
       "answer": "injection",
       "ko": "연구자들은 단 한 번의 주사로 1년 동안 예방 효과를 얻을 수 있는지 시험했다.",
-      "ko_hl": "주사로"
+      "ko_hl": "주사"
      }
     ]
    },
@@ -1017,7 +1017,7 @@
       "en": "The festival needed an injection of fresh ideas after years of declining attendance.",
       "answer": "injection",
       "ko": "그 축제는 수년간 관객이 줄어든 뒤 새로운 아이디어의 수혈이 필요했다.",
-      "ko_hl": "수혈이"
+      "ko_hl": "수혈"
      }
     ]
    }
@@ -1036,37 +1036,37 @@
       "en": "Scientists are testing the effectiveness of a new malaria vaccine.",
       "answer": "effectiveness",
       "ko": "과학자들은 새로운 말라리아 백신의 효과를 시험하고 있다.",
-      "ko_hl": "효과를"
+      "ko_hl": "효과"
      },
      {
       "en": "The study questioned the effectiveness of homework in improving test scores.",
       "answer": "effectiveness",
       "ko": "그 연구는 시험 점수 향상에 숙제가 효과가 있는지에 의문을 제기했다.",
-      "ko_hl": "효과가 있는지에"
+      "ko_hl": "효과가 있는지"
      },
      {
       "en": "Teachers evaluated the effectiveness of group projects compared with individual work.",
       "answer": "effectiveness",
       "ko": "교사들은 개인 과제와 비교한 조별 과제의 효과성을 평가했다.",
-      "ko_hl": "효과성을"
+      "ko_hl": "효과성"
      },
      {
       "en": "The effectiveness of the sunscreen decreases after a few hours in the water.",
       "answer": "effectiveness",
       "ko": "그 자외선 차단제의 효능은 물속에 몇 시간 있으면 떨어진다.",
-      "ko_hl": "효능은"
+      "ko_hl": "효능"
      },
      {
       "en": "Critics doubted the effectiveness of the new law in reducing traffic accidents.",
       "answer": "effectiveness",
       "ko": "비평가들은 교통사고를 줄이는 데 새 법이 실효성이 있는지 의심했다.",
-      "ko_hl": "실효성이"
+      "ko_hl": "실효성"
      },
      {
       "en": "Regular feedback improves the effectiveness of online learning programs.",
       "answer": "effectiveness",
       "ko": "정기적인 피드백은 온라인 학습 프로그램의 효과를 높인다.",
-      "ko_hl": "효과를"
+      "ko_hl": "효과"
      }
     ]
    }
@@ -1085,37 +1085,37 @@
       "en": "Bees and butterflies are insects that help pollinate flowering plants.",
       "answer": "insects",
       "ko": "벌과 나비는 꽃식물의 수분을 돕는 곤충이다.",
-      "ko_hl": "곤충이다"
+      "ko_hl": "곤충"
      },
      {
       "en": "Ants are social insects that live in highly organized colonies.",
       "answer": "insects",
       "ko": "개미는 고도로 조직된 군집 생활을 하는 사회성 곤충이다.",
-      "ko_hl": "곤충이다"
+      "ko_hl": "곤충"
      },
      {
       "en": "Some insects survive the winter by producing chemicals that prevent freezing.",
       "answer": "insects",
       "ko": "어떤 곤충은 얼지 않게 해 주는 화학 물질을 만들어 겨울을 난다.",
-      "ko_hl": "곤충은"
+      "ko_hl": "곤충"
      },
      {
       "en": "The biology students collected insects from the pond for their field report.",
       "answer": "insects",
       "ko": "생물학과 학생들은 현장 보고서를 쓰려고 연못에서 곤충을 채집했다.",
-      "ko_hl": "곤충을"
+      "ko_hl": "곤충"
      },
      {
       "en": "Many birds depend on insects as their main source of protein during spring.",
       "answer": "insects",
       "ko": "많은 새들은 봄철에 곤충을 주요 단백질 공급원으로 삼는다.",
-      "ko_hl": "곤충을"
+      "ko_hl": "곤충"
      },
      {
       "en": "A single insect species can destroy entire crops if it spreads unchecked.",
       "answer": "insect",
       "ko": "단 한 종의 곤충이라도 걷잡을 수 없이 퍼지면 농작물 전체를 망칠 수 있다.",
-      "ko_hl": "곤충이라도"
+      "ko_hl": "곤충"
      }
     ]
    }
@@ -1140,7 +1140,7 @@
       "en": "Philosophers study the logical structure of arguments to find hidden errors.",
       "answer": "logical",
       "ko": "철학자들은 숨겨진 오류를 찾기 위해 논증의 논리 구조를 연구한다.",
-      "ko_hl": "논리 구조를"
+      "ko_hl": "논리 구조"
      },
      {
       "en": "The detective reached her conclusion through a series of logical steps.",
@@ -1152,7 +1152,7 @@
       "en": "Computer circuits perform logical operations such as AND and OR.",
       "answer": "logical",
       "ko": "컴퓨터 회로는 AND와 OR 같은 논리 연산을 수행한다.",
-      "ko_hl": "논리 연산을"
+      "ko_hl": "논리 연산"
      },
      {
       "en": "The lecture was hard to follow because it lacked a logical order.",
@@ -1226,13 +1226,13 @@
       "en": "Engineering students must complete two semesters of calculus in their first year.",
       "answer": "calculus",
       "ko": "공학과 학생들은 1학년 때 두 학기의 미적분학을 이수해야 한다.",
-      "ko_hl": "미적분학을"
+      "ko_hl": "미적분학"
      },
      {
       "en": "Newton and Leibniz developed calculus independently in the seventeenth century.",
       "answer": "calculus",
       "ko": "뉴턴과 라이프니츠는 17세기에 각자 독립적으로 미적분학을 발전시켰다.",
-      "ko_hl": "미적분학을"
+      "ko_hl": "미적분학"
      },
      {
       "en": "Calculus allows physicists to describe how the speed of a falling object changes.",
@@ -1244,7 +1244,7 @@
       "en": "Economists use calculus to find the production level that maximizes profit.",
       "answer": "calculus",
       "ko": "경제학자들은 이윤을 최대화하는 생산량을 찾기 위해 미적분을 사용한다.",
-      "ko_hl": "미적분을"
+      "ko_hl": "미적분"
      },
      {
       "en": "She struggled with calculus until a tutor explained limits using simple diagrams.",
@@ -1256,7 +1256,7 @@
       "en": "A basic knowledge of calculus is helpful for understanding population growth models.",
       "answer": "calculus",
       "ko": "미적분학에 대한 기초 지식은 개체군 성장 모형을 이해하는 데 도움이 된다.",
-      "ko_hl": "미적분학에"
+      "ko_hl": "미적분학"
      }
     ]
    },
@@ -1266,22 +1266,22 @@
     "gloss": "a careful weighing of factors before deciding something",
     "examples": [
      {
-      "en": "The political calculus behind the decision was difficult for outsiders to understand.",
+      "en": "The financial calculus behind the decision was difficult for outsiders to understand.",
       "answer": "calculus",
-      "ko": "그 결정 뒤에 숨은 정치적 셈법은 외부인이 이해하기 어려웠다.",
-      "ko_hl": "셈법은"
+      "ko": "그 결정 뒤에 숨은 재정적 셈법은 외부인이 이해하기 어려웠다.",
+      "ko_hl": "셈법"
      },
      {
       "en": "For many families, the calculus of moving to a city involves both jobs and housing costs.",
       "answer": "calculus",
       "ko": "많은 가정에게 도시로 이주할지에 대한 계산에는 일자리와 주거비가 모두 포함된다.",
-      "ko_hl": "계산에는"
+      "ko_hl": "계산"
      },
      {
       "en": "Rising fuel prices changed the calculus for airlines planning new routes.",
       "answer": "calculus",
       "ko": "연료비 상승은 새 노선을 계획하던 항공사들의 판단 기준을 바꾸어 놓았다.",
-      "ko_hl": "판단 기준을"
+      "ko_hl": "판단 기준"
      },
      {
       "en": "Predators make a constant calculus of energy spent versus food gained.",
@@ -1293,13 +1293,13 @@
       "en": "The moral calculus of the experiment raised questions among the review board.",
       "answer": "calculus",
       "ko": "그 실험의 도덕적 득실 판단은 심사 위원회 내에서 의문을 불러일으켰다.",
-      "ko_hl": "득실 판단은"
+      "ko_hl": "득실 판단"
      },
      {
       "en": "Climate risks are now part of the calculus when insurers set premiums for homes.",
       "answer": "calculus",
       "ko": "기후 위험은 이제 보험사가 주택 보험료를 정할 때 고려하는 계산의 일부이다.",
-      "ko_hl": "계산의"
+      "ko_hl": "계산"
      }
     ]
    }
@@ -1318,13 +1318,13 @@
       "en": "Water usage in the city rises sharply during the summer months.",
       "answer": "usage",
       "ko": "그 도시의 물 사용량은 여름철에 급격히 증가한다.",
-      "ko_hl": "사용량은"
+      "ko_hl": "사용량"
      },
      {
       "en": "The app tracks electricity usage so that families can find ways to save energy.",
       "answer": "usage",
       "ko": "그 앱은 가정이 에너지를 절약할 방법을 찾도록 전기 사용량을 추적한다.",
-      "ko_hl": "사용량을"
+      "ko_hl": "사용량"
      },
      {
       "en": "Heavy usage has worn down the stone steps of the ancient temple.",
@@ -1336,19 +1336,19 @@
       "en": "Library staff analyzed computer usage to decide how many machines to replace.",
       "answer": "usage",
       "ko": "도서관 직원들은 컴퓨터를 몇 대 교체할지 정하려고 컴퓨터 이용 현황을 분석했다.",
-      "ko_hl": "이용 현황을"
+      "ko_hl": "이용 현황"
      },
      {
       "en": "Antibiotic usage in farm animals has been linked to resistant bacteria.",
       "answer": "usage",
       "ko": "가축에 대한 항생제 사용은 내성균의 출현과 관련이 있는 것으로 알려졌다.",
-      "ko_hl": "사용은"
+      "ko_hl": "사용"
      },
      {
       "en": "Researchers surveyed students about their daily smartphone usage.",
       "answer": "usage",
       "ko": "연구자들은 학생들에게 하루 스마트폰 사용 시간에 관해 설문 조사를 했다.",
-      "ko_hl": "사용 시간에"
+      "ko_hl": "사용 시간"
      }
     ]
    },
@@ -1361,37 +1361,37 @@
       "en": "Dictionaries record changes in usage as new meanings become common.",
       "answer": "usage",
       "ko": "사전은 새로운 의미가 널리 쓰이게 되면 용법의 변화를 기록한다.",
-      "ko_hl": "용법의"
+      "ko_hl": "용법"
      },
      {
       "en": "The word \"awful\" once meant \"inspiring wonder,\" but modern usage is entirely negative.",
       "answer": "usage",
       "ko": "\"awful\"이라는 단어는 한때 \"경외심을 일으키는\"이라는 뜻이었지만 현대 용법은 전적으로 부정적이다.",
-      "ko_hl": "용법은"
+      "ko_hl": "용법"
      },
      {
       "en": "Style guides help writers make consistent choices about grammar and usage.",
       "answer": "usage",
       "ko": "문체 지침서는 작가가 문법과 어법에 관해 일관된 선택을 하도록 돕는다.",
-      "ko_hl": "어법에"
+      "ko_hl": "어법"
      },
      {
       "en": "In British usage, the ground floor is not counted as the first floor.",
       "answer": "usage",
       "ko": "영국식 어법에서는 지상층을 1층으로 세지 않는다.",
-      "ko_hl": "어법에서는"
+      "ko_hl": "어법"
      },
      {
       "en": "The linguist studied regional usages of common verbs across the country.",
       "answer": "usages",
       "ko": "그 언어학자는 전국에 걸쳐 흔한 동사들의 지역별 용법을 연구했다.",
-      "ko_hl": "용법을"
+      "ko_hl": "용법"
      },
      {
       "en": "Some teachers still object to the usage of \"they\" as a singular pronoun.",
       "answer": "usage",
       "ko": "일부 교사들은 아직도 \"they\"를 단수 대명사로 쓰는 용법에 반대한다.",
-      "ko_hl": "용법에"
+      "ko_hl": "용법"
      }
     ]
    }
@@ -1410,13 +1410,13 @@
       "en": "A longitudinal study followed the same children from birth to age thirty.",
       "answer": "longitudinal",
       "ko": "한 종단 연구는 같은 아이들을 출생부터 서른 살까지 추적했다.",
-      "ko_hl": "종단 연구는"
+      "ko_hl": "종단 연구"
      },
      {
       "en": "Longitudinal data allow researchers to see how attitudes change as people age.",
       "answer": "Longitudinal",
       "ko": "종단 자료를 통해 연구자들은 사람들이 나이 들면서 태도가 어떻게 변하는지 볼 수 있다.",
-      "ko_hl": "종단 자료를"
+      "ko_hl": "종단 자료"
      },
      {
       "en": "The team conducted longitudinal surveys of farmers over two decades.",
@@ -1459,7 +1459,7 @@
       "en": "Sound travels through air as a longitudinal wave of compressed and expanded regions.",
       "answer": "longitudinal",
       "ko": "소리는 압축과 팽창 영역이 이어지는 종파의 형태로 공기 중을 이동한다.",
-      "ko_hl": "종파의"
+      "ko_hl": "종파"
      },
      {
       "en": "The bridge deck rests on longitudinal beams that run from one end to the other.",
@@ -1471,13 +1471,13 @@
       "en": "A longitudinal cut through the stem shows how water moves upward in the plant.",
       "answer": "longitudinal",
       "ko": "줄기를 길이 방향으로 자르면 물이 식물 안에서 어떻게 위로 이동하는지 볼 수 있다.",
-      "ko_hl": "길이 방향으로"
+      "ko_hl": "길이 방향"
      },
      {
       "en": "Shallow longitudinal grooves run down the surface of each seed.",
       "answer": "longitudinal",
       "ko": "각 씨앗의 표면에는 얕은 세로 홈이 길게 나 있다.",
-      "ko_hl": "세로 홈이"
+      "ko_hl": "세로 홈"
      },
      {
       "en": "The ship's hull was strengthened with extra longitudinal supports.",
@@ -1502,7 +1502,7 @@
       "en": "Switzerland famously remained neutral during both of the world wars.",
       "answer": "neutral",
       "ko": "스위스는 두 차례 세계 대전 동안 중립을 지켰다.",
-      "ko_hl": "중립을"
+      "ko_hl": "중립"
      },
      {
       "en": "A neutral mediator helped the two companies settle their dispute.",
@@ -1526,7 +1526,7 @@
       "en": "The referee must stay neutral even when fans shout at her.",
       "answer": "neutral",
       "ko": "심판은 팬들이 소리를 질러도 공정하게 중립을 지켜야 한다.",
-      "ko_hl": "중립을"
+      "ko_hl": "중립"
      },
      {
       "en": "The teacher tried to remain neutral while students debated the topic.",
@@ -1545,7 +1545,7 @@
       "en": "Pure water is chemically neutral, with a pH of seven.",
       "answer": "neutral",
       "ko": "순수한 물은 pH가 7로 화학적으로 중성이다.",
-      "ko_hl": "중성이다"
+      "ko_hl": "중성"
      },
      {
       "en": "Neutrons are particles with a neutral electrical charge.",
@@ -1563,19 +1563,19 @@
       "en": "An atom is neutral when it has equal numbers of protons and electrons.",
       "answer": "neutral",
       "ko": "원자는 양성자와 전자의 수가 같을 때 전기적으로 중성이다.",
-      "ko_hl": "중성이다"
+      "ko_hl": "중성"
      },
      {
       "en": "Adding baking soda can make an acidic solution more neutral.",
       "answer": "neutral",
       "ko": "베이킹 소다를 넣으면 산성 용액을 중성에 더 가깝게 만들 수 있다.",
-      "ko_hl": "중성에"
+      "ko_hl": "중성"
      },
      {
       "en": "The neutral wire in a circuit carries current back to its source.",
       "answer": "neutral",
       "ko": "회로의 중성선은 전류를 전원 쪽으로 되돌려 보낸다.",
-      "ko_hl": "중성선은"
+      "ko_hl": "중성선"
      }
     ]
    }
@@ -1609,10 +1609,10 @@
       "ko_hl": "약간"
      },
      {
-      "en": "The candidate won the student election by a marginal number of votes.",
+      "en": "The new bus route offered only a marginal saving in travel time.",
       "answer": "marginal",
-      "ko": "그 후보는 근소한 표 차로 학생회 선거에서 이겼다.",
-      "ko_hl": "근소한"
+      "ko": "새 버스 노선은 이동 시간을 근소하게 줄이는 데 그쳤다.",
+      "ko_hl": "근소하게"
      },
      {
       "en": "Critics argued that the reform would have only a marginal effect on poverty.",
@@ -1643,13 +1643,13 @@
       "en": "Historians have recently turned their attention to marginal groups often ignored in older records.",
       "answer": "marginal",
       "ko": "역사가들은 최근 옛 기록에서 흔히 무시되던 소외 집단에 관심을 돌렸다.",
-      "ko_hl": "소외 집단에"
+      "ko_hl": "소외 집단"
      },
      {
-      "en": "Farming on marginal land near the desert is risky because rainfall is unpredictable.",
+      "en": "The museum's founders were marginal figures in the art world of their time.",
       "answer": "marginal",
-      "ko": "사막 근처의 척박한 땅에서 농사를 짓는 것은 강우량을 예측할 수 없어 위험하다.",
-      "ko_hl": "척박한"
+      "ko": "그 박물관의 설립자들은 당대 미술계에서 주변부 인물이었다.",
+      "ko_hl": "주변부"
      },
      {
       "en": "The theory remained a marginal view among scientists for many decades.",
@@ -1667,7 +1667,7 @@
       "en": "Many immigrants felt marginal in a society that did not speak their language.",
       "answer": "marginal",
       "ko": "많은 이민자는 자기 언어를 쓰지 않는 사회에서 소외감을 느꼈다.",
-      "ko_hl": "소외감을"
+      "ko_hl": "소외감"
      }
     ]
    }
@@ -1686,13 +1686,13 @@
       "en": "The lawyer met with her client to discuss the details of the contract.",
       "answer": "client",
       "ko": "변호사는 계약의 세부 사항을 논의하기 위해 의뢰인을 만났다.",
-      "ko_hl": "의뢰인을"
+      "ko_hl": "의뢰인"
      },
      {
       "en": "Architects must balance the wishes of each client with safety regulations.",
       "answer": "client",
       "ko": "건축가는 고객의 요구와 안전 규정 사이에서 균형을 맞춰야 한다.",
-      "ko_hl": "고객의"
+      "ko_hl": "고객"
      },
      {
       "en": "The consulting firm lost several major clients after the scandal.",
@@ -1704,19 +1704,19 @@
       "en": "Therapists keep information about their clients strictly confidential.",
       "answer": "clients",
       "ko": "상담 치료사는 내담자에 관한 정보를 엄격히 비밀로 유지한다.",
-      "ko_hl": "내담자에"
+      "ko_hl": "내담자"
      },
      {
       "en": "The bank offers financial advice to clients who are planning their retirement.",
       "answer": "clients",
       "ko": "그 은행은 은퇴를 계획하는 고객에게 재무 상담을 제공한다.",
-      "ko_hl": "고객에게"
+      "ko_hl": "고객"
      },
      {
       "en": "A freelance designer often works for several clients at the same time.",
       "answer": "clients",
       "ko": "프리랜서 디자이너는 종종 여러 고객사의 일을 동시에 맡는다.",
-      "ko_hl": "고객사의"
+      "ko_hl": "고객사"
      }
     ]
    },
@@ -1729,31 +1729,31 @@
       "en": "The client sends a request, and the server returns the requested web page.",
       "answer": "client",
       "ko": "클라이언트가 요청을 보내면 서버가 요청받은 웹 페이지를 돌려준다.",
-      "ko_hl": "클라이언트가"
+      "ko_hl": "클라이언트"
      },
      {
       "en": "Each client on the campus network must log in with a student account.",
       "answer": "client",
       "ko": "캠퍼스 네트워크의 각 클라이언트 단말은 학생 계정으로 로그인해야 한다.",
-      "ko_hl": "클라이언트 단말은"
+      "ko_hl": "클라이언트 단말"
      },
      {
       "en": "The email client automatically downloads new messages every few minutes.",
       "answer": "client",
       "ko": "그 이메일 프로그램은 몇 분마다 새 메시지를 자동으로 내려받는다.",
-      "ko_hl": "이메일 프로그램은"
+      "ko_hl": "프로그램"
      },
      {
       "en": "Too many clients connecting at once can overload a small server.",
       "answer": "clients",
       "ko": "너무 많은 클라이언트가 한꺼번에 접속하면 작은 서버에 과부하가 걸릴 수 있다.",
-      "ko_hl": "클라이언트가"
+      "ko_hl": "클라이언트"
      },
      {
       "en": "In this design, most calculations happen on the client rather than the server.",
       "answer": "client",
       "ko": "이 설계에서는 대부분의 계산이 서버가 아니라 클라이언트 쪽에서 이루어진다.",
-      "ko_hl": "클라이언트 쪽에서"
+      "ko_hl": "클라이언트 쪽"
      },
      {
       "en": "Engineers updated the client software to fix a security weakness.",
@@ -1784,7 +1784,7 @@
       "en": "Scientists completed a detailed characterization of the new material's properties.",
       "answer": "characterization",
       "ko": "과학자들은 새 소재의 성질에 대한 상세한 특성 분석을 마쳤다.",
-      "ko_hl": "특성 분석을"
+      "ko_hl": "특성 분석"
      },
      {
       "en": "She objected to the characterization of her research as purely theoretical.",
@@ -1802,13 +1802,13 @@
       "en": "The historian challenged the common characterization of the period as a dark age.",
       "answer": "characterization",
       "ko": "그 역사가는 그 시대를 암흑기로 보는 통념적 평가에 이의를 제기했다.",
-      "ko_hl": "통념적 평가에"
+      "ko_hl": "통념적 평가"
      },
      {
       "en": "Genetic characterization of the virus took only a few weeks.",
       "answer": "characterization",
       "ko": "그 바이러스의 유전적 특성 규명은 몇 주밖에 걸리지 않았다.",
-      "ko_hl": "특성 규명은"
+      "ko_hl": "특성 규명"
      }
     ]
    },
@@ -1821,37 +1821,37 @@
       "en": "The novel is praised for its rich characterization of ordinary villagers.",
       "answer": "characterization",
       "ko": "그 소설은 평범한 마을 사람들에 대한 풍부한 인물 묘사로 찬사를 받는다.",
-      "ko_hl": "인물 묘사로"
+      "ko_hl": "인물 묘사"
      },
      {
       "en": "Critics felt the film had exciting action but weak characterization.",
       "answer": "characterization",
       "ko": "비평가들은 그 영화가 액션은 흥미진진하지만 인물 묘사가 약하다고 느꼈다.",
-      "ko_hl": "인물 묘사가"
+      "ko_hl": "인물 묘사"
      },
      {
       "en": "In the workshop, students practiced characterization by writing a scene from a stranger's view.",
       "answer": "characterization",
       "ko": "워크숍에서 학생들은 낯선 사람의 시점으로 장면을 써 보며 인물 묘사를 연습했다.",
-      "ko_hl": "인물 묘사를"
+      "ko_hl": "인물 묘사"
      },
      {
       "en": "The actor's characterization of the old king was both funny and tragic.",
       "answer": "characterization",
       "ko": "그 배우가 연기한 늙은 왕의 성격 묘사는 우스우면서도 비극적이었다.",
-      "ko_hl": "성격 묘사는"
+      "ko_hl": "성격 묘사"
      },
      {
       "en": "Dickens often relied on exaggerated characterization to criticize social problems.",
       "answer": "characterization",
       "ko": "디킨스는 사회 문제를 비판하기 위해 과장된 인물 묘사에 자주 의존했다.",
-      "ko_hl": "인물 묘사에"
+      "ko_hl": "인물 묘사"
      },
      {
       "en": "Good characterization makes readers believe a fictional person could really exist.",
       "answer": "characterization",
       "ko": "훌륭한 인물 묘사는 독자로 하여금 허구의 인물이 실제로 존재할 수 있다고 믿게 만든다.",
-      "ko_hl": "인물 묘사는"
+      "ko_hl": "인물 묘사"
      }
     ]
    }
@@ -1870,7 +1870,7 @@
       "en": "Scientists must follow strict ethical guidelines when doing research with human subjects.",
       "answer": "ethical",
       "ko": "과학자들은 사람을 대상으로 연구할 때 엄격한 윤리 지침을 따라야 한다.",
-      "ko_hl": "윤리 지침을"
+      "ko_hl": "윤리 지침"
      },
      {
       "en": "The use of animals in medical testing raises difficult ethical questions.",
@@ -1894,7 +1894,7 @@
       "en": "The philosophy seminar examined ethical theories from ancient Greece to the present.",
       "answer": "ethical",
       "ko": "그 철학 세미나는 고대 그리스부터 현재까지의 윤리 이론을 살펴보았다.",
-      "ko_hl": "윤리 이론을"
+      "ko_hl": "윤리 이론"
      },
      {
       "en": "Doctors sometimes face an ethical dilemma when a patient refuses treatment.",
@@ -1965,28 +1965,28 @@
       "ko_hl": "상급"
      },
      {
-      "en": "Employees may hesitate to criticize the decisions of their superiors.",
-      "answer": "superiors",
-      "ko": "직원들은 상사의 결정을 비판하는 것을 주저할 수 있다.",
-      "ko_hl": "상사의"
+      "en": "In the old guild system, apprentices took orders from craftsmen of superior rank.",
+      "answer": "superior",
+      "ko": "옛 길드 제도에서 견습생들은 지위가 더 높은 장인들의 지시를 받았다.",
+      "ko_hl": "지위가 더 높은"
      },
      {
-      "en": "In medieval monasteries, monks owed obedience to their religious superiors.",
-      "answer": "superiors",
-      "ko": "중세 수도원에서 수도사들은 수도회 상급자에게 복종해야 했다.",
-      "ko_hl": "상급자에게"
+      "en": "In medieval monasteries, an abbot could be removed by a superior church authority.",
+      "answer": "superior",
+      "ko": "중세 수도원에서 수도원장은 교회의 상급 기관에 의해 해임될 수 있었다.",
+      "ko_hl": "상급"
      },
      {
       "en": "The case was transferred to a superior court for further review.",
       "answer": "superior",
       "ko": "그 사건은 추가 심리를 위해 상급 법원으로 이송되었다.",
-      "ko_hl": "상급 법원으로"
+      "ko_hl": "상급 법원"
      },
      {
-      "en": "Junior researchers often need approval from a superior before ordering equipment.",
+      "en": "Local officials could not act until a superior office in the capital approved the plan.",
       "answer": "superior",
-      "ko": "하급 연구원은 장비를 주문하기 전에 상급자의 승인을 받아야 하는 경우가 많다.",
-      "ko_hl": "상급자의"
+      "ko": "지방 관리들은 수도의 상급 관청이 그 계획을 승인할 때까지 움직일 수 없었다.",
+      "ko_hl": "상급"
      },
      {
       "en": "She was promoted to a superior position after only two years at the agency.",
@@ -2035,56 +2035,13 @@
       "en": "Students calculated an approximate value for pi using a circle and a string.",
       "answer": "approximate",
       "ko": "학생들은 원과 끈을 이용해 원주율의 근삿값을 계산했다.",
-      "ko_hl": "근삿값을"
+      "ko_hl": "근삿값"
      },
      {
       "en": "The approximate cost of the renovation is two million dollars.",
       "answer": "approximate",
       "ko": "보수 공사의 개략적인 비용은 200만 달러이다.",
       "ko_hl": "개략적인"
-     }
-    ]
-   },
-   {
-    "key": "come-close",
-    "ko": "(수량·성질이) ~에 가깝다, 근사하다",
-    "gloss": "to be close to something in amount, nature, or quality",
-    "examples": [
-     {
-      "en": "The temperature in the lab was adjusted to approximate conditions in a tropical forest.",
-      "answer": "approximate",
-      "ko": "실험실 온도는 열대림의 환경에 가깝게 조정되었다.",
-      "ko_hl": "가깝게"
-     },
-     {
-      "en": "The total cost of the trip will approximate five hundred dollars.",
-      "answer": "approximate",
-      "ko": "여행의 총비용은 500달러에 가까울 것이다.",
-      "ko_hl": "가까울"
-     },
-     {
-      "en": "Computer models can only approximate the complex behavior of real clouds.",
-      "answer": "approximate",
-      "ko": "컴퓨터 모형은 실제 구름의 복잡한 움직임을 근사적으로 재현할 수 있을 뿐이다.",
-      "ko_hl": "근사적으로 재현할"
-     },
-     {
-      "en": "The artist mixed paints until the color approximated the shade of autumn leaves.",
-      "answer": "approximated",
-      "ko": "화가는 색이 가을 낙엽 빛깔에 근접할 때까지 물감을 섞었다.",
-      "ko_hl": "근접할"
-     },
-     {
-      "en": "His translation approximates the rhythm of the original poem quite well.",
-      "answer": "approximates",
-      "ko": "그의 번역은 원래 시의 운율을 꽤 비슷하게 살려 낸다.",
-      "ko_hl": "비슷하게 살려 낸다"
-     },
-     {
-      "en": "Engineers built a small tank that approximates the waves of the open sea.",
-      "answer": "approximates",
-      "ko": "기술자들은 먼바다의 파도를 비슷하게 재현하는 작은 수조를 만들었다.",
-      "ko_hl": "비슷하게 재현하는"
      }
     ]
    }
@@ -2103,37 +2060,37 @@
       "en": "Mozart was a remarkably productive composer who wrote over six hundred works.",
       "answer": "composer",
       "ko": "모차르트는 600편이 넘는 작품을 쓴 놀랍도록 다작한 작곡가였다.",
-      "ko_hl": "작곡가였다"
+      "ko_hl": "작곡가"
      },
      {
       "en": "The film's composer used traditional drums to create a sense of tension.",
       "answer": "composer",
       "ko": "그 영화의 작곡가는 긴장감을 자아내기 위해 전통 북을 사용했다.",
-      "ko_hl": "작곡가는"
+      "ko_hl": "작곡가"
      },
      {
       "en": "Many nineteenth-century composers drew inspiration from folk songs.",
       "answer": "composers",
       "ko": "19세기의 많은 작곡가는 민요에서 영감을 얻었다.",
-      "ko_hl": "작곡가는"
+      "ko_hl": "작곡가"
      },
      {
       "en": "The music department invited a young composer to lead a workshop for students.",
       "answer": "composer",
       "ko": "음악과는 학생들을 위한 워크숍을 이끌 젊은 작곡가를 초청했다.",
-      "ko_hl": "작곡가를"
+      "ko_hl": "작곡가"
      },
      {
       "en": "Before becoming a composer, she worked as a piano teacher in a small town.",
       "answer": "composer",
       "ko": "작곡가가 되기 전에 그녀는 작은 마을에서 피아노 교사로 일했다.",
-      "ko_hl": "작곡가가"
+      "ko_hl": "작곡가"
      },
      {
       "en": "The concert featured works by composers from five different continents.",
       "answer": "composers",
       "ko": "그 연주회에서는 다섯 대륙 출신 작곡가들의 작품이 연주되었다.",
-      "ko_hl": "작곡가들의"
+      "ko_hl": "작곡가들"
      }
     ]
    }
@@ -2152,37 +2109,37 @@
       "en": "The word \"data\" was traditionally plural, but many writers now treat it as singular.",
       "answer": "singular",
       "ko": "\"data\"라는 단어는 전통적으로 복수였지만 지금은 많은 작가가 단수로 취급한다.",
-      "ko_hl": "단수로"
+      "ko_hl": "단수"
      },
      {
       "en": "In English, a singular subject usually takes a verb ending in \"-s.\"",
       "answer": "singular",
       "ko": "영어에서 단수 주어는 보통 \"-s\"로 끝나는 동사를 취한다.",
-      "ko_hl": "단수 주어는"
+      "ko_hl": "단수 주어"
      },
      {
       "en": "The singular form of \"mice\" is \"mouse,\" and the plural of \"goose\" is \"geese.\"",
       "answer": "singular",
       "ko": "\"mice\"의 단수형은 \"mouse\"이고, \"goose\"의 복수형은 \"geese\"이다.",
-      "ko_hl": "단수형은"
+      "ko_hl": "단수형"
      },
      {
       "en": "Some languages use different pronouns for singular and plural listeners.",
       "answer": "singular",
-      "ko": "어떤 언어는 듣는 사람이 한 명일 때와 여러 명일 때 서로 다른 대명사를 쓴다.",
-      "ko_hl": "한 명일 때와"
+      "ko": "어떤 언어는 단수 청자와 복수 청자에게 서로 다른 대명사를 쓴다.",
+      "ko_hl": "단수"
      },
      {
       "en": "Students were asked to change every singular noun in the paragraph to its plural.",
       "answer": "singular",
       "ko": "학생들은 문단 안의 모든 단수 명사를 복수형으로 바꾸라는 과제를 받았다.",
-      "ko_hl": "단수 명사를"
+      "ko_hl": "단수 명사"
      },
      {
       "en": "Because \"team\" is singular in American usage, it is followed by \"is\" rather than \"are.\"",
       "answer": "singular",
       "ko": "미국식 어법에서 \"team\"은 단수로 쓰이므로 \"are\"가 아니라 \"is\"가 뒤따른다.",
-      "ko_hl": "단수로"
+      "ko_hl": "단수"
      }
     ]
    },
@@ -2336,31 +2293,31 @@
       "en": "Doctors use ultrasound to monitor fetal growth during pregnancy.",
       "answer": "fetal",
       "ko": "의사들은 임신 기간 동안 태아의 성장을 살피기 위해 초음파를 사용한다.",
-      "ko_hl": "태아의"
+      "ko_hl": "태아"
      },
      {
       "en": "Smoking during pregnancy can seriously harm fetal development.",
       "answer": "fetal",
       "ko": "임신 중 흡연은 태아 발달에 심각한 해를 끼칠 수 있다.",
-      "ko_hl": "태아 발달에"
+      "ko_hl": "태아 발달"
      },
      {
       "en": "A normal fetal heart rate is much faster than an adult's.",
       "answer": "fetal",
       "ko": "정상적인 태아 심박수는 성인보다 훨씬 빠르다.",
-      "ko_hl": "태아 심박수는"
+      "ko_hl": "태아 심박수"
      },
      {
       "en": "The study examined how fetal exposure to noise affects hearing after birth.",
       "answer": "fetal",
       "ko": "그 연구는 태아기에 소음에 노출되는 것이 출생 후 청력에 어떤 영향을 주는지 조사했다.",
-      "ko_hl": "태아기에"
+      "ko_hl": "태아기"
      },
      {
       "en": "Researchers found fetal bones of a marine reptile inside the fossilized mother.",
       "answer": "fetal",
       "ko": "연구자들은 화석화된 어미의 몸 안에서 해양 파충류 태아의 뼈를 발견했다.",
-      "ko_hl": "태아의"
+      "ko_hl": "태아"
      },
      {
       "en": "Some sleepers curl up in a fetal position with their knees close to the chest.",
@@ -2385,13 +2342,13 @@
       "en": "The test measures reading comprehension as well as vocabulary.",
       "answer": "comprehension",
       "ko": "그 시험은 어휘뿐 아니라 독해력도 측정한다.",
-      "ko_hl": "독해력도"
+      "ko_hl": "독해력"
      },
      {
       "en": "Listening comprehension improves when learners watch films with subtitles.",
       "answer": "comprehension",
       "ko": "학습자가 자막이 있는 영화를 보면 듣기 이해력이 향상된다.",
-      "ko_hl": "이해력이"
+      "ko_hl": "이해력"
      },
      {
       "en": "The scale of the disaster was beyond the comprehension of most observers.",
@@ -2409,7 +2366,7 @@
       "en": "Scientists study how the brain processes speech to achieve comprehension so quickly.",
       "answer": "comprehension",
       "ko": "과학자들은 뇌가 말을 처리해 그토록 빠르게 이해에 이르는 방식을 연구한다.",
-      "ko_hl": "이해에"
+      "ko_hl": "이해"
      },
      {
       "en": "His face showed no comprehension when the guide spoke in the local dialect.",
@@ -2504,10 +2461,10 @@
       "ko_hl": "전적으로 믿고"
      },
      {
-      "en": "Successful teams usually depend on implicit trust among their members.",
+      "en": "During the storm, the crew showed implicit confidence in their captain.",
       "answer": "implicit",
-      "ko": "성공적인 팀은 대개 구성원들 사이의 절대적인 신뢰에 기반한다.",
-      "ko_hl": "절대적인"
+      "ko": "폭풍이 치는 동안 선원들은 선장을 절대적으로 신뢰했다.",
+      "ko_hl": "절대적으로"
      }
     ]
    }
@@ -2526,19 +2483,19 @@
       "en": "The average life span of a house cat is about fifteen years.",
       "answer": "span",
       "ko": "집고양이의 평균 수명은 약 15년이다.",
-      "ko_hl": "수명은"
+      "ko_hl": "수명"
      },
      {
       "en": "Over a span of fifty years, the town grew into a major city.",
       "answer": "span",
       "ko": "50년의 기간에 걸쳐 그 마을은 대도시로 성장했다.",
-      "ko_hl": "기간에"
+      "ko_hl": "기간"
      },
      {
       "en": "Young children have a short attention span and need frequent breaks.",
       "answer": "span",
       "ko": "어린아이들은 주의 지속 시간이 짧아서 자주 쉬어야 한다.",
-      "ko_hl": "지속 시간이"
+      "ko_hl": "지속 시간"
      },
      {
       "en": "The exhibition covers a span of three centuries of Korean painting.",
@@ -2550,13 +2507,13 @@
       "en": "The researchers collected data within a short span of two weeks.",
       "answer": "span",
       "ko": "연구자들은 2주라는 짧은 기간 안에 자료를 수집했다.",
-      "ko_hl": "기간 안에"
+      "ko_hl": "기간 안"
      },
      {
       "en": "Mayflies live for an extremely brief span after becoming adults.",
       "answer": "span",
       "ko": "하루살이는 성충이 된 뒤 극히 짧은 시간 동안만 산다.",
-      "ko_hl": "짧은 시간 동안만"
+      "ko_hl": "짧은 시간 동안"
      }
     ]
    },
@@ -2569,19 +2526,19 @@
       "en": "The bridge has a main span of more than one kilometer.",
       "answer": "span",
       "ko": "그 다리의 주경간은 1킬로미터가 넘는다.",
-      "ko_hl": "주경간은"
+      "ko_hl": "주경간"
      },
      {
       "en": "The wing span of the albatross can exceed three meters.",
       "answer": "span",
       "ko": "알바트로스의 날개 길이는 3미터를 넘을 수 있다.",
-      "ko_hl": "날개 길이는"
+      "ko_hl": "날개 길이"
      },
      {
       "en": "Roman engineers used arches to cover wide spans without wooden beams.",
       "answer": "spans",
       "ko": "로마의 기술자들은 나무 들보 없이 넓은 폭을 덮기 위해 아치를 사용했다.",
-      "ko_hl": "폭을"
+      "ko_hl": "폭"
      },
      {
       "en": "The roof's long span required steel supports instead of wooden ones.",
@@ -2593,13 +2550,13 @@
       "en": "Each span of the old railway bridge was built from a different type of iron.",
       "answer": "span",
       "ko": "옛 철교의 각 구간은 서로 다른 종류의 철로 지어졌다.",
-      "ko_hl": "구간은"
+      "ko_hl": "구간"
      },
      {
       "en": "A hand span is roughly the distance from the tip of the thumb to the little finger.",
       "answer": "span",
       "ko": "한 뼘은 대략 엄지손가락 끝에서 새끼손가락 끝까지의 거리이다.",
-      "ko_hl": "한 뼘은"
+      "ko_hl": "한 뼘"
      }
     ]
    }
@@ -2618,37 +2575,37 @@
       "en": "Plants release oxygen into the air during photosynthesis.",
       "answer": "oxygen",
       "ko": "식물은 광합성을 하는 동안 공기 중으로 산소를 내보낸다.",
-      "ko_hl": "산소를"
+      "ko_hl": "산소"
      },
      {
       "en": "Climbers on very high mountains often carry extra oxygen in tanks.",
       "answer": "oxygen",
       "ko": "아주 높은 산을 오르는 등반가들은 흔히 통에 여분의 산소를 담아 간다.",
-      "ko_hl": "산소를"
+      "ko_hl": "산소"
      },
      {
       "en": "Fish absorb dissolved oxygen from water through their gills.",
       "answer": "oxygen",
       "ko": "물고기는 아가미를 통해 물속에 녹아 있는 산소를 흡수한다.",
-      "ko_hl": "산소를"
+      "ko_hl": "산소"
      },
      {
       "en": "Without enough oxygen, brain cells begin to die within minutes.",
       "answer": "oxygen",
       "ko": "산소가 충분하지 않으면 뇌세포는 몇 분 안에 죽기 시작한다.",
-      "ko_hl": "산소가"
+      "ko_hl": "산소"
      },
      {
       "en": "Fires need oxygen to keep burning, so covering a small flame can put it out.",
       "answer": "oxygen",
       "ko": "불은 계속 타려면 산소가 필요하므로 작은 불꽃은 덮으면 꺼진다.",
-      "ko_hl": "산소가"
+      "ko_hl": "산소"
      },
      {
       "en": "The early atmosphere of Earth contained very little free oxygen.",
       "answer": "oxygen",
       "ko": "지구의 초기 대기에는 자유 산소가 거의 없었다.",
-      "ko_hl": "자유 산소가"
+      "ko_hl": "자유 산소"
      }
     ]
    }
@@ -2667,7 +2624,7 @@
       "en": "Students participated in the formulation of the new campus recycling policy.",
       "answer": "formulation",
       "ko": "학생들은 새로운 캠퍼스 재활용 정책의 수립에 참여했다.",
-      "ko_hl": "수립에"
+      "ko_hl": "수립"
      },
      {
       "en": "Einstein's formulation of relativity changed our understanding of time and space.",
@@ -2685,7 +2642,7 @@
       "en": "Critics found the original formulation of the theory too vague to test.",
       "answer": "formulation",
       "ko": "비평가들은 그 이론의 원래 표현이 너무 모호해서 검증할 수 없다고 보았다.",
-      "ko_hl": "원래 표현이"
+      "ko_hl": "원래 표현"
      },
      {
       "en": "The committee spent months on the formulation of a long-term water strategy.",
@@ -2710,7 +2667,7 @@
       "en": "The company developed a new formulation of the drug that works for twenty-four hours.",
       "answer": "formulation",
       "ko": "그 회사는 24시간 동안 효과가 지속되는 새로운 약 제형을 개발했다.",
-      "ko_hl": "제형을"
+      "ko_hl": "제형"
      },
      {
       "en": "Liquid formulations of the medicine are easier for children to swallow.",
@@ -2722,25 +2679,25 @@
       "en": "The paint's formulation was changed to remove harmful lead.",
       "answer": "formulation",
       "ko": "그 페인트는 해로운 납을 없애기 위해 배합이 바뀌었다.",
-      "ko_hl": "배합이"
+      "ko_hl": "배합"
      },
      {
       "en": "Farmers tested a fertilizer formulation designed to release nitrogen slowly.",
       "answer": "formulation",
       "ko": "농부들은 질소를 천천히 방출하도록 만든 비료 배합물을 시험했다.",
-      "ko_hl": "배합물을"
+      "ko_hl": "배합물"
      },
      {
       "en": "Each formulation of the sunscreen was tested for water resistance.",
       "answer": "formulation",
       "ko": "그 자외선 차단제의 각 제품 배합은 내수성 시험을 거쳤다.",
-      "ko_hl": "제품 배합은"
+      "ko_hl": "제품 배합"
      },
      {
       "en": "Ancient glassmakers kept their color formulations secret for generations.",
       "answer": "formulations",
       "ko": "고대의 유리 장인들은 색을 내는 제조법을 여러 세대 동안 비밀로 지켰다.",
-      "ko_hl": "제조법을"
+      "ko_hl": "제조법"
      }
     ]
    }
@@ -2759,37 +2716,37 @@
       "en": "The villagers speak a dialect that visitors from the capital find hard to understand.",
       "answer": "dialect",
       "ko": "마을 사람들은 수도에서 온 방문객이 알아듣기 힘든 방언을 쓴다.",
-      "ko_hl": "방언을"
+      "ko_hl": "방언"
      },
      {
       "en": "Linguists recorded the dialect of the island before its last fluent speakers passed away.",
       "answer": "dialect",
       "ko": "언어학자들은 그 섬의 마지막 능숙한 화자들이 세상을 떠나기 전에 섬의 방언을 기록했다.",
-      "ko_hl": "방언을"
+      "ko_hl": "방언"
      },
      {
       "en": "Television has caused many regional dialects to lose their distinctive features.",
       "answer": "dialects",
       "ko": "텔레비전 때문에 많은 지역 방언이 고유한 특징을 잃었다.",
-      "ko_hl": "지역 방언이"
+      "ko_hl": "지역 방언"
      },
      {
       "en": "The novelist wrote the characters' dialogue in their local dialect.",
       "answer": "dialect",
       "ko": "그 소설가는 등장인물의 대사를 그 지역 사투리로 썼다.",
-      "ko_hl": "사투리로"
+      "ko_hl": "사투리"
      },
      {
-      "en": "Whether two forms of speech are separate languages or dialects is often a political question.",
+      "en": "Whether two forms of speech are separate languages or dialects is often hard to decide.",
       "answer": "dialects",
-      "ko": "두 말이 별개의 언어인지 방언인지는 흔히 정치적인 문제이다.",
-      "ko_hl": "방언인지는"
+      "ko": "두 말이 별개의 언어인지 방언인지는 판단하기 어려운 경우가 많다.",
+      "ko_hl": "방언"
      },
      {
       "en": "Some birds even develop song dialects that differ from valley to valley.",
       "answer": "dialects",
       "ko": "어떤 새들은 골짜기마다 다른 노래 방언을 발달시키기도 한다.",
-      "ko_hl": "노래 방언을"
+      "ko_hl": "노래 방언"
      }
     ]
    }
@@ -2808,37 +2765,37 @@
       "en": "Brazil was a colony of Portugal for more than three hundred years.",
       "answer": "colony",
       "ko": "브라질은 300년 넘게 포르투갈의 식민지였다.",
-      "ko_hl": "식민지였다"
+      "ko_hl": "식민지"
      },
      {
       "en": "The thirteen British colonies in North America declared independence in 1776.",
       "answer": "colonies",
       "ko": "북아메리카의 13개 영국 식민지는 1776년에 독립을 선언했다.",
-      "ko_hl": "식민지는"
+      "ko_hl": "식민지"
      },
      {
       "en": "Many former colonies kept the legal systems introduced by their rulers.",
       "answer": "colonies",
       "ko": "많은 옛 식민지들은 통치국이 도입한 법체계를 그대로 유지했다.",
-      "ko_hl": "식민지들은"
+      "ko_hl": "식민지들"
      },
      {
       "en": "Ancient Greek cities founded colonies along the coasts of the Mediterranean.",
       "answer": "colonies",
       "ko": "고대 그리스 도시들은 지중해 연안을 따라 식민 도시를 건설했다.",
-      "ko_hl": "식민 도시를"
+      "ko_hl": "식민 도시"
      },
      {
       "en": "Raw materials from the colony were shipped to factories in Europe.",
       "answer": "colony",
       "ko": "식민지의 원자재는 유럽의 공장으로 실려 갔다.",
-      "ko_hl": "식민지의"
+      "ko_hl": "식민지"
      },
      {
       "en": "The course examines how life changed for farmers after the region became a colony.",
       "answer": "colony",
       "ko": "그 강좌는 그 지역이 식민지가 된 뒤 농민의 삶이 어떻게 변했는지 살펴본다.",
-      "ko_hl": "식민지가"
+      "ko_hl": "식민지"
      }
     ]
    },
@@ -2857,31 +2814,31 @@
       "en": "Seabirds nest in huge colonies on rocky cliffs along the coast.",
       "answer": "colonies",
       "ko": "바닷새들은 해안 절벽에 거대한 무리를 지어 둥지를 튼다.",
-      "ko_hl": "무리를"
+      "ko_hl": "무리"
      },
      {
       "en": "Scientists counted the bacterial colonies growing on each dish.",
       "answer": "colonies",
       "ko": "과학자들은 각 접시에서 자라는 세균 군체의 수를 셌다.",
-      "ko_hl": "군체의"
+      "ko_hl": "군체"
      },
      {
       "en": "Coral reefs are built by colonies of tiny animals called polyps.",
       "answer": "colonies",
       "ko": "산호초는 폴립이라 불리는 작은 동물들의 군체가 만든다.",
-      "ko_hl": "군체가"
+      "ko_hl": "군체"
      },
      {
       "en": "A disease spreading through bee colonies has worried farmers who depend on pollination.",
       "answer": "colonies",
       "ko": "벌 집단에 퍼지는 질병은 수분에 의존하는 농민들을 걱정하게 했다.",
-      "ko_hl": "벌 집단에"
+      "ko_hl": "벌 집단"
      },
      {
       "en": "The penguin colony returns to the same beach every breeding season.",
       "answer": "colony",
       "ko": "그 펭귄 무리는 번식기마다 같은 해변으로 돌아온다.",
-      "ko_hl": "펭귄 무리는"
+      "ko_hl": "펭귄 무리"
      }
     ]
    }
@@ -2900,37 +2857,37 @@
       "en": "People who recover from measles are usually immune for life.",
       "answer": "immune",
       "ko": "홍역에서 회복된 사람은 대개 평생 면역이 생긴다.",
-      "ko_hl": "면역이"
+      "ko_hl": "면역"
      },
      {
       "en": "The immune system attacks bacteria and viruses that enter the body.",
       "answer": "immune",
       "ko": "면역 체계는 몸에 들어온 세균과 바이러스를 공격한다.",
-      "ko_hl": "면역 체계는"
+      "ko_hl": "면역 체계"
      },
      {
       "en": "Lack of sleep can weaken immune responses to infection.",
       "answer": "immune",
       "ko": "수면 부족은 감염에 대한 면역 반응을 약화시킬 수 있다.",
-      "ko_hl": "면역 반응을"
+      "ko_hl": "면역 반응"
      },
      {
       "en": "Some bats appear to be immune to viruses that are deadly to other mammals.",
       "answer": "immune",
       "ko": "일부 박쥐는 다른 포유류에게 치명적인 바이러스에 면역이 있는 것으로 보인다.",
-      "ko_hl": "면역이"
+      "ko_hl": "면역"
      },
      {
       "en": "Vaccines train immune cells to recognize a specific virus.",
       "answer": "immune",
       "ko": "백신은 면역 세포가 특정 바이러스를 알아보도록 훈련시킨다.",
-      "ko_hl": "면역 세포가"
+      "ko_hl": "면역 세포"
      },
      {
       "en": "Newborns receive some immune protection from their mothers' milk.",
       "answer": "immune",
       "ko": "신생아는 모유를 통해 어느 정도 면역력을 얻는다.",
-      "ko_hl": "면역력을"
+      "ko_hl": "면역력"
      }
     ]
    },
@@ -2998,7 +2955,7 @@
       "en": "The hiking trail forms a loop, so you end up back at the parking lot.",
       "answer": "loop",
       "ko": "그 등산로는 고리 모양으로 이어져 있어서 결국 주차장으로 돌아오게 된다.",
-      "ko_hl": "고리 모양으로"
+      "ko_hl": "고리 모양"
      },
      {
       "en": "The river makes a wide loop around the old town before flowing to the sea.",
@@ -3010,7 +2967,7 @@
       "en": "Each loop of the wire coil increases the strength of the magnetic field.",
       "answer": "loop",
       "ko": "철사 코일의 감긴 고리가 하나 늘 때마다 자기장의 세기가 커진다.",
-      "ko_hl": "감긴 고리가"
+      "ko_hl": "감긴 고리"
      },
      {
       "en": "The pilot flew the small plane in a loop above the crowd.",
@@ -3022,7 +2979,7 @@
       "en": "Students used a loop of string to measure the distance around the tree.",
       "answer": "loop",
       "ko": "학생들은 끈으로 만든 고리를 이용해 나무 둘레를 쟀다.",
-      "ko_hl": "고리를"
+      "ko_hl": "고리"
      }
     ]
    },
@@ -3035,13 +2992,13 @@
       "en": "Melting ice creates a feedback loop that speeds up global warming.",
       "answer": "loop",
       "ko": "얼음이 녹으면 지구 온난화를 가속하는 되먹임 순환이 생긴다.",
-      "ko_hl": "순환이"
+      "ko_hl": "순환"
      },
      {
       "en": "The program runs a loop that checks the sensor every second.",
       "answer": "loop",
       "ko": "그 프로그램은 매초 센서를 확인하는 루프를 실행한다.",
-      "ko_hl": "루프를"
+      "ko_hl": "루프"
      },
      {
       "en": "The museum plays a short film on a continuous loop in the lobby.",
@@ -3053,19 +3010,19 @@
       "en": "Anxiety can trap people in a loop of negative thoughts.",
       "answer": "loop",
       "ko": "불안은 사람들을 부정적인 생각의 굴레에 가둘 수 있다.",
-      "ko_hl": "굴레에"
+      "ko_hl": "굴레"
      },
      {
       "en": "A coding error caused the software to get stuck in an endless loop.",
       "answer": "loop",
       "ko": "코딩 오류 때문에 그 소프트웨어가 무한 반복에 빠졌다.",
-      "ko_hl": "무한 반복에"
+      "ko_hl": "무한 반복"
      },
      {
       "en": "Musicians often record a short loop of rhythm and build a song on top of it.",
       "answer": "loop",
       "ko": "음악가들은 흔히 짧은 리듬 반복 구간을 녹음해 그 위에 곡을 쌓아 올린다.",
-      "ko_hl": "반복 구간을"
+      "ko_hl": "반복 구간"
      }
     ]
    }
@@ -3084,37 +3041,37 @@
       "en": "Students usually begin studying algebra in middle school.",
       "answer": "algebra",
       "ko": "학생들은 보통 중학교에서 대수학을 배우기 시작한다.",
-      "ko_hl": "대수학을"
+      "ko_hl": "대수학"
      },
      {
-      "en": "The word \"algebra\" comes from the title of a ninth-century Arabic book.",
+      "en": "Much of early algebra was developed by scholars in ninth-century Baghdad.",
       "answer": "algebra",
-      "ko": "\"algebra\"라는 단어는 9세기 아랍어 책의 제목에서 유래했다.",
-      "ko_hl": "\"algebra\"라는 단어는"
+      "ko": "초기 대수학의 상당 부분은 9세기 바그다드의 학자들이 발전시켰다.",
+      "ko_hl": "대수학"
      },
      {
       "en": "Basic algebra lets you solve for an unknown number in an equation.",
       "answer": "algebra",
       "ko": "기초 대수를 알면 방정식에서 미지수를 구할 수 있다.",
-      "ko_hl": "기초 대수를"
+      "ko_hl": "기초 대수"
      },
      {
       "en": "Linear algebra is essential for computer graphics and machine learning.",
       "answer": "algebra",
       "ko": "선형 대수학은 컴퓨터 그래픽과 기계 학습에 필수적이다.",
-      "ko_hl": "선형 대수학은"
+      "ko_hl": "선형 대수학"
      },
      {
       "en": "Many adults say they never used algebra after leaving school.",
       "answer": "algebra",
       "ko": "많은 어른은 학교를 졸업한 뒤 대수를 써 본 적이 한 번도 없다고 말한다.",
-      "ko_hl": "대수를"
+      "ko_hl": "대수"
      },
      {
       "en": "The tutor helped him understand algebra by connecting equations to everyday shopping problems.",
       "answer": "algebra",
       "ko": "개인 교사는 방정식을 일상적인 쇼핑 문제와 연결해 그가 대수를 이해하도록 도왔다.",
-      "ko_hl": "대수를"
+      "ko_hl": "대수"
      }
     ]
    }
