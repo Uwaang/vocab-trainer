@@ -862,5 +862,293 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "contradiction",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "inconsistency",
+    "ko": "모순, 상충",
+    "gloss": "a situation in which two statements, facts, or ideas cannot both be true",
+    "examples": [
+     {
+      "en": "There is an obvious contradiction between the witness's two accounts of the accident.",
+      "answer": "contradiction",
+      "ko": "그 사고에 대한 목격자의 두 진술 사이에는 명백한 모순이 있다.",
+      "ko_hl": "모순이"
+     },
+     {
+      "en": "The new fossil data stood in direct contradiction to the accepted timeline of bird evolution.",
+      "answer": "contradiction",
+      "ko": "새로운 화석 자료는 기존에 받아들여진 조류 진화 연대표와 정면으로 상충했다.",
+      "ko_hl": "상충했다"
+     },
+     {
+      "en": "Philosophers have long debated the apparent contradiction between free will and determinism.",
+      "answer": "contradiction",
+      "ko": "철학자들은 자유 의지와 결정론 사이의 겉보기 모순에 대해 오랫동안 논쟁해 왔다.",
+      "ko_hl": "모순에"
+     },
+     {
+      "en": "The essay contains several contradictions, so the argument is hard to follow.",
+      "answer": "contradictions",
+      "ko": "그 에세이에는 여러 모순이 있어서 논지를 따라가기 어렵다.",
+      "ko_hl": "모순이"
+     },
+     {
+      "en": "It seems like a contradiction that some deserts receive heavy snow in winter.",
+      "answer": "contradiction",
+      "ko": "어떤 사막에 겨울철 폭설이 내린다는 것은 모순처럼 보인다.",
+      "ko_hl": "모순처럼"
+     },
+     {
+      "en": "In logic, deriving a contradiction from an assumption proves that the assumption is false.",
+      "answer": "contradiction",
+      "ko": "논리학에서 어떤 가정으로부터 모순을 이끌어 내면 그 가정이 거짓임이 증명된다.",
+      "ko_hl": "모순을"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "scatter",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "spread-around",
+    "ko": "흩뿌리다, 흩어지다",
+    "gloss": "to throw or spread things over an area, or to move apart in different directions",
+    "examples": [
+     {
+      "en": "Wind scatters the seeds of dandelions over long distances.",
+      "answer": "scatters",
+      "ko": "바람은 민들레 씨앗을 먼 거리까지 흩뿌린다.",
+      "ko_hl": "흩뿌린다"
+     },
+     {
+      "en": "When the hawk appeared, the flock of pigeons scattered in all directions.",
+      "answer": "scattered",
+      "ko": "매가 나타나자 비둘기 떼가 사방으로 흩어졌다.",
+      "ko_hl": "흩어졌다"
+     },
+     {
+      "en": "Archaeologists found pottery fragments scattered across the floor of the ancient house.",
+      "answer": "scattered",
+      "ko": "고고학자들은 고대 가옥의 바닥 곳곳에 흩어져 있는 도자기 파편을 발견했다.",
+      "ko_hl": "흩어져"
+     },
+     {
+      "en": "The family scattered over several countries after the war ended.",
+      "answer": "scattered",
+      "ko": "전쟁이 끝난 뒤 그 가족은 여러 나라로 뿔뿔이 흩어졌다.",
+      "ko_hl": "뿔뿔이 흩어졌다"
+     },
+     {
+      "en": "Farmers once scattered grain by hand across freshly plowed fields.",
+      "answer": "scattered",
+      "ko": "농부들은 한때 갓 갈아 놓은 밭에 손으로 곡식 씨를 흩뿌렸다.",
+      "ko_hl": "흩뿌렸다"
+     },
+     {
+      "en": "Books and papers were scattered all over my roommate's desk.",
+      "answer": "scattered",
+      "ko": "룸메이트의 책상 위에는 책과 서류가 온통 흩어져 있었다.",
+      "ko_hl": "흩어져"
+     }
+    ]
+   },
+   {
+    "key": "deflect-light",
+    "ko": "(빛·입자를) 산란시키다",
+    "gloss": "to make light or other waves or particles change direction in many ways",
+    "examples": [
+     {
+      "en": "Tiny particles in the atmosphere scatter blue light more than red light, making the sky blue.",
+      "answer": "scatter",
+      "ko": "대기 중의 작은 입자들이 붉은빛보다 푸른빛을 더 많이 산란시켜 하늘이 파랗게 보인다.",
+      "ko_hl": "산란시켜"
+     },
+     {
+      "en": "Fog scatters the beams of car headlights, which reduces how far drivers can see.",
+      "answer": "scatters",
+      "ko": "안개는 자동차 전조등 불빛을 산란시켜 운전자의 가시거리를 줄인다.",
+      "ko_hl": "산란시켜"
+     },
+     {
+      "en": "Physicists fired particles at gold foil and measured how they were scattered by atomic nuclei.",
+      "answer": "scattered",
+      "ko": "물리학자들은 금박에 입자를 쏘아 그것들이 원자핵에 의해 어떻게 산란되는지 측정했다.",
+      "ko_hl": "산란되는지"
+     },
+     {
+      "en": "Clouds look white because their water droplets scatter all colors of light equally.",
+      "answer": "scatter",
+      "ko": "구름이 하얗게 보이는 것은 물방울이 모든 색의 빛을 고르게 산란시키기 때문이다.",
+      "ko_hl": "산란시키기"
+     },
+     {
+      "en": "Rough surfaces scatter sound waves, so concert halls often have textured walls.",
+      "answer": "scatter",
+      "ko": "거친 표면은 음파를 산란시키기 때문에 콘서트홀에는 흔히 요철이 있는 벽이 있다.",
+      "ko_hl": "산란시키기"
+     },
+     {
+      "en": "At sunset, light travels through more air, and most blue light is scattered away.",
+      "answer": "scattered",
+      "ko": "해 질 녘에는 빛이 더 많은 공기를 통과하면서 푸른빛 대부분이 산란되어 사라진다.",
+      "ko_hl": "산란되어"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "problematic",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "difficult",
+    "ko": "문제가 있는, 문제가 많은",
+    "gloss": "causing difficulties or likely to cause problems",
+    "examples": [
+     {
+      "en": "Relying on a single source of water could become problematic during a long drought.",
+      "answer": "problematic",
+      "ko": "단일 수원에 의존하는 것은 긴 가뭄 동안 문제가 될 수 있다.",
+      "ko_hl": "문제가 될"
+     },
+     {
+      "en": "The study's small sample makes its conclusions somewhat problematic.",
+      "answer": "problematic",
+      "ko": "그 연구는 표본이 작아서 결론에 다소 문제가 있다.",
+      "ko_hl": "문제가 있다"
+     },
+     {
+      "en": "Invasive plants are especially problematic in island ecosystems with few natural predators.",
+      "answer": "problematic",
+      "ko": "침입 식물은 천적이 거의 없는 섬 생태계에서 특히 골칫거리다.",
+      "ko_hl": "골칫거리다"
+     },
+     {
+      "en": "Translating poetry is problematic because rhythm and wordplay rarely survive the process.",
+      "answer": "problematic",
+      "ko": "시를 번역하는 일은 운율과 말장난이 그 과정에서 거의 살아남지 못하기 때문에 까다롭다.",
+      "ko_hl": "까다롭다"
+     },
+     {
+      "en": "Scheduling a group meeting proved problematic since everyone had different classes.",
+      "answer": "problematic",
+      "ko": "모두 수업 시간이 달라서 조별 모임 일정을 잡는 것이 어려운 문제로 드러났다.",
+      "ko_hl": "어려운 문제로"
+     },
+     {
+      "en": "Historians consider the old map problematic because it exaggerates the size of certain regions.",
+      "answer": "problematic",
+      "ko": "역사학자들은 그 옛 지도가 특정 지역의 크기를 과장하기 때문에 문제가 많다고 본다.",
+      "ko_hl": "문제가 많다고"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "correction",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "fix",
+    "ko": "수정, 정정, 교정",
+    "gloss": "a change that makes something right or more accurate",
+    "examples": [
+     {
+      "en": "The newspaper printed a correction after misreporting the date of the concert.",
+      "answer": "correction",
+      "ko": "그 신문은 음악회 날짜를 잘못 보도한 뒤 정정 기사를 실었다.",
+      "ko_hl": "정정"
+     },
+     {
+      "en": "My essay came back covered in the professor's corrections.",
+      "answer": "corrections",
+      "ko": "내 에세이는 교수의 수정 표시로 뒤덮인 채 돌아왔다.",
+      "ko_hl": "수정"
+     },
+     {
+      "en": "Glasses provide simple correction for people who cannot see distant objects clearly.",
+      "answer": "correction",
+      "ko": "안경은 먼 물체를 또렷이 보지 못하는 사람들에게 간단한 교정 수단이 된다.",
+      "ko_hl": "교정"
+     },
+     {
+      "en": "Ship navigators made small course corrections to account for ocean currents.",
+      "answer": "corrections",
+      "ko": "선박 항해사들은 해류를 고려해 항로를 조금씩 수정했다.",
+      "ko_hl": "수정했다"
+     },
+     {
+      "en": "The researchers applied a statistical correction to account for differences in age.",
+      "answer": "correction",
+      "ko": "연구자들은 나이 차이를 고려하기 위해 통계적 보정을 적용했다.",
+      "ko_hl": "보정을"
+     },
+     {
+      "en": "After the correction of a single typo, the computer program ran without errors.",
+      "answer": "correction",
+      "ko": "오타 하나를 바로잡자 그 컴퓨터 프로그램은 오류 없이 실행되었다.",
+      "ko_hl": "바로잡자"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "linguistics",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "study-language",
+    "ko": "언어학",
+    "gloss": "the scientific study of language and its structure",
+    "examples": [
+     {
+      "en": "She majored in linguistics because she was fascinated by how children learn to speak.",
+      "answer": "linguistics",
+      "ko": "그녀는 아이들이 말을 배우는 방식에 매료되어 언어학을 전공했다.",
+      "ko_hl": "언어학을"
+     },
+     {
+      "en": "Historical linguistics traces how words and sounds change over centuries.",
+      "answer": "linguistics",
+      "ko": "역사 언어학은 단어와 소리가 수 세기에 걸쳐 어떻게 변하는지 추적한다.",
+      "ko_hl": "언어학은"
+     },
+     {
+      "en": "The introductory linguistics course covers sounds, grammar, and meaning.",
+      "answer": "linguistics",
+      "ko": "언어학 입문 강좌는 소리, 문법, 의미를 다룬다.",
+      "ko_hl": "언어학"
+     },
+     {
+      "en": "Advances in linguistics have helped engineers improve speech recognition software.",
+      "answer": "linguistics",
+      "ko": "언어학의 발전은 기술자들이 음성 인식 소프트웨어를 개선하는 데 도움을 주었다.",
+      "ko_hl": "언어학의"
+     },
+     {
+      "en": "Field linguistics involves recording speakers of languages that have never been written down.",
+      "answer": "linguistics",
+      "ko": "현장 언어학은 한 번도 문자로 기록된 적 없는 언어의 화자들을 녹음하는 일을 포함한다.",
+      "ko_hl": "언어학은"
+     },
+     {
+      "en": "Researchers in linguistics compare languages to find features that all human languages share.",
+      "answer": "linguistics",
+      "ko": "언어학 연구자들은 모든 인간 언어가 공유하는 특징을 찾기 위해 언어들을 비교한다.",
+      "ko_hl": "언어학"
+     }
+    ]
+   }
+  ]
  }
 ]

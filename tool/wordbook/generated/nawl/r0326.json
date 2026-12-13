@@ -703,5 +703,796 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "tense",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "anxious",
+        "ko": "긴장한, 긴박한",
+        "gloss": "nervous and unable to relax, or causing nervousness",
+        "examples": [
+          {
+            "en": "The room grew tense as the committee began announcing the scholarship winners.",
+            "answer": "tense",
+            "ko": "위원회가 장학금 수혜자를 발표하기 시작하자 방 안이 긴장감에 휩싸였다.",
+            "ko_hl": "긴장감에"
+          },
+          {
+            "en": "She felt tense before her first presentation in front of the whole department.",
+            "answer": "tense",
+            "ko": "그녀는 학과 전체 앞에서 하는 첫 발표를 앞두고 긴장했다.",
+            "ko_hl": "긴장했다"
+          },
+          {
+            "en": "The final minutes of the match were the most tense of the entire season.",
+            "answer": "tense",
+            "ko": "그 경기의 마지막 몇 분은 시즌 전체에서 가장 긴박했다.",
+            "ko_hl": "긴박했다"
+          },
+          {
+            "en": "Relations between the two neighboring farmers remained tense after the dispute over water.",
+            "answer": "tense",
+            "ko": "물을 둘러싼 분쟁 이후 이웃한 두 농부의 관계는 계속 팽팽했다.",
+            "ko_hl": "팽팽했다"
+          },
+          {
+            "en": "The novel builds a tense atmosphere as the storm traps the travelers in the inn.",
+            "answer": "tense",
+            "ko": "그 소설은 폭풍이 여행자들을 여관에 가두면서 긴장된 분위기를 쌓아 간다.",
+            "ko_hl": "긴장된"
+          },
+          {
+            "en": "Waiting for the test results made the whole family tense and irritable.",
+            "answer": "tense",
+            "ko": "검사 결과를 기다리느라 온 가족이 초조하고 예민해졌다.",
+            "ko_hl": "초조하고"
+          }
+        ]
+      },
+      {
+        "key": "tight",
+        "ko": "(근육이) 경직된, 팽팽한",
+        "gloss": "stretched tight; not relaxed",
+        "examples": [
+          {
+            "en": "Sitting at a desk all day can leave your shoulder muscles tense and sore.",
+            "answer": "tense",
+            "ko": "하루 종일 책상에 앉아 있으면 어깨 근육이 뭉치고 아플 수 있다.",
+            "ko_hl": "뭉치고"
+          },
+          {
+            "en": "The physical therapist noticed that the patient's neck was extremely tense.",
+            "answer": "tense",
+            "ko": "물리 치료사는 환자의 목이 극도로 경직되어 있음을 알아차렸다.",
+            "ko_hl": "경직되어"
+          },
+          {
+            "en": "A cat's body becomes tense just before it pounces on its prey.",
+            "answer": "tense",
+            "ko": "고양이의 몸은 먹잇감에 달려들기 직전에 팽팽하게 긴장한다.",
+            "ko_hl": "팽팽하게"
+          },
+          {
+            "en": "Deep breathing helps relax tense muscles before sleep.",
+            "answer": "tense",
+            "ko": "심호흡은 잠들기 전 경직된 근육을 이완하는 데 도움이 된다.",
+            "ko_hl": "경직된"
+          },
+          {
+            "en": "His jaw was tense, and he clenched his teeth without realizing it.",
+            "answer": "tense",
+            "ko": "그의 턱은 굳어 있었고 그는 자신도 모르게 이를 악물었다.",
+            "ko_hl": "굳어"
+          },
+          {
+            "en": "Violinists learn to keep their bow arm loose rather than tense.",
+            "answer": "tense",
+            "ko": "바이올린 연주자는 활을 잡은 팔을 굳게 하지 않고 느슨하게 유지하는 법을 배운다.",
+            "ko_hl": "굳게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "transcription",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "written-copy",
+        "ko": "녹취, 필사, 받아쓰기",
+        "gloss": "the act of writing down spoken words, or the written text produced",
+        "examples": [
+          {
+            "en": "The researcher hired an assistant to help with the transcription of fifty interviews.",
+            "answer": "transcription",
+            "ko": "그 연구자는 인터뷰 50건의 녹취를 도울 조수를 고용했다.",
+            "ko_hl": "녹취를"
+          },
+          {
+            "en": "A full transcription of the lecture is posted online for students with hearing loss.",
+            "answer": "transcription",
+            "ko": "청각 장애가 있는 학생을 위해 강의의 전체 녹취록이 온라인에 게시된다.",
+            "ko_hl": "녹취록이"
+          },
+          {
+            "en": "Medieval monks spent years on the careful transcription of ancient manuscripts.",
+            "answer": "transcription",
+            "ko": "중세 수도사들은 고대 필사본을 정성껏 옮겨 적는 데 수년을 보냈다.",
+            "ko_hl": "옮겨 적는"
+          },
+          {
+            "en": "Automatic transcription software still struggles with strong regional accents.",
+            "answer": "transcription",
+            "ko": "자동 받아쓰기 소프트웨어는 여전히 강한 지역 억양에 어려움을 겪는다.",
+            "ko_hl": "받아쓰기"
+          },
+          {
+            "en": "Linguists use phonetic transcription to record exactly how a word is pronounced.",
+            "answer": "transcription",
+            "ko": "언어학자들은 단어가 정확히 어떻게 발음되는지 기록하기 위해 음성 전사를 사용한다.",
+            "ko_hl": "전사를"
+          },
+          {
+            "en": "The archive compared the original letter with an early transcription and found several errors.",
+            "answer": "transcription",
+            "ko": "기록 보관소는 원본 편지를 초기 필사본과 비교해 몇 가지 오류를 발견했다.",
+            "ko_hl": "필사본과"
+          }
+        ]
+      },
+      {
+        "key": "gene-copying",
+        "ko": "(유전자) 전사",
+        "gloss": "the process by which a cell copies genetic information from DNA into RNA",
+        "examples": [
+          {
+            "en": "Transcription is the first step in turning the information in a gene into a protein.",
+            "answer": "Transcription",
+            "ko": "전사는 유전자의 정보를 단백질로 바꾸는 첫 단계이다.",
+            "ko_hl": "전사는"
+          },
+          {
+            "en": "During transcription, an enzyme reads one strand of DNA and builds a matching RNA molecule.",
+            "answer": "transcription",
+            "ko": "전사 과정에서 한 효소가 DNA의 한 가닥을 읽고 그에 맞는 RNA 분자를 만든다.",
+            "ko_hl": "전사"
+          },
+          {
+            "en": "Some hormones work by switching on the transcription of specific genes.",
+            "answer": "transcription",
+            "ko": "어떤 호르몬은 특정 유전자의 전사를 활성화함으로써 작용한다.",
+            "ko_hl": "전사를"
+          },
+          {
+            "en": "In bacteria, transcription and protein building can happen at the same time.",
+            "answer": "transcription",
+            "ko": "세균에서는 전사와 단백질 합성이 동시에 일어날 수 있다.",
+            "ko_hl": "전사와"
+          },
+          {
+            "en": "Errors in transcription can produce faulty RNA that the cell then destroys.",
+            "answer": "transcription",
+            "ko": "전사 과정의 오류는 결함 있는 RNA를 만들 수 있고, 세포는 그것을 파괴한다.",
+            "ko_hl": "전사"
+          },
+          {
+            "en": "Temperature changes can affect the rate of transcription in plant cells.",
+            "answer": "transcription",
+            "ko": "온도 변화는 식물 세포의 전사 속도에 영향을 줄 수 있다.",
+            "ko_hl": "전사"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "locally",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "nearby",
+        "ko": "지역적으로, 현지에서, 근처에서",
+        "gloss": "in or from the particular area being talked about",
+        "examples": [
+          {
+            "en": "The restaurant serves only vegetables that are grown locally.",
+            "answer": "locally",
+            "ko": "그 식당은 현지에서 재배된 채소만 제공한다.",
+            "ko_hl": "현지에서"
+          },
+          {
+            "en": "Most students in the program find part-time work locally.",
+            "answer": "locally",
+            "ko": "그 프로그램의 학생 대부분은 근처에서 시간제 일자리를 구한다.",
+            "ko_hl": "근처에서"
+          },
+          {
+            "en": "The plant is common locally but rare in the rest of the country.",
+            "answer": "locally",
+            "ko": "그 식물은 이 지역에서는 흔하지만 나라의 다른 곳에서는 드물다.",
+            "ko_hl": "이 지역에서는"
+          },
+          {
+            "en": "Early pottery in the region was made from clay dug locally.",
+            "answer": "locally",
+            "ko": "그 지역의 초기 도자기는 현지에서 파낸 점토로 만들어졌다.",
+            "ko_hl": "현지에서"
+          },
+          {
+            "en": "Decisions about school calendars are often made locally rather than by the national government.",
+            "answer": "locally",
+            "ko": "학사 일정에 관한 결정은 흔히 중앙 정부가 아니라 지역 차원에서 내려진다.",
+            "ko_hl": "지역 차원에서"
+          },
+          {
+            "en": "Heavy rain caused flooding locally, though the wider region stayed dry.",
+            "answer": "locally",
+            "ko": "넓은 지역은 건조했지만 폭우로 국지적으로 홍수가 났다.",
+            "ko_hl": "국지적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nutrient",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "nourishment",
+        "ko": "영양소, 영양분",
+        "gloss": "a substance that living things need in order to live and grow",
+        "examples": [
+          {
+            "en": "Plants absorb nutrients such as nitrogen and phosphorus from the soil.",
+            "answer": "nutrients",
+            "ko": "식물은 흙에서 질소와 인 같은 영양소를 흡수한다.",
+            "ko_hl": "영양소를"
+          },
+          {
+            "en": "Boiling vegetables for too long can destroy some of their nutrients.",
+            "answer": "nutrients",
+            "ko": "채소를 너무 오래 삶으면 일부 영양소가 파괴될 수 있다.",
+            "ko_hl": "영양소가"
+          },
+          {
+            "en": "Runoff carrying excess nutrients can cause algae to grow rapidly in lakes.",
+            "answer": "nutrients",
+            "ko": "과잉 영양분을 실은 유출수는 호수에서 조류가 급격히 번성하게 할 수 있다.",
+            "ko_hl": "영양분을"
+          },
+          {
+            "en": "Breast milk provides almost every nutrient a newborn baby needs.",
+            "answer": "nutrient",
+            "ko": "모유는 신생아에게 필요한 거의 모든 영양소를 제공한다.",
+            "ko_hl": "영양소를"
+          },
+          {
+            "en": "Deep ocean currents bring nutrient-rich water up toward the surface.",
+            "answer": "nutrient",
+            "ko": "심층 해류는 영양분이 풍부한 물을 해수면 쪽으로 끌어올린다.",
+            "ko_hl": "영양분이"
+          },
+          {
+            "en": "Fungi help trees by passing nutrients through a network of fine threads underground.",
+            "answer": "nutrients",
+            "ko": "균류는 땅속 가는 실 같은 연결망을 통해 영양분을 전달하여 나무를 돕는다.",
+            "ko_hl": "영양분을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "reinforce",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "strengthen-idea",
+        "ko": "(생각·행동을) 강화하다, 뒷받침하다",
+        "gloss": "to make an idea, feeling, or behavior stronger",
+        "examples": [
+          {
+            "en": "The new findings reinforce the theory that the climate changed suddenly.",
+            "answer": "reinforce",
+            "ko": "새로운 발견은 기후가 갑자기 변했다는 이론을 뒷받침한다.",
+            "ko_hl": "뒷받침한다"
+          },
+          {
+            "en": "Praise can reinforce good study habits in young learners.",
+            "answer": "reinforce",
+            "ko": "칭찬은 어린 학습자의 좋은 공부 습관을 강화할 수 있다.",
+            "ko_hl": "강화할"
+          },
+          {
+            "en": "Advertising often reinforces stereotypes about gender roles.",
+            "answer": "reinforces",
+            "ko": "광고는 흔히 성 역할에 관한 고정관념을 강화한다.",
+            "ko_hl": "강화한다"
+          },
+          {
+            "en": "The weekly quizzes are designed to reinforce what students learned in class.",
+            "answer": "reinforce",
+            "ko": "주간 퀴즈는 학생들이 수업에서 배운 것을 다지도록 고안되었다.",
+            "ko_hl": "다지도록"
+          },
+          {
+            "en": "Her success in the competition reinforced her belief that hard work pays off.",
+            "answer": "reinforced",
+            "ko": "대회에서의 성공은 노력이 보답받는다는 그녀의 믿음을 굳혀 주었다.",
+            "ko_hl": "굳혀"
+          },
+          {
+            "en": "In the experiment, rats were reinforced with food each time they pressed the lever.",
+            "answer": "reinforced",
+            "ko": "실험에서 쥐들은 레버를 누를 때마다 먹이로 강화를 받았다.",
+            "ko_hl": "강화를 받았다"
+          }
+        ]
+      },
+      {
+        "key": "strengthen-physically",
+        "ko": "(구조물을) 보강하다",
+        "gloss": "to make a structure or material stronger by adding something",
+        "examples": [
+          {
+            "en": "Engineers reinforced the old bridge with steel beams.",
+            "answer": "reinforced",
+            "ko": "기술자들은 낡은 다리를 강철 들보로 보강했다.",
+            "ko_hl": "보강했다"
+          },
+          {
+            "en": "Concrete is often reinforced with steel bars so that it does not crack.",
+            "answer": "reinforced",
+            "ko": "콘크리트는 금이 가지 않도록 흔히 철근으로 보강된다.",
+            "ko_hl": "보강된다"
+          },
+          {
+            "en": "Medieval builders reinforced castle walls with thick stone buttresses.",
+            "answer": "reinforced",
+            "ko": "중세 건축가들은 두꺼운 돌 버팀벽으로 성벽을 보강했다.",
+            "ko_hl": "보강했다"
+          },
+          {
+            "en": "Hikers reinforced the knees of their trousers with extra patches of fabric.",
+            "answer": "reinforced",
+            "ko": "등산객들은 천 조각을 덧대어 바지 무릎을 보강했다.",
+            "ko_hl": "보강했다"
+          },
+          {
+            "en": "The city plans to reinforce older schools against earthquakes.",
+            "answer": "reinforce",
+            "ko": "시는 오래된 학교 건물을 지진에 대비해 보강할 계획이다.",
+            "ko_hl": "보강할"
+          },
+          {
+            "en": "Some birds reinforce their nests with mud to keep them from falling apart.",
+            "answer": "reinforce",
+            "ko": "어떤 새들은 둥지가 무너지지 않도록 진흙으로 보강한다.",
+            "ko_hl": "보강한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "statistically",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "by-statistics",
+        "ko": "통계적으로",
+        "gloss": "in a way that relates to or is shown by statistics",
+        "examples": [
+          {
+            "en": "The difference between the two groups was not statistically significant.",
+            "answer": "statistically",
+            "ko": "두 집단 간의 차이는 통계적으로 유의하지 않았다.",
+            "ko_hl": "통계적으로"
+          },
+          {
+            "en": "Statistically, flying is far safer than traveling the same distance by car.",
+            "answer": "Statistically",
+            "ko": "통계적으로 비행기 여행은 같은 거리를 자동차로 가는 것보다 훨씬 안전하다.",
+            "ko_hl": "통계적으로"
+          },
+          {
+            "en": "The researchers analyzed the survey results statistically to find patterns.",
+            "answer": "statistically",
+            "ko": "연구자들은 패턴을 찾기 위해 설문 결과를 통계적으로 분석했다.",
+            "ko_hl": "통계적으로"
+          },
+          {
+            "en": "Statistically speaking, most lottery players lose more money than they win.",
+            "answer": "Statistically",
+            "ko": "통계적으로 말하면 대부분의 복권 구매자는 따는 돈보다 잃는 돈이 더 많다.",
+            "ko_hl": "통계적으로"
+          },
+          {
+            "en": "A statistically small sample may give misleading results.",
+            "answer": "statistically",
+            "ko": "통계적으로 작은 표본은 오해를 부르는 결과를 낼 수 있다.",
+            "ko_hl": "통계적으로"
+          },
+          {
+            "en": "The link between sleep and grades was statistically strong in the student data.",
+            "answer": "statistically",
+            "ko": "학생 자료에서 수면과 성적 사이의 연관성은 통계적으로 강했다.",
+            "ko_hl": "통계적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "simulate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "model",
+        "ko": "(컴퓨터 등으로) 모의 실험하다, 시뮬레이션하다",
+        "gloss": "to create a model of a real situation, often on a computer, in order to study it",
+        "examples": [
+          {
+            "en": "Scientists use computers to simulate how galaxies form over billions of years.",
+            "answer": "simulate",
+            "ko": "과학자들은 은하가 수십억 년에 걸쳐 어떻게 형성되는지 시뮬레이션하기 위해 컴퓨터를 사용한다.",
+            "ko_hl": "시뮬레이션하기"
+          },
+          {
+            "en": "The model simulates the spread of a disease through a crowded city.",
+            "answer": "simulates",
+            "ko": "그 모델은 붐비는 도시에서 질병이 퍼지는 과정을 모의 실험한다.",
+            "ko_hl": "모의 실험한다"
+          },
+          {
+            "en": "Engineers simulated an earthquake to test the design of the tower.",
+            "answer": "simulated",
+            "ko": "기술자들은 탑의 설계를 시험하기 위해 지진을 모의로 재현했다.",
+            "ko_hl": "모의로 재현했다"
+          },
+          {
+            "en": "Pilots train in machines that simulate emergencies they may face in the air.",
+            "answer": "simulate",
+            "ko": "조종사들은 공중에서 마주칠 수 있는 비상 상황을 모의로 구현하는 기계에서 훈련한다.",
+            "ko_hl": "모의로 구현하는"
+          },
+          {
+            "en": "The class simulated a stock market to learn how prices respond to news.",
+            "answer": "simulated",
+            "ko": "그 수업에서는 가격이 뉴스에 어떻게 반응하는지 배우기 위해 주식 시장을 모의로 운영했다.",
+            "ko_hl": "모의로 운영했다"
+          },
+          {
+            "en": "Climate researchers simulate future rainfall under different levels of warming.",
+            "answer": "simulate",
+            "ko": "기후 연구자들은 온난화 수준별로 미래 강수량을 시뮬레이션한다.",
+            "ko_hl": "시뮬레이션한다"
+          }
+        ]
+      },
+      {
+        "key": "imitate",
+        "ko": "흉내 내다, 가장하다",
+        "gloss": "to produce something that looks or feels like something else",
+        "examples": [
+          {
+            "en": "The camera's software can simulate the look of old film photographs.",
+            "answer": "simulate",
+            "ko": "그 카메라의 소프트웨어는 옛날 필름 사진의 느낌을 흉내 낼 수 있다.",
+            "ko_hl": "흉내 낼"
+          },
+          {
+            "en": "Some harmless flies simulate the stripes of wasps to scare away birds.",
+            "answer": "simulate",
+            "ko": "해롭지 않은 어떤 파리들은 새를 쫓기 위해 말벌의 줄무늬를 흉내 낸다.",
+            "ko_hl": "흉내 낸다"
+          },
+          {
+            "en": "The stage designers used blue lights to simulate moonlight.",
+            "answer": "simulate",
+            "ko": "무대 디자이너들은 달빛을 흉내 내려고 파란 조명을 사용했다.",
+            "ko_hl": "흉내 내려고"
+          },
+          {
+            "en": "The opossum simulates death when a predator attacks it.",
+            "answer": "simulates",
+            "ko": "주머니쥐는 포식자가 공격하면 죽은 척한다.",
+            "ko_hl": "죽은 척한다"
+          },
+          {
+            "en": "The fabric is designed to simulate the texture of real leather.",
+            "answer": "simulate",
+            "ko": "그 직물은 진짜 가죽의 질감을 모방하도록 만들어졌다.",
+            "ko_hl": "모방하도록"
+          },
+          {
+            "en": "He simulated interest in the conversation, though he was clearly bored.",
+            "answer": "simulated",
+            "ko": "그는 분명히 지루했지만 대화에 관심 있는 척했다.",
+            "ko_hl": "관심 있는 척했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dense",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "tightly-packed",
+        "ko": "밀집한, 빽빽한, 짙은",
+        "gloss": "having many people or things close together",
+        "examples": [
+          {
+            "en": "The hikers struggled through dense forest for several hours.",
+            "answer": "dense",
+            "ko": "등산객들은 몇 시간 동안 빽빽한 숲을 힘겹게 헤쳐 나갔다.",
+            "ko_hl": "빽빽한"
+          },
+          {
+            "en": "Tokyo's central districts are among the most dense urban areas in the world.",
+            "answer": "dense",
+            "ko": "도쿄의 중심 지역은 세계에서 가장 인구가 밀집한 도시 지역에 속한다.",
+            "ko_hl": "밀집한"
+          },
+          {
+            "en": "Dense fog delayed all morning flights at the airport.",
+            "answer": "Dense",
+            "ko": "짙은 안개로 공항의 오전 항공편이 모두 지연되었다.",
+            "ko_hl": "짙은"
+          },
+          {
+            "en": "The coral reef supports a dense population of small fish.",
+            "answer": "dense",
+            "ko": "그 산호초에는 작은 물고기들이 밀집해 산다.",
+            "ko_hl": "밀집해"
+          },
+          {
+            "en": "Bamboo grows in dense clusters that block sunlight from reaching the ground.",
+            "answer": "dense",
+            "ko": "대나무는 햇빛이 땅에 닿지 못하게 막는 빽빽한 무리를 이루며 자란다.",
+            "ko_hl": "빽빽한"
+          },
+          {
+            "en": "A dense crowd gathered in the square to watch the fireworks.",
+            "answer": "dense",
+            "ko": "불꽃놀이를 보려고 빽빽한 인파가 광장에 모였다.",
+            "ko_hl": "빽빽한"
+          }
+        ]
+      },
+      {
+        "key": "heavy-for-size",
+        "ko": "밀도가 높은",
+        "gloss": "having a lot of mass in relation to its size",
+        "examples": [
+          {
+            "en": "Lead is so dense that a small block is surprisingly heavy.",
+            "answer": "dense",
+            "ko": "납은 밀도가 매우 높아서 작은 덩어리도 놀랄 만큼 무겁다.",
+            "ko_hl": "밀도가 매우 높아서"
+          },
+          {
+            "en": "Ice floats because it is less dense than liquid water.",
+            "answer": "dense",
+            "ko": "얼음은 액체 상태의 물보다 밀도가 낮기 때문에 뜬다.",
+            "ko_hl": "밀도가 낮기"
+          },
+          {
+            "en": "Earth's core is made of dense metals such as iron and nickel.",
+            "answer": "dense",
+            "ko": "지구의 핵은 철과 니켈 같은 밀도 높은 금속으로 이루어져 있다.",
+            "ko_hl": "밀도 높은"
+          },
+          {
+            "en": "Cold, salty water is dense and sinks toward the ocean floor.",
+            "answer": "dense",
+            "ko": "차갑고 짠 물은 밀도가 높아 해저 쪽으로 가라앉는다.",
+            "ko_hl": "밀도가 높아"
+          },
+          {
+            "en": "A neutron star is so dense that a teaspoon of it would weigh billions of tons.",
+            "answer": "dense",
+            "ko": "중성자별은 밀도가 너무 높아서 한 찻숟가락이 수십억 톤에 이를 것이다.",
+            "ko_hl": "밀도가 너무 높아서"
+          },
+          {
+            "en": "Builders chose a dense hardwood for the floor because it resists wear.",
+            "answer": "dense",
+            "ko": "건축업자들은 마모에 강한 고밀도 경목을 바닥재로 골랐다.",
+            "ko_hl": "고밀도"
+          }
+        ]
+      },
+      {
+        "key": "hard-to-understand",
+        "ko": "(글이) 난해한, 빽빽한",
+        "gloss": "difficult to understand because it contains a lot of information",
+        "examples": [
+          {
+            "en": "The philosophy textbook was so dense that I could read only five pages an hour.",
+            "answer": "dense",
+            "ko": "그 철학 교과서는 너무 난해해서 한 시간에 다섯 쪽밖에 읽을 수 없었다.",
+            "ko_hl": "난해해서"
+          },
+          {
+            "en": "Legal contracts are often written in dense language that ordinary readers find confusing.",
+            "answer": "dense",
+            "ko": "법률 계약서는 흔히 일반 독자가 헷갈려하는 난해한 문체로 쓰여 있다.",
+            "ko_hl": "난해한"
+          },
+          {
+            "en": "The professor's dense lecture covered three centuries of history in an hour.",
+            "answer": "dense",
+            "ko": "교수의 내용이 빽빽한 강의는 한 시간 동안 3세기의 역사를 다루었다.",
+            "ko_hl": "내용이 빽빽한"
+          },
+          {
+            "en": "Her poetry is dense with images that reward slow, careful reading.",
+            "answer": "dense",
+            "ko": "그녀의 시는 천천히 주의 깊게 읽을 가치가 있는 이미지로 가득 차 있다.",
+            "ko_hl": "가득 차"
+          },
+          {
+            "en": "The report was too dense for a general audience, so the authors wrote a summary.",
+            "answer": "dense",
+            "ko": "그 보고서는 일반 독자에게 너무 어려워서 저자들은 요약본을 썼다.",
+            "ko_hl": "너무 어려워서"
+          },
+          {
+            "en": "Each page of the old encyclopedia is dense with tiny print and footnotes.",
+            "answer": "dense",
+            "ko": "그 오래된 백과사전의 각 쪽은 작은 글씨와 각주로 빼곡하다.",
+            "ko_hl": "빼곡하다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ecology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "science-of-environment",
+        "ko": "생태학, 생태",
+        "gloss": "the study of how living things relate to each other and their environment; these relationships",
+        "examples": [
+          {
+            "en": "She majored in ecology and now studies wetland birds.",
+            "answer": "ecology",
+            "ko": "그녀는 생태학을 전공했고 지금은 습지 조류를 연구한다.",
+            "ko_hl": "생태학을"
+          },
+          {
+            "en": "The ecology of the desert depends on rare but heavy rains.",
+            "answer": "ecology",
+            "ko": "사막의 생태는 드물지만 많은 양의 비에 의존한다.",
+            "ko_hl": "생태는"
+          },
+          {
+            "en": "Introducing a new predator can upset the ecology of an island.",
+            "answer": "ecology",
+            "ko": "새로운 포식자를 들여오면 섬의 생태계 균형이 깨질 수 있다.",
+            "ko_hl": "생태계"
+          },
+          {
+            "en": "Our ecology course includes weekend trips to measure stream insects.",
+            "answer": "ecology",
+            "ko": "우리 생태학 강좌에는 개울의 곤충을 조사하는 주말 답사가 포함된다.",
+            "ko_hl": "생태학"
+          },
+          {
+            "en": "Researchers are only beginning to understand the ecology of the deep sea.",
+            "answer": "ecology",
+            "ko": "연구자들은 심해의 생태를 이제 막 이해하기 시작했다.",
+            "ko_hl": "생태를"
+          },
+          {
+            "en": "Urban ecology examines how animals adapt to life in cities.",
+            "answer": "ecology",
+            "ko": "도시 생태학은 동물들이 도시 생활에 어떻게 적응하는지를 연구한다.",
+            "ko_hl": "생태학은"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "null",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "invalid",
+        "ko": "(null and void) 무효의",
+        "gloss": "having no legal force or effect",
+        "examples": [
+          {
+            "en": "The contract was declared null and void because one signature was forged.",
+            "answer": "null",
+            "ko": "서명 하나가 위조되었기 때문에 그 계약은 무효로 선언되었다.",
+            "ko_hl": "무효로"
+          },
+          {
+            "en": "If the rules are broken, the competition results will be null and void.",
+            "answer": "null",
+            "ko": "규칙을 어기면 대회 결과는 무효가 된다.",
+            "ko_hl": "무효가"
+          },
+          {
+            "en": "The court ruled that the old agreement was null.",
+            "answer": "null",
+            "ko": "법원은 그 옛 합의가 무효라고 판결했다.",
+            "ko_hl": "무효라고"
+          },
+          {
+            "en": "A ballot with two marks is considered null and is not counted.",
+            "answer": "null",
+            "ko": "표시가 두 개인 투표용지는 무효로 간주되어 집계되지 않는다.",
+            "ko_hl": "무효로"
+          },
+          {
+            "en": "The will was found null because the witness was not present at signing.",
+            "answer": "null",
+            "ko": "서명할 때 증인이 참석하지 않았기 때문에 그 유언장은 무효로 판명되었다.",
+            "ko_hl": "무효로"
+          },
+          {
+            "en": "Without the landlord's signature, the lease renewal is null and void.",
+            "answer": "null",
+            "ko": "집주인의 서명이 없으면 임대 갱신은 무효이다.",
+            "ko_hl": "무효이다"
+          }
+        ]
+      },
+      {
+        "key": "zero-effect",
+        "ko": "(통계) 영의, 귀무의",
+        "gloss": "(in science and statistics) showing no effect or difference",
+        "examples": [
+          {
+            "en": "The null hypothesis states that the new drug has no effect on blood pressure.",
+            "answer": "null",
+            "ko": "귀무가설은 신약이 혈압에 아무런 영향이 없다고 진술한다.",
+            "ko_hl": "귀무가설은"
+          },
+          {
+            "en": "The researchers could not reject the null hypothesis, so the result was inconclusive.",
+            "answer": "null",
+            "ko": "연구자들은 귀무가설을 기각할 수 없어서 결과가 결론을 내리지 못한 상태였다.",
+            "ko_hl": "귀무가설을"
+          },
+          {
+            "en": "Journals rarely publish null results, even though they are useful to other scientists.",
+            "answer": "null",
+            "ko": "학술지는 다른 과학자에게 유용한데도 효과 없음 결과를 거의 싣지 않는다.",
+            "ko_hl": "효과 없음"
+          },
+          {
+            "en": "A null finding can still teach us which ideas do not work.",
+            "answer": "null",
+            "ko": "효과가 없다는 결과도 어떤 아이디어가 효과가 없는지 알려 줄 수 있다.",
+            "ko_hl": "효과가 없다는"
+          },
+          {
+            "en": "In a null experiment, the measurement should show zero when everything works correctly.",
+            "answer": "null",
+            "ko": "영위법 실험에서는 모든 것이 제대로 작동하면 측정값이 0으로 나와야 한다.",
+            "ko_hl": "영위법"
+          },
+          {
+            "en": "The study's null outcome suggested that music did not affect memory scores.",
+            "answer": "null",
+            "ko": "그 연구의 무효과 결과는 음악이 기억 점수에 영향을 주지 않았음을 시사했다.",
+            "ko_hl": "무효과"
+          }
+        ]
+      }
+    ]
   }
 ]

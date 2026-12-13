@@ -1690,5 +1690,524 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "array",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "range",
+        "ko": "다수, 여러 가지, (다양한) 집합",
+        "gloss": "a large group or range of different things",
+        "examples": [
+          {
+            "en": "The market offers a wide array of spices from across the region.",
+            "answer": "array",
+            "ko": "그 시장은 지역 곳곳에서 온 다양한 향신료를 판다.",
+            "ko_hl": "다양한"
+          },
+          {
+            "en": "Coral reefs support a dazzling array of fish and invertebrates.",
+            "answer": "array",
+            "ko": "산호초에는 눈부시게 많은 종류의 물고기와 무척추동물이 산다.",
+            "ko_hl": "많은 종류의"
+          },
+          {
+            "en": "Students can choose from an array of clubs, from chess to rock climbing.",
+            "answer": "array",
+            "ko": "학생들은 체스부터 암벽 등반까지 여러 가지 동아리 중에서 고를 수 있다.",
+            "ko_hl": "여러 가지"
+          },
+          {
+            "en": "The researchers faced a bewildering array of possible explanations.",
+            "answer": "array",
+            "ko": "연구진은 당황스러울 만큼 갖가지 가능한 설명에 직면했다.",
+            "ko_hl": "갖가지"
+          },
+          {
+            "en": "Modern phones contain an array of sensors that measure light, motion, and location.",
+            "answer": "array",
+            "ko": "현대의 휴대 전화에는 빛, 움직임, 위치를 측정하는 여러 센서가 들어 있다.",
+            "ko_hl": "여러"
+          },
+          {
+            "en": "The exhibition displays an impressive array of tools used by early farmers.",
+            "answer": "array",
+            "ko": "그 전시회는 초기 농민들이 쓰던 인상적인 도구들을 한데 모아 보여 준다.",
+            "ko_hl": "한데 모아"
+          }
+        ]
+      },
+      {
+        "key": "arrangement",
+        "ko": "(규칙적인) 배열, 배치",
+        "gloss": "an ordered arrangement of things, such as numbers in rows or a set of devices",
+        "examples": [
+          {
+            "en": "The telescope array consists of sixty-six dishes spread across the desert.",
+            "answer": "array",
+            "ko": "그 망원경 배열은 사막에 흩어진 66개의 접시 안테나로 이루어져 있다.",
+            "ko_hl": "배열은"
+          },
+          {
+            "en": "In the program, the scores are stored in an array of ten numbers.",
+            "answer": "array",
+            "ko": "그 프로그램에서 점수들은 숫자 열 개로 된 배열에 저장된다.",
+            "ko_hl": "배열에"
+          },
+          {
+            "en": "Solar panels were installed in a large array on the roof of the gym.",
+            "answer": "array",
+            "ko": "태양광 패널이 체육관 지붕 위에 대규모로 배치되어 설치되었다.",
+            "ko_hl": "배치되어"
+          },
+          {
+            "en": "Children learn multiplication by counting dots arranged in a rectangular array.",
+            "answer": "array",
+            "ko": "아이들은 직사각형 모양으로 배열된 점을 세면서 곱셈을 배운다.",
+            "ko_hl": "배열된"
+          },
+          {
+            "en": "An array of microphones recorded the songs of whales from different directions.",
+            "answer": "array",
+            "ko": "여러 방향에서 고래의 노래를 녹음하도록 마이크들이 배열되어 있었다.",
+            "ko_hl": "배열되어"
+          },
+          {
+            "en": "Crystals form when atoms settle into a regular three-dimensional array.",
+            "answer": "array",
+            "ko": "결정은 원자들이 규칙적인 3차원 배열로 자리 잡을 때 형성된다.",
+            "ko_hl": "배열로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inclusion",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "including",
+        "ko": "포함, 포함된 것",
+        "gloss": "the act of including something, or a thing that is included",
+        "examples": [
+          {
+            "en": "The inclusion of maps makes the history textbook much easier to follow.",
+            "answer": "inclusion",
+            "ko": "지도가 포함되어 있어서 그 역사 교과서는 훨씬 이해하기 쉽다.",
+            "ko_hl": "포함되어"
+          },
+          {
+            "en": "The editor questioned the inclusion of a poem that seemed unrelated to the others.",
+            "answer": "inclusion",
+            "ko": "편집자는 다른 시들과 관계없어 보이는 시 한 편을 넣은 것에 의문을 제기했다.",
+            "ko_hl": "넣은 것에"
+          },
+          {
+            "en": "Each study was checked against strict criteria for inclusion in the review.",
+            "answer": "inclusion",
+            "ko": "각 연구는 검토 대상에 포함될지를 엄격한 기준에 따라 심사받았다.",
+            "ko_hl": "포함될지를"
+          },
+          {
+            "en": "The new species is a candidate for inclusion on the list of endangered animals.",
+            "answer": "inclusion",
+            "ko": "그 새로운 종은 멸종 위기 동물 목록에 오를 후보이다.",
+            "ko_hl": "오를"
+          },
+          {
+            "en": "The festival's most surprising inclusion was a film made entirely by teenagers.",
+            "answer": "inclusion",
+            "ko": "그 영화제에서 가장 놀라운 초청작은 전적으로 십대들이 만든 영화였다.",
+            "ko_hl": "초청작은"
+          },
+          {
+            "en": "Tiny inclusions of gas trapped in the rock reveal the ancient atmosphere.",
+            "answer": "inclusions",
+            "ko": "암석 속에 갇힌 미세한 기체 포유물은 고대의 대기를 보여 준다.",
+            "ko_hl": "포유물은"
+          }
+        ]
+      },
+      {
+        "key": "belonging",
+        "ko": "(사회적) 포용, 통합",
+        "gloss": "the practice of making sure that all people, including those often excluded, can take part",
+        "examples": [
+          {
+            "en": "The school promotes the inclusion of students with disabilities in regular classes.",
+            "answer": "inclusion",
+            "ko": "그 학교는 장애 학생들을 일반 학급에 통합하는 것을 장려한다.",
+            "ko_hl": "통합하는"
+          },
+          {
+            "en": "Social inclusion programs help immigrants find jobs and housing.",
+            "answer": "inclusion",
+            "ko": "사회 통합 프로그램은 이민자들이 일자리와 집을 구하도록 돕는다.",
+            "ko_hl": "통합"
+          },
+          {
+            "en": "Architects now design buildings with the inclusion of wheelchair users in mind.",
+            "answer": "inclusion",
+            "ko": "건축가들은 이제 휠체어 이용자를 포용하는 것을 염두에 두고 건물을 설계한다.",
+            "ko_hl": "포용하는"
+          },
+          {
+            "en": "Researchers found that a sense of inclusion improves first-year students' grades.",
+            "answer": "inclusion",
+            "ko": "연구자들은 소속감이 신입생의 성적을 높인다는 것을 발견했다.",
+            "ko_hl": "소속감이"
+          },
+          {
+            "en": "Financial inclusion means giving poor households access to basic banking.",
+            "answer": "inclusion",
+            "ko": "금융 포용이란 가난한 가구도 기본적인 은행 서비스를 이용할 수 있게 하는 것이다.",
+            "ko_hl": "포용이란"
+          },
+          {
+            "en": "The sports club values inclusion and welcomes players of every skill level.",
+            "answer": "inclusion",
+            "ko": "그 스포츠 클럽은 포용을 중시하며 모든 실력 수준의 선수를 환영한다.",
+            "ko_hl": "포용을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "emission",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "release",
+        "ko": "(빛·열·가스 등의) 배출, 방출",
+        "gloss": "the act of sending out gas, heat, light, or radiation",
+        "examples": [
+          {
+            "en": "Factories must report their carbon emissions to the government each year.",
+            "answer": "emissions",
+            "ko": "공장들은 매년 정부에 탄소 배출량을 보고해야 한다.",
+            "ko_hl": "배출량을"
+          },
+          {
+            "en": "Electric buses have helped the city cut its emissions from transport.",
+            "answer": "emissions",
+            "ko": "전기 버스 덕분에 그 도시는 교통 부문의 배출을 줄였다.",
+            "ko_hl": "배출을"
+          },
+          {
+            "en": "The emission of light by fireflies results from a chemical reaction.",
+            "answer": "emission",
+            "ko": "반딧불이가 빛을 내는 것은 화학 반응의 결과이다.",
+            "ko_hl": "내는"
+          },
+          {
+            "en": "Volcanoes release sulfur emissions that can cool the climate for a few years.",
+            "answer": "emissions",
+            "ko": "화산은 몇 년 동안 기후를 냉각시킬 수 있는 황 배출물을 내보낸다.",
+            "ko_hl": "배출물을"
+          },
+          {
+            "en": "Radioactive atoms decay through the emission of tiny particles.",
+            "answer": "emission",
+            "ko": "방사성 원자는 미세한 입자를 방출하며 붕괴한다.",
+            "ko_hl": "방출하며"
+          },
+          {
+            "en": "Cows produce methane emissions as they digest grass.",
+            "answer": "emissions",
+            "ko": "소는 풀을 소화하면서 메탄을 배출한다.",
+            "ko_hl": "배출한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inference",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "conclusion",
+        "ko": "추론, 추리, 추론한 결론",
+        "gloss": "a conclusion reached from evidence and reasoning, or the process of reaching it",
+        "examples": [
+          {
+            "en": "The detective's inference was based on footprints in the mud.",
+            "answer": "inference",
+            "ko": "형사의 추론은 진흙에 난 발자국에 근거한 것이었다.",
+            "ko_hl": "추론은"
+          },
+          {
+            "en": "Reading tests often ask students to make an inference about a character's feelings.",
+            "answer": "inference",
+            "ko": "독해 시험은 등장인물의 감정에 대해 추론해 보라고 자주 요구한다.",
+            "ko_hl": "추론해"
+          },
+          {
+            "en": "From the shape of its teeth, scientists drew the inference that the animal ate plants.",
+            "answer": "inference",
+            "ko": "과학자들은 이빨 모양을 보고 그 동물이 초식을 했다는 결론을 끌어냈다.",
+            "ko_hl": "결론을"
+          },
+          {
+            "en": "Statistical inference allows researchers to generalize from a sample to a population.",
+            "answer": "inference",
+            "ko": "통계적 추론을 통해 연구자들은 표본에서 모집단으로 일반화할 수 있다.",
+            "ko_hl": "추론을"
+          },
+          {
+            "en": "The inference that the city was abandoned suddenly comes from meals left on the tables.",
+            "answer": "inference",
+            "ko": "그 도시가 갑자기 버려졌다는 추정은 식탁 위에 남겨진 음식에서 나온다.",
+            "ko_hl": "추정은"
+          },
+          {
+            "en": "By inference, the letter must have been written after the war ended.",
+            "answer": "inference",
+            "ko": "추론해 보면 그 편지는 전쟁이 끝난 뒤에 쓰였음이 틀림없다.",
+            "ko_hl": "추론해"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "non",
+    "skip": "A prefix written in compounds (non-native, nonprofit); it has no standalone meaning as a vocabulary item"
+  },
+  {
+    "lemma": "consciousness",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "awake",
+        "ko": "의식",
+        "gloss": "the state of being awake and aware of one's surroundings",
+        "examples": [
+          {
+            "en": "The patient lost consciousness for a few minutes after the fall.",
+            "answer": "consciousness",
+            "ko": "환자는 넘어진 뒤 몇 분 동안 의식을 잃었다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "The climber regained consciousness in a tent at the base camp.",
+            "answer": "consciousness",
+            "ko": "그 등반가는 베이스캠프의 텐트에서 의식을 되찾았다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Anesthesia temporarily removes consciousness so that surgery causes no pain.",
+            "answer": "consciousness",
+            "ko": "마취는 수술 중 고통이 없도록 일시적으로 의식을 없앤다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Scientists are still trying to explain how the brain produces consciousness.",
+            "answer": "consciousness",
+            "ko": "과학자들은 뇌가 어떻게 의식을 만들어 내는지 여전히 설명하려 애쓰고 있다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Some animals, such as dolphins, may keep partial consciousness while they sleep.",
+            "answer": "consciousness",
+            "ko": "돌고래 같은 일부 동물은 잠자는 동안에도 부분적으로 의식을 유지할 수 있다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Philosophers have long debated whether machines could ever achieve consciousness.",
+            "answer": "consciousness",
+            "ko": "철학자들은 기계가 언젠가 의식을 가질 수 있는지 오래전부터 논쟁해 왔다.",
+            "ko_hl": "의식을"
+          }
+        ]
+      },
+      {
+        "key": "awareness",
+        "ko": "(사회적·집단적) 의식, 인식",
+        "gloss": "awareness or understanding of a particular issue, or the shared beliefs of a group",
+        "examples": [
+          {
+            "en": "The documentary raised public consciousness about plastic waste in the ocean.",
+            "answer": "consciousness",
+            "ko": "그 다큐멘터리는 바다의 플라스틱 쓰레기에 대한 대중의 의식을 높였다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Shared stories help create a national consciousness among people who never meet.",
+            "answer": "consciousness",
+            "ko": "공유된 이야기는 서로 만난 적 없는 사람들 사이에 국민 의식을 형성한다.",
+            "ko_hl": "의식을"
+          },
+          {
+            "en": "Workers' growing class consciousness led to the formation of early labor unions.",
+            "answer": "consciousness",
+            "ko": "노동자들의 계급 의식이 커지면서 초기 노동조합이 결성되었다.",
+            "ko_hl": "의식이"
+          },
+          {
+            "en": "Health consciousness has increased demand for fresh vegetables in city markets.",
+            "answer": "consciousness",
+            "ko": "건강에 대한 인식이 높아지면서 도시 시장에서 신선한 채소 수요가 늘었다.",
+            "ko_hl": "인식이"
+          },
+          {
+            "en": "The novel entered the consciousness of an entire generation of readers.",
+            "answer": "consciousness",
+            "ko": "그 소설은 한 세대 전체 독자들의 의식 속에 자리 잡았다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Environmental consciousness on campus led to a ban on plastic cups.",
+            "answer": "consciousness",
+            "ko": "캠퍼스의 환경 의식이 높아져 플라스틱 컵 사용이 금지되었다.",
+            "ko_hl": "의식이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "simultaneously",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "same-time",
+        "ko": "동시에",
+        "gloss": "at the same time",
+        "examples": [
+          {
+            "en": "The two experiments were run simultaneously in separate laboratories.",
+            "answer": "simultaneously",
+            "ko": "두 실험은 서로 다른 실험실에서 동시에 진행되었다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "Several cultures developed writing simultaneously but independently.",
+            "answer": "simultaneously",
+            "ko": "여러 문화가 서로 독립적으로 거의 동시에 문자를 발전시켰다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "The interpreter translates the speech simultaneously as the speaker talks.",
+            "answer": "simultaneously",
+            "ko": "통역사는 연사가 말하는 동안 연설을 동시에 통역한다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "It is difficult to study effectively while simultaneously checking messages.",
+            "answer": "simultaneously",
+            "ko": "메시지를 확인하면서 동시에 효과적으로 공부하기는 어렵다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "When the starting gun fires, all the runners leave the blocks almost simultaneously.",
+            "answer": "simultaneously",
+            "ko": "출발 신호가 울리면 모든 주자가 거의 동시에 출발대를 떠난다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "The orchestra and the choir began simultaneously at the conductor's signal.",
+            "answer": "simultaneously",
+            "ko": "지휘자의 신호에 오케스트라와 합창단이 동시에 시작했다.",
+            "ko_hl": "동시에"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "disturbance",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "interruption",
+        "ko": "방해, 교란",
+        "gloss": "something that interrupts or upsets a normal state, activity, or system",
+        "examples": [
+          {
+            "en": "Visitors must keep quiet to avoid any disturbance to nesting birds.",
+            "answer": "disturbance",
+            "ko": "방문객들은 둥지를 튼 새들을 방해하지 않도록 조용히 해야 한다.",
+            "ko_hl": "방해하지"
+          },
+          {
+            "en": "Forest fires are a natural disturbance that allows new plants to grow.",
+            "answer": "disturbance",
+            "ko": "산불은 새로운 식물이 자랄 수 있게 하는 자연적 교란이다.",
+            "ko_hl": "교란이다"
+          },
+          {
+            "en": "The library's study rooms are designed to minimize disturbance from outside noise.",
+            "answer": "disturbance",
+            "ko": "도서관의 열람실은 바깥 소음으로 인한 방해를 최소화하도록 설계되었다.",
+            "ko_hl": "방해를"
+          },
+          {
+            "en": "A small atmospheric disturbance over the ocean can grow into a hurricane.",
+            "answer": "disturbance",
+            "ko": "바다 위의 작은 대기 요란이 허리케인으로 발달할 수 있다.",
+            "ko_hl": "요란이"
+          },
+          {
+            "en": "Archaeologists found signs of disturbance in the tomb, suggesting earlier robbers.",
+            "answer": "disturbance",
+            "ko": "고고학자들은 무덤에서 누가 손을 댄 흔적을 발견해 이전에 도굴꾼이 있었음을 짐작했다.",
+            "ko_hl": "손을 댄"
+          },
+          {
+            "en": "Shift work can cause serious sleep disturbances in nurses and factory workers.",
+            "answer": "disturbances",
+            "ko": "교대 근무는 간호사와 공장 노동자에게 심각한 수면 장애를 일으킬 수 있다.",
+            "ko_hl": "장애를"
+          }
+        ]
+      },
+      {
+        "key": "public-disorder",
+        "ko": "소란, 소동",
+        "gloss": "a situation in which people behave noisily or violently in public",
+        "examples": [
+          {
+            "en": "Police were called to a disturbance outside the stadium after the match.",
+            "answer": "disturbance",
+            "ko": "경기 후 경기장 밖에서 소란이 일어나 경찰이 출동했다.",
+            "ko_hl": "소란이"
+          },
+          {
+            "en": "Food shortages led to disturbances in several towns during the winter of 1789.",
+            "answer": "disturbances",
+            "ko": "1789년 겨울 식량 부족으로 여러 마을에서 소요가 일어났다.",
+            "ko_hl": "소요가"
+          },
+          {
+            "en": "The student was fined for causing a disturbance in the dormitory late at night.",
+            "answer": "disturbance",
+            "ko": "그 학생은 밤늦게 기숙사에서 소동을 일으켜 벌금을 물었다.",
+            "ko_hl": "소동을"
+          },
+          {
+            "en": "Historians link the disturbances in the port city to rising bread prices.",
+            "answer": "disturbances",
+            "ko": "역사가들은 그 항구 도시의 소요 사태를 빵값 상승과 연결 짓는다.",
+            "ko_hl": "소요 사태를"
+          },
+          {
+            "en": "Neighbors complained about a disturbance coming from the apartment upstairs.",
+            "answer": "disturbance",
+            "ko": "이웃들은 위층 아파트에서 나는 소란에 대해 불평했다.",
+            "ko_hl": "소란에"
+          },
+          {
+            "en": "The meeting ended early after a disturbance broke out at the back of the hall.",
+            "answer": "disturbance",
+            "ko": "강당 뒤쪽에서 소동이 벌어지자 회의는 일찍 끝났다.",
+            "ko_hl": "소동이"
+          }
+        ]
+      }
+    ]
   }
 ]
