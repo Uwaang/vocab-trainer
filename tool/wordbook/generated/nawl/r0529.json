@@ -242,9 +242,9 @@
         "gloss": "the ability to control body movements smoothly together",
         "examples": [
           {
-            "en": "Juggling improves hand-eye coordination over time.",
+            "en": "Practicing juggling every day gradually improves hand-eye coordination in children.",
             "answer": "coordination",
-            "ko": "저글링은 시간이 지나면서 눈과 손의 협응력을 향상시킨다.",
+            "ko": "매일 저글링을 연습하면 아이들의 눈과 손의 협응력이 점차 향상된다.",
             "ko_hl": "협응력"
           },
           {
@@ -368,6 +368,337 @@
             "answer": "turbulent",
             "ko": "카약 선수들은 거센 급류를 건너기 전에 그곳을 신중히 살폈다.",
             "ko_hl": "거센"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quantum",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "physics",
+        "ko": "양자",
+        "gloss": "the smallest amount of energy that can exist independently in physics",
+        "examples": [
+          {
+            "en": "Max Planck proposed that light energy is released in tiny units called quanta.",
+            "answer": "quanta",
+            "ko": "막스 플랑크는 빛 에너지가 양자라고 불리는 아주 작은 단위로 방출된다고 제안했다.",
+            "ko_hl": "양자"
+          },
+          {
+            "en": "Each quantum of light carries an amount of energy that depends on its frequency.",
+            "answer": "quantum",
+            "ko": "빛의 각 양자는 진동수에 따라 정해지는 양의 에너지를 지닌다.",
+            "ko_hl": "양자"
+          },
+          {
+            "en": "An electron jumps to a higher orbit when it absorbs a quantum of energy.",
+            "answer": "quantum",
+            "ko": "전자는 에너지 양자를 흡수하면 더 높은 궤도로 올라간다.",
+            "ko_hl": "양자"
+          },
+          {
+            "en": "The physics lecture explained why energy can only change in fixed quanta.",
+            "answer": "quanta",
+            "ko": "물리학 강의는 왜 에너지가 정해진 양자 단위로만 변할 수 있는지 설명했다.",
+            "ko_hl": "양자"
+          },
+          {
+            "en": "A photon is a single quantum of electromagnetic radiation.",
+            "answer": "quantum",
+            "ko": "광자는 전자기 복사의 단일 양자다.",
+            "ko_hl": "양자"
+          },
+          {
+            "en": "Atoms emit light in discrete quanta, which produces sharp lines in their spectra.",
+            "answer": "quanta",
+            "ko": "원자는 불연속적인 양자로 빛을 방출하며, 이것이 스펙트럼에 선명한 선을 만든다.",
+            "ko_hl": "양자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sediment",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "particles",
+        "ko": "퇴적물, 침전물",
+        "gloss": "sand, mud, and other material that settles at the bottom of water",
+        "examples": [
+          {
+            "en": "Rivers carry huge amounts of sediment from the mountains to the sea.",
+            "answer": "sediment",
+            "ko": "강은 산에서 바다로 막대한 양의 퇴적물을 실어 나른다.",
+            "ko_hl": "퇴적물"
+          },
+          {
+            "en": "Layers of sediment slowly harden into rock over millions of years.",
+            "answer": "sediment",
+            "ko": "퇴적물 층은 수백만 년에 걸쳐 서서히 굳어 암석이 된다.",
+            "ko_hl": "퇴적물"
+          },
+          {
+            "en": "Fossils are often preserved in fine sediments on ancient lake beds.",
+            "answer": "sediments",
+            "ko": "화석은 흔히 고대 호수 바닥의 고운 퇴적물 속에 보존된다.",
+            "ko_hl": "퇴적물"
+          },
+          {
+            "en": "A thin layer of sediment collected at the bottom of the wine bottle.",
+            "answer": "sediment",
+            "ko": "와인병 바닥에 얇은 침전물 층이 쌓였다.",
+            "ko_hl": "침전물"
+          },
+          {
+            "en": "Dams trap sediment, which can starve downstream beaches of sand.",
+            "answer": "sediment",
+            "ko": "댐은 퇴적물을 가두어 하류 해변에 모래가 부족해지게 할 수 있다.",
+            "ko_hl": "퇴적물"
+          },
+          {
+            "en": "Scientists drilled into ocean sediments to study climate from the distant past.",
+            "answer": "sediments",
+            "ko": "과학자들은 먼 과거의 기후를 연구하려고 해저 퇴적층을 시추했다.",
+            "ko_hl": "퇴적층"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ray",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "beam",
+        "ko": "광선, 빛줄기",
+        "gloss": "a narrow line of light or other energy",
+        "examples": [
+          {
+            "en": "A ray of sunlight came through a gap in the curtains.",
+            "answer": "ray",
+            "ko": "커튼 틈으로 한 줄기 햇빛이 들어왔다.",
+            "ko_hl": "한 줄기"
+          },
+          {
+            "en": "Ultraviolet rays from the sun can damage unprotected skin.",
+            "answer": "rays",
+            "ko": "태양의 자외선은 보호되지 않은 피부를 손상시킬 수 있다.",
+            "ko_hl": "선은"
+          },
+          {
+            "en": "A prism bends rays of white light and separates them into colors.",
+            "answer": "rays",
+            "ko": "프리즘은 백색광의 광선을 굴절시켜 여러 색으로 나눈다.",
+            "ko_hl": "광선"
+          },
+          {
+            "en": "Doctors use X-rays to check whether a bone is broken.",
+            "answer": "rays",
+            "ko": "의사들은 뼈가 부러졌는지 확인하려고 엑스선을 사용한다.",
+            "ko_hl": "선을"
+          },
+          {
+            "en": "Cosmic rays from distant galaxies constantly strike the upper atmosphere.",
+            "answer": "rays",
+            "ko": "먼 은하에서 온 우주선이 끊임없이 대기 상층부에 부딪힌다.",
+            "ko_hl": "우주선"
+          },
+          {
+            "en": "In the diagram, each arrow represents a ray of light reflecting off the mirror.",
+            "answer": "ray",
+            "ko": "도표에서 각 화살표는 거울에 반사되는 빛줄기 하나를 나타낸다.",
+            "ko_hl": "빛줄기"
+          }
+        ]
+      },
+      {
+        "key": "trace",
+        "ko": "(희망 등의) 한 가닥, 조짐",
+        "gloss": "a small amount of something good, such as hope",
+        "examples": [
+          {
+            "en": "The new treatment offered a ray of hope to patients with the rare disease.",
+            "answer": "ray",
+            "ko": "새 치료법은 그 희귀병 환자들에게 한 가닥 희망을 주었다.",
+            "ko_hl": "한 가닥"
+          },
+          {
+            "en": "After weeks of failed experiments, the first positive result was a welcome ray of light.",
+            "answer": "ray",
+            "ko": "몇 주간 실험이 실패한 뒤 처음 나온 긍정적 결과는 반가운 희망의 빛이었다.",
+            "ko_hl": "희망의 빛"
+          },
+          {
+            "en": "The novel ends on a ray of optimism despite its tragic events.",
+            "answer": "ray",
+            "ko": "그 소설은 비극적인 사건들에도 불구하고 한 줄기 낙관으로 끝난다.",
+            "ko_hl": "한 줄기"
+          },
+          {
+            "en": "Rising enrollment numbers were a ray of hope for the struggling village school.",
+            "answer": "ray",
+            "ko": "늘어나는 입학생 수는 어려움을 겪던 마을 학교에 한 줄기 희망이었다.",
+            "ko_hl": "한 줄기"
+          },
+          {
+            "en": "Her kind note was the only ray of comfort during a stressful exam week.",
+            "answer": "ray",
+            "ko": "그녀의 다정한 쪽지는 스트레스 많은 시험 주간에 유일한 위안의 빛이었다.",
+            "ko_hl": "위안의 빛"
+          },
+          {
+            "en": "Survivors clung to every ray of hope as rescuers searched the rubble.",
+            "answer": "ray",
+            "ko": "구조대가 잔해를 수색하는 동안 생존자들은 실낱같은 희망에 매달렸다.",
+            "ko_hl": "실낱같은"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "conserve",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "protect",
+        "ko": "보호하다, 보존하다",
+        "gloss": "to protect something from harm or destruction",
+        "examples": [
+          {
+            "en": "The park was created to conserve rare plants and the animals that depend on them.",
+            "answer": "conserve",
+            "ko": "그 공원은 희귀 식물과 그에 의존하는 동물을 보호하기 위해 만들어졌다.",
+            "ko_hl": "보호하기"
+          },
+          {
+            "en": "Volunteers work each summer to conserve the old stone walls of the castle.",
+            "answer": "conserve",
+            "ko": "자원봉사자들은 매년 여름 그 성의 오래된 돌담을 보존하려고 일한다.",
+            "ko_hl": "보존하려고"
+          },
+          {
+            "en": "Coastal wetlands are conserved because they shelter young fish and migrating birds.",
+            "answer": "conserved",
+            "ko": "해안 습지는 어린 물고기와 철새의 은신처가 되기 때문에 보호된다.",
+            "ko_hl": "보호된다"
+          },
+          {
+            "en": "Museums use special lighting to conserve fragile paintings and fabrics.",
+            "answer": "conserve",
+            "ko": "박물관은 깨지기 쉬운 그림과 직물을 보존하려고 특수 조명을 사용한다.",
+            "ko_hl": "보존하려고"
+          },
+          {
+            "en": "Seed banks conserve the genetic diversity of crops for future generations.",
+            "answer": "conserve",
+            "ko": "종자 은행은 미래 세대를 위해 작물의 유전적 다양성을 보존한다.",
+            "ko_hl": "보존한다"
+          },
+          {
+            "en": "Local farmers agreed to conserve the forest along the river.",
+            "answer": "conserve",
+            "ko": "지역 농민들은 강을 따라 이어진 숲을 보전하기로 합의했다.",
+            "ko_hl": "보전하기로"
+          }
+        ]
+      },
+      {
+        "key": "save",
+        "ko": "아껴 쓰다, 절약하다",
+        "gloss": "to use something carefully so that it is not wasted",
+        "examples": [
+          {
+            "en": "Turning off unused lights is an easy way to conserve electricity.",
+            "answer": "conserve",
+            "ko": "쓰지 않는 전등을 끄는 것은 전기를 아끼는 쉬운 방법이다.",
+            "ko_hl": "아끼는"
+          },
+          {
+            "en": "Desert plants conserve water by opening their pores only at night.",
+            "answer": "conserve",
+            "ko": "사막 식물은 밤에만 기공을 열어 물을 아껴 쓴다.",
+            "ko_hl": "아껴 쓴다"
+          },
+          {
+            "en": "Hibernating bears conserve energy by lowering their heart rate.",
+            "answer": "conserve",
+            "ko": "겨울잠을 자는 곰은 심장 박동을 낮춰 에너지를 절약한다.",
+            "ko_hl": "절약한다"
+          },
+          {
+            "en": "Marathon runners try to conserve their strength for the final few miles.",
+            "answer": "conserve",
+            "ko": "마라톤 선수들은 마지막 몇 마일을 위해 체력을 아껴 두려고 한다.",
+            "ko_hl": "아껴 두려고"
+          },
+          {
+            "en": "During the drought, residents were asked to conserve water in every way possible.",
+            "answer": "conserve",
+            "ko": "가뭄 동안 주민들은 가능한 모든 방법으로 물을 절약해 달라는 요청을 받았다.",
+            "ko_hl": "절약해"
+          },
+          {
+            "en": "The hikers conserved their food supply in case the trip lasted longer than planned.",
+            "answer": "conserved",
+            "ko": "등산객들은 여정이 예상보다 길어질 경우에 대비해 식량을 아껴 먹었다.",
+            "ko_hl": "아껴 먹었다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "primer",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "basic-text",
+        "ko": "입문서, 기초 교재",
+        "gloss": "a short book or text that introduces the basic facts of a subject",
+        "examples": [
+          {
+            "en": "This short book is a useful primer on the history of modern art.",
+            "answer": "primer",
+            "ko": "이 짧은 책은 현대 미술사에 관한 유용한 입문서다.",
+            "ko_hl": "입문서"
+          },
+          {
+            "en": "The professor assigned a primer on statistics before the research methods course.",
+            "answer": "primer",
+            "ko": "교수는 연구 방법론 강좌 전에 통계학 입문서를 과제로 냈다.",
+            "ko_hl": "입문서"
+          },
+          {
+            "en": "Early schoolchildren learned to read from simple primers with pictures.",
+            "answer": "primers",
+            "ko": "옛날 어린 학생들은 그림이 들어간 간단한 기초 독본으로 읽기를 배웠다.",
+            "ko_hl": "기초 독본"
+          },
+          {
+            "en": "The website offers a free primer for beginners who want to learn coding.",
+            "answer": "primer",
+            "ko": "그 웹사이트는 코딩을 배우고 싶은 초보자를 위한 무료 입문 자료를 제공한다.",
+            "ko_hl": "입문 자료"
+          },
+          {
+            "en": "Her article serves as a clear primer on how vaccines train the immune system.",
+            "answer": "primer",
+            "ko": "그녀의 글은 백신이 면역 체계를 훈련시키는 방식에 대한 명쾌한 입문서 역할을 한다.",
+            "ko_hl": "입문서"
+          },
+          {
+            "en": "New volunteers receive a primer explaining the basic rules of bird counting.",
+            "answer": "primer",
+            "ko": "새 자원봉사자들은 조류 개체 수 조사의 기본 규칙을 설명하는 안내서를 받는다.",
+            "ko_hl": "안내서"
           }
         ]
       }

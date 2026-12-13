@@ -954,5 +954,299 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "socially",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "in-society",
+        "ko": "사회적으로",
+        "gloss": "in a way that relates to society or to interaction with other people",
+        "examples": [
+          {
+            "en": "Humans are socially complex animals that depend on cooperation.",
+            "answer": "socially",
+            "ko": "인간은 협력에 의존하는 사회적으로 복잡한 동물이다.",
+            "ko_hl": "사회적으로"
+          },
+          {
+            "en": "Wolves live in socially organized packs with clear roles.",
+            "answer": "socially",
+            "ko": "늑대는 역할이 분명한 사회적으로 조직된 무리를 이루어 산다.",
+            "ko_hl": "사회적으로"
+          },
+          {
+            "en": "Some teenagers feel socially isolated after moving to a new school.",
+            "answer": "socially",
+            "ko": "일부 십 대는 새 학교로 전학한 뒤 사회적으로 고립감을 느낀다.",
+            "ko_hl": "사회적으로"
+          },
+          {
+            "en": "Smoking indoors has become socially unacceptable in many places.",
+            "answer": "socially",
+            "ko": "실내 흡연은 많은 곳에서 사회적으로 용납되지 않게 되었다.",
+            "ko_hl": "사회적으로"
+          },
+          {
+            "en": "Clubs help international students connect socially with local classmates.",
+            "answer": "socially",
+            "ko": "동아리는 유학생들이 현지 학우들과 어울리도록 돕는다.",
+            "ko_hl": "어울리도록"
+          },
+          {
+            "en": "Researchers measured how socially active elderly people were each week.",
+            "answer": "socially",
+            "ko": "연구자들은 노인들이 매주 얼마나 사회 활동을 활발히 하는지 측정했다.",
+            "ko_hl": "사회 활동을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "accurately",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "correctly",
+        "ko": "정확하게",
+        "gloss": "in a way that is correct and exact, without mistakes",
+        "examples": [
+          {
+            "en": "The new thermometer measures body temperature more accurately.",
+            "answer": "accurately",
+            "ko": "새 체온계는 체온을 더 정확하게 잰다.",
+            "ko_hl": "정확하게"
+          },
+          {
+            "en": "Ancient astronomers accurately predicted the timing of eclipses.",
+            "answer": "accurately",
+            "ko": "고대 천문학자들은 일식과 월식의 시기를 정확하게 예측했다.",
+            "ko_hl": "정확하게"
+          },
+          {
+            "en": "It is hard to accurately date rocks that contain no fossils.",
+            "answer": "accurately",
+            "ko": "화석이 없는 암석의 연대를 정확히 측정하기는 어렵다.",
+            "ko_hl": "정확히"
+          },
+          {
+            "en": "A good translator conveys the author's tone as accurately as possible.",
+            "answer": "accurately",
+            "ko": "좋은 번역가는 저자의 어조를 최대한 정확하게 전달한다.",
+            "ko_hl": "정확하게"
+          },
+          {
+            "en": "The witness could not accurately describe the color of the car.",
+            "answer": "accurately",
+            "ko": "목격자는 그 차의 색깔을 정확하게 묘사하지 못했다.",
+            "ko_hl": "정확하게"
+          },
+          {
+            "en": "Maps drawn from satellite images show coastlines accurately.",
+            "answer": "accurately",
+            "ko": "위성 사진으로 그린 지도는 해안선을 정확하게 보여 준다.",
+            "ko_hl": "정확하게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "influential",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "powerful-effect",
+        "ko": "영향력 있는, 큰 영향을 미친",
+        "gloss": "having a strong effect on people, events or ideas",
+        "examples": [
+          {
+            "en": "Darwin's book was one of the most influential works of the nineteenth century.",
+            "answer": "influential",
+            "ko": "다윈의 책은 19세기에 가장 큰 영향을 미친 저작 가운데 하나였다.",
+            "ko_hl": "큰 영향을 미친"
+          },
+          {
+            "en": "Parents are the most influential role models for young children.",
+            "answer": "influential",
+            "ko": "부모는 어린아이에게 가장 영향력 있는 본보기이다.",
+            "ko_hl": "영향력 있는"
+          },
+          {
+            "en": "The architect's influential designs were copied in cities around the world.",
+            "answer": "influential",
+            "ko": "그 건축가의 영향력 있는 설계는 세계 곳곳의 도시에서 모방되었다.",
+            "ko_hl": "영향력 있는"
+          },
+          {
+            "en": "Diet is an influential factor in the risk of heart disease.",
+            "answer": "influential",
+            "ko": "식습관은 심장병 위험에 큰 영향을 주는 요인이다.",
+            "ko_hl": "큰 영향을 주는"
+          },
+          {
+            "en": "The study became highly influential in the field of child psychology.",
+            "answer": "influential",
+            "ko": "그 연구는 아동 심리학 분야에서 매우 큰 영향력을 갖게 되었다.",
+            "ko_hl": "영향력을"
+          },
+          {
+            "en": "Medieval monasteries were influential centers of learning.",
+            "answer": "influential",
+            "ko": "중세 수도원은 영향력 있는 학문의 중심지였다.",
+            "ko_hl": "영향력 있는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "progression",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "development",
+        "ko": "진행, 진전, 발달",
+        "gloss": "the process of gradually moving forward or developing",
+        "examples": [
+          {
+            "en": "Doctors monitored the progression of the disease over several months.",
+            "answer": "progression",
+            "ko": "의사들은 몇 달에 걸쳐 그 병의 진행을 지켜보았다.",
+            "ko_hl": "진행"
+          },
+          {
+            "en": "The exhibition shows the progression of the artist's style from realism to abstraction.",
+            "answer": "progression",
+            "ko": "그 전시회는 작가의 화풍이 사실주의에서 추상으로 발전해 간 과정을 보여 준다.",
+            "ko_hl": "발전해 간 과정"
+          },
+          {
+            "en": "Regular exercise can slow the progression of age-related muscle loss.",
+            "answer": "progression",
+            "ko": "규칙적인 운동은 노화로 인한 근육 감소의 진행을 늦출 수 있다.",
+            "ko_hl": "진행"
+          },
+          {
+            "en": "The course follows a logical progression from basic to advanced topics.",
+            "answer": "progression",
+            "ko": "그 강좌는 기초 주제에서 심화 주제로 논리적인 순서에 따라 나아간다.",
+            "ko_hl": "순서에 따라 나아간다"
+          },
+          {
+            "en": "Each level of the game offers a natural progression in difficulty.",
+            "answer": "progression",
+            "ko": "그 게임의 각 단계는 난이도가 자연스럽게 높아지도록 구성된다.",
+            "ko_hl": "높아지도록"
+          },
+          {
+            "en": "Geologists studied the progression of erosion along the riverbank.",
+            "answer": "progression",
+            "ko": "지질학자들은 강둑을 따라 침식이 진행되는 양상을 연구했다.",
+            "ko_hl": "진행되는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "essence",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "core",
+        "ko": "본질, 핵심",
+        "gloss": "the most basic and important quality of something",
+        "examples": [
+          {
+            "en": "The essence of the scientific method is testing ideas against evidence.",
+            "answer": "essence",
+            "ko": "과학적 방법의 본질은 증거로 생각을 검증하는 데 있다.",
+            "ko_hl": "본질"
+          },
+          {
+            "en": "In essence, the plan asks each department to cut costs by ten percent.",
+            "answer": "essence",
+            "ko": "요컨대 그 계획은 각 부서에 비용을 10퍼센트 줄이라고 요구한다.",
+            "ko_hl": "요컨대"
+          },
+          {
+            "en": "The poet captures the essence of autumn in just a few lines.",
+            "answer": "essence",
+            "ko": "그 시인은 단 몇 줄로 가을의 정수를 담아낸다.",
+            "ko_hl": "정수"
+          },
+          {
+            "en": "Fair competition is the essence of a healthy market.",
+            "answer": "essence",
+            "ko": "공정한 경쟁은 건강한 시장의 핵심이다.",
+            "ko_hl": "핵심"
+          },
+          {
+            "en": "The teacher summarized the essence of the long chapter in one sentence.",
+            "answer": "essence",
+            "ko": "교사는 긴 장의 요지를 한 문장으로 정리했다.",
+            "ko_hl": "요지"
+          },
+          {
+            "en": "Many philosophers have asked what the essence of human nature is.",
+            "answer": "essence",
+            "ko": "많은 철학자가 인간 본성의 본질이 무엇인지 물어 왔다.",
+            "ko_hl": "본질"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cylinder",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "shape-tube",
+        "ko": "원기둥, 원통, (엔진의) 실린더",
+        "gloss": "a solid or hollow shape with two circular ends and straight sides, or such a part in an engine",
+        "examples": [
+          {
+            "en": "To find the volume of a cylinder, multiply the base area by the height.",
+            "answer": "cylinder",
+            "ko": "원기둥의 부피를 구하려면 밑넓이에 높이를 곱한다.",
+            "ko_hl": "원기둥"
+          },
+          {
+            "en": "Divers carry cylinders of compressed air on their backs.",
+            "answer": "cylinders",
+            "ko": "잠수부들은 압축 공기가 든 원통을 등에 메고 다닌다.",
+            "ko_hl": "원통"
+          },
+          {
+            "en": "Ancient seals were often carved cylinders rolled across wet clay.",
+            "answer": "cylinders",
+            "ko": "고대의 인장은 흔히 젖은 점토 위에 굴리는 조각된 원통이었다.",
+            "ko_hl": "원통"
+          },
+          {
+            "en": "The engine has four cylinders in which fuel is burned.",
+            "answer": "cylinders",
+            "ko": "그 엔진에는 연료가 연소되는 실린더가 네 개 있다.",
+            "ko_hl": "실린더"
+          },
+          {
+            "en": "The artist rolled a sheet of paper into a cylinder to make a lantern.",
+            "answer": "cylinder",
+            "ko": "그 미술가는 종이를 둥글게 말아 원통을 만들어 등을 만들었다.",
+            "ko_hl": "원통"
+          },
+          {
+            "en": "Tree trunks are roughly shaped like a tall cylinder.",
+            "answer": "cylinder",
+            "ko": "나무줄기는 대략 높은 원기둥 모양이다.",
+            "ko_hl": "원기둥"
+          }
+        ]
+      }
+    ]
   }
 ]

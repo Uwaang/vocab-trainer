@@ -1,0 +1,235 @@
+[
+  {
+    "lemma": "communicative",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "communication",
+        "ko": "의사소통의, 의사 전달의",
+        "gloss": "relating to the exchange of information or ideas",
+        "examples": [
+          {
+            "en": "Many language courses now focus on communicative skills rather than grammar rules alone.",
+            "answer": "communicative",
+            "ko": "많은 언어 강좌가 이제 문법 규칙만이 아니라 의사소통 기술에 중점을 둔다.",
+            "ko_hl": "의사소통"
+          },
+          {
+            "en": "Bird songs serve a communicative function, warning rivals away from a territory.",
+            "answer": "communicative",
+            "ko": "새의 노래는 경쟁자에게 영역에서 물러나라고 경고하는 의사 전달 기능을 한다.",
+            "ko_hl": "의사 전달"
+          },
+          {
+            "en": "Researchers studied the communicative gestures that infants use before they learn to speak.",
+            "answer": "communicative",
+            "ko": "연구자들은 영아가 말을 배우기 전에 사용하는 의사 표현 몸짓을 연구했다.",
+            "ko_hl": "의사 표현"
+          },
+          {
+            "en": "Facial expressions have a communicative role that is understood across many cultures.",
+            "answer": "communicative",
+            "ko": "얼굴 표정은 여러 문화에 걸쳐 이해되는 의사소통상의 역할을 한다.",
+            "ko_hl": "의사소통상의"
+          },
+          {
+            "en": "The teacher designed communicative tasks that required students to exchange information in pairs.",
+            "answer": "communicative",
+            "ko": "교사는 학생들이 짝을 지어 정보를 주고받아야 하는 의사소통 과제를 고안했다.",
+            "ko_hl": "의사소통"
+          },
+          {
+            "en": "Ancient cave paintings may have had a communicative purpose beyond simple decoration.",
+            "answer": "communicative",
+            "ko": "고대 동굴 벽화는 단순한 장식을 넘어 무언가를 전달하려는 목적이 있었을지도 모른다.",
+            "ko_hl": "전달하려는"
+          }
+        ]
+      },
+      {
+        "key": "talkative",
+        "ko": "말하기 좋아하는, 터놓고 말하는",
+        "gloss": "willing to talk and share information openly",
+        "examples": [
+          {
+            "en": "The patient was tired but still communicative, answering every question the nurse asked.",
+            "answer": "communicative",
+            "ko": "환자는 피곤했지만 여전히 말을 잘해서 간호사의 모든 질문에 대답했다.",
+            "ko_hl": "말을 잘해서"
+          },
+          {
+            "en": "My roommate is not very communicative in the morning before his first coffee.",
+            "answer": "communicative",
+            "ko": "내 룸메이트는 아침에 첫 커피를 마시기 전에는 말수가 그리 많지 않다.",
+            "ko_hl": "말수가 그리 많지"
+          },
+          {
+            "en": "A communicative manager keeps the whole team informed about upcoming changes.",
+            "answer": "communicative",
+            "ko": "소통을 잘하는 관리자는 다가오는 변화에 대해 팀 전체에 계속 알려 준다.",
+            "ko_hl": "소통을 잘하는"
+          },
+          {
+            "en": "The usually shy student became more communicative after joining the debate club.",
+            "answer": "communicative",
+            "ko": "평소 수줍던 그 학생은 토론 동아리에 들어간 뒤 말이 더 많아졌다.",
+            "ko_hl": "말이 더 많아졌다"
+          },
+          {
+            "en": "Witnesses were less communicative once they realized their answers would be recorded.",
+            "answer": "communicative",
+            "ko": "증인들은 자신의 답변이 기록된다는 것을 알자 말을 아꼈다.",
+            "ko_hl": "말을 아꼈다"
+          },
+          {
+            "en": "Parents often notice that teenagers become less communicative about their daily lives.",
+            "answer": "communicative",
+            "ko": "부모들은 십 대 자녀가 일상에 대해 이야기를 덜 하게 된다는 것을 흔히 알아차린다.",
+            "ko_hl": "이야기를 덜 하게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "physically",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "body",
+        "ko": "신체적으로, 육체적으로",
+        "gloss": "in a way that relates to the body",
+        "examples": [
+          {
+            "en": "Farm work in the nineteenth century was physically exhausting for entire families.",
+            "answer": "physically",
+            "ko": "19세기의 농사일은 온 가족에게 육체적으로 고된 일이었다.",
+            "ko_hl": "육체적으로"
+          },
+          {
+            "en": "Regular exercise helps older adults stay physically independent for longer.",
+            "answer": "physically",
+            "ko": "규칙적인 운동은 노인이 더 오래 신체적으로 자립하도록 돕는다.",
+            "ko_hl": "신체적으로"
+          },
+          {
+            "en": "Astronauts must be physically prepared for the stress of launch and weightlessness.",
+            "answer": "physically",
+            "ko": "우주비행사는 발사와 무중력 상태의 스트레스에 신체적으로 대비되어 있어야 한다.",
+            "ko_hl": "신체적으로"
+          },
+          {
+            "en": "The dancer was physically strong but struggled with the emotional demands of the role.",
+            "answer": "physically",
+            "ko": "그 무용수는 몸은 튼튼했지만 배역의 정서적 요구에는 힘겨워했다.",
+            "ko_hl": "몸은"
+          },
+          {
+            "en": "Some birds are physically unable to fly because their wings are too small.",
+            "answer": "physically",
+            "ko": "어떤 새들은 날개가 너무 작아서 신체 구조상 날 수가 없다.",
+            "ko_hl": "신체 구조상"
+          },
+          {
+            "en": "Children who are physically active tend to sleep better at night.",
+            "answer": "physically",
+            "ko": "신체 활동을 많이 하는 아이들은 밤에 잠을 더 잘 자는 경향이 있다.",
+            "ko_hl": "신체 활동을"
+          }
+        ]
+      },
+      {
+        "key": "material",
+        "ko": "물리적으로, 실제로",
+        "gloss": "in a way that relates to material things or physical laws rather than ideas",
+        "examples": [
+          {
+            "en": "The two campuses are physically separate, but students share one online library.",
+            "answer": "physically",
+            "ko": "두 캠퍼스는 물리적으로 떨어져 있지만 학생들은 하나의 온라인 도서관을 공유한다.",
+            "ko_hl": "물리적으로"
+          },
+          {
+            "en": "It is physically impossible for an object to travel faster than light.",
+            "answer": "physically",
+            "ko": "물체가 빛보다 빠르게 이동하는 것은 물리적으로 불가능하다.",
+            "ko_hl": "물리적으로"
+          },
+          {
+            "en": "The manuscript is physically stored in the archive, though a digital copy is available.",
+            "answer": "physically",
+            "ko": "그 원고는 실물로 기록 보관소에 보관되어 있지만 디지털 사본도 이용할 수 있다.",
+            "ko_hl": "실물로"
+          },
+          {
+            "en": "Engineers physically tested the bridge model in a wind tunnel before construction began.",
+            "answer": "physically",
+            "ko": "엔지니어들은 공사가 시작되기 전에 풍동에서 교량 모형을 실제로 시험했다.",
+            "ko_hl": "실제로"
+          },
+          {
+            "en": "Many remote workers have never physically met the colleagues they talk to every day.",
+            "answer": "physically",
+            "ko": "많은 원격 근무자는 매일 대화하는 동료를 직접 만나 본 적이 없다.",
+            "ko_hl": "직접"
+          },
+          {
+            "en": "The river physically divides the city into an older northern half and a newer south.",
+            "answer": "physically",
+            "ko": "그 강은 도시를 오래된 북쪽 절반과 더 새로운 남쪽으로 물리적으로 나눈다.",
+            "ko_hl": "물리적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rainfall",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "rain-amount",
+        "ko": "강우량, 강우",
+        "gloss": "the amount of rain that falls in an area during a period",
+        "examples": [
+          {
+            "en": "Annual rainfall in the desert is often less than twenty-five centimeters.",
+            "answer": "rainfall",
+            "ko": "그 사막의 연간 강우량은 흔히 25센티미터에도 미치지 못한다.",
+            "ko_hl": "강우량"
+          },
+          {
+            "en": "Heavy rainfall in the spring caused the river to overflow its banks.",
+            "answer": "rainfall",
+            "ko": "봄철의 많은 강우로 강물이 둑을 넘쳐흘렀다.",
+            "ko_hl": "강우"
+          },
+          {
+            "en": "Rice farmers depend on reliable seasonal rainfall to flood their fields.",
+            "answer": "rainfall",
+            "ko": "벼농사 농부들은 논에 물을 대기 위해 안정적인 계절성 강우에 의존한다.",
+            "ko_hl": "강우"
+          },
+          {
+            "en": "Scientists compared tree rings with historical rainfall records to reconstruct ancient droughts.",
+            "answer": "rainfall",
+            "ko": "과학자들은 고대의 가뭄을 재구성하려고 나이테를 과거 강우 기록과 비교했다.",
+            "ko_hl": "강우"
+          },
+          {
+            "en": "Rainforests receive high rainfall throughout the year, which supports dense plant growth.",
+            "answer": "rainfall",
+            "ko": "열대우림은 일 년 내내 많은 비가 내려 빽빽한 식물 성장을 뒷받침한다.",
+            "ko_hl": "비가 내려"
+          },
+          {
+            "en": "The festival was moved indoors after forecasters predicted record rainfall for the weekend.",
+            "answer": "rainfall",
+            "ko": "예보관들이 주말에 기록적인 강우량을 예측하자 축제는 실내로 옮겨졌다.",
+            "ko_hl": "강우량"
+          }
+        ]
+      }
+    ]
+  }
+]

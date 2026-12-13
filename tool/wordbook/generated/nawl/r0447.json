@@ -813,5 +813,287 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "definite",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "certain",
+        "ko": "확실한, 확정된, 명확한",
+        "gloss": "clearly known, decided, or fixed and not likely to change",
+        "examples": [
+          {
+            "en": "We still have no definite answer about what caused the ancient city's collapse.",
+            "answer": "definite",
+            "ko": "고대 도시가 무엇 때문에 무너졌는지에 대해 우리는 아직 확실한 답을 갖고 있지 않다.",
+            "ko_hl": "확실한"
+          },
+          {
+            "en": "The date of the conference is not yet definite.",
+            "answer": "definite",
+            "ko": "학회 날짜는 아직 확정되지 않았다.",
+            "ko_hl": "확정되지"
+          },
+          {
+            "en": "The doctor said there was a definite improvement in the patient's breathing.",
+            "answer": "definite",
+            "ko": "의사는 환자의 호흡이 분명히 나아졌다고 말했다.",
+            "ko_hl": "분명히"
+          },
+          {
+            "en": "Crystals have a definite shape because their atoms are arranged in a regular pattern.",
+            "answer": "definite",
+            "ko": "결정은 원자가 규칙적인 패턴으로 배열되어 있어서 일정한 모양을 가진다.",
+            "ko_hl": "일정한"
+          },
+          {
+            "en": "She had definite opinions about how the project should be organized.",
+            "answer": "definite",
+            "ko": "그녀는 그 프로젝트를 어떻게 꾸려야 하는지에 대해 뚜렷한 의견을 갖고 있었다.",
+            "ko_hl": "뚜렷한"
+          },
+          {
+            "en": "The study found a definite link between sleep loss and poor memory.",
+            "answer": "definite",
+            "ko": "그 연구는 수면 부족과 기억력 저하 사이에 명확한 연관성이 있음을 발견했다.",
+            "ko_hl": "명확한"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "contour",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "outline",
+        "ko": "윤곽, 외형",
+        "gloss": "the shape of the outer edge of something",
+        "examples": [
+          {
+            "en": "The artist traced the contours of the hills with a single line.",
+            "answer": "contours",
+            "ko": "화가는 한 줄의 선으로 언덕의 윤곽을 따라 그렸다.",
+            "ko_hl": "윤곽"
+          },
+          {
+            "en": "The chair was designed to follow the natural contour of the human back.",
+            "answer": "contour",
+            "ko": "그 의자는 사람 등의 자연스러운 곡선을 따르도록 설계되었다.",
+            "ko_hl": "곡선"
+          },
+          {
+            "en": "In the fog, only the dark contour of the castle was visible.",
+            "answer": "contour",
+            "ko": "안개 속에서는 성의 어두운 윤곽만 보였다.",
+            "ko_hl": "윤곽"
+          },
+          {
+            "en": "Archaeologists studied the contours of the ground to locate buried walls.",
+            "answer": "contours",
+            "ko": "고고학자들은 묻힌 성벽의 위치를 찾으려고 지면의 굴곡을 조사했다.",
+            "ko_hl": "굴곡"
+          },
+          {
+            "en": "A contour line on a map connects points of equal height.",
+            "answer": "contour",
+            "ko": "지도의 등고선은 높이가 같은 지점들을 잇는다.",
+            "ko_hl": "등고선"
+          },
+          {
+            "en": "The coastline's contour has changed greatly over the last century.",
+            "answer": "contour",
+            "ko": "그 해안선의 형태는 지난 한 세기 동안 크게 바뀌었다.",
+            "ko_hl": "형태"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "execution",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "carrying-out",
+        "ko": "실행, 수행",
+        "gloss": "the act of carrying out a plan, task, or order",
+        "examples": [
+          {
+            "en": "The idea was good, but its execution was poor.",
+            "answer": "execution",
+            "ko": "아이디어는 좋았지만 그 실행은 형편없었다.",
+            "ko_hl": "실행"
+          },
+          {
+            "en": "Careful execution of each step is essential in a chemistry experiment.",
+            "answer": "execution",
+            "ko": "화학 실험에서는 각 단계를 신중하게 수행하는 것이 필수적이다.",
+            "ko_hl": "수행하는"
+          },
+          {
+            "en": "The dancer was praised for the flawless execution of a difficult leap.",
+            "answer": "execution",
+            "ko": "그 무용수는 어려운 도약을 흠잡을 데 없이 해낸 것으로 찬사를 받았다.",
+            "ko_hl": "해낸"
+          },
+          {
+            "en": "The program slows down during the execution of large calculations.",
+            "answer": "execution",
+            "ko": "그 프로그램은 대규모 계산을 실행하는 동안 느려진다.",
+            "ko_hl": "실행하는"
+          },
+          {
+            "en": "Successful execution of the plan required cooperation from every department.",
+            "answer": "execution",
+            "ko": "그 계획을 성공적으로 실행하려면 모든 부서의 협력이 필요했다.",
+            "ko_hl": "실행하려면"
+          },
+          {
+            "en": "Critics admired the novel's ambitious structure but questioned its execution.",
+            "answer": "execution",
+            "ko": "비평가들은 그 소설의 야심 찬 구성은 높이 샀지만 완성도에는 의문을 제기했다.",
+            "ko_hl": "완성도"
+          }
+        ]
+      },
+      {
+        "key": "killing",
+        "ko": "처형, 사형 집행",
+        "gloss": "the killing of a person as a legal punishment",
+        "examples": [
+          {
+            "en": "The king ordered the execution of the rebels after the uprising failed.",
+            "answer": "execution",
+            "ko": "반란이 실패한 뒤 왕은 반란자들의 처형을 명령했다.",
+            "ko_hl": "처형"
+          },
+          {
+            "en": "Public executions drew large crowds in eighteenth-century London.",
+            "answer": "executions",
+            "ko": "18세기 런던에서는 공개 처형에 많은 군중이 몰렸다.",
+            "ko_hl": "처형"
+          },
+          {
+            "en": "The prisoner's execution was delayed while his appeal was considered.",
+            "answer": "execution",
+            "ko": "항소가 검토되는 동안 그 죄수의 사형 집행은 연기되었다.",
+            "ko_hl": "사형 집행"
+          },
+          {
+            "en": "Many historical novels describe the execution of queens during that era.",
+            "answer": "execution",
+            "ko": "많은 역사 소설이 그 시대 왕비들의 처형 장면을 묘사한다.",
+            "ko_hl": "처형"
+          },
+          {
+            "en": "The court's ruling saved the man from execution.",
+            "answer": "execution",
+            "ko": "법원의 판결로 그 남자는 처형을 면했다.",
+            "ko_hl": "처형"
+          },
+          {
+            "en": "Records show that executions for theft were common in the sixteenth century.",
+            "answer": "executions",
+            "ko": "기록에 따르면 16세기에는 절도죄로 사형을 집행하는 일이 흔했다.",
+            "ko_hl": "사형을 집행하는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rhythm",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "beat",
+        "ko": "리듬, 박자",
+        "gloss": "a regular, repeated pattern of sounds or beats in music or speech",
+        "examples": [
+          {
+            "en": "The drummer kept a steady rhythm throughout the song.",
+            "answer": "rhythm",
+            "ko": "드러머는 노래 내내 일정한 리듬을 유지했다.",
+            "ko_hl": "리듬"
+          },
+          {
+            "en": "Poetry often depends on the rhythm of stressed and unstressed syllables.",
+            "answer": "rhythm",
+            "ko": "시는 흔히 강세 음절과 약세 음절이 이루는 운율에 의존한다.",
+            "ko_hl": "운율"
+          },
+          {
+            "en": "Children clapped their hands to the rhythm of the music.",
+            "answer": "rhythm",
+            "ko": "아이들은 음악 박자에 맞춰 손뼉을 쳤다.",
+            "ko_hl": "박자"
+          },
+          {
+            "en": "West African rhythms had a strong influence on later forms of jazz.",
+            "answer": "rhythms",
+            "ko": "서아프리카의 리듬은 후대의 재즈 형식에 강한 영향을 미쳤다.",
+            "ko_hl": "리듬"
+          },
+          {
+            "en": "Learners of English often struggle with the rhythm of natural speech.",
+            "answer": "rhythm",
+            "ko": "영어 학습자들은 자연스러운 말의 리듬을 어려워하는 경우가 많다.",
+            "ko_hl": "리듬"
+          },
+          {
+            "en": "The rowers pulled their oars in perfect rhythm to the coxswain's calls.",
+            "answer": "rhythm",
+            "ko": "노 젓는 선수들은 키잡이의 구령에 맞춰 완벽한 박자로 노를 당겼다.",
+            "ko_hl": "박자"
+          }
+        ]
+      },
+      {
+        "key": "cycle",
+        "ko": "(규칙적인) 주기, 리듬",
+        "gloss": "a regular pattern of change or activity",
+        "examples": [
+          {
+            "en": "The body's daily rhythm controls when we feel sleepy.",
+            "answer": "rhythm",
+            "ko": "몸의 하루 주기가 우리가 언제 졸음을 느끼는지를 조절한다.",
+            "ko_hl": "주기"
+          },
+          {
+            "en": "Farmers' lives once followed the rhythm of the seasons.",
+            "answer": "rhythm",
+            "ko": "농부들의 삶은 예전에 계절의 순환을 따랐다.",
+            "ko_hl": "순환"
+          },
+          {
+            "en": "Ocean tides rise and fall in a rhythm set by the moon.",
+            "answer": "rhythm",
+            "ko": "바다의 조수는 달이 정하는 주기에 따라 들고 난다.",
+            "ko_hl": "주기"
+          },
+          {
+            "en": "Working at night can disrupt the natural rhythms of the body.",
+            "answer": "rhythms",
+            "ko": "밤에 일하면 몸의 자연스러운 생체 리듬이 깨질 수 있다.",
+            "ko_hl": "생체 리듬"
+          },
+          {
+            "en": "After the holidays, the campus slowly returned to its usual rhythm.",
+            "answer": "rhythm",
+            "ko": "방학이 끝나자 캠퍼스는 서서히 평소의 일상적인 흐름으로 돌아갔다.",
+            "ko_hl": "흐름"
+          },
+          {
+            "en": "Some flowers open and close in a rhythm that matches the time of day.",
+            "answer": "rhythm",
+            "ko": "어떤 꽃은 하루의 시간대에 맞춘 주기로 피었다 오므라든다.",
+            "ko_hl": "주기"
+          }
+        ]
+      }
+    ]
   }
 ]
