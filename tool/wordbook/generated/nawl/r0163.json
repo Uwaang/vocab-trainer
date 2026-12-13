@@ -574,5 +574,912 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "oral",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "spoken",
+        "ko": "구두의, 말로 하는, 구전의",
+        "gloss": "spoken rather than written",
+        "examples": [
+          {
+            "en": "Every student must give a short oral presentation at the end of the term.",
+            "answer": "oral",
+            "ko": "모든 학생은 학기 말에 짧은 구두 발표를 해야 한다.",
+            "ko_hl": "구두"
+          },
+          {
+            "en": "Many epic poems survived for centuries through oral tradition before being written down.",
+            "answer": "oral",
+            "ko": "많은 서사시는 기록되기 전까지 수 세기 동안 구전 전통을 통해 살아남았다.",
+            "ko_hl": "구전"
+          },
+          {
+            "en": "The doctoral candidate passed her oral examination after two hours of questions.",
+            "answer": "oral",
+            "ko": "그 박사 과정생은 두 시간의 질의 끝에 구술시험을 통과했다.",
+            "ko_hl": "구술시험"
+          },
+          {
+            "en": "Historians collected oral accounts from workers who remembered the strike.",
+            "answer": "oral",
+            "ko": "역사가들은 그 파업을 기억하는 노동자들에게서 구술 증언을 수집했다.",
+            "ko_hl": "구술"
+          },
+          {
+            "en": "In some societies, an oral agreement is considered as binding as a written contract.",
+            "answer": "oral",
+            "ko": "어떤 사회에서는 말로 한 약속도 서면 계약만큼 구속력이 있다고 여겨진다.",
+            "ko_hl": "말로 한"
+          },
+          {
+            "en": "The language course places equal weight on written and oral skills.",
+            "answer": "oral",
+            "ko": "그 언어 과정은 쓰기 능력과 말하기 능력에 똑같은 비중을 둔다.",
+            "ko_hl": "말하기"
+          }
+        ]
+      },
+      {
+        "key": "mouth",
+        "ko": "입의, 구강의, 경구의",
+        "gloss": "relating to the mouth or taken through the mouth",
+        "examples": [
+          {
+            "en": "Regular brushing is the simplest way to maintain good oral health.",
+            "answer": "oral",
+            "ko": "규칙적인 양치질은 구강 건강을 유지하는 가장 간단한 방법이다.",
+            "ko_hl": "구강"
+          },
+          {
+            "en": "The vaccine is given as oral drops rather than an injection.",
+            "answer": "oral",
+            "ko": "그 백신은 주사가 아니라 입으로 먹는 방울약 형태로 투여된다.",
+            "ko_hl": "입으로 먹는"
+          },
+          {
+            "en": "Some snakes have glands in the oral cavity that produce venom.",
+            "answer": "oral",
+            "ko": "어떤 뱀은 구강 안에 독을 만드는 샘이 있다.",
+            "ko_hl": "구강"
+          },
+          {
+            "en": "Oral antibiotics are usually enough to treat mild infections.",
+            "answer": "Oral",
+            "ko": "경미한 감염에는 대개 경구 항생제로 충분하다.",
+            "ko_hl": "경구"
+          },
+          {
+            "en": "Infants explore objects through oral contact, putting almost everything in their mouths.",
+            "answer": "oral",
+            "ko": "영아는 입을 대는 방식으로 사물을 탐색하며, 거의 모든 것을 입에 넣는다.",
+            "ko_hl": "입을 대는"
+          },
+          {
+            "en": "The dentist examined the patient's oral tissues for signs of disease.",
+            "answer": "oral",
+            "ko": "치과 의사는 환자의 입안 조직에 질병의 징후가 있는지 살폈다.",
+            "ko_hl": "입안"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mid",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "middle",
+        "ko": "중간의, 중반의, 한가운데의",
+        "gloss": "in the middle part of a period, place or range",
+        "examples": [
+          {
+            "en": "The factory system spread rapidly in the mid nineteenth century.",
+            "answer": "mid",
+            "ko": "공장 제도는 19세기 중반에 빠르게 확산되었다.",
+            "ko_hl": "중반"
+          },
+          {
+            "en": "Temperatures in the desert can reach forty degrees by mid-afternoon.",
+            "answer": "mid",
+            "ko": "사막의 기온은 오후 중반이 되면 40도에 이를 수 있다.",
+            "ko_hl": "중반"
+          },
+          {
+            "en": "The professor announced the mid-semester exam would cover the first six chapters.",
+            "answer": "mid",
+            "ko": "교수는 중간고사가 처음 여섯 장을 다룬다고 알렸다.",
+            "ko_hl": "중간고사"
+          },
+          {
+            "en": "Migrating geese usually arrive at the lake in mid October.",
+            "answer": "mid",
+            "ko": "이동하는 거위들은 보통 10월 중순에 호수에 도착한다.",
+            "ko_hl": "중순"
+          },
+          {
+            "en": "The bird caught the insect in mid-air without slowing down.",
+            "answer": "mid",
+            "ko": "그 새는 속도를 늦추지 않고 공중에서 곤충을 잡아챘다.",
+            "ko_hl": "공중에서"
+          },
+          {
+            "en": "Most of the participants were in their mid twenties.",
+            "answer": "mid",
+            "ko": "참가자 대부분은 20대 중반이었다.",
+            "ko_hl": "중반"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "indicator",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "sign",
+        "ko": "지표, 지수, 표시",
+        "gloss": "a sign or measurement that shows the state or level of something",
+        "examples": [
+          {
+            "en": "Unemployment is one of the most closely watched economic indicators.",
+            "answer": "indicators",
+            "ko": "실업률은 가장 주목받는 경제 지표 중 하나이다.",
+            "ko_hl": "지표"
+          },
+          {
+            "en": "Certain lichens are reliable indicators of clean air.",
+            "answer": "indicators",
+            "ko": "특정 지의류는 깨끗한 공기를 알려 주는 믿을 만한 지표이다.",
+            "ko_hl": "지표"
+          },
+          {
+            "en": "Attendance is a useful indicator of how engaged students feel in a course.",
+            "answer": "indicator",
+            "ko": "출석률은 학생들이 수업에 얼마나 몰입하는지 보여 주는 유용한 지표이다.",
+            "ko_hl": "지표"
+          },
+          {
+            "en": "Tree rings serve as an indicator of rainfall in past centuries.",
+            "answer": "indicator",
+            "ko": "나이테는 지난 수 세기 동안의 강수량을 보여 주는 지표 역할을 한다.",
+            "ko_hl": "지표"
+          },
+          {
+            "en": "A rising fever can be an early indicator of infection.",
+            "answer": "indicator",
+            "ko": "열이 오르는 것은 감염의 초기 징후일 수 있다.",
+            "ko_hl": "징후"
+          },
+          {
+            "en": "The dashboard light is an indicator that the fuel tank is almost empty.",
+            "answer": "indicator",
+            "ko": "계기판의 불빛은 연료 탱크가 거의 비었다는 표시이다.",
+            "ko_hl": "표시"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "variant",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "version",
+        "ko": "변형, 변종, 이형",
+        "gloss": "a form of something that differs slightly from other forms",
+        "examples": [
+          {
+            "en": "Scientists tracked how quickly the new variant of the virus spread.",
+            "answer": "variant",
+            "ko": "과학자들은 그 바이러스의 새로운 변이가 얼마나 빨리 퍼지는지 추적했다.",
+            "ko_hl": "변이"
+          },
+          {
+            "en": "Color and colour are spelling variants of the same English word.",
+            "answer": "variants",
+            "ko": "color와 colour는 같은 영어 단어의 철자 변형이다.",
+            "ko_hl": "변형"
+          },
+          {
+            "en": "The folk tale exists in dozens of regional variants.",
+            "answer": "variants",
+            "ko": "그 민담은 수십 가지 지역별 이본으로 전해진다.",
+            "ko_hl": "이본"
+          },
+          {
+            "en": "A rare genetic variant protects some people from high cholesterol.",
+            "answer": "variant",
+            "ko": "희귀한 유전 변이체가 일부 사람들을 높은 콜레스테롤로부터 보호한다.",
+            "ko_hl": "변이체"
+          },
+          {
+            "en": "Chess has many variants that change the board or the rules of movement.",
+            "answer": "variants",
+            "ko": "체스에는 판이나 말의 이동 규칙을 바꾼 변형이 많다.",
+            "ko_hl": "변형"
+          },
+          {
+            "en": "Engineers tested a lighter variant of the original engine design.",
+            "answer": "variant",
+            "ko": "엔지니어들은 원래 엔진 설계를 더 가볍게 바꾼 변형 모델을 시험했다.",
+            "ko_hl": "변형 모델"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "evolutionary",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "evolution",
+        "ko": "진화의, 진화적인",
+        "gloss": "relating to the process by which species change over generations",
+        "examples": [
+          {
+            "en": "Feathers may have had an evolutionary role in warmth before they were used for flight.",
+            "answer": "evolutionary",
+            "ko": "깃털은 비행에 쓰이기 전에 보온이라는 진화적 역할을 했을지도 모른다.",
+            "ko_hl": "진화적"
+          },
+          {
+            "en": "Evolutionary biologists study how species adapt to changing environments.",
+            "answer": "Evolutionary",
+            "ko": "진화 생물학자들은 종이 변화하는 환경에 어떻게 적응하는지 연구한다.",
+            "ko_hl": "진화"
+          },
+          {
+            "en": "Whales and hippos share a surprising evolutionary history.",
+            "answer": "evolutionary",
+            "ko": "고래와 하마는 놀라운 진화의 역사를 공유한다.",
+            "ko_hl": "진화의"
+          },
+          {
+            "en": "Some psychologists offer evolutionary explanations for common human fears.",
+            "answer": "evolutionary",
+            "ko": "일부 심리학자들은 인간의 흔한 두려움에 대해 진화론적 설명을 내놓는다.",
+            "ko_hl": "진화론적"
+          },
+          {
+            "en": "Islands often reveal evolutionary changes that happen too slowly to see elsewhere.",
+            "answer": "evolutionary",
+            "ko": "섬에서는 다른 곳에서는 보기 힘들 만큼 느린 진화적 변화가 드러나곤 한다.",
+            "ko_hl": "진화적"
+          },
+          {
+            "en": "The lecture traced the evolutionary path from simple cells to complex organisms.",
+            "answer": "evolutionary",
+            "ko": "강의는 단순한 세포에서 복잡한 생물로 이어지는 진화의 경로를 추적했다.",
+            "ko_hl": "진화의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "feedback",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "response",
+        "ko": "피드백, 의견, 반응",
+        "gloss": "comments about how well someone has done something, given to help improve it",
+        "examples": [
+          {
+            "en": "Students received written feedback on their first drafts within a week.",
+            "answer": "feedback",
+            "ko": "학생들은 일주일 안에 초안에 대한 서면 피드백을 받았다.",
+            "ko_hl": "피드백"
+          },
+          {
+            "en": "The museum asked visitors for feedback on its new interactive exhibit.",
+            "answer": "feedback",
+            "ko": "박물관은 새 체험형 전시에 대한 방문객의 의견을 요청했다.",
+            "ko_hl": "의견을"
+          },
+          {
+            "en": "Positive feedback from a teacher can greatly increase a child's motivation.",
+            "answer": "feedback",
+            "ko": "교사의 긍정적인 반응은 아이의 동기를 크게 높일 수 있다.",
+            "ko_hl": "반응은"
+          },
+          {
+            "en": "Musicians often record their practice sessions to get honest feedback on their playing.",
+            "answer": "feedback",
+            "ko": "음악가들은 연주에 대한 솔직한 피드백을 얻기 위해 연습을 녹음하곤 한다.",
+            "ko_hl": "피드백"
+          },
+          {
+            "en": "Customer feedback led the company to redesign its confusing website.",
+            "answer": "feedback",
+            "ko": "고객 의견을 반영해 그 회사는 혼란스러운 웹사이트를 다시 설계했다.",
+            "ko_hl": "의견을"
+          },
+          {
+            "en": "Without timely feedback, learners may repeat the same mistakes for months.",
+            "answer": "feedback",
+            "ko": "제때 피드백을 받지 못하면 학습자는 몇 달 동안 같은 실수를 반복할 수 있다.",
+            "ko_hl": "피드백"
+          }
+        ]
+      },
+      {
+        "key": "loop",
+        "ko": "(시스템의) 되먹임, 피드백",
+        "gloss": "a process in which the output of a system affects its own input",
+        "examples": [
+          {
+            "en": "Melting ice creates a feedback loop that speeds up warming in the Arctic.",
+            "answer": "feedback",
+            "ko": "얼음이 녹으면 북극의 온난화를 가속하는 되먹임 고리가 생긴다.",
+            "ko_hl": "되먹임"
+          },
+          {
+            "en": "The thermostat uses feedback from a sensor to keep the room temperature steady.",
+            "answer": "feedback",
+            "ko": "온도 조절기는 센서에서 오는 되먹임 신호를 이용해 실내 온도를 일정하게 유지한다.",
+            "ko_hl": "되먹임"
+          },
+          {
+            "en": "Negative feedback in the body keeps blood sugar within a narrow range.",
+            "answer": "feedback",
+            "ko": "신체의 음성 되먹임은 혈당을 좁은 범위 안에 유지한다.",
+            "ko_hl": "되먹임"
+          },
+          {
+            "en": "A microphone placed too close to a speaker produces a loud screech of feedback.",
+            "answer": "feedback",
+            "ko": "마이크를 스피커에 너무 가까이 두면 피드백으로 인한 날카로운 소리가 난다.",
+            "ko_hl": "피드백"
+          },
+          {
+            "en": "Economists warned of a feedback effect between falling prices and reduced spending.",
+            "answer": "feedback",
+            "ko": "경제학자들은 가격 하락과 소비 감소 사이의 되먹임 효과를 경고했다.",
+            "ko_hl": "되먹임"
+          },
+          {
+            "en": "Hormone levels are controlled by feedback between the brain and the glands.",
+            "answer": "feedback",
+            "ko": "호르몬 수치는 뇌와 분비샘 사이의 되먹임 작용으로 조절된다.",
+            "ko_hl": "되먹임"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "collective",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "shared",
+        "ko": "집단의, 공동의, 집합적인",
+        "gloss": "done or shared by all members of a group",
+        "examples": [
+          {
+            "en": "The flood was a collective memory that shaped the town for generations.",
+            "answer": "collective",
+            "ko": "그 홍수는 여러 세대에 걸쳐 마을을 형성한 집단 기억이었다.",
+            "ko_hl": "집단"
+          },
+          {
+            "en": "Ants solve complex problems through collective behavior rather than individual planning.",
+            "answer": "collective",
+            "ko": "개미는 개별적인 계획이 아닌 집단 행동을 통해 복잡한 문제를 해결한다.",
+            "ko_hl": "집단"
+          },
+          {
+            "en": "Reducing campus waste requires a collective effort from students and staff.",
+            "answer": "collective",
+            "ko": "캠퍼스 쓰레기를 줄이려면 학생과 교직원의 공동 노력이 필요하다.",
+            "ko_hl": "공동"
+          },
+          {
+            "en": "Workers gained higher wages through collective bargaining.",
+            "answer": "collective",
+            "ko": "노동자들은 단체 교섭을 통해 더 높은 임금을 얻었다.",
+            "ko_hl": "단체"
+          },
+          {
+            "en": "The painting was a collective work produced by an entire workshop.",
+            "answer": "collective",
+            "ko": "그 그림은 공방 전체가 만들어 낸 공동 작품이었다.",
+            "ko_hl": "공동"
+          },
+          {
+            "en": "Climate change is a collective problem that no single nation can solve alone.",
+            "answer": "collective",
+            "ko": "기후 변화는 어느 한 나라도 혼자 해결할 수 없는 공동의 문제이다.",
+            "ko_hl": "공동의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fraction",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "small-part",
+        "ko": "일부, 극히 적은 부분",
+        "gloss": "a small part or amount of something",
+        "examples": [
+          {
+            "en": "Only a small fraction of the sun's energy reaches the surface of the Earth.",
+            "answer": "fraction",
+            "ko": "태양 에너지의 극히 일부만이 지구 표면에 도달한다.",
+            "ko_hl": "일부만이"
+          },
+          {
+            "en": "The new process costs a fraction of what the old method required.",
+            "answer": "fraction",
+            "ko": "새 공정의 비용은 기존 방식에 들던 비용의 일부에 불과하다.",
+            "ko_hl": "일부에"
+          },
+          {
+            "en": "A fraction of a second can decide the winner of a sprint.",
+            "answer": "fraction",
+            "ko": "단거리 경주의 승자는 찰나의 순간에 결정될 수 있다.",
+            "ko_hl": "찰나의"
+          },
+          {
+            "en": "Only a fraction of ancient Greek plays have survived to the present day.",
+            "answer": "fraction",
+            "ko": "고대 그리스 희곡 가운데 오늘날까지 전해지는 것은 일부에 불과하다.",
+            "ko_hl": "일부에"
+          },
+          {
+            "en": "A large fraction of first-year students live in campus housing.",
+            "answer": "fraction",
+            "ko": "신입생 중 상당 부분이 교내 기숙사에 산다.",
+            "ko_hl": "상당 부분"
+          },
+          {
+            "en": "Researchers studied only a tiny fraction of the insects living in the forest.",
+            "answer": "fraction",
+            "ko": "연구자들은 숲에 사는 곤충 중 아주 작은 일부만을 조사했다.",
+            "ko_hl": "일부만을"
+          }
+        ]
+      },
+      {
+        "key": "math",
+        "ko": "분수",
+        "gloss": "a number such as 1/2 or 3/4 that expresses part of a whole",
+        "examples": [
+          {
+            "en": "Children often find it hard to add fractions with different denominators.",
+            "answer": "fractions",
+            "ko": "아이들은 분모가 다른 분수를 더하는 것을 어려워하곤 한다.",
+            "ko_hl": "분수를"
+          },
+          {
+            "en": "The fraction three quarters can also be written as the decimal 0.75.",
+            "answer": "fraction",
+            "ko": "4분의 3이라는 분수는 소수 0.75로도 쓸 수 있다.",
+            "ko_hl": "분수는"
+          },
+          {
+            "en": "Ancient Egyptian scribes wrote most fractions as sums of simpler ones.",
+            "answer": "fractions",
+            "ko": "고대 이집트 서기관들은 대부분의 분수를 더 단순한 분수들의 합으로 썼다.",
+            "ko_hl": "대부분의 분수를"
+          },
+          {
+            "en": "Cooking with measuring cups is a practical way to learn about fractions.",
+            "answer": "fractions",
+            "ko": "계량컵으로 요리하는 것은 분수를 배우는 실용적인 방법이다.",
+            "ko_hl": "분수를"
+          },
+          {
+            "en": "Reduce the fraction to its simplest form before giving your final answer.",
+            "answer": "fraction",
+            "ko": "최종 답을 내기 전에 그 분수를 가장 간단한 형태로 약분하라.",
+            "ko_hl": "분수를"
+          },
+          {
+            "en": "Musical rhythms are often described with fractions such as half notes and quarter notes.",
+            "answer": "fractions",
+            "ko": "음악의 리듬은 흔히 2분음표, 4분음표처럼 분수로 표현된다.",
+            "ko_hl": "분수로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "estimation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "calculation",
+        "ko": "추정, 추산, 견적",
+        "gloss": "the process of roughly calculating a value or amount",
+        "examples": [
+          {
+            "en": "Population estimation in the past relied heavily on tax records.",
+            "answer": "estimation",
+            "ko": "과거의 인구 추정은 세금 기록에 크게 의존했다.",
+            "ko_hl": "추정은"
+          },
+          {
+            "en": "Accurate estimation of costs helps students plan their budgets for the year.",
+            "answer": "estimation",
+            "ko": "비용을 정확하게 추산하면 학생들이 한 해 예산을 세우는 데 도움이 된다.",
+            "ko_hl": "추산하면"
+          },
+          {
+            "en": "Statistical estimation always involves a certain amount of uncertainty.",
+            "answer": "estimation",
+            "ko": "통계적 추정에는 항상 어느 정도의 불확실성이 따른다.",
+            "ko_hl": "추정에는"
+          },
+          {
+            "en": "The age of the cave paintings was based on estimation from carbon dating.",
+            "answer": "estimation",
+            "ko": "동굴 벽화의 연대는 탄소 연대 측정에 의한 추정을 바탕으로 했다.",
+            "ko_hl": "추정을"
+          },
+          {
+            "en": "Young children's estimation of distance improves as they gain experience.",
+            "answer": "estimation",
+            "ko": "어린아이들의 거리 추정 능력은 경험이 쌓이면서 향상된다.",
+            "ko_hl": "추정"
+          },
+          {
+            "en": "Engineers made a rough estimation of the load the roof could carry.",
+            "answer": "estimation",
+            "ko": "공학자들은 지붕이 견딜 수 있는 하중을 대략 추산했다.",
+            "ko_hl": "추산했다"
+          }
+        ]
+      },
+      {
+        "key": "opinion",
+        "ko": "평가, 판단, 견해",
+        "gloss": "a judgment or opinion about the value or quality of someone or something",
+        "examples": [
+          {
+            "en": "In my estimation, the second proposal is far more practical.",
+            "answer": "estimation",
+            "ko": "내 판단으로는 두 번째 제안이 훨씬 더 현실적이다.",
+            "ko_hl": "판단으로는"
+          },
+          {
+            "en": "The critic rose in the composer's estimation after a thoughtful review.",
+            "answer": "estimation",
+            "ko": "사려 깊은 평론을 쓴 뒤 그 비평가는 작곡가에게서 더 좋은 평가를 받게 되었다.",
+            "ko_hl": "평가를"
+          },
+          {
+            "en": "The young scientist went up in her colleagues' estimation after the discovery.",
+            "answer": "estimation",
+            "ko": "그 발견 이후 젊은 과학자에 대한 동료들의 평가가 높아졌다.",
+            "ko_hl": "평가가"
+          },
+          {
+            "en": "In the estimation of most historians, the treaty created more problems than it solved.",
+            "answer": "estimation",
+            "ko": "대부분 역사가의 견해로는 그 조약은 해결한 문제보다 만든 문제가 더 많았다.",
+            "ko_hl": "견해로는"
+          },
+          {
+            "en": "The restaurant fell in our estimation after several disappointing meals.",
+            "answer": "estimation",
+            "ko": "몇 번의 실망스러운 식사 후 그 식당에 대한 우리의 평가는 떨어졌다.",
+            "ko_hl": "평가는"
+          },
+          {
+            "en": "In the coach's estimation, the team needed better defense rather than more speed.",
+            "answer": "estimation",
+            "ko": "코치가 보기에 그 팀에는 더 빠른 속도보다 더 나은 수비가 필요했다.",
+            "ko_hl": "보기에"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nonlinear",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "not-straight",
+        "ko": "비선형의, 직선적이지 않은",
+        "gloss": "not changing in direct proportion or not following a straight sequence",
+        "examples": [
+          {
+            "en": "The relationship between dose and effect turned out to be nonlinear.",
+            "answer": "nonlinear",
+            "ko": "용량과 효과 사이의 관계는 비선형인 것으로 드러났다.",
+            "ko_hl": "비선형인"
+          },
+          {
+            "en": "Weather systems are hard to predict because they follow nonlinear dynamics.",
+            "answer": "nonlinear",
+            "ko": "기상 시스템은 비선형 역학을 따르기 때문에 예측하기 어렵다.",
+            "ko_hl": "비선형"
+          },
+          {
+            "en": "The novel tells its story in a nonlinear way, jumping between decades.",
+            "answer": "nonlinear",
+            "ko": "그 소설은 수십 년을 오가며 직선적이지 않은 방식으로 이야기를 풀어 간다.",
+            "ko_hl": "직선적이지 않은"
+          },
+          {
+            "en": "Students learned to solve nonlinear equations using computer approximations.",
+            "answer": "nonlinear",
+            "ko": "학생들은 컴퓨터 근사법으로 비선형 방정식을 푸는 법을 배웠다.",
+            "ko_hl": "비선형"
+          },
+          {
+            "en": "Learning a language is a nonlinear process with sudden leaps and long plateaus.",
+            "answer": "nonlinear",
+            "ko": "언어 학습은 갑작스러운 도약과 긴 정체기가 있는 비선형적 과정이다.",
+            "ko_hl": "비선형적"
+          },
+          {
+            "en": "Population growth becomes nonlinear when resources begin to run out.",
+            "answer": "nonlinear",
+            "ko": "자원이 고갈되기 시작하면 인구 증가는 비선형적으로 변한다.",
+            "ko_hl": "비선형적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "deviation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "departure",
+        "ko": "일탈, 벗어남, 편차",
+        "gloss": "a difference from what is usual, expected or planned",
+        "examples": [
+          {
+            "en": "Any deviation from the safety procedure must be reported immediately.",
+            "answer": "deviation",
+            "ko": "안전 절차에서 벗어나는 일은 무엇이든 즉시 보고해야 한다.",
+            "ko_hl": "벗어나는"
+          },
+          {
+            "en": "The ship's slight deviation from its course went unnoticed for hours.",
+            "answer": "deviation",
+            "ko": "배가 항로에서 약간 이탈한 것은 몇 시간 동안 아무도 알아채지 못했다.",
+            "ko_hl": "이탈한"
+          },
+          {
+            "en": "Sociologists study how communities respond to deviation from social norms.",
+            "answer": "deviation",
+            "ko": "사회학자들은 공동체가 사회 규범으로부터의 일탈에 어떻게 반응하는지 연구한다.",
+            "ko_hl": "일탈에"
+          },
+          {
+            "en": "The standard deviation shows how widely the test scores were spread.",
+            "answer": "deviation",
+            "ko": "표준 편차는 시험 점수가 얼마나 넓게 퍼져 있는지 보여 준다.",
+            "ko_hl": "편차는"
+          },
+          {
+            "en": "The architect allowed no deviation from her original drawings.",
+            "answer": "deviation",
+            "ko": "그 건축가는 자신의 원래 도면에서 어긋나는 것을 조금도 허용하지 않았다.",
+            "ko_hl": "어긋나는"
+          },
+          {
+            "en": "Small deviations in a planet's orbit led astronomers to discover Neptune.",
+            "answer": "deviations",
+            "ko": "행성 궤도의 작은 편차 덕분에 천문학자들은 해왕성을 발견했다.",
+            "ko_hl": "편차"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "compact",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "small-dense",
+        "ko": "소형의, 아담한, 촘촘한",
+        "gloss": "small and closely packed, using little space",
+        "examples": [
+          {
+            "en": "The new dormitory rooms are compact but cleverly designed.",
+            "answer": "compact",
+            "ko": "새 기숙사 방은 아담하지만 영리하게 설계되어 있다.",
+            "ko_hl": "아담하지만"
+          },
+          {
+            "en": "Desert plants often have a compact shape that reduces water loss.",
+            "answer": "compact",
+            "ko": "사막 식물은 수분 손실을 줄이는 촘촘한 형태를 띠는 경우가 많다.",
+            "ko_hl": "촘촘한"
+          },
+          {
+            "en": "Medieval towns were compact, with narrow streets inside protective walls.",
+            "answer": "compact",
+            "ko": "중세 도시는 방어용 성벽 안에 좁은 거리가 있는 밀집된 형태였다.",
+            "ko_hl": "밀집된"
+          },
+          {
+            "en": "A compact camera fits easily into a jacket pocket.",
+            "answer": "compact",
+            "ko": "소형 카메라는 재킷 주머니에 쉽게 들어간다.",
+            "ko_hl": "소형"
+          },
+          {
+            "en": "Urban planners argue that compact cities use energy more efficiently.",
+            "answer": "compact",
+            "ko": "도시 계획가들은 밀집형 도시가 에너지를 더 효율적으로 쓴다고 주장한다.",
+            "ko_hl": "밀집형"
+          },
+          {
+            "en": "Over time, layers of sediment become compact and turn into solid rock.",
+            "answer": "compact",
+            "ko": "시간이 지나면 퇴적물 층이 단단히 다져져 단단한 암석이 된다.",
+            "ko_hl": "다져져"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "diagram",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "drawing",
+        "ko": "도표, 도해, 그림",
+        "gloss": "a simple drawing that shows how something works or is arranged",
+        "examples": [
+          {
+            "en": "The textbook includes a diagram of the human heart with each chamber labeled.",
+            "answer": "diagram",
+            "ko": "교과서에는 각 심방과 심실에 이름이 붙은 인간 심장의 도해가 실려 있다.",
+            "ko_hl": "도해"
+          },
+          {
+            "en": "Draw a diagram to show how the forces act on the falling object.",
+            "answer": "diagram",
+            "ko": "떨어지는 물체에 힘이 어떻게 작용하는지 그림으로 나타내라.",
+            "ko_hl": "그림으로"
+          },
+          {
+            "en": "Linguists use tree diagrams to show the structure of a sentence.",
+            "answer": "diagrams",
+            "ko": "언어학자들은 문장 구조를 보여 주기 위해 수형도를 사용한다.",
+            "ko_hl": "수형도"
+          },
+          {
+            "en": "The assembly instructions were nothing but a series of confusing diagrams.",
+            "answer": "diagrams",
+            "ko": "조립 설명서는 혼란스러운 도해의 연속에 불과했다.",
+            "ko_hl": "도해"
+          },
+          {
+            "en": "A simple diagram helped visitors understand how the ancient water clock worked.",
+            "answer": "diagram",
+            "ko": "간단한 도표 덕분에 방문객들은 고대 물시계의 작동 원리를 이해할 수 있었다.",
+            "ko_hl": "도표"
+          },
+          {
+            "en": "The engineer diagrammed the circuit before building the first prototype.",
+            "answer": "diagrammed",
+            "ko": "엔지니어는 첫 시제품을 만들기 전에 회로를 도식으로 그렸다.",
+            "ko_hl": "도식으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tropical",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "hot-region",
+        "ko": "열대의, 열대 지방의",
+        "gloss": "relating to the hot regions near the equator",
+        "examples": [
+          {
+            "en": "Tropical rainforests contain more than half of the world's plant and animal species.",
+            "answer": "Tropical",
+            "ko": "열대 우림에는 세계 동식물 종의 절반 이상이 서식한다.",
+            "ko_hl": "열대"
+          },
+          {
+            "en": "The storm strengthened into a tropical cyclone as it crossed warm waters.",
+            "answer": "tropical",
+            "ko": "그 폭풍은 따뜻한 바다를 건너면서 열대 저기압으로 발달했다.",
+            "ko_hl": "열대"
+          },
+          {
+            "en": "Many tropical fruits are now grown in greenhouses in colder countries.",
+            "answer": "tropical",
+            "ko": "많은 열대 과일이 이제는 추운 나라의 온실에서도 재배된다.",
+            "ko_hl": "열대"
+          },
+          {
+            "en": "Tropical diseases such as malaria are spread mainly by insects.",
+            "answer": "Tropical",
+            "ko": "말라리아 같은 열대 질병은 주로 곤충을 통해 퍼진다.",
+            "ko_hl": "열대"
+          },
+          {
+            "en": "Coral reefs grow best in clear, shallow tropical seas.",
+            "answer": "tropical",
+            "ko": "산호초는 맑고 얕은 열대 바다에서 가장 잘 자란다.",
+            "ko_hl": "열대"
+          },
+          {
+            "en": "European painters were fascinated by the bright colors of tropical landscapes.",
+            "answer": "tropical",
+            "ko": "유럽 화가들은 열대 지방 풍경의 강렬한 색채에 매료되었다.",
+            "ko_hl": "열대 지방"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "morphology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "form-structure",
+        "ko": "형태, 형태학, (언어) 형태론",
+        "gloss": "the form and structure of organisms or words, or the study of it",
+        "examples": [
+          {
+            "en": "The morphology of a bird's beak reveals a great deal about its diet.",
+            "answer": "morphology",
+            "ko": "새 부리의 형태는 그 새의 먹이에 대해 많은 것을 알려 준다.",
+            "ko_hl": "형태는"
+          },
+          {
+            "en": "In linguistics, morphology studies how words are built from smaller parts.",
+            "answer": "morphology",
+            "ko": "언어학에서 형태론은 단어가 더 작은 단위로 어떻게 구성되는지 연구한다.",
+            "ko_hl": "형태론은"
+          },
+          {
+            "en": "Researchers compared the leaf morphology of plants from wet and dry regions.",
+            "answer": "morphology",
+            "ko": "연구자들은 습한 지역과 건조한 지역 식물의 잎 형태를 비교했다.",
+            "ko_hl": "형태를"
+          },
+          {
+            "en": "Turkish has a rich morphology, adding many suffixes to a single root.",
+            "answer": "morphology",
+            "ko": "터키어는 형태론적 체계가 풍부해 하나의 어근에 많은 접미사를 붙인다.",
+            "ko_hl": "형태론적"
+          },
+          {
+            "en": "The morphology of river deltas changes as sediment builds up over time.",
+            "answer": "morphology",
+            "ko": "강 삼각주의 지형 형태는 시간이 지나며 퇴적물이 쌓이면서 변한다.",
+            "ko_hl": "지형 형태"
+          },
+          {
+            "en": "Before DNA analysis, species were classified mainly by their morphology.",
+            "answer": "morphology",
+            "ko": "DNA 분석 이전에는 종을 주로 형태에 따라 분류했다.",
+            "ko_hl": "형태에"
+          }
+        ]
+      }
+    ]
   }
 ]

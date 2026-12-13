@@ -415,5 +415,428 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "methodology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "research-methods",
+        "ko": "방법론, 연구 방법",
+        "gloss": "the set of methods and principles used to carry out research or a particular activity",
+        "examples": [
+          {
+            "en": "The reviewers questioned the methodology because the sample included only twenty participants.",
+            "answer": "methodology",
+            "ko": "표본에 참가자가 스무 명뿐이어서 심사자들은 그 방법론에 의문을 제기했다.",
+            "ko_hl": "방법론"
+          },
+          {
+            "en": "Each thesis must include a chapter explaining the methodology used to collect data.",
+            "answer": "methodology",
+            "ko": "모든 학위 논문에는 자료 수집에 사용한 연구 방법을 설명하는 장이 있어야 한다.",
+            "ko_hl": "연구 방법"
+          },
+          {
+            "en": "Archaeologists have refined their methodology for dating ancient pottery fragments.",
+            "answer": "methodology",
+            "ko": "고고학자들은 고대 토기 조각의 연대를 측정하는 방법론을 다듬어 왔다.",
+            "ko_hl": "방법론을"
+          },
+          {
+            "en": "Two studies reached opposite conclusions mainly because their methodologies differed.",
+            "answer": "methodologies",
+            "ko": "두 연구는 주로 방법론이 달랐기 때문에 정반대의 결론에 도달했다.",
+            "ko_hl": "방법론이"
+          },
+          {
+            "en": "The company adopted a new methodology for testing software before each release.",
+            "answer": "methodology",
+            "ko": "그 회사는 출시 전마다 소프트웨어를 시험하는 새로운 방식을 도입했다.",
+            "ko_hl": "방식을"
+          },
+          {
+            "en": "A clear methodology allows other scientists to repeat an experiment and check the results.",
+            "answer": "methodology",
+            "ko": "명확한 방법론이 있으면 다른 과학자들이 실험을 반복해 결과를 확인할 수 있다.",
+            "ko_hl": "방법론이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "entity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "separate-thing",
+        "ko": "독립체, 실체, 개체",
+        "gloss": "something that exists as a separate and distinct unit",
+        "examples": [
+          {
+            "en": "After the merger, the two banks no longer existed as separate legal entities.",
+            "answer": "entities",
+            "ko": "합병 이후 두 은행은 더 이상 별개의 법인으로 존재하지 않았다.",
+            "ko_hl": "법인으로"
+          },
+          {
+            "en": "Early biologists debated whether viruses should be considered living entities.",
+            "answer": "entities",
+            "ko": "초기 생물학자들은 바이러스를 살아 있는 개체로 보아야 하는지 논쟁했다.",
+            "ko_hl": "개체로"
+          },
+          {
+            "en": "The university's hospital operates as an independent entity with its own budget.",
+            "answer": "entity",
+            "ko": "그 대학 병원은 자체 예산을 가진 독립체로 운영된다.",
+            "ko_hl": "독립체로"
+          },
+          {
+            "en": "Philosophers ask whether the mind is a distinct entity or simply a product of the brain.",
+            "answer": "entity",
+            "ko": "철학자들은 마음이 별개의 실체인지 아니면 단지 뇌의 산물인지 묻는다.",
+            "ko_hl": "실체인지"
+          },
+          {
+            "en": "For centuries, the region was not a single political entity but a group of small kingdoms.",
+            "answer": "entity",
+            "ko": "수 세기 동안 그 지역은 하나의 정치적 단일체가 아니라 작은 왕국들의 집합이었다.",
+            "ko_hl": "단일체가"
+          },
+          {
+            "en": "In the database, each customer is stored as a separate entity with a unique number.",
+            "answer": "entity",
+            "ko": "데이터베이스에서 각 고객은 고유 번호를 지닌 별도의 개체로 저장된다.",
+            "ko_hl": "개체로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tumor",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "abnormal-growth",
+        "ko": "종양",
+        "gloss": "an abnormal mass of cells growing in or on part of the body",
+        "examples": [
+          {
+            "en": "Doctors removed the tumor before it could spread to other organs.",
+            "answer": "tumor",
+            "ko": "의사들은 종양이 다른 장기로 퍼지기 전에 그것을 제거했다.",
+            "ko_hl": "종양이"
+          },
+          {
+            "en": "Not every tumor is cancerous; many are harmless growths.",
+            "answer": "tumor",
+            "ko": "모든 종양이 암인 것은 아니며 상당수는 무해한 혹이다.",
+            "ko_hl": "종양이"
+          },
+          {
+            "en": "Researchers are testing a drug that cuts off the blood supply to tumors.",
+            "answer": "tumors",
+            "ko": "연구자들은 종양으로 가는 혈액 공급을 차단하는 약을 시험하고 있다.",
+            "ko_hl": "종양으로"
+          },
+          {
+            "en": "The scan revealed a small tumor that had not caused any symptoms.",
+            "answer": "tumor",
+            "ko": "검사 결과 아무 증상도 일으키지 않은 작은 종양이 발견되었다.",
+            "ko_hl": "종양이"
+          },
+          {
+            "en": "Some plants develop tumors after being infected by certain soil bacteria.",
+            "answer": "tumors",
+            "ko": "어떤 식물은 특정 토양 세균에 감염된 뒤 혹 같은 종양이 생긴다.",
+            "ko_hl": "종양이"
+          },
+          {
+            "en": "Radiation therapy aims to shrink a tumor while sparing the surrounding healthy tissue.",
+            "answer": "tumor",
+            "ko": "방사선 치료는 주변의 건강한 조직은 보존하면서 종양을 줄이는 것을 목표로 한다.",
+            "ko_hl": "종양을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fiber",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "thread",
+        "ko": "섬유, 실",
+        "gloss": "a thin thread of natural or artificial material, used to make cloth or rope",
+        "examples": [
+          {
+            "en": "Cotton fibers absorb moisture, which makes the fabric comfortable in hot weather.",
+            "answer": "fibers",
+            "ko": "면 섬유는 수분을 흡수해 더운 날씨에 옷감을 쾌적하게 해 준다.",
+            "ko_hl": "섬유는"
+          },
+          {
+            "en": "Ancient weavers twisted plant fiber into strong rope for fishing nets.",
+            "answer": "fiber",
+            "ko": "고대의 직조공들은 식물 섬유를 꼬아 고기잡이 그물에 쓸 튼튼한 밧줄을 만들었다.",
+            "ko_hl": "섬유를"
+          },
+          {
+            "en": "Optical fibers carry internet data as pulses of light across the ocean floor.",
+            "answer": "fibers",
+            "ko": "광섬유는 인터넷 데이터를 빛의 펄스로 바꿔 해저를 가로질러 전달한다.",
+            "ko_hl": "광섬유는"
+          },
+          {
+            "en": "A single muscle fiber can be longer than several centimeters.",
+            "answer": "fiber",
+            "ko": "근섬유 한 가닥은 길이가 몇 센티미터를 넘기도 한다.",
+            "ko_hl": "근섬유"
+          },
+          {
+            "en": "Investigators matched a fiber found at the scene to the suspect's coat.",
+            "answer": "fiber",
+            "ko": "수사관들은 현장에서 발견된 섬유 한 올을 용의자의 외투와 대조해 일치시켰다.",
+            "ko_hl": "섬유 한 올을"
+          },
+          {
+            "en": "Synthetic fibers such as nylon were first developed in the twentieth century.",
+            "answer": "fibers",
+            "ko": "나일론 같은 합성 섬유는 20세기에 처음 개발되었다.",
+            "ko_hl": "섬유는"
+          }
+        ]
+      },
+      {
+        "key": "dietary",
+        "ko": "식이 섬유",
+        "gloss": "the part of plant foods that the body cannot digest, which helps digestion",
+        "examples": [
+          {
+            "en": "Whole grains contain more fiber than white bread.",
+            "answer": "fiber",
+            "ko": "통곡물에는 흰 빵보다 식이 섬유가 더 많이 들어 있다.",
+            "ko_hl": "식이 섬유가"
+          },
+          {
+            "en": "Doctors recommend a diet high in fiber to keep the digestive system healthy.",
+            "answer": "fiber",
+            "ko": "의사들은 소화 기관을 건강하게 유지하려면 섬유질이 풍부한 식단을 권한다.",
+            "ko_hl": "섬유질이"
+          },
+          {
+            "en": "Fiber slows the absorption of sugar, which helps control blood sugar levels.",
+            "answer": "Fiber",
+            "ko": "섬유질은 당의 흡수를 늦춰 혈당 조절에 도움을 준다.",
+            "ko_hl": "섬유질은"
+          },
+          {
+            "en": "Many students eat too little fiber because they rely on fast food during exams.",
+            "answer": "fiber",
+            "ko": "많은 학생이 시험 기간에 패스트푸드에 의존하다 보니 섬유질을 너무 적게 섭취한다.",
+            "ko_hl": "섬유질을"
+          },
+          {
+            "en": "Beans and lentils are an inexpensive source of protein and fiber.",
+            "answer": "fiber",
+            "ko": "콩과 렌틸콩은 단백질과 식이 섬유를 값싸게 얻을 수 있는 공급원이다.",
+            "ko_hl": "식이 섬유를"
+          },
+          {
+            "en": "Gut bacteria break down some types of fiber and produce useful compounds.",
+            "answer": "fiber",
+            "ko": "장내 세균은 일부 식이 섬유를 분해해 유익한 화합물을 만든다.",
+            "ko_hl": "식이 섬유를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "paradigm",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "model",
+        "ko": "패러다임, 이론적 틀",
+        "gloss": "a set of ideas, assumptions, and methods that shapes how a field thinks about a subject",
+        "examples": [
+          {
+            "en": "The theory of plate tectonics created a new paradigm in geology during the 1960s.",
+            "answer": "paradigm",
+            "ko": "판 구조론은 1960년대에 지질학에 새로운 패러다임을 만들었다.",
+            "ko_hl": "패러다임을"
+          },
+          {
+            "en": "Within the old paradigm, illness was blamed on bad air rather than germs.",
+            "answer": "paradigm",
+            "ko": "옛 패러다임 안에서는 질병의 원인을 세균이 아니라 나쁜 공기 탓으로 돌렸다.",
+            "ko_hl": "패러다임"
+          },
+          {
+            "en": "A paradigm shift occurs when evidence no longer fits the accepted way of thinking.",
+            "answer": "paradigm",
+            "ko": "증거가 기존의 사고방식에 더 이상 들어맞지 않을 때 패러다임의 전환이 일어난다.",
+            "ko_hl": "패러다임의"
+          },
+          {
+            "en": "The professor argued that economics still relies on an outdated paradigm of rational choice.",
+            "answer": "paradigm",
+            "ko": "교수는 경제학이 여전히 합리적 선택이라는 낡은 이론적 틀에 의존한다고 주장했다.",
+            "ko_hl": "이론적 틀에"
+          },
+          {
+            "en": "Online courses have challenged the traditional paradigm of classroom teaching.",
+            "answer": "paradigm",
+            "ko": "온라인 강좌는 교실 수업이라는 전통적 패러다임에 도전해 왔다.",
+            "ko_hl": "패러다임에"
+          },
+          {
+            "en": "Competing paradigms in psychology explain the same behavior in very different ways.",
+            "answer": "paradigms",
+            "ko": "심리학에서 서로 경쟁하는 패러다임들은 같은 행동을 매우 다르게 설명한다.",
+            "ko_hl": "패러다임들은"
+          }
+        ]
+      },
+      {
+        "key": "example",
+        "ko": "전형, 모범 사례",
+        "gloss": "a typical example or model of something",
+        "examples": [
+          {
+            "en": "The old town hall is a paradigm of nineteenth-century civic architecture.",
+            "answer": "paradigm",
+            "ko": "옛 시청 건물은 19세기 공공 건축의 전형이다.",
+            "ko_hl": "전형이다"
+          },
+          {
+            "en": "Her careful lab notebook became a paradigm for the other students to follow.",
+            "answer": "paradigm",
+            "ko": "그녀의 꼼꼼한 실험 노트는 다른 학생들이 따를 모범 사례가 되었다.",
+            "ko_hl": "모범 사례가"
+          },
+          {
+            "en": "Fruit flies serve as a paradigm for studying how genes control development.",
+            "answer": "paradigm",
+            "ko": "초파리는 유전자가 발생을 어떻게 조절하는지 연구하는 대표적 모델 역할을 한다.",
+            "ko_hl": "대표적 모델"
+          },
+          {
+            "en": "The treaty is often cited as a paradigm of peaceful conflict resolution.",
+            "answer": "paradigm",
+            "ko": "그 조약은 평화적 분쟁 해결의 본보기로 자주 인용된다.",
+            "ko_hl": "본보기로"
+          },
+          {
+            "en": "The novel offers a paradigm of the coming-of-age story in modern literature.",
+            "answer": "paradigm",
+            "ko": "그 소설은 현대 문학에서 성장 소설의 전형을 보여 준다.",
+            "ko_hl": "전형을"
+          },
+          {
+            "en": "Teachers presented the river cleanup as a paradigm of community cooperation.",
+            "answer": "paradigm",
+            "ko": "교사들은 그 강 정화 활동을 지역 사회 협력의 모범 사례로 소개했다.",
+            "ko_hl": "모범 사례로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "psychology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "science",
+        "ko": "심리학",
+        "gloss": "the scientific study of the mind and behavior",
+        "examples": [
+          {
+            "en": "She decided to major in psychology after taking an introductory course on memory.",
+            "answer": "psychology",
+            "ko": "그녀는 기억에 관한 입문 강좌를 들은 뒤 심리학을 전공하기로 했다.",
+            "ko_hl": "심리학을"
+          },
+          {
+            "en": "Psychology became a separate science when researchers began testing ideas in laboratories.",
+            "answer": "Psychology",
+            "ko": "연구자들이 실험실에서 생각을 검증하기 시작하면서 심리학은 독립된 학문이 되었다.",
+            "ko_hl": "심리학은"
+          },
+          {
+            "en": "Developmental psychology examines how children's thinking changes as they grow.",
+            "answer": "psychology",
+            "ko": "발달 심리학은 아이들의 사고가 자라면서 어떻게 변하는지 탐구한다.",
+            "ko_hl": "심리학은"
+          },
+          {
+            "en": "The psychology department is recruiting volunteers for a study on sleep and attention.",
+            "answer": "psychology",
+            "ko": "심리학과는 수면과 주의력에 관한 연구에 참여할 지원자를 모집하고 있다.",
+            "ko_hl": "심리학과는"
+          },
+          {
+            "en": "Findings from psychology are now used to design safer road signs.",
+            "answer": "psychology",
+            "ko": "오늘날 심리학의 연구 결과는 더 안전한 도로 표지판을 설계하는 데 쓰인다.",
+            "ko_hl": "심리학의"
+          },
+          {
+            "en": "Early psychology relied heavily on people describing their own thoughts.",
+            "answer": "psychology",
+            "ko": "초기 심리학은 사람들이 자기 생각을 직접 묘사하는 방식에 크게 의존했다.",
+            "ko_hl": "심리학은"
+          }
+        ]
+      },
+      {
+        "key": "mindset",
+        "ko": "심리, 사고방식",
+        "gloss": "the way a particular person or group thinks and behaves",
+        "examples": [
+          {
+            "en": "Advertisers study the psychology of shoppers to decide where to place products.",
+            "answer": "psychology",
+            "ko": "광고주들은 상품을 어디에 진열할지 정하기 위해 쇼핑객의 심리를 연구한다.",
+            "ko_hl": "심리를"
+          },
+          {
+            "en": "Coaches say that the psychology of a team matters as much as its skill.",
+            "answer": "psychology",
+            "ko": "코치들은 팀의 심리 상태가 실력만큼 중요하다고 말한다.",
+            "ko_hl": "심리 상태가"
+          },
+          {
+            "en": "The novel offers deep insight into the psychology of a lonely soldier.",
+            "answer": "psychology",
+            "ko": "그 소설은 외로운 병사의 심리를 깊이 있게 보여 준다.",
+            "ko_hl": "심리를"
+          },
+          {
+            "en": "Understanding crowd psychology helps planners prevent panic during emergencies.",
+            "answer": "psychology",
+            "ko": "군중 심리를 이해하면 계획자들이 비상시 공황을 막는 데 도움이 된다.",
+            "ko_hl": "심리를"
+          },
+          {
+            "en": "Historians try to grasp the psychology of people who lived through famine.",
+            "answer": "psychology",
+            "ko": "역사가들은 기근을 겪은 사람들의 심리를 파악하려고 노력한다.",
+            "ko_hl": "심리를"
+          },
+          {
+            "en": "Investors' psychology can drive prices far above the real value of a company.",
+            "answer": "psychology",
+            "ko": "투자자들의 심리는 주가를 회사의 실제 가치보다 훨씬 높이 끌어올릴 수 있다.",
+            "ko_hl": "심리는"
+          }
+        ]
+      }
+    ]
   }
 ]

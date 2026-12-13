@@ -323,5 +323,612 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "biology",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "science",
+    "ko": "생물학",
+    "gloss": "the scientific study of living things",
+    "examples": [
+     {
+      "en": "She switched her major from chemistry to biology in her second year.",
+      "answer": "biology",
+      "ko": "그녀는 2학년 때 전공을 화학에서 생물학으로 바꿨다.",
+      "ko_hl": "생물학으로"
+     },
+     {
+      "en": "Marine biology examines organisms that live in oceans and coastal waters.",
+      "answer": "biology",
+      "ko": "해양 생물학은 바다와 연안 해역에 사는 생물을 연구한다.",
+      "ko_hl": "생물학은"
+     },
+     {
+      "en": "Darwin's theory of evolution transformed the field of biology in the nineteenth century.",
+      "answer": "biology",
+      "ko": "다윈의 진화론은 19세기에 생물학 분야를 완전히 바꾸어 놓았다.",
+      "ko_hl": "생물학"
+     },
+     {
+      "en": "The introductory biology lab requires students to dissect a frog.",
+      "answer": "biology",
+      "ko": "생물학 입문 실험 수업에서는 학생들이 개구리를 해부해야 한다.",
+      "ko_hl": "생물학"
+     },
+     {
+      "en": "Advances in computing have made it possible to model problems in biology more precisely.",
+      "answer": "biology",
+      "ko": "컴퓨터 기술의 발전으로 생물학의 문제를 더 정밀하게 모형화할 수 있게 되었다.",
+      "ko_hl": "생물학의"
+     },
+     {
+      "en": "Many high schools now offer an advanced biology course for college credit.",
+      "answer": "biology",
+      "ko": "요즘 많은 고등학교가 대학 학점으로 인정되는 고급 생물학 과목을 개설한다.",
+      "ko_hl": "생물학"
+     }
+    ]
+   },
+   {
+    "key": "life-processes",
+    "ko": "(생물의) 생태, 생리, 생물학적 특성",
+    "gloss": "the life processes and characteristics of a particular organism",
+    "examples": [
+     {
+      "en": "Scientists still know little about the biology of deep-sea squid.",
+      "answer": "biology",
+      "ko": "과학자들은 심해 오징어의 생태에 대해 아직 아는 것이 거의 없다.",
+      "ko_hl": "생태"
+     },
+     {
+      "en": "Understanding the biology of the virus is essential for developing a vaccine.",
+      "answer": "biology",
+      "ko": "백신을 개발하려면 그 바이러스의 생물학적 특성을 이해하는 것이 필수적이다.",
+      "ko_hl": "생물학적 특성"
+     },
+     {
+      "en": "Human biology makes it difficult for us to stay awake for more than a day.",
+      "answer": "biology",
+      "ko": "인간의 생리 구조상 우리는 하루 넘게 깨어 있기가 어렵다.",
+      "ko_hl": "생리 구조"
+     },
+     {
+      "en": "The researcher studies the reproductive biology of desert tortoises.",
+      "answer": "biology",
+      "ko": "그 연구자는 사막거북의 번식 생리를 연구한다.",
+      "ko_hl": "생리를"
+     },
+     {
+      "en": "Differences in plant biology explain why some crops tolerate drought better than others.",
+      "answer": "biology",
+      "ko": "식물의 생리적 차이는 어떤 작물이 다른 작물보다 가뭄을 더 잘 견디는 이유를 설명해 준다.",
+      "ko_hl": "생리적"
+     },
+     {
+      "en": "The book explores how our biology shapes the way we form friendships.",
+      "answer": "biology",
+      "ko": "그 책은 우리의 생물학적 본성이 우정을 맺는 방식에 어떻게 영향을 주는지 탐구한다.",
+      "ko_hl": "생물학적 본성"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "scenario",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "possible-situation",
+    "ko": "(가능한) 시나리오, 상황, 전개",
+    "gloss": "a description of a possible sequence of future events",
+    "examples": [
+     {
+      "en": "In the worst-case scenario, sea levels could rise by more than a meter this century.",
+      "answer": "scenario",
+      "ko": "최악의 시나리오에서는 이번 세기에 해수면이 1미터 넘게 상승할 수 있다.",
+      "ko_hl": "시나리오"
+     },
+     {
+      "en": "Economists modeled several scenarios to predict the effects of the new tax.",
+      "answer": "scenarios",
+      "ko": "경제학자들은 새 세금의 효과를 예측하기 위해 여러 시나리오를 모형화했다.",
+      "ko_hl": "시나리오"
+     },
+     {
+      "en": "Emergency teams practice their response to a scenario in which a dam suddenly fails.",
+      "answer": "scenario",
+      "ko": "긴급 대응팀은 댐이 갑자기 무너지는 상황을 가정해 대응을 연습한다.",
+      "ko_hl": "상황"
+     },
+     {
+      "en": "One plausible scenario is that the comet broke apart before reaching the sun.",
+      "answer": "scenario",
+      "ko": "그럴듯한 한 가지 가능성은 그 혜성이 태양에 도달하기 전에 쪼개졌다는 것이다.",
+      "ko_hl": "가능성"
+     },
+     {
+      "en": "The best-case scenario would have the bridge reopened by next summer.",
+      "answer": "scenario",
+      "ko": "가장 좋은 경우를 가정하면 다리는 내년 여름까지 다시 개통될 것이다.",
+      "ko_hl": "경우를"
+     },
+     {
+      "en": "Climate researchers compare high-emission and low-emission scenarios to estimate future warming.",
+      "answer": "scenarios",
+      "ko": "기후 연구자들은 미래의 온난화를 추정하기 위해 고배출 시나리오와 저배출 시나리오를 비교한다.",
+      "ko_hl": "저배출 시나리오"
+     }
+    ]
+   },
+   {
+    "key": "plot-outline",
+    "ko": "(영화·연극의) 각본, 줄거리 개요",
+    "gloss": "a written outline of the plot of a film or play",
+    "examples": [
+     {
+      "en": "The screenwriter spent months revising the scenario before filming began.",
+      "answer": "scenario",
+      "ko": "그 시나리오 작가는 촬영이 시작되기 전 몇 달 동안 각본을 고쳤다.",
+      "ko_hl": "각본을"
+     },
+     {
+      "en": "Early silent films were often shot from a brief scenario rather than a full script.",
+      "answer": "scenario",
+      "ko": "초기 무성 영화는 완전한 대본보다는 간략한 줄거리 개요를 바탕으로 촬영되는 경우가 많았다.",
+      "ko_hl": "줄거리 개요"
+     },
+     {
+      "en": "The opera's scenario was adapted from a popular folk tale.",
+      "answer": "scenario",
+      "ko": "그 오페라의 줄거리는 널리 알려진 민담을 각색한 것이다.",
+      "ko_hl": "줄거리는"
+     },
+     {
+      "en": "Students in the drama class wrote a short scenario for their final performance.",
+      "answer": "scenario",
+      "ko": "연극 수업 학생들은 기말 공연을 위한 짧은 극본을 썼다.",
+      "ko_hl": "극본을"
+     },
+     {
+      "en": "The director rejected the first scenario because its ending felt too predictable.",
+      "answer": "scenario",
+      "ko": "감독은 결말이 너무 뻔하다는 이유로 첫 번째 각본을 거절했다.",
+      "ko_hl": "각본을"
+     },
+     {
+      "en": "Each scenario submitted to the film festival had to be under twenty pages.",
+      "answer": "scenario",
+      "ko": "영화제에 제출되는 각 시나리오는 20쪽 이하여야 했다.",
+      "ko_hl": "시나리오는"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "conditional",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "dependent",
+    "ko": "조건부의, ~에 달린",
+    "gloss": "depending on a certain condition being met",
+    "examples": [
+     {
+      "en": "The scholarship is conditional on maintaining a high grade point average.",
+      "answer": "conditional",
+      "ko": "그 장학금은 높은 평점을 유지하는 것을 조건으로 한다.",
+      "ko_hl": "조건으로 한다"
+     },
+     {
+      "en": "She received a conditional offer of admission from the graduate program.",
+      "answer": "conditional",
+      "ko": "그녀는 그 대학원 과정으로부터 조건부 입학 허가를 받았다.",
+      "ko_hl": "조건부"
+     },
+     {
+      "en": "The loan was made conditional upon the country reforming its banking system.",
+      "answer": "conditional",
+      "ko": "그 차관은 그 나라가 은행 제도를 개혁한다는 조건으로 제공되었다.",
+      "ko_hl": "조건으로"
+     },
+     {
+      "en": "Plants show conditional flowering that depends on day length and temperature.",
+      "answer": "conditional",
+      "ko": "식물은 낮의 길이와 기온에 따라 달라지는 조건적 개화를 보인다.",
+      "ko_hl": "조건적"
+     },
+     {
+      "en": "The merger received conditional approval from the regulators.",
+      "answer": "conditional",
+      "ko": "그 합병은 규제 당국으로부터 조건부 승인을 받았다.",
+      "ko_hl": "조건부"
+     },
+     {
+      "en": "Our agreement is conditional upon both parties keeping the details confidential.",
+      "answer": "conditional",
+      "ko": "우리의 합의는 양측이 세부 사항을 비밀로 유지하는 것을 전제로 한다.",
+      "ko_hl": "전제로 한다"
+     }
+    ]
+   },
+   {
+    "key": "grammar",
+    "ko": "(문법) 조건을 나타내는, 조건법의",
+    "gloss": "in grammar, expressing a condition, often with \"if\"",
+    "examples": [
+     {
+      "en": "The sentence \"If it rains, we will stay inside\" is a conditional sentence.",
+      "answer": "conditional",
+      "ko": "\"비가 오면 우리는 안에 있을 것이다\"라는 문장은 조건문이다.",
+      "ko_hl": "조건문"
+     },
+     {
+      "en": "English learners often struggle with conditional clauses that describe imaginary situations.",
+      "answer": "conditional",
+      "ko": "영어 학습자들은 가상의 상황을 묘사하는 조건절을 어려워하는 경우가 많다.",
+      "ko_hl": "조건절"
+     },
+     {
+      "en": "The textbook devotes an entire chapter to the conditional mood in French.",
+      "answer": "conditional",
+      "ko": "그 교과서는 프랑스어의 조건법에 한 장 전체를 할애한다.",
+      "ko_hl": "조건법"
+     },
+     {
+      "en": "Programmers use conditional statements to make software choose between actions.",
+      "answer": "conditional",
+      "ko": "프로그래머는 소프트웨어가 여러 동작 중에서 선택하도록 조건문을 사용한다.",
+      "ko_hl": "조건문"
+     },
+     {
+      "en": "In logic, a conditional statement is false only when its premise is true and its conclusion false.",
+      "answer": "conditional",
+      "ko": "논리학에서 조건 명제는 전제가 참이고 결론이 거짓일 때만 거짓이다.",
+      "ko_hl": "조건 명제는"
+     },
+     {
+      "en": "The teacher asked us to rewrite each sentence using a conditional form.",
+      "answer": "conditional",
+      "ko": "선생님은 각 문장을 조건 형태로 바꿔 쓰라고 하셨다.",
+      "ko_hl": "조건 형태로"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "contrary",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "opposite",
+    "ko": "반대의, 상반되는",
+    "gloss": "completely different from or opposed to something",
+    "examples": [
+     {
+      "en": "Contrary to popular belief, bats are not blind.",
+      "answer": "Contrary",
+      "ko": "일반적인 믿음과 달리 박쥐는 앞을 못 보는 동물이 아니다.",
+      "ko_hl": "달리"
+     },
+     {
+      "en": "The new data led to a conclusion contrary to the original hypothesis.",
+      "answer": "contrary",
+      "ko": "새로운 자료는 원래 가설과 상반되는 결론으로 이어졌다.",
+      "ko_hl": "상반되는"
+     },
+     {
+      "en": "Despite warnings to the contrary, many hikers left the marked trail.",
+      "answer": "contrary",
+      "ko": "그러지 말라는 경고에도 불구하고 많은 등산객이 표시된 등산로를 벗어났다.",
+      "ko_hl": "그러지 말라는"
+     },
+     {
+      "en": "The two historians reached contrary interpretations of the same letters.",
+      "answer": "contrary",
+      "ko": "두 역사가는 같은 편지들에 대해 정반대의 해석을 내놓았다.",
+      "ko_hl": "정반대의"
+     },
+     {
+      "en": "On the contrary, the experiment showed that the treatment had no effect.",
+      "answer": "contrary",
+      "ko": "오히려 그 실험은 해당 치료법이 아무 효과도 없다는 것을 보여 주었다.",
+      "ko_hl": "오히려"
+     },
+     {
+      "en": "Any policy contrary to the university's honor code will be reviewed by the committee.",
+      "answer": "contrary",
+      "ko": "대학의 명예 규약에 어긋나는 모든 정책은 위원회의 검토를 받게 된다.",
+      "ko_hl": "어긋나는"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "discrete",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "separate",
+    "ko": "별개의, 분리된, 불연속적인",
+    "gloss": "separate and distinct from other things of the same kind",
+    "examples": [
+     {
+      "en": "The course is divided into discrete units that can be taken in any order.",
+      "answer": "discrete",
+      "ko": "그 강좌는 어떤 순서로든 들을 수 있는 별개의 단원들로 나뉘어 있다.",
+      "ko_hl": "별개의"
+     },
+     {
+      "en": "Light is emitted in discrete packets of energy called photons.",
+      "answer": "discrete",
+      "ko": "빛은 광자라고 불리는 불연속적인 에너지 묶음으로 방출된다.",
+      "ko_hl": "불연속적인"
+     },
+     {
+      "en": "The project was broken into discrete tasks so that each team member had clear responsibilities.",
+      "answer": "discrete",
+      "ko": "각 팀원이 명확한 책임을 지도록 그 프로젝트는 개별 과제로 나뉘었다.",
+      "ko_hl": "개별"
+     },
+     {
+      "en": "Early humans lived in discrete groups that rarely interacted with one another.",
+      "answer": "discrete",
+      "ko": "초기 인류는 서로 거의 교류하지 않는 분리된 집단을 이루어 살았다.",
+      "ko_hl": "분리된"
+     },
+     {
+      "en": "Digital signals represent information as discrete values rather than a continuous wave.",
+      "answer": "discrete",
+      "ko": "디지털 신호는 정보를 연속적인 파동이 아니라 이산적인 값으로 나타낸다.",
+      "ko_hl": "이산적인"
+     },
+     {
+      "en": "The museum's collection is organized into discrete galleries for each historical period.",
+      "answer": "discrete",
+      "ko": "그 박물관의 소장품은 시대별로 독립된 전시실에 정리되어 있다.",
+      "ko_hl": "독립된"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "classroom",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "room",
+    "ko": "교실, 강의실",
+    "gloss": "a room where classes are taught",
+    "examples": [
+     {
+      "en": "The professor moved the seminar to a larger classroom because so many students enrolled.",
+      "answer": "classroom",
+      "ko": "수강생이 너무 많아서 교수는 세미나를 더 큰 강의실로 옮겼다.",
+      "ko_hl": "강의실로"
+     },
+     {
+      "en": "Many schools now install air filters in every classroom to improve air quality.",
+      "answer": "classroom",
+      "ko": "요즘 많은 학교가 공기 질을 개선하기 위해 모든 교실에 공기 정화 장치를 설치한다.",
+      "ko_hl": "교실에"
+     },
+     {
+      "en": "In the nineteenth century, a single classroom often held students of all ages.",
+      "answer": "classroom",
+      "ko": "19세기에는 교실 하나에 모든 연령의 학생들이 함께 있는 경우가 많았다.",
+      "ko_hl": "교실"
+     },
+     {
+      "en": "Research shows that classroom temperature can affect how well students concentrate.",
+      "answer": "classroom",
+      "ko": "연구에 따르면 교실 온도는 학생들의 집중도에 영향을 줄 수 있다.",
+      "ko_hl": "교실 온도는"
+     },
+     {
+      "en": "The chemistry classrooms are located on the third floor of the science building.",
+      "answer": "classrooms",
+      "ko": "화학 강의실들은 과학관 3층에 있다.",
+      "ko_hl": "강의실들은"
+     },
+     {
+      "en": "Teachers arranged the classroom so that students could easily work in small groups.",
+      "answer": "classroom",
+      "ko": "교사들은 학생들이 소그룹으로 쉽게 활동할 수 있도록 교실을 배치했다.",
+      "ko_hl": "교실을"
+     }
+    ]
+   },
+   {
+    "key": "teaching",
+    "ko": "수업, 학교 교육",
+    "gloss": "the activity of teaching and learning in a school setting, used before nouns",
+    "examples": [
+     {
+      "en": "Video games are increasingly used as a classroom tool for teaching history.",
+      "answer": "classroom",
+      "ko": "비디오 게임은 역사를 가르치는 수업 도구로 점점 더 많이 활용되고 있다.",
+      "ko_hl": "수업 도구로"
+     },
+     {
+      "en": "Classroom experience is required before a teacher can apply for a license.",
+      "answer": "Classroom",
+      "ko": "교사 자격증을 신청하려면 수업 경험이 필요하다.",
+      "ko_hl": "수업 경험이"
+     },
+     {
+      "en": "Classroom learning alone may not prepare nurses for emergencies in a real hospital.",
+      "answer": "Classroom",
+      "ko": "학교 수업만으로는 간호사가 실제 병원의 응급 상황에 대비하기 어려울 수 있다.",
+      "ko_hl": "학교 수업만으로는"
+     },
+     {
+      "en": "The study compared online courses with traditional classroom instruction.",
+      "answer": "classroom",
+      "ko": "그 연구는 온라인 강좌와 전통적인 교실 수업을 비교했다.",
+      "ko_hl": "교실 수업을"
+     },
+     {
+      "en": "Good classroom management helps teachers spend more time on actual teaching.",
+      "answer": "classroom",
+      "ko": "수업 운영을 잘하면 교사가 실제 가르치는 일에 더 많은 시간을 쓸 수 있다.",
+      "ko_hl": "수업 운영을"
+     },
+     {
+      "en": "Several classroom activities encourage children to ask questions about nature.",
+      "answer": "classroom",
+      "ko": "몇몇 수업 활동은 아이들이 자연에 대해 질문하도록 북돋운다.",
+      "ko_hl": "수업 활동은"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "morphological",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "form-structure",
+    "ko": "(생물의) 형태학적인, 형태상의",
+    "gloss": "relating to the form and structure of organisms",
+    "examples": [
+     {
+      "en": "Scientists classified the fossils based on morphological features such as tooth shape.",
+      "answer": "morphological",
+      "ko": "과학자들은 이빨 모양 같은 형태학적 특징을 근거로 화석을 분류했다.",
+      "ko_hl": "형태학적"
+     },
+     {
+      "en": "DNA analysis showed that two birds with nearly identical morphological traits were different species.",
+      "answer": "morphological",
+      "ko": "DNA 분석 결과 형태상 거의 같은 특징을 지닌 두 새가 서로 다른 종임이 밝혀졌다.",
+      "ko_hl": "형태상"
+     },
+     {
+      "en": "The researchers measured morphological changes in leaves exposed to strong wind.",
+      "answer": "morphological",
+      "ko": "연구자들은 강한 바람에 노출된 잎의 형태 변화를 측정했다.",
+      "ko_hl": "형태 변화를"
+     },
+     {
+      "en": "Island lizards often show morphological differences from their mainland relatives.",
+      "answer": "morphological",
+      "ko": "섬에 사는 도마뱀은 본토의 근연종과 형태적인 차이를 보이는 경우가 많다.",
+      "ko_hl": "형태적인"
+     },
+     {
+      "en": "Morphological evidence alone was not enough to determine the age of the skeleton.",
+      "answer": "Morphological",
+      "ko": "형태학적 증거만으로는 그 골격의 나이를 판단하기에 충분하지 않았다.",
+      "ko_hl": "형태학적"
+     },
+     {
+      "en": "The study tracked morphological development in fish embryos over several days.",
+      "answer": "morphological",
+      "ko": "그 연구는 며칠에 걸쳐 물고기 배아의 형태 발달을 추적했다.",
+      "ko_hl": "형태 발달을"
+     }
+    ]
+   },
+   {
+    "key": "word-form",
+    "ko": "(언어) 형태론의, 어형의",
+    "gloss": "relating to the forms of words and how they are built",
+    "examples": [
+     {
+      "en": "Adding \"-ed\" to form the past tense is a common morphological process in English.",
+      "answer": "morphological",
+      "ko": "과거 시제를 만들려고 \"-ed\"를 붙이는 것은 영어의 흔한 형태론적 과정이다.",
+      "ko_hl": "형태론적"
+     },
+     {
+      "en": "Turkish has rich morphological patterns, allowing many suffixes on a single word.",
+      "answer": "morphological",
+      "ko": "터키어는 형태론적 패턴이 풍부해서 한 단어에 많은 접미사를 붙일 수 있다.",
+      "ko_hl": "형태론적"
+     },
+     {
+      "en": "Children make morphological errors such as saying \"goed\" instead of \"went.\"",
+      "answer": "morphological",
+      "ko": "아이들은 \"went\" 대신 \"goed\"라고 말하는 것 같은 어형 오류를 범한다.",
+      "ko_hl": "어형"
+     },
+     {
+      "en": "The linguist compared the morphological structure of verbs in three related languages.",
+      "answer": "morphological",
+      "ko": "그 언어학자는 관련된 세 언어에서 동사의 형태론적 구조를 비교했다.",
+      "ko_hl": "형태론적"
+     },
+     {
+      "en": "Morphological awareness helps readers guess the meaning of unfamiliar long words.",
+      "answer": "Morphological",
+      "ko": "어형 구성에 대한 인식은 독자가 낯선 긴 단어의 뜻을 짐작하는 데 도움이 된다.",
+      "ko_hl": "어형 구성에 대한"
+     },
+     {
+      "en": "Software for spell checking must handle morphological variation such as plurals and prefixes.",
+      "answer": "morphological",
+      "ko": "맞춤법 검사 소프트웨어는 복수형이나 접두사 같은 어형 변화를 처리해야 한다.",
+      "ko_hl": "어형 변화를"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "lateral",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "side",
+    "ko": "측면의, 옆의, 가로의",
+    "gloss": "relating to or located at the side of something",
+    "examples": [
+     {
+      "en": "The lateral walls of the cave were covered with ancient paintings.",
+      "answer": "lateral",
+      "ko": "동굴의 측면 벽은 고대 벽화로 덮여 있었다.",
+      "ko_hl": "측면"
+     },
+     {
+      "en": "Fish detect movement in the water using a lateral line along their bodies.",
+      "answer": "lateral",
+      "ko": "물고기는 몸을 따라 나 있는 옆줄을 이용해 물의 움직임을 감지한다.",
+      "ko_hl": "옆줄을"
+     },
+     {
+      "en": "The engineers reinforced the tower against lateral forces from strong winds.",
+      "answer": "lateral",
+      "ko": "기술자들은 강풍으로 인한 수평 방향의 힘에 견디도록 탑을 보강했다.",
+      "ko_hl": "수평 방향의"
+     },
+     {
+      "en": "A lateral move within the company gave her new responsibilities but no higher salary.",
+      "answer": "lateral",
+      "ko": "회사 내 수평 이동으로 그녀는 새로운 책임을 맡았지만 급여는 오르지 않았다.",
+      "ko_hl": "수평 이동으로"
+     },
+     {
+      "en": "The roots spread in a lateral direction rather than growing straight down.",
+      "answer": "lateral",
+      "ko": "뿌리는 곧게 아래로 자라는 대신 옆 방향으로 퍼진다.",
+      "ko_hl": "옆 방향으로"
+     },
+     {
+      "en": "Crabs are famous for their lateral movement across the sand.",
+      "answer": "lateral",
+      "ko": "게는 모래 위를 옆으로 걷는 움직임으로 유명하다.",
+      "ko_hl": "옆으로"
+     }
+    ]
+   }
+  ]
  }
 ]
