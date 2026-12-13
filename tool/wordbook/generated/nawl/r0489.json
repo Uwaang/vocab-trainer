@@ -329,5 +329,293 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "coherent",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "logical",
+        "ko": "일관성 있는, 논리 정연한",
+        "gloss": "logical and well organized so that the parts fit together clearly",
+        "examples": [
+          {
+            "en": "Her essay presents a coherent argument supported by strong evidence.",
+            "answer": "coherent",
+            "ko": "그녀의 에세이는 탄탄한 증거로 뒷받침된 논리 정연한 주장을 펼친다.",
+            "ko_hl": "논리 정연한"
+          },
+          {
+            "en": "The city lacks a coherent plan for managing traffic downtown.",
+            "answer": "coherent",
+            "ko": "그 도시는 도심 교통을 관리할 일관된 계획이 없다.",
+            "ko_hl": "일관된"
+          },
+          {
+            "en": "After the long flight, he was too tired to give a coherent answer.",
+            "answer": "coherent",
+            "ko": "긴 비행 끝에 그는 너무 지쳐서 조리 있게 대답하지 못했다.",
+            "ko_hl": "조리 있게"
+          },
+          {
+            "en": "A good editor turns scattered notes into a coherent story.",
+            "answer": "coherent",
+            "ko": "유능한 편집자는 흩어진 메모를 하나의 짜임새 있는 이야기로 만든다.",
+            "ko_hl": "짜임새 있는"
+          },
+          {
+            "en": "The theory offers a coherent explanation of how the continents moved.",
+            "answer": "coherent",
+            "ko": "그 이론은 대륙이 어떻게 이동했는지 일관성 있게 설명한다.",
+            "ko_hl": "일관성 있게"
+          },
+          {
+            "en": "The museum arranged the paintings in a coherent sequence by decade.",
+            "answer": "coherent",
+            "ko": "박물관은 그림들을 연대별로 일관성 있는 순서에 따라 배치했다.",
+            "ko_hl": "일관성 있는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "standardize",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "make-uniform",
+        "ko": "표준화하다, 규격화하다",
+        "gloss": "to make things of the same type follow one fixed form or rule",
+        "examples": [
+          {
+            "en": "Railway companies eventually standardized the width of their tracks.",
+            "answer": "standardized",
+            "ko": "철도 회사들은 결국 선로의 폭을 표준화했다.",
+            "ko_hl": "표준화했다"
+          },
+          {
+            "en": "The university standardized its grading scale across all departments.",
+            "answer": "standardized",
+            "ko": "그 대학은 모든 학과의 성적 척도를 통일했다.",
+            "ko_hl": "통일했다"
+          },
+          {
+            "en": "Dictionaries helped standardize English spelling over several centuries.",
+            "answer": "standardize",
+            "ko": "사전은 수 세기에 걸쳐 영어 철자를 표준화하는 데 기여했다.",
+            "ko_hl": "표준화하는"
+          },
+          {
+            "en": "Scientists standardize their measurements so results can be compared.",
+            "answer": "standardize",
+            "ko": "과학자들은 결과를 비교할 수 있도록 측정 방식을 표준화한다.",
+            "ko_hl": "표준화한다"
+          },
+          {
+            "en": "Standardized screw sizes made factory repairs much faster.",
+            "answer": "Standardized",
+            "ko": "규격화된 나사 크기 덕분에 공장 수리가 훨씬 빨라졌다.",
+            "ko_hl": "규격화된"
+          },
+          {
+            "en": "The clinic wants to standardize how nurses record patient information.",
+            "answer": "standardize",
+            "ko": "그 진료소는 간호사들의 환자 정보 기록 방식을 표준화하고자 한다.",
+            "ko_hl": "표준화하고자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "civilization",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "society",
+        "ko": "문명, 문명 사회",
+        "gloss": "an advanced human society with its own culture, government and way of life",
+        "examples": [
+          {
+            "en": "Ancient Egyptian civilization developed along the banks of the Nile.",
+            "answer": "civilization",
+            "ko": "고대 이집트 문명은 나일강 기슭을 따라 발달했다.",
+            "ko_hl": "문명"
+          },
+          {
+            "en": "Writing is often considered a key feature of early civilizations.",
+            "answer": "civilizations",
+            "ko": "문자는 흔히 초기 문명의 핵심 특징으로 여겨진다.",
+            "ko_hl": "문명"
+          },
+          {
+            "en": "The Maya civilization produced an accurate calendar and impressive pyramids.",
+            "answer": "civilization",
+            "ko": "마야 문명은 정확한 달력과 인상적인 피라미드를 만들어 냈다.",
+            "ko_hl": "문명"
+          },
+          {
+            "en": "Some scientists search the sky for signals from distant civilizations.",
+            "answer": "civilizations",
+            "ko": "일부 과학자들은 먼 외계 문명이 보내는 신호를 찾아 하늘을 탐색한다.",
+            "ko_hl": "외계 문명"
+          },
+          {
+            "en": "The course traces the rise and fall of civilization in the Indus Valley.",
+            "answer": "civilization",
+            "ko": "그 강좌는 인더스 계곡 문명의 흥망을 추적한다.",
+            "ko_hl": "문명"
+          },
+          {
+            "en": "Farming allowed people to settle in one place, which made civilization possible.",
+            "answer": "civilization",
+            "ko": "농경 덕분에 사람들이 한곳에 정착하게 되었고 이것이 문명을 가능하게 했다.",
+            "ko_hl": "문명"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "positively",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "favorably",
+        "ko": "긍정적으로, 호의적으로",
+        "gloss": "in a good, approving or helpful way",
+        "examples": [
+          {
+            "en": "Most visitors responded positively to the new layout of the gallery.",
+            "answer": "positively",
+            "ko": "대부분의 관람객은 미술관의 새 배치에 긍정적으로 반응했다.",
+            "ko_hl": "긍정적으로"
+          },
+          {
+            "en": "Regular exercise affects mood positively by reducing stress.",
+            "answer": "positively",
+            "ko": "규칙적인 운동은 스트레스를 줄여 기분에 긍정적으로 영향을 준다.",
+            "ko_hl": "긍정적으로"
+          },
+          {
+            "en": "Teachers who speak positively about mistakes encourage students to take risks.",
+            "answer": "positively",
+            "ko": "실수에 대해 긍정적으로 말하는 교사는 학생들이 도전하도록 북돋운다.",
+            "ko_hl": "긍정적으로"
+          },
+          {
+            "en": "The critics reviewed the young composer's first symphony positively.",
+            "answer": "positively",
+            "ko": "비평가들은 그 젊은 작곡가의 첫 교향곡을 호의적으로 평가했다.",
+            "ko_hl": "호의적으로"
+          },
+          {
+            "en": "Employees view flexible hours very positively, according to the survey.",
+            "answer": "positively",
+            "ko": "조사에 따르면 직원들은 유연 근무제를 매우 긍정적으로 본다.",
+            "ko_hl": "긍정적으로"
+          },
+          {
+            "en": "Try to think positively before an important exam.",
+            "answer": "positively",
+            "ko": "중요한 시험 전에는 긍정적으로 생각하도록 해 보라.",
+            "ko_hl": "긍정적으로"
+          }
+        ]
+      },
+      {
+        "key": "math-sign",
+        "ko": "(수학·통계) 양으로, 양(+)의 방향으로",
+        "gloss": "in a way that shows a positive number or direct relationship",
+        "examples": [
+          {
+            "en": "Height and weight are positively correlated in growing children.",
+            "answer": "positively",
+            "ko": "성장기 아이들의 키와 몸무게는 양의 상관관계를 가진다.",
+            "ko_hl": "양의"
+          },
+          {
+            "en": "A positively charged ion has lost one or more electrons.",
+            "answer": "positively",
+            "ko": "양전하를 띤 이온은 전자를 하나 이상 잃은 것이다.",
+            "ko_hl": "양전하를 띤"
+          },
+          {
+            "en": "Protons are positively charged, while electrons carry a negative charge.",
+            "answer": "positively",
+            "ko": "양성자는 양전하를 띠고 전자는 음전하를 띤다.",
+            "ko_hl": "양전하를 띠고"
+          },
+          {
+            "en": "Income was positively associated with years of schooling in the data.",
+            "answer": "positively",
+            "ko": "그 자료에서 소득은 교육 연수와 양의 연관성을 보였다.",
+            "ko_hl": "양의"
+          },
+          {
+            "en": "The graph slopes positively, showing that sales rose with advertising.",
+            "answer": "positively",
+            "ko": "그래프가 양의 기울기를 보여 광고와 함께 판매가 늘었음을 나타낸다.",
+            "ko_hl": "양의 기울기"
+          },
+          {
+            "en": "A positively skewed distribution has a long tail on the right side.",
+            "answer": "positively",
+            "ko": "양의 방향으로 치우친 분포는 오른쪽 꼬리가 길다.",
+            "ko_hl": "양의 방향으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "bacterial",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-bacteria",
+        "ko": "세균의, 세균성의",
+        "gloss": "caused by or relating to bacteria",
+        "examples": [
+          {
+            "en": "Antibiotics are effective against bacterial infections but not viral ones.",
+            "answer": "bacterial",
+            "ko": "항생제는 세균 감염에는 효과가 있지만 바이러스 감염에는 그렇지 않다.",
+            "ko_hl": "세균"
+          },
+          {
+            "en": "Bacterial growth slows down sharply at low temperatures.",
+            "answer": "Bacterial",
+            "ko": "세균의 증식은 낮은 온도에서 급격히 느려진다.",
+            "ko_hl": "세균의"
+          },
+          {
+            "en": "Researchers counted bacterial colonies on each dish after two days.",
+            "answer": "bacterial",
+            "ko": "연구자들은 이틀 뒤 각 접시의 세균 군락을 셌다.",
+            "ko_hl": "세균"
+          },
+          {
+            "en": "Some bacterial species in the soil help plants absorb nitrogen.",
+            "answer": "bacterial",
+            "ko": "토양 속 일부 세균 종은 식물의 질소 흡수를 돕는다.",
+            "ko_hl": "세균"
+          },
+          {
+            "en": "Washing hands reduces the spread of bacterial disease in schools.",
+            "answer": "bacterial",
+            "ko": "손 씻기는 학교에서 세균성 질병이 퍼지는 것을 줄인다.",
+            "ko_hl": "세균성"
+          },
+          {
+            "en": "Yogurt is made through the bacterial fermentation of milk.",
+            "answer": "bacterial",
+            "ko": "요구르트는 우유를 세균으로 발효시켜 만든다.",
+            "ko_hl": "세균으로"
+          }
+        ]
+      }
+    ]
   }
 ]

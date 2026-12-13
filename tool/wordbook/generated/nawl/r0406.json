@@ -2714,5 +2714,238 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "manipulation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "control-unfairly",
+        "ko": "(부당한) 조작, 조종",
+        "gloss": "dishonest control or influence over people or information",
+        "examples": [
+          {
+            "en": "The researcher was dismissed after evidence of data manipulation emerged.",
+            "answer": "manipulation",
+            "ko": "데이터 조작의 증거가 드러나자 그 연구자는 해고되었다.",
+            "ko_hl": "조작의"
+          },
+          {
+            "en": "Advertisers sometimes use emotional manipulation to sell unnecessary products.",
+            "answer": "manipulation",
+            "ko": "광고주는 불필요한 제품을 팔려고 때때로 감정적 조종을 이용한다.",
+            "ko_hl": "조종을"
+          },
+          {
+            "en": "Regulators investigated possible manipulation of grain prices by a few traders.",
+            "answer": "manipulation",
+            "ko": "규제 당국은 몇몇 거래상이 곡물 가격을 조작했을 가능성을 조사했다.",
+            "ko_hl": "조작했을"
+          },
+          {
+            "en": "The novel's villain gains power through flattery and manipulation.",
+            "answer": "manipulation",
+            "ko": "소설 속 악당은 아첨과 술수를 통해 권력을 얻는다.",
+            "ko_hl": "술수를"
+          },
+          {
+            "en": "Learning to spot manipulation helps students evaluate online sources.",
+            "answer": "manipulation",
+            "ko": "조작을 알아보는 법을 배우면 학생들이 온라인 자료를 평가하는 데 도움이 된다.",
+            "ko_hl": "조작을"
+          },
+          {
+            "en": "Psychologists study why some people are more vulnerable to manipulation than others.",
+            "answer": "manipulation",
+            "ko": "심리학자들은 왜 어떤 사람들이 다른 사람보다 조종당하기 쉬운지 연구한다.",
+            "ko_hl": "조종당하기"
+          }
+        ]
+      },
+      {
+        "key": "handling",
+        "ko": "(손이나 기계로) 다루기, 조작",
+        "gloss": "skillful handling or adjusting of objects or materials",
+        "examples": [
+          {
+            "en": "Surgeons need years of training for the precise manipulation of tiny instruments.",
+            "answer": "manipulation",
+            "ko": "외과의는 아주 작은 기구를 정밀하게 다루기 위해 여러 해의 훈련이 필요하다.",
+            "ko_hl": "다루기"
+          },
+          {
+            "en": "Genetic manipulation allowed scientists to create rice with extra vitamins.",
+            "answer": "manipulation",
+            "ko": "유전자 조작 덕분에 과학자들은 비타민이 추가된 쌀을 만들 수 있었다.",
+            "ko_hl": "조작"
+          },
+          {
+            "en": "The software allows easy manipulation of images, such as cropping and resizing.",
+            "answer": "manipulation",
+            "ko": "그 소프트웨어는 자르기와 크기 조정 같은 이미지 편집을 쉽게 해 준다.",
+            "ko_hl": "편집을"
+          },
+          {
+            "en": "Chimpanzees show skillful manipulation of sticks to catch termites.",
+            "answer": "manipulation",
+            "ko": "침팬지는 흰개미를 잡으려고 막대기를 능숙하게 다룬다.",
+            "ko_hl": "다룬다"
+          },
+          {
+            "en": "Pottery requires careful manipulation of wet clay on the wheel.",
+            "answer": "manipulation",
+            "ko": "도자기를 만들려면 물레 위의 젖은 점토를 세심하게 다뤄야 한다.",
+            "ko_hl": "다뤄야"
+          },
+          {
+            "en": "Robotic arms in the lab perform the manipulation of dangerous chemicals.",
+            "answer": "manipulation",
+            "ko": "실험실의 로봇 팔이 위험한 화학 물질의 취급을 맡는다.",
+            "ko_hl": "취급을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "elevate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "raise",
+        "ko": "높이다, 들어 올리다",
+        "gloss": "to lift something or make it higher in level or amount",
+        "examples": [
+          {
+            "en": "Doctors advise patients to elevate a sprained ankle to reduce swelling.",
+            "answer": "elevate",
+            "ko": "의사들은 부기를 줄이려면 삔 발목을 높이 올려 두라고 조언한다.",
+            "ko_hl": "높이 올려"
+          },
+          {
+            "en": "Stress can elevate blood pressure for hours after a difficult event.",
+            "answer": "elevate",
+            "ko": "스트레스는 힘든 일을 겪은 뒤 몇 시간 동안 혈압을 높일 수 있다.",
+            "ko_hl": "높일"
+          },
+          {
+            "en": "The houses near the river are elevated on wooden posts to avoid floods.",
+            "answer": "elevated",
+            "ko": "강가의 집들은 홍수를 피하려고 나무 기둥 위에 높이 지어져 있다.",
+            "ko_hl": "높이 지어져"
+          },
+          {
+            "en": "Tests showed elevated levels of lead in the old school's drinking water.",
+            "answer": "elevated",
+            "ko": "검사 결과 오래된 학교의 식수에서 높은 수치의 납이 검출되었다.",
+            "ko_hl": "높은"
+          },
+          {
+            "en": "The stage was elevated so that everyone in the hall could see the speakers.",
+            "answer": "elevated",
+            "ko": "무대를 높여서 강당의 모든 사람이 연사를 볼 수 있었다.",
+            "ko_hl": "높여서"
+          },
+          {
+            "en": "Warm ocean water can elevate the risk of powerful hurricanes.",
+            "answer": "elevate",
+            "ko": "따뜻한 바닷물은 강력한 허리케인의 위험을 높일 수 있다.",
+            "ko_hl": "높일"
+          }
+        ]
+      },
+      {
+        "key": "improve-status",
+        "ko": "(지위·수준을) 높이다, 향상시키다",
+        "gloss": "to raise someone or something to a higher rank, status or quality",
+        "examples": [
+          {
+            "en": "The award elevated the young poet from obscurity to national fame.",
+            "answer": "elevated",
+            "ko": "그 상은 무명이던 젊은 시인을 전국적인 명성으로 끌어올렸다.",
+            "ko_hl": "끌어올렸다"
+          },
+          {
+            "en": "Good lighting can elevate an ordinary room into an elegant space.",
+            "answer": "elevate",
+            "ko": "좋은 조명은 평범한 방을 우아한 공간으로 격상시킬 수 있다.",
+            "ko_hl": "격상시킬"
+          },
+          {
+            "en": "The college was elevated to university status in 1965.",
+            "answer": "elevated",
+            "ko": "그 대학은 1965년에 종합대학으로 승격되었다.",
+            "ko_hl": "승격되었다"
+          },
+          {
+            "en": "Fresh herbs elevate a simple soup into something special.",
+            "answer": "elevate",
+            "ko": "신선한 허브는 평범한 수프를 특별한 요리로 한층 끌어올린다.",
+            "ko_hl": "한층 끌어올린다"
+          },
+          {
+            "en": "The critic argued that photography should be elevated to the level of painting.",
+            "answer": "elevated",
+            "ko": "그 평론가는 사진이 회화의 수준으로 격상되어야 한다고 주장했다.",
+            "ko_hl": "격상되어야"
+          },
+          {
+            "en": "Reading widely can elevate the quality of a student's writing.",
+            "answer": "elevate",
+            "ko": "폭넓은 독서는 학생의 글 수준을 향상시킬 수 있다.",
+            "ko_hl": "향상시킬"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nationalism",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "national-identity",
+        "ko": "민족주의, 국가주의",
+        "gloss": "strong feeling of loyalty to and pride in one's nation, or the wish for national independence",
+        "examples": [
+          {
+            "en": "Historians trace the rise of nationalism in nineteenth-century Europe.",
+            "answer": "nationalism",
+            "ko": "역사학자들은 19세기 유럽에서 민족주의가 대두한 과정을 추적한다.",
+            "ko_hl": "민족주의가"
+          },
+          {
+            "en": "Folk music collections were often inspired by growing nationalism.",
+            "answer": "nationalism",
+            "ko": "민요 수집은 흔히 고조되는 민족주의에서 영감을 받았다.",
+            "ko_hl": "민족주의에서"
+          },
+          {
+            "en": "The course examines how nationalism shaped the borders of modern states.",
+            "answer": "nationalism",
+            "ko": "그 강의는 민족주의가 근대 국가의 국경을 어떻게 형성했는지 살펴본다.",
+            "ko_hl": "민족주의가"
+          },
+          {
+            "en": "Some scholars argue that printed newspapers helped spread nationalism.",
+            "answer": "nationalism",
+            "ko": "일부 학자들은 인쇄 신문이 민족주의를 퍼뜨리는 데 기여했다고 주장한다.",
+            "ko_hl": "민족주의를"
+          },
+          {
+            "en": "Romantic painters expressed nationalism through scenes of local landscapes and legends.",
+            "answer": "nationalism",
+            "ko": "낭만주의 화가들은 지역의 풍경과 전설을 그린 장면으로 민족주의를 표현했다.",
+            "ko_hl": "민족주의를"
+          },
+          {
+            "en": "Economic nationalism can lead countries to restrict imports and favor local industry.",
+            "answer": "nationalism",
+            "ko": "경제적 국가주의는 나라들이 수입을 제한하고 자국 산업을 우대하도록 이끌 수 있다.",
+            "ko_hl": "국가주의는"
+          }
+        ]
+      }
+    ]
   }
 ]

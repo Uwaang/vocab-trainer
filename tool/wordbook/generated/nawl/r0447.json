@@ -335,5 +335,250 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "rewrite",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "write-again",
+        "ko": "다시 쓰다, 고쳐 쓰다",
+        "gloss": "to write something again in a different or improved way",
+        "examples": [
+          {
+            "en": "The professor asked me to rewrite the introduction of my paper.",
+            "answer": "rewrite",
+            "ko": "교수님은 내게 논문의 서론을 다시 쓰라고 하셨다.",
+            "ko_hl": "다시 쓰라고"
+          },
+          {
+            "en": "She rewrote the poem several times before she was satisfied with it.",
+            "answer": "rewrote",
+            "ko": "그녀는 그 시가 마음에 들 때까지 여러 번 고쳐 썼다.",
+            "ko_hl": "고쳐 썼다"
+          },
+          {
+            "en": "The ending of the film was rewritten after test audiences disliked it.",
+            "answer": "rewritten",
+            "ko": "시사회 관객들이 싫어하자 그 영화의 결말은 새로 쓰였다.",
+            "ko_hl": "새로 쓰였다"
+          },
+          {
+            "en": "Rewriting a messy draft is often harder than starting from scratch.",
+            "answer": "Rewriting",
+            "ko": "엉망인 초고를 고쳐 쓰는 것이 처음부터 시작하는 것보다 더 어려울 때가 많다.",
+            "ko_hl": "고쳐 쓰는"
+          },
+          {
+            "en": "The programmer decided to rewrite the old code in a modern language.",
+            "answer": "rewrite",
+            "ko": "그 프로그래머는 오래된 코드를 현대적인 언어로 다시 작성하기로 했다.",
+            "ko_hl": "다시 작성하기로"
+          },
+          {
+            "en": "New fossil discoveries may force scientists to rewrite the history of early mammals.",
+            "answer": "rewrite",
+            "ko": "새로운 화석 발견으로 과학자들은 초기 포유류의 역사를 다시 써야 할지도 모른다.",
+            "ko_hl": "다시 써야"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "manual",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "by-hand",
+        "ko": "손으로 하는, 수동의, 육체노동의",
+        "gloss": "done or operated by hand rather than by machine",
+        "examples": [
+          {
+            "en": "Before computers, all calculations in the office were done by manual methods.",
+            "answer": "manual",
+            "ko": "컴퓨터가 나오기 전에는 사무실의 모든 계산을 수작업 방식으로 했다.",
+            "ko_hl": "수작업"
+          },
+          {
+            "en": "The old camera has a manual focus that you adjust with a ring.",
+            "answer": "manual",
+            "ko": "그 오래된 카메라는 링으로 조절하는 수동 초점 방식이다.",
+            "ko_hl": "수동"
+          },
+          {
+            "en": "Many factory jobs that once required manual labor are now automated.",
+            "answer": "manual",
+            "ko": "한때 육체노동이 필요했던 많은 공장 일이 이제는 자동화되었다.",
+            "ko_hl": "육체노동"
+          },
+          {
+            "en": "He learned to drive a car with a manual transmission.",
+            "answer": "manual",
+            "ko": "그는 수동 변속기가 달린 차를 운전하는 법을 배웠다.",
+            "ko_hl": "수동"
+          },
+          {
+            "en": "Manual sorting of the samples took the lab assistants several days.",
+            "answer": "Manual",
+            "ko": "표본을 손으로 분류하는 데 실험실 조교들은 며칠이 걸렸다.",
+            "ko_hl": "손으로"
+          },
+          {
+            "en": "Sewing by hand demands a great deal of manual skill and patience.",
+            "answer": "manual",
+            "ko": "손바느질에는 상당한 손재주와 인내심이 필요하다.",
+            "ko_hl": "손재주"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "manual",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "handbook",
+        "ko": "설명서, 안내서",
+        "gloss": "a book that explains how to use or do something",
+        "examples": [
+          {
+            "en": "Read the manual carefully before assembling the bookshelf.",
+            "answer": "manual",
+            "ko": "책장을 조립하기 전에 설명서를 꼼꼼히 읽어라.",
+            "ko_hl": "설명서"
+          },
+          {
+            "en": "The lab manual describes each step of the experiment in detail.",
+            "answer": "manual",
+            "ko": "실험 안내서는 실험의 각 단계를 자세히 설명한다.",
+            "ko_hl": "안내서"
+          },
+          {
+            "en": "New employees receive a training manual on their first day.",
+            "answer": "manual",
+            "ko": "신입 직원은 첫날 교육용 지침서를 받는다.",
+            "ko_hl": "지침서"
+          },
+          {
+            "en": "The repair manual includes diagrams of every part of the engine.",
+            "answer": "manual",
+            "ko": "그 수리 설명서에는 엔진의 모든 부품 도해가 실려 있다.",
+            "ko_hl": "설명서"
+          },
+          {
+            "en": "Pilots must memorize key sections of the aircraft's operating manual.",
+            "answer": "manual",
+            "ko": "조종사는 항공기 운항 교범의 핵심 부분을 암기해야 한다.",
+            "ko_hl": "교범"
+          },
+          {
+            "en": "Older appliances often came with thick printed manuals in several languages.",
+            "answer": "manuals",
+            "ko": "예전 가전제품에는 흔히 여러 언어로 된 두꺼운 인쇄 설명서가 딸려 왔다.",
+            "ko_hl": "설명서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "strategic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "planned",
+        "ko": "전략적인, 전략상 중요한",
+        "gloss": "related to a long-term plan for achieving a goal, or important to such a plan",
+        "examples": [
+          {
+            "en": "The company made a strategic decision to focus on its most profitable products.",
+            "answer": "strategic",
+            "ko": "그 회사는 가장 수익성 높은 제품에 집중하기로 전략적인 결정을 내렸다.",
+            "ko_hl": "전략적인"
+          },
+          {
+            "en": "The fortress was built at a strategic point overlooking the river crossing.",
+            "answer": "strategic",
+            "ko": "그 요새는 강을 건너는 길목이 내려다보이는 전략적 요충지에 세워졌다.",
+            "ko_hl": "전략적"
+          },
+          {
+            "en": "Chess rewards strategic thinking more than quick reactions.",
+            "answer": "strategic",
+            "ko": "체스는 빠른 반응보다 전략적인 사고에 더 큰 보상을 준다.",
+            "ko_hl": "전략적인"
+          },
+          {
+            "en": "The university developed a strategic plan for the next ten years.",
+            "answer": "strategic",
+            "ko": "그 대학은 향후 10년을 위한 전략 계획을 수립했다.",
+            "ko_hl": "전략"
+          },
+          {
+            "en": "Wolves hunt in a strategic way, surrounding their prey from several sides.",
+            "answer": "strategic",
+            "ko": "늑대는 여러 방향에서 먹잇감을 에워싸며 전략적으로 사냥한다.",
+            "ko_hl": "전략적으로"
+          },
+          {
+            "en": "Placing the bins at strategic locations around campus increased recycling.",
+            "answer": "strategic",
+            "ko": "교내의 전략적인 위치에 수거함을 두자 재활용이 늘었다.",
+            "ko_hl": "전략적인"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "peasant",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "farmer",
+        "ko": "소작농, (옛날의) 농민",
+        "gloss": "in the past or in poor regions, a person who farms a small piece of land",
+        "examples": [
+          {
+            "en": "In medieval Europe, most peasants worked land owned by a lord.",
+            "answer": "peasants",
+            "ko": "중세 유럽에서 대부분의 농민은 영주가 소유한 땅을 경작했다.",
+            "ko_hl": "농민"
+          },
+          {
+            "en": "The peasants paid part of their harvest as rent each autumn.",
+            "answer": "peasants",
+            "ko": "소작농들은 매년 가을 수확의 일부를 소작료로 냈다.",
+            "ko_hl": "소작농들"
+          },
+          {
+            "en": "Paintings of peasant life became popular in the seventeenth century.",
+            "answer": "peasant",
+            "ko": "17세기에는 농민의 생활을 그린 그림이 인기를 끌었다.",
+            "ko_hl": "농민"
+          },
+          {
+            "en": "A peasant family in that era rarely traveled beyond the nearest market town.",
+            "answer": "peasant",
+            "ko": "그 시대의 농민 가족은 가장 가까운 장터 마을 너머로 거의 가지 않았다.",
+            "ko_hl": "농민"
+          },
+          {
+            "en": "Historians study tax records to learn how peasants survived bad harvests.",
+            "answer": "peasants",
+            "ko": "역사가들은 농민들이 흉작을 어떻게 견뎠는지 알기 위해 세금 기록을 연구한다.",
+            "ko_hl": "농민들"
+          },
+          {
+            "en": "The plague killed so many peasants that labor became scarce and wages rose.",
+            "answer": "peasants",
+            "ko": "역병으로 농민이 너무 많이 죽어서 일손이 부족해지고 임금이 올랐다.",
+            "ko_hl": "농민"
+          }
+        ]
+      }
+    ]
   }
 ]
