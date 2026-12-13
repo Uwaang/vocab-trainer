@@ -1,0 +1,419 @@
+[
+  {
+    "lemma": "aggregate",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "total",
+        "ko": "총계, 총합, 집합체",
+        "gloss": "a whole formed by adding together many separate parts or amounts",
+        "examples": [
+          {
+            "en": "The final grade is an aggregate of scores from quizzes, essays, and the exam.",
+            "answer": "aggregate",
+            "ko": "최종 성적은 퀴즈, 에세이, 시험 점수를 합한 총합이다.",
+            "ko_hl": "총합"
+          },
+          {
+            "en": "In aggregate, small household savings can finance large national projects.",
+            "answer": "aggregate",
+            "ko": "가계의 작은 저축도 모두 합치면 대규모 국가 사업의 재원이 될 수 있다.",
+            "ko_hl": "모두 합치면"
+          },
+          {
+            "en": "A coral reef is an aggregate of countless tiny animals and their skeletons.",
+            "answer": "aggregate",
+            "ko": "산호초는 수많은 작은 동물과 그 골격이 모인 집합체이다.",
+            "ko_hl": "집합체"
+          },
+          {
+            "en": "Economists measure the aggregate of all goods and services a country produces each year.",
+            "answer": "aggregate",
+            "ko": "경제학자들은 한 나라가 매년 생산하는 모든 재화와 서비스의 총계를 측정한다.",
+            "ko_hl": "총계"
+          },
+          {
+            "en": "The survey reports only aggregates, so no individual student can be identified.",
+            "answer": "aggregates",
+            "ko": "그 설문 조사는 합계만 보고하므로 어떤 학생 개인도 식별될 수 없다.",
+            "ko_hl": "합계"
+          },
+          {
+            "en": "Taken as an aggregate, the eight short films form a portrait of one city.",
+            "answer": "aggregate",
+            "ko": "여덟 편의 단편 영화를 하나로 묶어 보면 한 도시의 초상이 된다.",
+            "ko_hl": "하나로 묶어"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "equality",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "equal-rights",
+        "ko": "평등",
+        "gloss": "the state in which people have the same rights, status, and opportunities",
+        "examples": [
+          {
+            "en": "The nineteenth-century movement for women's equality began with demands for the right to vote.",
+            "answer": "equality",
+            "ko": "19세기 여성 평등 운동은 투표권 요구에서 시작되었다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "Many historians see the abolition of slavery as a major step toward equality.",
+            "answer": "equality",
+            "ko": "많은 역사가는 노예제 폐지를 평등을 향한 중요한 한 걸음으로 본다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "The university promotes equality by offering scholarships to students from low-income families.",
+            "answer": "equality",
+            "ko": "그 대학은 저소득층 학생에게 장학금을 지급해 평등을 증진한다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "Sociologists study how education can reduce or reinforce gaps in social equality.",
+            "answer": "equality",
+            "ko": "사회학자들은 교육이 사회적 평등의 격차를 줄이는지 아니면 강화하는지 연구한다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "The constitution guarantees equality before the law regardless of religion or birthplace.",
+            "answer": "equality",
+            "ko": "헌법은 종교나 출생지와 관계없이 법 앞의 평등을 보장한다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "In that small village, equality of opportunity was more an ideal than a reality.",
+            "answer": "equality",
+            "ko": "그 작은 마을에서 기회의 평등은 현실이라기보다 이상에 가까웠다.",
+            "ko_hl": "평등"
+          }
+        ]
+      },
+      {
+        "key": "same-value",
+        "ko": "(수량·값이) 같음, 등식",
+        "gloss": "the condition of two quantities or values being the same",
+        "examples": [
+          {
+            "en": "The equality of the two angles proves that the triangle is isosceles.",
+            "answer": "equality",
+            "ko": "두 각이 같다는 것은 그 삼각형이 이등변삼각형임을 증명한다.",
+            "ko_hl": "같다는"
+          },
+          {
+            "en": "In the equation, the equality holds only when x is zero.",
+            "answer": "equality",
+            "ko": "그 방정식에서 등식은 x가 0일 때만 성립한다.",
+            "ko_hl": "등식은"
+          },
+          {
+            "en": "The scale reached equality when both pans held exactly the same weight.",
+            "answer": "equality",
+            "ko": "양쪽 접시에 정확히 같은 무게가 올라가자 저울은 균형을 이루었다.",
+            "ko_hl": "균형을"
+          },
+          {
+            "en": "Chemists check the equality of atoms on both sides of a balanced reaction.",
+            "answer": "equality",
+            "ko": "화학자들은 균형 잡힌 반응식 양변의 원자 수가 같은지 확인한다.",
+            "ko_hl": "같은지"
+          },
+          {
+            "en": "A statistical test can show whether the equality of two group means is plausible.",
+            "answer": "equality",
+            "ko": "통계 검정은 두 집단의 평균이 같다고 볼 수 있는지를 보여 줄 수 있다.",
+            "ko_hl": "같다고"
+          },
+          {
+            "en": "Students must prove the equality of the two expressions using only basic algebra.",
+            "answer": "equality",
+            "ko": "학생들은 기초 대수만으로 두 식이 같음을 증명해야 한다.",
+            "ko_hl": "같음을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "corpus",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "text-collection",
+        "ko": "말뭉치, 코퍼스",
+        "gloss": "a large collection of written or spoken texts used for language research",
+        "examples": [
+          {
+            "en": "Linguists searched a corpus of ten million words to see how often the phrase appears.",
+            "answer": "corpus",
+            "ko": "언어학자들은 그 구문이 얼마나 자주 나오는지 보려고 천만 단어 규모의 말뭉치를 검색했다.",
+            "ko_hl": "말뭉치"
+          },
+          {
+            "en": "The dictionary's example sentences were checked against a corpus of modern newspapers.",
+            "answer": "corpus",
+            "ko": "그 사전의 예문은 현대 신문 코퍼스와 대조하여 검토되었다.",
+            "ko_hl": "코퍼스"
+          },
+          {
+            "en": "A spoken corpus captures hesitations and repetitions that written texts usually leave out.",
+            "answer": "corpus",
+            "ko": "구어 말뭉치는 글에서는 보통 빠지는 머뭇거림과 반복까지 담아낸다.",
+            "ko_hl": "말뭉치"
+          },
+          {
+            "en": "Our class built a small corpus of student essays to study common grammar errors.",
+            "answer": "corpus",
+            "ko": "우리 반은 흔한 문법 오류를 연구하려고 학생 에세이로 작은 말뭉치를 만들었다.",
+            "ko_hl": "말뭉치"
+          },
+          {
+            "en": "Translation software learns patterns from corpora containing the same texts in two languages.",
+            "answer": "corpora",
+            "ko": "번역 소프트웨어는 같은 글을 두 언어로 담은 말뭉치들에서 패턴을 학습한다.",
+            "ko_hl": "말뭉치들"
+          },
+          {
+            "en": "The researchers compared word frequencies in a corpus of academic lectures and novels.",
+            "answer": "corpus",
+            "ko": "연구진은 학술 강의와 소설로 이루어진 텍스트 모음에서 단어 빈도를 비교했다.",
+            "ko_hl": "텍스트 모음"
+          }
+        ]
+      },
+      {
+        "key": "body-of-work",
+        "ko": "(한 작가·분야의) 작품 전체, 전집",
+        "gloss": "the complete body of writings or works by an author or in a field",
+        "examples": [
+          {
+            "en": "Scholars have studied the entire corpus of the poet's letters for clues about her life.",
+            "answer": "corpus",
+            "ko": "학자들은 그 시인의 삶에 관한 단서를 찾으려고 그녀의 편지 전체를 연구해 왔다.",
+            "ko_hl": "편지 전체"
+          },
+          {
+            "en": "Only a small part of the ancient playwright's corpus survived the fall of Rome.",
+            "answer": "corpus",
+            "ko": "그 고대 극작가의 작품 가운데 로마 몰락 이후까지 남은 것은 일부에 불과하다.",
+            "ko_hl": "작품"
+          },
+          {
+            "en": "The composer's corpus includes symphonies, operas, and dozens of short songs.",
+            "answer": "corpus",
+            "ko": "그 작곡가의 작품 세계는 교향곡, 오페라, 수십 곡의 짧은 가곡을 아우른다.",
+            "ko_hl": "작품 세계"
+          },
+          {
+            "en": "A growing corpus of research links sleep quality to academic performance.",
+            "answer": "corpus",
+            "ko": "수면의 질과 학업 성취를 연결하는 연구가 점점 많이 축적되고 있다.",
+            "ko_hl": "축적되고"
+          },
+          {
+            "en": "Medieval law was preserved in a large corpus of handwritten legal texts.",
+            "answer": "corpus",
+            "ko": "중세의 법은 손으로 쓴 방대한 법률 문헌 총서로 보존되었다.",
+            "ko_hl": "총서"
+          },
+          {
+            "en": "The museum digitized the painter's whole corpus so students could view it online.",
+            "answer": "corpus",
+            "ko": "박물관은 학생들이 온라인으로 볼 수 있도록 그 화가의 전 작품을 디지털화했다.",
+            "ko_hl": "전 작품"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "organ",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "body-part",
+        "ko": "(신체의) 기관, 장기",
+        "gloss": "a part of a body, such as the heart or liver, that has a particular function",
+        "examples": [
+          {
+            "en": "The liver is the largest internal organ in the human body.",
+            "answer": "organ",
+            "ko": "간은 인체에서 가장 큰 내부 장기이다.",
+            "ko_hl": "장기"
+          },
+          {
+            "en": "Fish breathe through gills, organs that pull oxygen from water.",
+            "answer": "organs",
+            "ko": "물고기는 물에서 산소를 뽑아내는 기관인 아가미로 호흡한다.",
+            "ko_hl": "기관인"
+          },
+          {
+            "en": "A single donor can save several lives by giving more than one organ.",
+            "answer": "organ",
+            "ko": "한 명의 기증자가 장기를 여러 개 기증하면 여러 생명을 살릴 수 있다.",
+            "ko_hl": "장기를"
+          },
+          {
+            "en": "In plants, flowers serve as the reproductive organs that produce seeds.",
+            "answer": "organs",
+            "ko": "식물에서 꽃은 씨앗을 만드는 생식 기관 역할을 한다.",
+            "ko_hl": "기관"
+          },
+          {
+            "en": "Smoking damages nearly every organ, not only the lungs.",
+            "answer": "organ",
+            "ko": "흡연은 폐뿐 아니라 거의 모든 장기를 손상시킨다.",
+            "ko_hl": "장기를"
+          },
+          {
+            "en": "Some sharks have a special sense organ that detects weak electric fields.",
+            "answer": "organ",
+            "ko": "어떤 상어는 약한 전기장을 감지하는 특수 감각 기관을 가지고 있다.",
+            "ko_hl": "기관을"
+          }
+        ]
+      },
+      {
+        "key": "instrument",
+        "ko": "오르간, 파이프 오르간",
+        "gloss": "a large keyboard instrument that produces sound by pushing air through pipes",
+        "examples": [
+          {
+            "en": "The cathedral's organ has more than five thousand pipes.",
+            "answer": "organ",
+            "ko": "그 대성당의 오르간에는 파이프가 5천 개가 넘는다.",
+            "ko_hl": "오르간에는"
+          },
+          {
+            "en": "Bach wrote many of his greatest works for the organ.",
+            "answer": "organ",
+            "ko": "바흐는 그의 가장 위대한 작품 중 다수를 오르간을 위해 썼다.",
+            "ko_hl": "오르간을"
+          },
+          {
+            "en": "A music student practices the organ in the campus chapel every evening.",
+            "answer": "organ",
+            "ko": "한 음대생이 매일 저녁 캠퍼스 예배당에서 오르간을 연습한다.",
+            "ko_hl": "오르간을"
+          },
+          {
+            "en": "Unlike a piano, an organ can hold a note for as long as the key is pressed.",
+            "answer": "organ",
+            "ko": "피아노와 달리 오르간은 건반을 누르고 있는 동안 계속 음을 낼 수 있다.",
+            "ko_hl": "오르간은"
+          },
+          {
+            "en": "Repairing an old pipe organ can take skilled workers several years.",
+            "answer": "organ",
+            "ko": "오래된 파이프 오르간을 수리하는 데 숙련된 기술자들이 몇 년이 걸리기도 한다.",
+            "ko_hl": "파이프 오르간을"
+          },
+          {
+            "en": "Early silent films were often accompanied by a theater organ instead of recorded sound.",
+            "answer": "organ",
+            "ko": "초기 무성 영화에는 녹음된 소리 대신 극장 오르간 반주가 흔히 곁들여졌다.",
+            "ko_hl": "오르간"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "gradient",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "gradual-change",
+        "ko": "(온도·농도 등의) 기울기, 변화도",
+        "gloss": "a gradual change in a quantity such as temperature or concentration across a distance",
+        "examples": [
+          {
+            "en": "Water moves into the root because of a concentration gradient between soil and cells.",
+            "answer": "gradient",
+            "ko": "토양과 세포 사이의 농도 기울기 때문에 물이 뿌리 안으로 이동한다.",
+            "ko_hl": "기울기"
+          },
+          {
+            "en": "A steep temperature gradient forms where warm ocean water meets cold currents.",
+            "answer": "gradient",
+            "ko": "따뜻한 바닷물이 차가운 해류와 만나는 곳에는 가파른 온도 변화도가 형성된다.",
+            "ko_hl": "변화도"
+          },
+          {
+            "en": "Air pressure gradients drive the winds that circulate around the planet.",
+            "answer": "gradients",
+            "ko": "기압 경도가 지구를 순환하는 바람을 일으킨다.",
+            "ko_hl": "경도"
+          },
+          {
+            "en": "The study found a clear income gradient in health from poorer to richer neighborhoods.",
+            "answer": "gradient",
+            "ko": "그 연구는 가난한 동네에서 부유한 동네로 갈수록 건강이 좋아지는 뚜렷한 소득별 격차를 발견했다.",
+            "ko_hl": "격차"
+          },
+          {
+            "en": "The painter used a soft color gradient to make the sky fade from blue to orange.",
+            "answer": "gradient",
+            "ko": "화가는 부드러운 색상 그러데이션으로 하늘이 파랑에서 주황으로 옅어지게 표현했다.",
+            "ko_hl": "그러데이션"
+          },
+          {
+            "en": "Nerve cells rely on an electrical gradient across their membranes to send signals.",
+            "answer": "gradient",
+            "ko": "신경 세포는 신호를 보내기 위해 세포막 양쪽의 전기적 기울기에 의존한다.",
+            "ko_hl": "기울기"
+          }
+        ]
+      },
+      {
+        "key": "slope",
+        "ko": "경사, 경사도",
+        "gloss": "the degree to which a road, railway, or piece of land slopes",
+        "examples": [
+          {
+            "en": "The trail becomes difficult where the gradient increases near the summit.",
+            "answer": "gradient",
+            "ko": "정상 부근에서 경사가 심해지는 곳부터 등산로가 험해진다.",
+            "ko_hl": "경사가"
+          },
+          {
+            "en": "Early railways avoided steep gradients because locomotives lacked the power to climb them.",
+            "answer": "gradients",
+            "ko": "초기 철도는 기관차가 오를 힘이 부족해 가파른 경사를 피했다.",
+            "ko_hl": "경사를"
+          },
+          {
+            "en": "Engineers measured the gradient of the riverbed to predict how fast water would flow.",
+            "answer": "gradient",
+            "ko": "기술자들은 물이 얼마나 빨리 흐를지 예측하려고 강바닥의 경사도를 측정했다.",
+            "ko_hl": "경사도를"
+          },
+          {
+            "en": "Cyclists on campus avoid the hill behind the library because of its gentle but long gradient.",
+            "answer": "gradient",
+            "ko": "캠퍼스의 자전거 이용자들은 경사는 완만하지만 긴 도서관 뒤 언덕을 피한다.",
+            "ko_hl": "경사는"
+          },
+          {
+            "en": "Farmers built terraces to reduce the gradient of the hillside and prevent erosion.",
+            "answer": "gradient",
+            "ko": "농부들은 산비탈의 경사를 줄이고 침식을 막으려고 계단식 밭을 만들었다.",
+            "ko_hl": "경사를"
+          },
+          {
+            "en": "In mathematics, the gradient of a straight line shows how steeply it rises.",
+            "answer": "gradient",
+            "ko": "수학에서 직선의 기울기는 그 선이 얼마나 가파르게 올라가는지를 보여 준다.",
+            "ko_hl": "기울기는"
+          }
+        ]
+      }
+    ]
+  }
+]
