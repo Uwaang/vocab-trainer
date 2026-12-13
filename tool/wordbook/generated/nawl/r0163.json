@@ -139,8 +139,8 @@
           {
             "en": "Historians rarely had quantitative records of harvests before the eighteenth century.",
             "answer": "quantitative",
-            "ko": "18세기 이전에 대해 역사가들은 수확량의 수량 기록을 거의 갖고 있지 않았다.",
-            "ko_hl": "수량"
+            "ko": "18세기 이전의 수확량에 관해서는 역사가들에게 정량적 기록이 거의 없었다.",
+            "ko_hl": "정량적"
           }
         ]
       }
@@ -159,7 +159,7 @@
             "en": "A soap bubble forms a sphere because that shape needs the least surface area.",
             "answer": "sphere",
             "ko": "비눗방울은 표면적이 가장 적게 드는 모양이기 때문에 구를 이룬다.",
-            "ko_hl": "구를"
+            "ko_hl": "구"
           },
           {
             "en": "Students calculated the volume of a sphere with a radius of three centimeters.",
@@ -177,7 +177,7 @@
             "en": "The sculptor placed a polished metal sphere at the center of the courtyard.",
             "answer": "sphere",
             "ko": "조각가는 안뜰 한가운데에 광택 나는 금속 구를 놓았다.",
-            "ko_hl": "금속 구"
+            "ko_hl": "구"
           },
           {
             "en": "Earth is not a perfect sphere but bulges slightly at the equator.",
@@ -223,7 +223,7 @@
             "ko_hl": "분야"
           },
           {
-            "en": "The new law reaches into almost every sphere of campus life.",
+            "en": "The new policy reaches into almost every sphere of campus life.",
             "answer": "sphere",
             "ko": "새 규정은 캠퍼스 생활의 거의 모든 영역에 영향을 미친다.",
             "ko_hl": "영역"
@@ -490,25 +490,25 @@
             "en": "Patients should consult a physician before starting a new exercise program.",
             "answer": "physician",
             "ko": "환자는 새로운 운동 프로그램을 시작하기 전에 의사와 상담해야 한다.",
-            "ko_hl": "의사와"
+            "ko_hl": "의사"
           },
           {
             "en": "In ancient Greece, physicians began to explain disease through natural causes.",
             "answer": "physicians",
             "ko": "고대 그리스에서 의사들은 질병을 자연적 원인으로 설명하기 시작했다.",
-            "ko_hl": "의사들은"
+            "ko_hl": "의사들"
           },
           {
             "en": "Rural areas often struggle to attract enough physicians to meet local needs.",
             "answer": "physicians",
             "ko": "농촌 지역은 지역의 수요를 충족할 만큼 의사를 유치하는 데 어려움을 겪곤 한다.",
-            "ko_hl": "의사를"
+            "ko_hl": "의사"
           },
           {
             "en": "The campus physician recommended rest and plenty of fluids for the flu.",
             "answer": "physician",
-            "ko": "학교 내과 의사는 독감에 휴식과 충분한 수분 섭취를 권했다.",
-            "ko_hl": "내과 의사"
+            "ko": "교내 의사는 독감에 휴식과 충분한 수분 섭취를 권했다.",
+            "ko_hl": "의사"
           },
           {
             "en": "A family physician usually knows a patient's medical history in detail.",
@@ -520,7 +520,7 @@
             "en": "Many physicians now use computer programs to help interpret test results.",
             "answer": "physicians",
             "ko": "오늘날 많은 의사가 검사 결과를 해석하는 데 컴퓨터 프로그램을 활용한다.",
-            "ko_hl": "의사가"
+            "ko_hl": "의사"
           }
         ]
       }
@@ -557,19 +557,19 @@
             "en": "Some researchers describe the brain as a system that performs computation.",
             "answer": "computation",
             "ko": "일부 연구자들은 뇌를 연산을 수행하는 체계로 설명한다.",
-            "ko_hl": "연산을"
+            "ko_hl": "연산"
           },
           {
             "en": "The professor checked each step of the computation for errors.",
             "answer": "computation",
             "ko": "교수는 계산의 각 단계에 오류가 있는지 확인했다.",
-            "ko_hl": "계산의"
+            "ko_hl": "계산"
           },
           {
             "en": "Large computations in astronomy are now shared across many connected computers.",
             "answer": "computations",
             "ko": "천문학의 대규모 연산은 이제 연결된 여러 컴퓨터에 나뉘어 처리된다.",
-            "ko_hl": "연산은"
+            "ko_hl": "연산"
           }
         ]
       }
@@ -677,7 +677,7 @@
         "gloss": "in the middle part of a period, place or range",
         "examples": [
           {
-            "en": "The factory system spread rapidly in the mid nineteenth century.",
+            "en": "The factory system spread rapidly in the mid-nineteenth century.",
             "answer": "mid",
             "ko": "공장 제도는 19세기 중반에 빠르게 확산되었다.",
             "ko_hl": "중반"
@@ -695,7 +695,7 @@
             "ko_hl": "중간고사"
           },
           {
-            "en": "Migrating geese usually arrive at the lake in mid October.",
+            "en": "Migrating geese usually arrive at the lake in mid-October.",
             "answer": "mid",
             "ko": "이동하는 거위들은 보통 10월 중순에 호수에 도착한다.",
             "ko_hl": "중순"
@@ -707,7 +707,7 @@
             "ko_hl": "공중에서"
           },
           {
-            "en": "Most of the participants were in their mid twenties.",
+            "en": "Most of the participants were in their mid-twenties.",
             "answer": "mid",
             "ko": "참가자 대부분은 20대 중반이었다.",
             "ko_hl": "중반"
@@ -882,13 +882,13 @@
             "en": "The museum asked visitors for feedback on its new interactive exhibit.",
             "answer": "feedback",
             "ko": "박물관은 새 체험형 전시에 대한 방문객의 의견을 요청했다.",
-            "ko_hl": "의견을"
+            "ko_hl": "의견"
           },
           {
             "en": "Positive feedback from a teacher can greatly increase a child's motivation.",
             "answer": "feedback",
             "ko": "교사의 긍정적인 반응은 아이의 동기를 크게 높일 수 있다.",
-            "ko_hl": "반응은"
+            "ko_hl": "반응"
           },
           {
             "en": "Musicians often record their practice sessions to get honest feedback on their playing.",
@@ -900,7 +900,7 @@
             "en": "Customer feedback led the company to redesign its confusing website.",
             "answer": "feedback",
             "ko": "고객 의견을 반영해 그 회사는 혼란스러운 웹사이트를 다시 설계했다.",
-            "ko_hl": "의견을"
+            "ko_hl": "의견"
           },
           {
             "en": "Without timely feedback, learners may repeat the same mistakes for months.",
@@ -1017,25 +1017,25 @@
             "en": "Only a small fraction of the sun's energy reaches the surface of the Earth.",
             "answer": "fraction",
             "ko": "태양 에너지의 극히 일부만이 지구 표면에 도달한다.",
-            "ko_hl": "일부만이"
+            "ko_hl": "일부"
           },
           {
             "en": "The new process costs a fraction of what the old method required.",
             "answer": "fraction",
             "ko": "새 공정의 비용은 기존 방식에 들던 비용의 일부에 불과하다.",
-            "ko_hl": "일부에"
+            "ko_hl": "일부"
           },
           {
             "en": "A fraction of a second can decide the winner of a sprint.",
             "answer": "fraction",
-            "ko": "단거리 경주의 승자는 찰나의 순간에 결정될 수 있다.",
-            "ko_hl": "찰나의"
+            "ko": "단거리 경주의 승자는 몇 분의 1초 차이로 갈릴 수 있다.",
+            "ko_hl": "몇 분의 1초"
           },
           {
             "en": "Only a fraction of ancient Greek plays have survived to the present day.",
             "answer": "fraction",
             "ko": "고대 그리스 희곡 가운데 오늘날까지 전해지는 것은 일부에 불과하다.",
-            "ko_hl": "일부에"
+            "ko_hl": "일부"
           },
           {
             "en": "A large fraction of first-year students live in campus housing.",
@@ -1047,7 +1047,7 @@
             "en": "Researchers studied only a tiny fraction of the insects living in the forest.",
             "answer": "fraction",
             "ko": "연구자들은 숲에 사는 곤충 중 아주 작은 일부만을 조사했다.",
-            "ko_hl": "일부만을"
+            "ko_hl": "일부"
           }
         ]
       },
@@ -1060,13 +1060,13 @@
             "en": "Children often find it hard to add fractions with different denominators.",
             "answer": "fractions",
             "ko": "아이들은 분모가 다른 분수를 더하는 것을 어려워하곤 한다.",
-            "ko_hl": "분수를"
+            "ko_hl": "분수"
           },
           {
             "en": "The fraction three quarters can also be written as the decimal 0.75.",
             "answer": "fraction",
             "ko": "4분의 3이라는 분수는 소수 0.75로도 쓸 수 있다.",
-            "ko_hl": "분수는"
+            "ko_hl": "분수"
           },
           {
             "en": "Ancient Egyptian scribes wrote most fractions as sums of simpler ones.",
@@ -1078,19 +1078,19 @@
             "en": "Cooking with measuring cups is a practical way to learn about fractions.",
             "answer": "fractions",
             "ko": "계량컵으로 요리하는 것은 분수를 배우는 실용적인 방법이다.",
-            "ko_hl": "분수를"
+            "ko_hl": "분수"
           },
           {
             "en": "Reduce the fraction to its simplest form before giving your final answer.",
             "answer": "fraction",
             "ko": "최종 답을 내기 전에 그 분수를 가장 간단한 형태로 약분하라.",
-            "ko_hl": "분수를"
+            "ko_hl": "분수"
           },
           {
             "en": "Musical rhythms are often described with fractions such as half notes and quarter notes.",
             "answer": "fractions",
             "ko": "음악의 리듬은 흔히 2분음표, 4분음표처럼 분수로 표현된다.",
-            "ko_hl": "분수로"
+            "ko_hl": "분수"
           }
         ]
       }
@@ -1109,7 +1109,7 @@
             "en": "Population estimation in the past relied heavily on tax records.",
             "answer": "estimation",
             "ko": "과거의 인구 추정은 세금 기록에 크게 의존했다.",
-            "ko_hl": "추정은"
+            "ko_hl": "추정"
           },
           {
             "en": "Accurate estimation of costs helps students plan their budgets for the year.",
@@ -1121,13 +1121,13 @@
             "en": "Statistical estimation always involves a certain amount of uncertainty.",
             "answer": "estimation",
             "ko": "통계적 추정에는 항상 어느 정도의 불확실성이 따른다.",
-            "ko_hl": "추정에는"
+            "ko_hl": "추정"
           },
           {
             "en": "The age of the cave paintings was based on estimation from carbon dating.",
             "answer": "estimation",
             "ko": "동굴 벽화의 연대는 탄소 연대 측정에 의한 추정을 바탕으로 했다.",
-            "ko_hl": "추정을"
+            "ko_hl": "추정"
           },
           {
             "en": "Young children's estimation of distance improves as they gain experience.",
@@ -1152,7 +1152,7 @@
             "en": "In my estimation, the second proposal is far more practical.",
             "answer": "estimation",
             "ko": "내 판단으로는 두 번째 제안이 훨씬 더 현실적이다.",
-            "ko_hl": "판단으로는"
+            "ko_hl": "판단"
           },
           {
             "en": "The critic rose in the composer's estimation after a thoughtful review.",
@@ -1164,19 +1164,19 @@
             "en": "The young scientist went up in her colleagues' estimation after the discovery.",
             "answer": "estimation",
             "ko": "그 발견 이후 젊은 과학자에 대한 동료들의 평가가 높아졌다.",
-            "ko_hl": "평가가"
+            "ko_hl": "평가"
           },
           {
             "en": "In the estimation of most historians, the treaty created more problems than it solved.",
             "answer": "estimation",
             "ko": "대부분 역사가의 견해로는 그 조약은 해결한 문제보다 만든 문제가 더 많았다.",
-            "ko_hl": "견해로는"
+            "ko_hl": "견해"
           },
           {
             "en": "The restaurant fell in our estimation after several disappointing meals.",
             "answer": "estimation",
             "ko": "몇 번의 실망스러운 식사 후 그 식당에 대한 우리의 평가는 떨어졌다.",
-            "ko_hl": "평가는"
+            "ko_hl": "평가"
           },
           {
             "en": "In the coach's estimation, the team needed better defense rather than more speed.",
@@ -1262,13 +1262,13 @@
             "en": "Sociologists study how communities respond to deviation from social norms.",
             "answer": "deviation",
             "ko": "사회학자들은 공동체가 사회 규범으로부터의 일탈에 어떻게 반응하는지 연구한다.",
-            "ko_hl": "일탈에"
+            "ko_hl": "일탈"
           },
           {
             "en": "The standard deviation shows how widely the test scores were spread.",
             "answer": "deviation",
             "ko": "표준 편차는 시험 점수가 얼마나 넓게 퍼져 있는지 보여 준다.",
-            "ko_hl": "편차는"
+            "ko_hl": "편차"
           },
           {
             "en": "The architect allowed no deviation from her original drawings.",
@@ -1328,8 +1328,8 @@
           {
             "en": "Over time, layers of sediment become compact and turn into solid rock.",
             "answer": "compact",
-            "ko": "시간이 지나면 퇴적물 층이 단단히 다져져 단단한 암석이 된다.",
-            "ko_hl": "다져져"
+            "ko": "시간이 지나면 퇴적물 층이 촘촘히 다져져 단단한 암석이 된다.",
+            "ko_hl": "촘촘히 다져져"
           }
         ]
       }
@@ -1446,19 +1446,19 @@
             "en": "The morphology of a bird's beak reveals a great deal about its diet.",
             "answer": "morphology",
             "ko": "새 부리의 형태는 그 새의 먹이에 대해 많은 것을 알려 준다.",
-            "ko_hl": "형태는"
+            "ko_hl": "형태"
           },
           {
             "en": "In linguistics, morphology studies how words are built from smaller parts.",
             "answer": "morphology",
             "ko": "언어학에서 형태론은 단어가 더 작은 단위로 어떻게 구성되는지 연구한다.",
-            "ko_hl": "형태론은"
+            "ko_hl": "형태론"
           },
           {
             "en": "Researchers compared the leaf morphology of plants from wet and dry regions.",
             "answer": "morphology",
             "ko": "연구자들은 습한 지역과 건조한 지역 식물의 잎 형태를 비교했다.",
-            "ko_hl": "형태를"
+            "ko_hl": "형태"
           },
           {
             "en": "Turkish has a rich morphology, adding many suffixes to a single root.",
@@ -1476,7 +1476,7 @@
             "en": "Before DNA analysis, species were classified mainly by their morphology.",
             "answer": "morphology",
             "ko": "DNA 분석 이전에는 종을 주로 형태에 따라 분류했다.",
-            "ko_hl": "형태에"
+            "ko_hl": "형태"
           }
         ]
       }
@@ -1556,13 +1556,13 @@
             "en": "Children master basic syntax remarkably early, often before the age of four.",
             "answer": "syntax",
             "ko": "아이들은 놀랍도록 일찍, 대개 네 살 이전에 기본 구문을 익힌다.",
-            "ko_hl": "구문을"
+            "ko_hl": "구문"
           },
           {
             "en": "The course covers phonology in the first half and syntax in the second.",
             "answer": "syntax",
             "ko": "그 강좌는 전반부에 음운론을, 후반부에 통사론을 다룬다.",
-            "ko_hl": "통사론을"
+            "ko_hl": "통사론"
           },
           {
             "en": "A single missing bracket caused a syntax error in the student's program.",
@@ -1574,7 +1574,7 @@
             "en": "Translators must adjust the syntax so that the sentence sounds natural.",
             "answer": "syntax",
             "ko": "번역가는 문장이 자연스럽게 들리도록 구문을 조정해야 한다.",
-            "ko_hl": "구문을"
+            "ko_hl": "구문"
           }
         ]
       }
@@ -1599,31 +1599,31 @@
             "en": "Some birth defects can now be detected long before a baby is born.",
             "answer": "defects",
             "ko": "일부 선천적 결함은 이제 아기가 태어나기 훨씬 전에 발견할 수 있다.",
-            "ko_hl": "결함은"
+            "ko_hl": "결함"
           },
           {
             "en": "Tiny defects in a crystal can change how it conducts electricity.",
             "answer": "defects",
             "ko": "결정 안의 미세한 결함은 전기가 전도되는 방식을 바꿀 수 있다.",
-            "ko_hl": "결함은"
+            "ko_hl": "결함"
           },
           {
             "en": "Critics pointed out a serious defect in the author's argument.",
             "answer": "defect",
             "ko": "비평가들은 저자의 논증에 있는 심각한 결점을 지적했다.",
-            "ko_hl": "결점을"
+            "ko_hl": "결점"
           },
           {
             "en": "Inspectors examined each glass bottle for cracks and other defects.",
             "answer": "defects",
             "ko": "검사관들은 유리병마다 금이나 다른 흠이 있는지 살펴보았다.",
-            "ko_hl": "흠이"
+            "ko_hl": "흠"
           },
           {
             "en": "A genetic defect prevents the body from breaking down certain sugars.",
             "answer": "defect",
             "ko": "유전적 결함으로 인해 몸이 특정 당을 분해하지 못한다.",
-            "ko_hl": "결함으로"
+            "ko_hl": "결함"
           }
         ]
       }
@@ -1642,7 +1642,7 @@
             "en": "The separation of powers keeps any one branch of government from becoming too strong.",
             "answer": "separation",
             "ko": "권력 분립은 정부의 어느 한 부문이 지나치게 강해지는 것을 막는다.",
-            "ko_hl": "분립은"
+            "ko_hl": "분립"
           },
           {
             "en": "Distillation allows the separation of alcohol from water.",
@@ -1697,13 +1697,13 @@
             "en": "Some first-year students struggle with separation from friends back home.",
             "answer": "separation",
             "ko": "일부 신입생은 고향 친구들과의 이별을 힘들어한다.",
-            "ko_hl": "이별을"
+            "ko_hl": "이별"
           },
           {
             "en": "The couple agreed to a trial separation before making a final decision.",
             "answer": "separation",
             "ko": "그 부부는 최종 결정을 내리기 전에 시험 별거에 합의했다.",
-            "ko_hl": "별거에"
+            "ko_hl": "별거"
           },
           {
             "en": "Letters were the only comfort during the long wartime separation.",
@@ -1752,13 +1752,13 @@
             "en": "The festival grew out of a convergence of African and European musical styles.",
             "answer": "convergence",
             "ko": "그 축제는 아프리카와 유럽 음악 양식의 융합에서 생겨났다.",
-            "ko_hl": "융합에서"
+            "ko_hl": "융합"
           },
           {
             "en": "Smartphones represent the convergence of the telephone, camera and computer.",
             "answer": "convergence",
             "ko": "스마트폰은 전화기, 카메라, 컴퓨터의 융합을 보여 준다.",
-            "ko_hl": "융합을"
+            "ko_hl": "융합"
           },
           {
             "en": "Mountains form along zones of convergence where tectonic plates push together.",
@@ -1887,7 +1887,7 @@
             "en": "The contract was not valid because one party had not signed it.",
             "answer": "valid",
             "ko": "한쪽 당사자가 서명하지 않았기 때문에 그 계약은 효력이 없었다.",
-            "ko_hl": "효력이"
+            "ko_hl": "효력"
           },
           {
             "en": "Ancient coins were valid currency only within the territory of their city.",
@@ -2016,19 +2016,19 @@
             "en": "Thick concrete walls protect hospital workers from radiation.",
             "answer": "radiation",
             "ko": "두꺼운 콘크리트 벽은 병원 직원들을 방사선으로부터 보호한다.",
-            "ko_hl": "방사선으로부터"
+            "ko_hl": "방사선"
           },
           {
             "en": "Ultraviolet radiation from the sun can damage unprotected skin.",
             "answer": "radiation",
             "ko": "태양에서 오는 자외선 복사는 보호되지 않은 피부를 손상시킬 수 있다.",
-            "ko_hl": "복사는"
+            "ko_hl": "복사"
           },
           {
             "en": "The Earth loses heat to space mainly through infrared radiation.",
             "answer": "radiation",
             "ko": "지구는 주로 적외선 복사를 통해 우주로 열을 잃는다.",
-            "ko_hl": "복사를"
+            "ko_hl": "복사"
           },
           {
             "en": "Radiation therapy is used to shrink tumors before surgery.",
@@ -2040,13 +2040,13 @@
             "en": "Early scientists who studied radiation often suffered from its harmful effects.",
             "answer": "radiation",
             "ko": "방사선을 연구한 초기 과학자들은 그 해로운 영향에 시달리는 경우가 많았다.",
-            "ko_hl": "방사선을"
+            "ko_hl": "방사선"
           },
           {
             "en": "Astronomers detect faint radiation left over from the early universe.",
             "answer": "radiation",
             "ko": "천문학자들은 초기 우주에서 남겨진 희미한 복사를 탐지한다.",
-            "ko_hl": "복사를"
+            "ko_hl": "복사"
           }
         ]
       }
@@ -2141,10 +2141,10 @@
             "ko_hl": "묻혀"
           },
           {
-            "en": "Designers can embed videos directly into the online course pages.",
-            "answer": "embed",
-            "ko": "디자이너는 온라인 강의 페이지에 동영상을 바로 삽입할 수 있다.",
-            "ko_hl": "삽입할"
+            "en": "Archaeologists found stone arrowheads embedded in the ancient wooden gate.",
+            "answer": "embedded",
+            "ko": "고고학자들은 고대의 나무 문에 박힌 돌 화살촉을 발견했다.",
+            "ko_hl": "박힌"
           }
         ]
       },
@@ -2178,10 +2178,10 @@
             "ko_hl": "자리 잡고"
           },
           {
-            "en": "Researchers embedded themselves in the village to understand daily routines.",
+            "en": "After years of hardship, habits of thrift became embedded in the community.",
             "answer": "embedded",
-            "ko": "연구자들은 일상의 흐름을 이해하기 위해 그 마을 생활 속으로 깊이 들어갔다.",
-            "ko_hl": "깊이 들어갔다"
+            "ko": "오랜 고난을 겪은 뒤 그 공동체에는 절약하는 습관이 깊이 자리 잡았다.",
+            "ko_hl": "깊이 자리 잡았다"
           },
           {
             "en": "Once a habit is embedded, it becomes very difficult to change.",
@@ -2206,19 +2206,19 @@
             "en": "Critics questioned the utility of memorizing dates without understanding events.",
             "answer": "utility",
             "ko": "비평가들은 사건을 이해하지 않고 날짜만 외우는 것의 유용성에 의문을 제기했다.",
-            "ko_hl": "유용성에"
+            "ko_hl": "유용성"
           },
           {
             "en": "Economists define utility as the satisfaction people gain from a product.",
             "answer": "utility",
             "ko": "경제학자들은 효용을 사람들이 어떤 상품에서 얻는 만족으로 정의한다.",
-            "ko_hl": "효용을"
+            "ko_hl": "효용"
           },
           {
             "en": "The new test has limited utility for diagnosing early-stage disease.",
             "answer": "utility",
             "ko": "새 검사는 초기 질병을 진단하는 데 유용성이 제한적이다.",
-            "ko_hl": "유용성이"
+            "ko_hl": "유용성"
           },
           {
             "en": "Ancient tools were valued for their utility rather than their beauty.",
@@ -2230,7 +2230,7 @@
             "en": "The researchers demonstrated the practical utility of the new material in construction.",
             "answer": "utility",
             "ko": "연구자들은 건축에서 새 소재의 실용성을 입증했다.",
-            "ko_hl": "실용성을"
+            "ko_hl": "실용성"
           },
           {
             "en": "A utility knife is a small tool designed for many everyday tasks.",
@@ -2249,13 +2249,13 @@
             "en": "Rent for the apartment does not include utilities such as water and electricity.",
             "answer": "utilities",
             "ko": "아파트 임대료에는 수도나 전기 같은 공공요금이 포함되지 않는다.",
-            "ko_hl": "공공요금이"
+            "ko_hl": "공공요금"
           },
           {
             "en": "The storm damaged utility lines across the entire county.",
             "answer": "utility",
             "ko": "폭풍으로 군 전역의 전력·통신선이 파손되었다.",
-            "ko_hl": "전력·통신선이"
+            "ko_hl": "전력·통신선"
           },
           {
             "en": "The local utility plans to build a large solar farm next year.",
@@ -2267,19 +2267,19 @@
             "en": "Students in shared houses often split their monthly utility bills.",
             "answer": "utility",
             "ko": "공동 주택에 사는 학생들은 매달 공과금을 나누어 내는 경우가 많다.",
-            "ko_hl": "공과금을"
+            "ko_hl": "공과금"
           },
           {
             "en": "Cities in the nineteenth century began to treat water as a public utility.",
             "answer": "utility",
             "ko": "19세기 도시들은 물을 공공 서비스로 다루기 시작했다.",
-            "ko_hl": "공공 서비스로"
+            "ko_hl": "공공 서비스"
           },
           {
             "en": "Workers dug carefully to avoid hitting underground utility pipes.",
             "answer": "utility",
             "ko": "작업자들은 지하의 수도·가스관을 건드리지 않도록 조심스럽게 땅을 팠다.",
-            "ko_hl": "수도·가스관을"
+            "ko_hl": "수도·가스관"
           }
         ]
       }
@@ -2347,31 +2347,31 @@
             "en": "Most photosynthesis takes place in the cells of the leaf.",
             "answer": "leaf",
             "ko": "광합성은 대부분 잎의 세포에서 일어난다.",
-            "ko_hl": "잎의"
+            "ko_hl": "잎"
           },
           {
             "en": "In autumn, the leaves of maples turn bright red and orange.",
             "answer": "leaves",
             "ko": "가을이면 단풍나무 잎이 선명한 빨간색과 주황색으로 변한다.",
-            "ko_hl": "잎이"
+            "ko_hl": "잎"
           },
           {
             "en": "Caterpillars can eat several times their own weight in leaves each day.",
             "answer": "leaves",
             "ko": "애벌레는 날마다 자기 몸무게의 몇 배에 이르는 나뭇잎을 먹을 수 있다.",
-            "ko_hl": "나뭇잎을"
+            "ko_hl": "나뭇잎"
           },
           {
             "en": "Desert plants often have tiny leaves to reduce the loss of water.",
             "answer": "leaves",
             "ko": "사막 식물은 수분 손실을 줄이기 위해 아주 작은 잎을 가진 경우가 많다.",
-            "ko_hl": "잎을"
+            "ko_hl": "잎"
           },
           {
             "en": "Tea is made by drying and processing the leaves of a single plant species.",
             "answer": "leaves",
             "ko": "차는 한 식물 종의 잎을 말리고 가공해서 만든다.",
-            "ko_hl": "잎을"
+            "ko_hl": "잎"
           },
           {
             "en": "A fallen leaf floated slowly down the stream past the library.",
@@ -2395,14 +2395,14 @@
           {
             "en": "The study compared verbal and nonverbal signs of nervousness.",
             "answer": "verbal",
-            "ko": "그 연구는 긴장했을 때 나타나는 말의 신호와 몸짓 신호를 비교했다.",
-            "ko_hl": "말의"
+            "ko": "그 연구는 긴장할 때 나타나는 언어 신호와 몸짓 신호를 비교했다.",
+            "ko_hl": "언어 신호"
           },
           {
             "en": "Children with strong verbal skills often learn to read early.",
             "answer": "verbal",
             "ko": "언어 능력이 뛰어난 아이들은 흔히 글을 일찍 깨친다.",
-            "ko_hl": "언어 능력이"
+            "ko_hl": "언어 능력"
           },
           {
             "en": "The two parties reached a verbal agreement but never signed a contract.",
@@ -2420,7 +2420,7 @@
             "en": "Verbal abuse can leave lasting psychological harm even without physical violence.",
             "answer": "Verbal",
             "ko": "언어폭력은 신체적 폭력이 없더라도 오래가는 심리적 상처를 남길 수 있다.",
-            "ko_hl": "언어폭력은"
+            "ko_hl": "언어폭력"
           },
           {
             "en": "The exam has a verbal section that tests vocabulary and reading.",

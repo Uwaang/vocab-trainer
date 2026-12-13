@@ -1150,5 +1150,624 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "hormone",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "chemical-signal",
+    "ko": "호르몬",
+    "gloss": "a chemical made in the body that controls the activity of cells or organs",
+    "examples": [
+     {
+      "en": "Insulin is a hormone that helps cells take in sugar from the blood.",
+      "answer": "hormone",
+      "ko": "인슐린은 세포가 혈액에서 당을 흡수하도록 돕는 호르몬이다.",
+      "ko_hl": "호르몬이다"
+     },
+     {
+      "en": "Stress causes the body to release hormones that raise the heart rate.",
+      "answer": "hormones",
+      "ko": "스트레스는 몸이 심박수를 높이는 호르몬을 분비하게 만든다.",
+      "ko_hl": "호르몬을"
+     },
+     {
+      "en": "Plant hormones control when seeds sprout and which way roots grow.",
+      "answer": "hormones",
+      "ko": "식물 호르몬은 씨앗이 언제 싹을 틔우고 뿌리가 어느 방향으로 자랄지를 조절한다.",
+      "ko_hl": "호르몬은"
+     },
+     {
+      "en": "Changes in hormone levels during adolescence affect sleep patterns.",
+      "answer": "hormone",
+      "ko": "청소년기의 호르몬 수치 변화는 수면 패턴에 영향을 준다.",
+      "ko_hl": "호르몬"
+     },
+     {
+      "en": "The hormone melatonin rises in the evening and makes people feel sleepy.",
+      "answer": "hormone",
+      "ko": "멜라토닌이라는 호르몬은 저녁에 증가해 사람을 졸리게 만든다.",
+      "ko_hl": "호르몬은"
+     },
+     {
+      "en": "Some fish change sex when hormones shift in response to their social group.",
+      "answer": "hormones",
+      "ko": "어떤 물고기는 사회 집단에 반응해 호르몬이 변하면 성별이 바뀐다.",
+      "ko_hl": "호르몬이"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "primitive",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "early-simple",
+    "ko": "원시적인, 초기 단계의, 초보적인",
+    "gloss": "belonging to an early stage of development and therefore simple or basic",
+    "examples": [
+     {
+      "en": "Early humans made primitive tools by chipping flakes off stones.",
+      "answer": "primitive",
+      "ko": "초기 인류는 돌에서 조각을 떼어 내 원시적인 도구를 만들었다.",
+      "ko_hl": "원시적인"
+     },
+     {
+      "en": "Bacteria are among the most primitive forms of life on Earth.",
+      "answer": "primitive",
+      "ko": "세균은 지구상에서 가장 원시적인 생명체 중 하나다.",
+      "ko_hl": "원시적인"
+     },
+     {
+      "en": "The first airplanes were primitive machines made of wood, wire, and cloth.",
+      "answer": "primitive",
+      "ko": "최초의 비행기는 나무, 철사, 천으로 만든 초보적인 기계였다.",
+      "ko_hl": "초보적인"
+     },
+     {
+      "en": "Some scientists think primitive fish developed lungs before moving onto land.",
+      "answer": "primitive",
+      "ko": "일부 과학자들은 원시 어류가 육지로 올라오기 전에 폐를 발달시켰다고 생각한다.",
+      "ko_hl": "원시"
+     },
+     {
+      "en": "Living conditions at the remote research station were primitive, with no running water.",
+      "answer": "primitive",
+      "ko": "외딴 연구 기지의 생활 여건은 수돗물도 없을 만큼 열악했다.",
+      "ko_hl": "열악했다"
+     },
+     {
+      "en": "Compared with modern software, the computer games of the 1970s look primitive.",
+      "answer": "primitive",
+      "ko": "현대 소프트웨어와 비교하면 1970년대의 컴퓨터 게임은 조잡해 보인다.",
+      "ko_hl": "조잡해"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "ethics",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "moral-principles",
+    "ko": "윤리, 윤리학",
+    "gloss": "the moral principles that guide behavior, or the study of these principles",
+    "examples": [
+     {
+      "en": "Medical students take a course in ethics before they begin treating patients.",
+      "answer": "ethics",
+      "ko": "의대생들은 환자를 치료하기 시작하기 전에 윤리학 강좌를 듣는다.",
+      "ko_hl": "윤리학"
+     },
+     {
+      "en": "Research ethics require that participants give informed permission before a study begins.",
+      "answer": "ethics",
+      "ko": "연구 윤리는 연구가 시작되기 전에 참가자가 충분한 설명을 듣고 허락할 것을 요구한다.",
+      "ko_hl": "윤리는"
+     },
+     {
+      "en": "Journalists follow a code of ethics that forbids inventing quotations.",
+      "answer": "ethics",
+      "ko": "기자들은 인용문을 지어내는 것을 금지하는 윤리 강령을 따른다.",
+      "ko_hl": "윤리"
+     },
+     {
+      "en": "Ancient Greek philosophers made ethics a central part of their teaching.",
+      "answer": "ethics",
+      "ko": "고대 그리스 철학자들은 윤리학을 가르침의 중심으로 삼았다.",
+      "ko_hl": "윤리학을"
+     },
+     {
+      "en": "The ethics of testing products on animals remain a subject of debate.",
+      "answer": "ethics",
+      "ko": "동물을 대상으로 제품을 시험하는 것의 윤리성은 여전히 논쟁거리다.",
+      "ko_hl": "윤리성은"
+     },
+     {
+      "en": "A university committee reviews every project for possible problems of ethics.",
+      "answer": "ethics",
+      "ko": "대학 위원회는 모든 프로젝트에 윤리적 문제가 없는지 검토한다.",
+      "ko_hl": "윤리적"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "accumulation",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "build-up",
+    "ko": "축적, 누적",
+    "gloss": "the gradual collection or increase of something over time",
+    "examples": [
+     {
+      "en": "The accumulation of snow on the roof caused part of the barn to collapse.",
+      "answer": "accumulation",
+      "ko": "지붕에 눈이 쌓여 헛간 일부가 무너졌다.",
+      "ko_hl": "쌓여"
+     },
+     {
+      "en": "Scientists measured the accumulation of sediment at the bottom of the lake over a thousand years.",
+      "answer": "accumulation",
+      "ko": "과학자들은 천 년에 걸친 호수 바닥의 퇴적물 축적량을 측정했다.",
+      "ko_hl": "축적량을"
+     },
+     {
+      "en": "The slow accumulation of plaque in arteries can lead to heart disease.",
+      "answer": "accumulation",
+      "ko": "동맥에 플라크가 서서히 축적되면 심장병으로 이어질 수 있다.",
+      "ko_hl": "축적되면"
+     },
+     {
+      "en": "Economic historians link the rise of cities to the accumulation of wealth from trade.",
+      "answer": "accumulation",
+      "ko": "경제사학자들은 도시의 성장을 무역을 통한 부의 축적과 연결한다.",
+      "ko_hl": "축적과"
+     },
+     {
+      "en": "Learning a language depends on the steady accumulation of vocabulary.",
+      "answer": "accumulation",
+      "ko": "언어를 배우는 일은 어휘의 꾸준한 축적에 달려 있다.",
+      "ko_hl": "축적에"
+     },
+     {
+      "en": "An accumulation of small errors eventually made the old map unreliable.",
+      "answer": "accumulation",
+      "ko": "작은 오류들이 누적되어 결국 그 옛 지도는 믿을 수 없게 되었다.",
+      "ko_hl": "누적되어"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "static",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "unchanging",
+    "ko": "정적인, 변화가 없는",
+    "gloss": "not moving or changing",
+    "examples": [
+     {
+      "en": "Population in the village remained static for decades before the railway arrived.",
+      "answer": "static",
+      "ko": "그 마을의 인구는 철도가 들어오기 전 수십 년 동안 변화가 없었다.",
+      "ko_hl": "변화가 없었다"
+     },
+     {
+      "en": "Traditional economic models often treat consumer preferences as static.",
+      "answer": "static",
+      "ko": "전통적인 경제 모형은 흔히 소비자 선호를 고정된 것으로 취급한다.",
+      "ko_hl": "고정된"
+     },
+     {
+      "en": "The painter wanted the figures to look alive rather than static.",
+      "answer": "static",
+      "ko": "그 화가는 인물들이 정적이기보다는 살아 있는 것처럼 보이기를 원했다.",
+      "ko_hl": "정적이기보다는"
+     },
+     {
+      "en": "Language is never static; new words appear and old meanings shift.",
+      "answer": "static",
+      "ko": "언어는 결코 고정되어 있지 않아서 새 단어가 생기고 옛 의미는 바뀐다.",
+      "ko_hl": "고정되어"
+     },
+     {
+      "en": "In a static test, engineers fire the rocket engine while it is bolted to the ground.",
+      "answer": "static",
+      "ko": "정지 시험에서 기술자들은 로켓 엔진을 지면에 볼트로 고정한 채 점화한다.",
+      "ko_hl": "정지"
+     },
+     {
+      "en": "Wages stayed largely static while housing costs kept rising.",
+      "answer": "static",
+      "ko": "주거비는 계속 오르는 동안 임금은 대체로 제자리에 머물렀다.",
+      "ko_hl": "제자리에"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "consent",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "permission",
+    "ko": "동의, 승낙",
+    "gloss": "permission or agreement to do something",
+    "examples": [
+     {
+      "en": "Researchers must obtain written consent from every participant before the interview.",
+      "answer": "consent",
+      "ko": "연구자는 면담 전에 모든 참가자로부터 서면 동의를 받아야 한다.",
+      "ko_hl": "동의를"
+     },
+     {
+      "en": "Patients have the right to refuse consent for any surgical procedure.",
+      "answer": "consent",
+      "ko": "환자는 어떤 수술 절차에 대해서도 동의를 거부할 권리가 있다.",
+      "ko_hl": "동의를"
+     },
+     {
+      "en": "The photographs cannot be published without the consent of the people in them.",
+      "answer": "consent",
+      "ko": "그 사진들은 사진에 나온 사람들의 승낙 없이는 공개될 수 없다.",
+      "ko_hl": "승낙"
+     },
+     {
+      "en": "Parents gave consent for their children to join the overnight field trip.",
+      "answer": "consent",
+      "ko": "부모들은 자녀가 1박 현장 학습에 참가하는 것을 허락했다.",
+      "ko_hl": "허락했다"
+     },
+     {
+      "en": "By mutual consent, the two roommates agreed to share the cost of a new fridge.",
+      "answer": "consent",
+      "ko": "두 룸메이트는 상호 합의로 새 냉장고 비용을 나눠 내기로 했다.",
+      "ko_hl": "합의로"
+     },
+     {
+      "en": "In many historical societies, marriages were arranged without the bride's consent.",
+      "answer": "consent",
+      "ko": "많은 역사 속 사회에서 결혼은 신부의 동의 없이 정해졌다.",
+      "ko_hl": "동의"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "substrate",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "base-surface",
+    "ko": "기층, 바탕(면)",
+    "gloss": "the surface or material on which an organism lives or something is deposited",
+    "examples": [
+     {
+      "en": "Mussels attach themselves firmly to a rocky substrate on the shore.",
+      "answer": "substrate",
+      "ko": "홍합은 해안의 바위 바닥에 단단히 달라붙는다.",
+      "ko_hl": "바닥에"
+     },
+     {
+      "en": "The type of substrate on a river bed determines which insects can live there.",
+      "answer": "substrate",
+      "ko": "강바닥 기층의 종류는 그곳에 어떤 곤충이 살 수 있는지를 결정한다.",
+      "ko_hl": "기층의"
+     },
+     {
+      "en": "Mushroom growers use straw as a substrate for cultivating oyster mushrooms.",
+      "answer": "substrate",
+      "ko": "버섯 재배자들은 느타리버섯을 기르는 배지로 짚을 사용한다.",
+      "ko_hl": "배지로"
+     },
+     {
+      "en": "Thin layers of metal are deposited on a glass substrate to make solar cells.",
+      "answer": "substrate",
+      "ko": "태양 전지를 만들기 위해 유리 기판 위에 얇은 금속층을 입힌다.",
+      "ko_hl": "기판"
+     },
+     {
+      "en": "Coral larvae need a hard substrate where they can settle and begin to grow.",
+      "answer": "substrate",
+      "ko": "산호 유생은 정착해 자라기 시작할 단단한 바탕이 필요하다.",
+      "ko_hl": "바탕이"
+     },
+     {
+      "en": "Some lichens can grow on almost any substrate, from tree bark to bare stone.",
+      "answer": "substrate",
+      "ko": "어떤 지의류는 나무껍질부터 맨 돌까지 거의 모든 표면에서 자랄 수 있다.",
+      "ko_hl": "표면에서"
+     }
+    ]
+   },
+   {
+    "key": "enzyme-target",
+    "ko": "(효소의) 기질",
+    "gloss": "the substance that an enzyme acts on in a chemical reaction",
+    "examples": [
+     {
+      "en": "Each enzyme binds only to a particular substrate, like a key fitting a lock.",
+      "answer": "substrate",
+      "ko": "각 효소는 열쇠가 자물쇠에 맞듯이 특정한 기질에만 결합한다.",
+      "ko_hl": "기질에만"
+     },
+     {
+      "en": "In digestion, starch is the substrate that the enzyme amylase breaks down.",
+      "answer": "substrate",
+      "ko": "소화 과정에서 녹말은 아밀레이스라는 효소가 분해하는 기질이다.",
+      "ko_hl": "기질이다"
+     },
+     {
+      "en": "The reaction slowed once most of the substrate had been converted into product.",
+      "answer": "substrate",
+      "ko": "기질 대부분이 생성물로 바뀌자 반응이 느려졌다.",
+      "ko_hl": "기질"
+     },
+     {
+      "en": "Students measured how the reaction rate changed as they added more substrate.",
+      "answer": "substrate",
+      "ko": "학생들은 기질을 더 넣을수록 반응 속도가 어떻게 변하는지 측정했다.",
+      "ko_hl": "기질을"
+     },
+     {
+      "en": "A drug may work by blocking the site where the substrate normally attaches to the enzyme.",
+      "answer": "substrate",
+      "ko": "어떤 약은 기질이 보통 효소에 붙는 자리를 막는 방식으로 작용한다.",
+      "ko_hl": "기질이"
+     },
+     {
+      "en": "Lactose is the substrate of lactase, the enzyme that digests milk sugar.",
+      "answer": "substrate",
+      "ko": "젖당은 유당을 소화하는 효소인 락테이스의 기질이다.",
+      "ko_hl": "기질이다"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "straightforward",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "simple",
+    "ko": "간단한, 복잡하지 않은",
+    "gloss": "easy to do or understand",
+    "examples": [
+     {
+      "en": "The instructions for assembling the shelf were surprisingly straightforward.",
+      "answer": "straightforward",
+      "ko": "선반 조립 설명서는 의외로 간단했다.",
+      "ko_hl": "간단했다"
+     },
+     {
+      "en": "Calculating the area of a rectangle is straightforward once you know its sides.",
+      "answer": "straightforward",
+      "ko": "직사각형의 변의 길이를 알면 넓이를 구하는 것은 간단하다.",
+      "ko_hl": "간단하다"
+     },
+     {
+      "en": "The link between diet and health is rarely as straightforward as headlines suggest.",
+      "answer": "straightforward",
+      "ko": "식단과 건강의 관계는 기사 제목이 암시하는 것만큼 단순한 경우가 드물다.",
+      "ko_hl": "단순한"
+     },
+     {
+      "en": "Registering for the library card is a straightforward process that takes five minutes.",
+      "answer": "straightforward",
+      "ko": "도서관 카드 등록은 5분이면 끝나는 간단한 절차다.",
+      "ko_hl": "간단한"
+     },
+     {
+      "en": "Translating technical manuals is fairly straightforward compared with translating novels.",
+      "answer": "straightforward",
+      "ko": "기술 설명서를 번역하는 일은 소설 번역에 비하면 꽤 수월하다.",
+      "ko_hl": "수월하다"
+     },
+     {
+      "en": "The chemist chose a straightforward method that any laboratory could repeat.",
+      "answer": "straightforward",
+      "ko": "그 화학자는 어떤 실험실에서도 반복할 수 있는 복잡하지 않은 방법을 택했다.",
+      "ko_hl": "복잡하지 않은"
+     }
+    ]
+   },
+   {
+    "key": "honest",
+    "ko": "솔직한, 정직한",
+    "gloss": "honest and direct in what one says",
+    "examples": [
+     {
+      "en": "My adviser gave me a straightforward answer about my chances of getting into the program.",
+      "answer": "straightforward",
+      "ko": "지도 교수는 내가 그 과정에 합격할 가능성에 대해 솔직한 답을 주었다.",
+      "ko_hl": "솔직한"
+     },
+     {
+      "en": "She is a straightforward person who always says exactly what she thinks.",
+      "answer": "straightforward",
+      "ko": "그녀는 늘 생각하는 바를 그대로 말하는 솔직한 사람이다.",
+      "ko_hl": "솔직한"
+     },
+     {
+      "en": "Customers appreciate straightforward explanations of fees without hidden details.",
+      "answer": "straightforward",
+      "ko": "고객들은 숨겨진 내용 없이 수수료를 숨김없이 설명해 주는 것을 고맙게 여긴다.",
+      "ko_hl": "숨김없이"
+     },
+     {
+      "en": "The coach was straightforward with the team about what they needed to improve.",
+      "answer": "straightforward",
+      "ko": "코치는 팀이 무엇을 개선해야 하는지에 대해 선수들에게 터놓고 말했다.",
+      "ko_hl": "터놓고"
+     },
+     {
+      "en": "In his letters, the explorer was refreshingly straightforward about his mistakes.",
+      "answer": "straightforward",
+      "ko": "그 탐험가는 편지에서 자신의 실수에 대해 신선할 만큼 솔직했다.",
+      "ko_hl": "솔직했다"
+     },
+     {
+      "en": "I prefer a straightforward reviewer who points out problems clearly.",
+      "answer": "straightforward",
+      "ko": "나는 문제를 분명하게 지적해 주는 솔직한 검토자를 선호한다.",
+      "ko_hl": "솔직한"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "discrimination",
+  "pos": "noun",
+  "senses": [
+   {
+    "key": "unfair-treatment",
+    "ko": "차별",
+    "gloss": "unfair treatment of people because they belong to a particular group",
+    "examples": [
+     {
+      "en": "Laws in many countries ban discrimination against job applicants on the basis of age.",
+      "answer": "discrimination",
+      "ko": "많은 나라의 법은 나이를 이유로 구직자를 차별하는 것을 금지한다.",
+      "ko_hl": "차별하는"
+     },
+     {
+      "en": "Sociologists measured housing discrimination by sending identical rental applications with different names.",
+      "answer": "discrimination",
+      "ko": "사회학자들은 이름만 다른 동일한 임대 신청서를 보내 주거 차별을 측정했다.",
+      "ko_hl": "차별을"
+     },
+     {
+      "en": "The museum exhibit traces the history of discrimination faced by immigrant workers.",
+      "answer": "discrimination",
+      "ko": "그 박물관 전시는 이민 노동자들이 겪은 차별의 역사를 추적한다.",
+      "ko_hl": "차별의"
+     },
+     {
+      "en": "Students who experience discrimination at school often report lower motivation.",
+      "answer": "discrimination",
+      "ko": "학교에서 차별을 경험한 학생들은 흔히 더 낮은 학습 동기를 보고한다.",
+      "ko_hl": "차별을"
+     },
+     {
+      "en": "The company introduced blind hiring to reduce discrimination in its selection process.",
+      "answer": "discrimination",
+      "ko": "그 회사는 선발 과정에서의 차별을 줄이기 위해 블라인드 채용을 도입했다.",
+      "ko_hl": "차별을"
+     },
+     {
+      "en": "Older workers sometimes face discrimination when they apply for training programs.",
+      "answer": "discrimination",
+      "ko": "나이 든 노동자들은 연수 프로그램에 지원할 때 때때로 차별을 당한다.",
+      "ko_hl": "차별을"
+     }
+    ]
+   },
+   {
+    "key": "distinguishing",
+    "ko": "구별, 식별",
+    "gloss": "the ability to notice differences between similar things",
+    "examples": [
+     {
+      "en": "Bats rely on fine discrimination between echoes to locate tiny insects.",
+      "answer": "discrimination",
+      "ko": "박쥐는 작은 곤충의 위치를 찾기 위해 메아리를 정밀하게 구별하는 능력에 의존한다.",
+      "ko_hl": "구별하는"
+     },
+     {
+      "en": "Infants show surprising discrimination between the sounds of different languages.",
+      "answer": "discrimination",
+      "ko": "영아들은 서로 다른 언어의 소리를 놀라울 만큼 잘 구별해 낸다.",
+      "ko_hl": "구별해"
+     },
+     {
+      "en": "The test measures color discrimination by asking people to arrange tiles by shade.",
+      "answer": "discrimination",
+      "ko": "그 검사는 사람들에게 타일을 색조별로 배열하게 하여 색 식별 능력을 측정한다.",
+      "ko_hl": "식별"
+     },
+     {
+      "en": "Wine tasters develop fine discrimination between subtle flavors through years of practice.",
+      "answer": "discrimination",
+      "ko": "와인 감별사들은 수년간의 연습으로 미묘한 맛을 섬세하게 가려내는 능력을 기른다.",
+      "ko_hl": "가려내는"
+     },
+     {
+      "en": "In the experiment, pigeons learned visual discrimination between circles and squares.",
+      "answer": "discrimination",
+      "ko": "그 실험에서 비둘기들은 원과 사각형을 시각적으로 구별하는 법을 배웠다.",
+      "ko_hl": "구별하는"
+     },
+     {
+      "en": "Hearing loss often reduces speech discrimination in noisy rooms.",
+      "answer": "discrimination",
+      "ko": "청력 손실은 흔히 시끄러운 방에서 말소리를 알아듣고 구분하는 능력을 떨어뜨린다.",
+      "ko_hl": "구분하는"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "separately",
+  "pos": "adverb",
+  "senses": [
+   {
+    "key": "apart",
+    "ko": "따로, 별도로",
+    "gloss": "as separate people or things; not together",
+    "examples": [
+     {
+      "en": "The twins were interviewed separately so that their answers would not influence each other.",
+      "answer": "separately",
+      "ko": "그 쌍둥이는 서로의 답에 영향을 주지 않도록 따로 면담을 받았다.",
+      "ko_hl": "따로"
+     },
+     {
+      "en": "Wash dark and light clothes separately to keep colors from running.",
+      "answer": "separately",
+      "ko": "색이 번지지 않도록 어두운 옷과 밝은 옷은 따로 세탁하라.",
+      "ko_hl": "따로"
+     },
+     {
+      "en": "Each chapter of the textbook can be read separately.",
+      "answer": "separately",
+      "ko": "그 교과서의 각 장은 별도로 읽을 수 있다.",
+      "ko_hl": "별도로"
+     },
+     {
+      "en": "The two species evolved wings separately, which is why their wing bones differ.",
+      "answer": "separately",
+      "ko": "그 두 종은 날개를 각자 따로 진화시켰고, 그래서 날개뼈가 다르다.",
+      "ko_hl": "각자 따로"
+     },
+     {
+      "en": "Shipping is charged separately from the price of the books.",
+      "answer": "separately",
+      "ko": "배송비는 책값과 별도로 청구된다.",
+      "ko_hl": "별도로"
+     },
+     {
+      "en": "The researchers analyzed the data for men and women separately before combining them.",
+      "answer": "separately",
+      "ko": "연구자들은 남성과 여성의 데이터를 합치기 전에 각각 분석했다.",
+      "ko_hl": "각각"
+     }
+    ]
+   }
+  ]
  }
 ]

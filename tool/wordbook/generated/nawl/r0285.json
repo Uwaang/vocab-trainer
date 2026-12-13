@@ -757,10 +757,10 @@
         "gloss": "the careful use of a resource so it is not wasted",
         "examples": [
           {
-            "en": "Energy conservation can lower household bills significantly.",
+            "en": "Careful energy conservation at home can lower monthly bills significantly.",
             "answer": "conservation",
-            "ko": "에너지 절약은 가정의 공과금을 크게 줄일 수 있다.",
-            "ko_hl": "절약"
+            "ko": "가정에서 에너지를 꼼꼼히 절약하면 매달 공과금을 크게 줄일 수 있다.",
+            "ko_hl": "절약하면"
           },
           {
             "en": "During the drought, the city urged residents to practice water conservation.",
@@ -910,9 +910,9 @@
             "ko_hl": "이점"
           },
           {
-            "en": "The plan's simplicity is its greatest virtue.",
+            "en": "Everyone agreed that the plan's simplicity was its greatest virtue.",
             "answer": "virtue",
-            "ko": "그 계획의 단순함이 가장 큰 장점이다.",
+            "ko": "모두가 그 계획의 단순함이 가장 큰 장점이라는 데 동의했다.",
             "ko_hl": "장점"
           },
           {
@@ -1363,8 +1363,8 @@
           {
             "en": "Environmental issues have become more prominent in public debate.",
             "answer": "prominent",
-            "ko": "환경 문제는 공적 논의에서 더 두드러지게 되었다.",
-            "ko_hl": "두드러지게"
+            "ko": "환경 문제는 공적 논의에서 더 비중이 커졌다.",
+            "ko_hl": "비중이 커졌다"
           }
         ]
       },
@@ -1408,6 +1408,717 @@
             "answer": "prominent",
             "ko": "독자가 알아채도록 날짜를 포스터의 눈에 띄는 곳에 넣어라.",
             "ko_hl": "눈에 띄는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "indigenous",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "native",
+        "ko": "토착의, 원주민의, 고유의",
+        "gloss": "naturally existing in or originally belonging to a particular place",
+        "examples": [
+          {
+            "en": "The kangaroo is indigenous to Australia and lives nowhere else in the wild.",
+            "answer": "indigenous",
+            "ko": "캥거루는 오스트레일리아 고유의 동물로 야생에서는 다른 곳에 살지 않는다.",
+            "ko_hl": "고유의"
+          },
+          {
+            "en": "Indigenous peoples have lived in the Amazon rainforest for thousands of years.",
+            "answer": "Indigenous",
+            "ko": "원주민들은 수천 년 동안 아마존 열대 우림에서 살아왔다.",
+            "ko_hl": "원주민들은"
+          },
+          {
+            "en": "The museum displays baskets woven by indigenous artists using traditional methods.",
+            "answer": "indigenous",
+            "ko": "그 박물관은 토착 예술가들이 전통 방식으로 엮은 바구니를 전시한다.",
+            "ko_hl": "토착"
+          },
+          {
+            "en": "Gardeners are encouraged to plant indigenous species that support local insects.",
+            "answer": "indigenous",
+            "ko": "정원사들은 지역 곤충을 부양하는 토종 식물을 심도록 권장된다.",
+            "ko_hl": "토종"
+          },
+          {
+            "en": "Many indigenous languages are at risk of disappearing within a generation.",
+            "answer": "indigenous",
+            "ko": "많은 토착 언어가 한 세대 안에 사라질 위기에 처해 있다.",
+            "ko_hl": "토착"
+          },
+          {
+            "en": "Researchers learned about medicinal plants from indigenous healers in the region.",
+            "answer": "indigenous",
+            "ko": "연구자들은 그 지역의 토착 치료사들에게서 약용 식물에 대해 배웠다.",
+            "ko_hl": "토착"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "render",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "make",
+        "ko": "(어떤 상태로) 만들다, ~하게 하다",
+        "gloss": "to cause someone or something to be in a particular state",
+        "examples": [
+          {
+            "en": "The heavy snowfall rendered the mountain roads impassable.",
+            "answer": "rendered",
+            "ko": "폭설로 산길은 통행할 수 없게 되었다.",
+            "ko_hl": "없게 되었다"
+          },
+          {
+            "en": "A single error in the code can render the whole program useless.",
+            "answer": "render",
+            "ko": "코드의 오류 하나가 프로그램 전체를 쓸모없게 만들 수 있다.",
+            "ko_hl": "쓸모없게 만들"
+          },
+          {
+            "en": "The new evidence rendered the old theory obsolete.",
+            "answer": "rendered",
+            "ko": "새로운 증거가 옛 이론을 낡은 것으로 만들었다.",
+            "ko_hl": "만들었다"
+          },
+          {
+            "en": "The shock of the news rendered him speechless for several minutes.",
+            "answer": "rendered",
+            "ko": "그 소식의 충격으로 그는 몇 분 동안 말을 잃었다.",
+            "ko_hl": "말을 잃었다"
+          },
+          {
+            "en": "Exposure to extreme heat can render some medicines ineffective.",
+            "answer": "render",
+            "ko": "극심한 열에 노출되면 일부 약은 효과가 없어질 수 있다.",
+            "ko_hl": "효과가 없어질"
+          },
+          {
+            "en": "Years of drought had rendered the farmland almost worthless.",
+            "answer": "rendered",
+            "ko": "수년간의 가뭄이 그 농지를 거의 쓸모없게 만들어 놓았다.",
+            "ko_hl": "만들어 놓았다"
+          }
+        ]
+      },
+      {
+        "key": "provide",
+        "ko": "(도움·서비스를) 제공하다, 주다",
+        "gloss": "to give help or a service",
+        "examples": [
+          {
+            "en": "Volunteers rendered assistance to families displaced by the flood.",
+            "answer": "rendered",
+            "ko": "자원봉사자들은 홍수로 집을 잃은 가족들에게 도움을 주었다.",
+            "ko_hl": "주었다"
+          },
+          {
+            "en": "The clinic renders free medical services to low-income residents.",
+            "answer": "renders",
+            "ko": "그 진료소는 저소득층 주민에게 무료 의료 서비스를 제공한다.",
+            "ko_hl": "제공한다"
+          },
+          {
+            "en": "Payment is due thirty days after the services are rendered.",
+            "answer": "rendered",
+            "ko": "대금은 서비스가 제공된 후 30일 이내에 지급해야 한다.",
+            "ko_hl": "제공된"
+          },
+          {
+            "en": "The museum thanked the local historians for the help they had rendered.",
+            "answer": "rendered",
+            "ko": "박물관은 지역 역사가들이 베풀어 준 도움에 감사를 표했다.",
+            "ko_hl": "베풀어 준"
+          },
+          {
+            "en": "Neighboring towns rendered aid by sending firefighters and equipment.",
+            "answer": "rendered",
+            "ko": "이웃 마을들은 소방관과 장비를 보내 지원을 해 주었다.",
+            "ko_hl": "해 주었다"
+          },
+          {
+            "en": "The consultant rendered valuable advice on improving the school's energy use.",
+            "answer": "rendered",
+            "ko": "그 자문가는 학교의 에너지 사용 개선에 관해 귀중한 조언을 제공했다.",
+            "ko_hl": "제공했다"
+          }
+        ]
+      },
+      {
+        "key": "depict",
+        "ko": "표현하다, 묘사하다, 그려 내다",
+        "gloss": "to express or show something in art, writing, or another form",
+        "examples": [
+          {
+            "en": "The artist rendered the stormy sea in dark shades of green and gray.",
+            "answer": "rendered",
+            "ko": "화가는 폭풍이 이는 바다를 어두운 초록과 회색으로 표현했다.",
+            "ko_hl": "표현했다"
+          },
+          {
+            "en": "The novel renders everyday village life with great warmth and detail.",
+            "answer": "renders",
+            "ko": "그 소설은 마을의 일상을 따뜻하고 세밀하게 그려 낸다.",
+            "ko_hl": "그려 낸다"
+          },
+          {
+            "en": "The architect's drawings render the building exactly as it will look when finished.",
+            "answer": "render",
+            "ko": "건축가의 도면은 그 건물이 완공되었을 때의 모습을 정확히 묘사한다.",
+            "ko_hl": "묘사한다"
+          },
+          {
+            "en": "Computer software can render realistic three-dimensional images of distant planets.",
+            "answer": "render",
+            "ko": "컴퓨터 소프트웨어는 먼 행성의 사실적인 3차원 이미지를 구현할 수 있다.",
+            "ko_hl": "구현할"
+          },
+          {
+            "en": "The poem was beautifully rendered into English by a skilled translator.",
+            "answer": "rendered",
+            "ko": "그 시는 숙련된 번역가에 의해 영어로 아름답게 옮겨졌다.",
+            "ko_hl": "옮겨졌다"
+          },
+          {
+            "en": "Medieval monks rendered the scenes in bright gold and blue ink.",
+            "answer": "rendered",
+            "ko": "중세 수도사들은 그 장면들을 밝은 금색과 파란색 잉크로 그려 냈다.",
+            "ko_hl": "그려 냈다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "independently",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "alone",
+        "ko": "독립적으로, 스스로, 혼자서",
+        "gloss": "without help or control from others",
+        "examples": [
+          {
+            "en": "Older children are expected to complete their homework independently.",
+            "answer": "independently",
+            "ko": "나이가 많은 아이들은 숙제를 스스로 해내도록 기대된다.",
+            "ko_hl": "스스로"
+          },
+          {
+            "en": "Many elderly people prefer to live independently for as long as possible.",
+            "answer": "independently",
+            "ko": "많은 노인은 가능한 한 오랫동안 독립적으로 생활하기를 선호한다.",
+            "ko_hl": "독립적으로"
+          },
+          {
+            "en": "The robot can navigate the warehouse independently without human guidance.",
+            "answer": "independently",
+            "ko": "그 로봇은 사람의 안내 없이 혼자서 창고 안을 돌아다닐 수 있다.",
+            "ko_hl": "혼자서"
+          },
+          {
+            "en": "The newspaper operates independently of any government agency.",
+            "answer": "independently",
+            "ko": "그 신문사는 어떤 정부 기관과도 무관하게 독립적으로 운영된다.",
+            "ko_hl": "독립적으로"
+          },
+          {
+            "en": "Young sea turtles must survive independently from the moment they hatch.",
+            "answer": "independently",
+            "ko": "어린 바다거북은 부화하는 순간부터 홀로 살아남아야 한다.",
+            "ko_hl": "홀로"
+          },
+          {
+            "en": "Each student worked independently before sharing ideas with the group.",
+            "answer": "independently",
+            "ko": "각 학생은 모둠과 생각을 나누기 전에 혼자서 작업했다.",
+            "ko_hl": "혼자서"
+          }
+        ]
+      },
+      {
+        "key": "separately",
+        "ko": "(서로) 별개로, 각자 따로",
+        "gloss": "separately and without being connected to each other",
+        "examples": [
+          {
+            "en": "Two scientists independently discovered the same chemical element in the same year.",
+            "answer": "independently",
+            "ko": "두 과학자가 같은 해에 각자 따로 같은 화학 원소를 발견했다.",
+            "ko_hl": "각자 따로"
+          },
+          {
+            "en": "Writing systems appear to have developed independently in several ancient civilizations.",
+            "answer": "independently",
+            "ko": "문자 체계는 여러 고대 문명에서 서로 별개로 발전한 것으로 보인다.",
+            "ko_hl": "서로 별개로"
+          },
+          {
+            "en": "Each sample was tested independently by two different laboratories.",
+            "answer": "independently",
+            "ko": "각 시료는 서로 다른 두 실험실에서 따로따로 검사되었다.",
+            "ko_hl": "따로따로"
+          },
+          {
+            "en": "Flight evolved independently in birds, bats, and insects.",
+            "answer": "independently",
+            "ko": "비행 능력은 새, 박쥐, 곤충에서 각기 독립적으로 진화했다.",
+            "ko_hl": "각기 독립적으로"
+          },
+          {
+            "en": "The two reviewers graded the essays independently and then compared their scores.",
+            "answer": "independently",
+            "ko": "두 채점자는 에세이를 각자 따로 채점한 뒤 점수를 비교했다.",
+            "ko_hl": "각자 따로"
+          },
+          {
+            "en": "The front and rear wheels of the vehicle can turn independently.",
+            "answer": "independently",
+            "ko": "그 차량의 앞바퀴와 뒷바퀴는 서로 독립적으로 회전할 수 있다.",
+            "ko_hl": "서로 독립적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "symbolic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "representing",
+        "ko": "상징적인, 상징하는",
+        "gloss": "representing an idea or quality, often through a sign or image",
+        "examples": [
+          {
+            "en": "The dove is symbolic of peace in many cultures.",
+            "answer": "symbolic",
+            "ko": "비둘기는 많은 문화에서 평화를 상징한다.",
+            "ko_hl": "상징한다"
+          },
+          {
+            "en": "The opening of the bridge had symbolic importance for both towns.",
+            "answer": "symbolic",
+            "ko": "다리 개통은 두 마을 모두에게 상징적인 의미가 있었다.",
+            "ko_hl": "상징적인"
+          },
+          {
+            "en": "In the painting, the broken clock is symbolic of lost time.",
+            "answer": "symbolic",
+            "ko": "그 그림에서 깨진 시계는 잃어버린 시간을 상징한다.",
+            "ko_hl": "상징한다"
+          },
+          {
+            "en": "Ancient cave art may have had symbolic meaning for the people who made it.",
+            "answer": "symbolic",
+            "ko": "고대 동굴 벽화는 그것을 그린 사람들에게 상징적인 의미가 있었을지도 모른다.",
+            "ko_hl": "상징적인"
+          },
+          {
+            "en": "The fee is purely symbolic and covers only a small part of the cost.",
+            "answer": "symbolic",
+            "ko": "그 수수료는 순전히 상징적인 것으로 비용의 일부만 충당한다.",
+            "ko_hl": "상징적인"
+          },
+          {
+            "en": "Language is a symbolic system in which sounds stand for ideas.",
+            "answer": "symbolic",
+            "ko": "언어는 소리가 개념을 나타내는 기호 체계이다.",
+            "ko_hl": "기호"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "utilize",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "use",
+        "ko": "이용하다, 활용하다",
+        "gloss": "to use something for a practical purpose",
+        "examples": [
+          {
+            "en": "The factory utilizes solar panels to supply part of its electricity.",
+            "answer": "utilizes",
+            "ko": "그 공장은 전력의 일부를 공급하기 위해 태양광 패널을 이용한다.",
+            "ko_hl": "이용한다"
+          },
+          {
+            "en": "Plants utilize sunlight to convert carbon dioxide into sugar.",
+            "answer": "utilize",
+            "ko": "식물은 햇빛을 이용해 이산화탄소를 당으로 바꾼다.",
+            "ko_hl": "이용해"
+          },
+          {
+            "en": "The study utilized data from more than ten thousand households.",
+            "answer": "utilized",
+            "ko": "그 연구는 만 가구가 넘는 가정의 자료를 활용했다.",
+            "ko_hl": "활용했다"
+          },
+          {
+            "en": "Teachers are encouraged to utilize online tools in their lessons.",
+            "answer": "utilize",
+            "ko": "교사들은 수업에서 온라인 도구를 활용하도록 권장된다.",
+            "ko_hl": "활용하도록"
+          },
+          {
+            "en": "Ancient builders utilized local stone to construct their temples.",
+            "answer": "utilized",
+            "ko": "고대 건축가들은 신전을 짓는 데 그 지역의 돌을 이용했다.",
+            "ko_hl": "이용했다"
+          },
+          {
+            "en": "The old warehouse is now utilized as an art studio.",
+            "answer": "utilized",
+            "ko": "그 낡은 창고는 지금 미술 작업실로 활용되고 있다.",
+            "ko_hl": "활용되고"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "physiological",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-body",
+        "ko": "생리적인, 생리학의",
+        "gloss": "relating to how the bodies of living things work",
+        "examples": [
+          {
+            "en": "Fear causes physiological changes such as a faster heartbeat and sweating.",
+            "answer": "physiological",
+            "ko": "공포는 심장 박동이 빨라지고 땀이 나는 등의 생리적 변화를 일으킨다.",
+            "ko_hl": "생리적"
+          },
+          {
+            "en": "Sleep is a basic physiological need, just like food and water.",
+            "answer": "physiological",
+            "ko": "수면은 음식과 물처럼 기본적인 생리적 욕구이다.",
+            "ko_hl": "생리적"
+          },
+          {
+            "en": "The study measured physiological responses, including blood pressure, during public speaking.",
+            "answer": "physiological",
+            "ko": "그 연구는 대중 연설 중 혈압을 포함한 생리적 반응을 측정했다.",
+            "ko_hl": "생리적"
+          },
+          {
+            "en": "Desert animals have physiological adaptations that help them conserve water.",
+            "answer": "physiological",
+            "ko": "사막 동물들은 수분을 아끼는 데 도움이 되는 생리적 적응 형질을 지니고 있다.",
+            "ko_hl": "생리적"
+          },
+          {
+            "en": "Astronauts undergo physiological tests before and after long missions in space.",
+            "answer": "physiological",
+            "ko": "우주비행사들은 장기 우주 임무 전후로 생리 검사를 받는다.",
+            "ko_hl": "생리"
+          },
+          {
+            "en": "Hunger in humans has both physiological and psychological causes.",
+            "answer": "physiological",
+            "ko": "사람의 배고픔에는 생리적 원인과 심리적 원인이 모두 있다.",
+            "ko_hl": "생리적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "indirect",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "not-direct",
+        "ko": "간접적인, 우회적인",
+        "gloss": "not done or caused directly, but through another person, thing, or route",
+        "examples": [
+          {
+            "en": "Air pollution has indirect effects on health by weakening the immune system.",
+            "answer": "indirect",
+            "ko": "대기 오염은 면역 체계를 약화시켜 건강에 간접적인 영향을 미친다.",
+            "ko_hl": "간접적인"
+          },
+          {
+            "en": "Instead of refusing directly, she gave an indirect answer.",
+            "answer": "indirect",
+            "ko": "그녀는 직접 거절하는 대신 돌려서 대답했다.",
+            "ko_hl": "돌려서"
+          },
+          {
+            "en": "Plants in the shade receive only indirect sunlight.",
+            "answer": "indirect",
+            "ko": "그늘에 있는 식물은 간접적인 햇빛만 받는다.",
+            "ko_hl": "간접적인"
+          },
+          {
+            "en": "Scientists have only indirect evidence for the existence of dark matter.",
+            "answer": "indirect",
+            "ko": "과학자들은 암흑 물질의 존재에 대한 간접 증거만 가지고 있다.",
+            "ko_hl": "간접"
+          },
+          {
+            "en": "The hikers took an indirect route to avoid the flooded valley.",
+            "answer": "indirect",
+            "ko": "등산객들은 물에 잠긴 계곡을 피하려고 돌아가는 길을 택했다.",
+            "ko_hl": "돌아가는"
+          },
+          {
+            "en": "Sales taxes are a common form of indirect taxation.",
+            "answer": "indirect",
+            "ko": "판매세는 간접세의 흔한 형태이다.",
+            "ko_hl": "간접세"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "calcium",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "element",
+        "ko": "칼슘",
+        "gloss": "a chemical element found in bones, teeth, shells, and chalk",
+        "examples": [
+          {
+            "en": "Milk and leafy greens are good sources of calcium for strong bones.",
+            "answer": "calcium",
+            "ko": "우유와 잎채소는 튼튼한 뼈를 위한 좋은 칼슘 공급원이다.",
+            "ko_hl": "칼슘"
+          },
+          {
+            "en": "Seashells are made mostly of calcium carbonate produced by marine animals.",
+            "answer": "calcium",
+            "ko": "조개껍데기는 주로 해양 동물이 만든 탄산칼슘으로 이루어져 있다.",
+            "ko_hl": "탄산칼슘"
+          },
+          {
+            "en": "The body needs vitamin D to absorb calcium efficiently.",
+            "answer": "calcium",
+            "ko": "몸은 칼슘을 효율적으로 흡수하려면 비타민 D가 필요하다.",
+            "ko_hl": "칼슘"
+          },
+          {
+            "en": "Muscles cannot contract properly without enough calcium in the blood.",
+            "answer": "calcium",
+            "ko": "혈중 칼슘이 충분하지 않으면 근육이 제대로 수축하지 못한다.",
+            "ko_hl": "칼슘"
+          },
+          {
+            "en": "Hard water contains high levels of calcium and magnesium.",
+            "answer": "calcium",
+            "ko": "센물에는 칼슘과 마그네슘이 많이 들어 있다.",
+            "ko_hl": "칼슘"
+          },
+          {
+            "en": "Limestone caves form when rainwater slowly dissolves rock rich in calcium.",
+            "answer": "calcium",
+            "ko": "석회 동굴은 빗물이 칼슘이 풍부한 암석을 서서히 녹이면서 생긴다.",
+            "ko_hl": "칼슘"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "strictly",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "firmly",
+        "ko": "엄격하게, 엄하게",
+        "gloss": "in a way that must be obeyed, allowing no exceptions",
+        "examples": [
+          {
+            "en": "Smoking is strictly prohibited inside the chemistry laboratory.",
+            "answer": "strictly",
+            "ko": "화학 실험실 안에서는 흡연이 엄격히 금지된다.",
+            "ko_hl": "엄격히"
+          },
+          {
+            "en": "The museum strictly limits the number of visitors allowed in each room.",
+            "answer": "strictly",
+            "ko": "박물관은 각 전시실에 들어갈 수 있는 관람객 수를 엄격하게 제한한다.",
+            "ko_hl": "엄격하게"
+          },
+          {
+            "en": "Exam rules are strictly enforced, and phones must be left outside.",
+            "answer": "strictly",
+            "ko": "시험 규칙은 엄격하게 적용되며 휴대 전화는 밖에 두어야 한다.",
+            "ko_hl": "엄격하게"
+          },
+          {
+            "en": "The children were raised strictly and rarely allowed to stay up late.",
+            "answer": "strictly",
+            "ko": "그 아이들은 엄하게 길러져 늦게까지 깨어 있는 일이 거의 허락되지 않았다.",
+            "ko_hl": "엄하게"
+          },
+          {
+            "en": "Fishing in the reserve is strictly controlled to protect endangered species.",
+            "answer": "strictly",
+            "ko": "보호 구역에서의 낚시는 멸종 위기종을 보호하기 위해 엄격히 통제된다.",
+            "ko_hl": "엄격히"
+          },
+          {
+            "en": "Patients must follow the diet strictly for two weeks before the test.",
+            "answer": "strictly",
+            "ko": "환자는 검사 전 2주 동안 식단을 철저히 지켜야 한다.",
+            "ko_hl": "철저히"
+          }
+        ]
+      },
+      {
+        "key": "exactly",
+        "ko": "엄밀히, 정확히",
+        "gloss": "exactly or precisely, in the narrowest meaning",
+        "examples": [
+          {
+            "en": "Strictly speaking, a tomato is a fruit rather than a vegetable.",
+            "answer": "Strictly",
+            "ko": "엄밀히 말하면 토마토는 채소가 아니라 과일이다.",
+            "ko_hl": "엄밀히"
+          },
+          {
+            "en": "The statement is not strictly true, but it is close enough for most purposes.",
+            "answer": "strictly",
+            "ko": "그 말은 엄밀히 사실은 아니지만 대부분의 목적에는 충분히 가깝다.",
+            "ko_hl": "엄밀히"
+          },
+          {
+            "en": "This list is arranged strictly in alphabetical order.",
+            "answer": "strictly",
+            "ko": "이 목록은 정확히 알파벳 순서대로 배열되어 있다.",
+            "ko_hl": "정확히"
+          },
+          {
+            "en": "Spiders are not, strictly speaking, insects, because they have eight legs.",
+            "answer": "strictly",
+            "ko": "거미는 다리가 여덟 개이므로 엄밀히 말해 곤충이 아니다.",
+            "ko_hl": "엄밀히"
+          },
+          {
+            "en": "The meeting is strictly for committee members, not the general public.",
+            "answer": "strictly",
+            "ko": "그 회의는 일반 대중이 아니라 오로지 위원들만을 위한 것이다.",
+            "ko_hl": "오로지"
+          },
+          {
+            "en": "Our discussion today is strictly about methods, not about the results.",
+            "answer": "strictly",
+            "ko": "오늘 우리의 논의는 결과가 아니라 순전히 방법에 관한 것이다.",
+            "ko_hl": "순전히"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "unity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "oneness",
+        "ko": "통합, 단결, 통일성",
+        "gloss": "the state of being joined together or in agreement",
+        "examples": [
+          {
+            "en": "The national holiday is meant to promote unity among different communities.",
+            "answer": "unity",
+            "ko": "그 국경일은 여러 공동체 사이의 단결을 증진하기 위한 것이다.",
+            "ko_hl": "단결"
+          },
+          {
+            "en": "The team showed remarkable unity throughout the difficult season.",
+            "answer": "unity",
+            "ko": "그 팀은 힘든 시즌 내내 놀라운 단결력을 보여 주었다.",
+            "ko_hl": "단결력"
+          },
+          {
+            "en": "A shared language gave the scattered villages a sense of unity.",
+            "answer": "unity",
+            "ko": "공통의 언어는 흩어진 마을들에 일체감을 주었다.",
+            "ko_hl": "일체감"
+          },
+          {
+            "en": "The novel lacks unity because its chapters seem unrelated to one another.",
+            "answer": "unity",
+            "ko": "그 소설은 장들이 서로 관련이 없어 보여서 통일성이 부족하다.",
+            "ko_hl": "통일성"
+          },
+          {
+            "en": "Repeated colors and shapes create visual unity in the painting.",
+            "answer": "unity",
+            "ko": "반복되는 색과 형태가 그 그림에 시각적 통일성을 만들어 낸다.",
+            "ko_hl": "통일성"
+          },
+          {
+            "en": "The festival celebrates the unity of the island's many cultural traditions.",
+            "answer": "unity",
+            "ko": "그 축제는 섬의 여러 문화 전통이 하나로 어우러짐을 기념한다.",
+            "ko_hl": "하나로 어우러짐"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "psychiatric",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "mental-health",
+        "ko": "정신 의학의, 정신과의",
+        "gloss": "relating to the study and treatment of mental illness",
+        "examples": [
+          {
+            "en": "She works as a nurse in the psychiatric unit of a large hospital.",
+            "answer": "psychiatric",
+            "ko": "그녀는 큰 병원의 정신과 병동에서 간호사로 일한다.",
+            "ko_hl": "정신과"
+          },
+          {
+            "en": "Patients with severe depression may need psychiatric treatment as well as counseling.",
+            "answer": "psychiatric",
+            "ko": "심한 우울증 환자는 상담뿐 아니라 정신과 치료가 필요할 수 있다.",
+            "ko_hl": "정신과"
+          },
+          {
+            "en": "Early psychiatric hospitals often had poor living conditions.",
+            "answer": "psychiatric",
+            "ko": "초기의 정신 병원은 생활 환경이 열악한 경우가 많았다.",
+            "ko_hl": "정신 병원"
+          },
+          {
+            "en": "The researchers reviewed psychiatric records to study long-term outcomes of anxiety.",
+            "answer": "psychiatric",
+            "ko": "연구자들은 불안의 장기적 경과를 연구하려고 정신 의학 기록을 검토했다.",
+            "ko_hl": "정신 의학"
+          },
+          {
+            "en": "A psychiatric evaluation helps doctors understand a patient's emotional and mental state.",
+            "answer": "psychiatric",
+            "ko": "정신 의학적 평가는 의사가 환자의 정서 및 정신 상태를 파악하는 데 도움이 된다.",
+            "ko_hl": "정신 의학적"
+          },
+          {
+            "en": "The university offers free psychiatric services to students under stress.",
+            "answer": "psychiatric",
+            "ko": "그 대학은 스트레스를 겪는 학생들에게 무료 정신 건강 진료를 제공한다.",
+            "ko_hl": "정신 건강"
           }
         ]
       }
