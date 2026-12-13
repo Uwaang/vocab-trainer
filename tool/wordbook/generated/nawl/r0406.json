@@ -1065,5 +1065,336 @@
         ]
       }
     ]
+  },
+  {
+    "lemma": "resemble",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "look-like",
+        "ko": "닮다, 비슷하다",
+        "gloss": "to look like or be similar to someone or something",
+        "examples": [
+          {
+            "en": "The young twins resemble their grandmother more than either parent.",
+            "answer": "resemble",
+            "ko": "그 어린 쌍둥이는 부모 누구보다 할머니를 더 닮았다.",
+            "ko_hl": "닮았다"
+          },
+          {
+            "en": "From above, the river delta resembles the branches of a tree.",
+            "answer": "resembles",
+            "ko": "위에서 보면 그 강 삼각주는 나뭇가지와 비슷하다.",
+            "ko_hl": "비슷하다"
+          },
+          {
+            "en": "Some harmless flies resemble wasps, which helps them avoid predators.",
+            "answer": "resemble",
+            "ko": "어떤 무해한 파리는 말벌과 닮아서 포식자를 피하는 데 도움을 받는다.",
+            "ko_hl": "닮아서"
+          },
+          {
+            "en": "The new student union building closely resembles an old train station.",
+            "answer": "resembles",
+            "ko": "새 학생회관 건물은 옛 기차역과 아주 흡사하다.",
+            "ko_hl": "흡사하다"
+          },
+          {
+            "en": "Early computers barely resembled the slim laptops we carry today.",
+            "answer": "resembled",
+            "ko": "초기 컴퓨터는 오늘날 우리가 들고 다니는 얇은 노트북과 거의 닮은 데가 없었다.",
+            "ko_hl": "닮은 데가"
+          },
+          {
+            "en": "The final painting resembled the artist's first sketch only in its colors.",
+            "answer": "resembled",
+            "ko": "완성된 그림은 색채만 화가의 첫 스케치와 비슷했다.",
+            "ko_hl": "비슷했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "circulation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "blood-flow",
+        "ko": "(혈액) 순환",
+        "gloss": "the movement of blood around the body",
+        "examples": [
+          {
+            "en": "Regular walking improves circulation in the legs and feet.",
+            "answer": "circulation",
+            "ko": "규칙적으로 걸으면 다리와 발의 혈액 순환이 좋아진다.",
+            "ko_hl": "순환이"
+          },
+          {
+            "en": "William Harvey's experiments showed how the heart drives blood circulation.",
+            "answer": "circulation",
+            "ko": "하비의 실험은 심장이 어떻게 혈액 순환을 일으키는지 보여 주었다.",
+            "ko_hl": "순환을"
+          },
+          {
+            "en": "Sitting still on long flights can slow circulation and cause swelling.",
+            "answer": "circulation",
+            "ko": "긴 비행에서 가만히 앉아 있으면 혈액 순환이 느려져 부기가 생길 수 있다.",
+            "ko_hl": "순환이"
+          },
+          {
+            "en": "Cold fingers are often a sign of poor circulation.",
+            "answer": "circulation",
+            "ko": "손가락이 차가운 것은 흔히 혈액 순환이 나쁘다는 신호이다.",
+            "ko_hl": "순환이"
+          },
+          {
+            "en": "Fish have a simpler circulation system than mammals, with a two-chambered heart.",
+            "answer": "circulation",
+            "ko": "물고기는 포유류보다 단순한 순환계를 가지며 심장은 두 개의 방으로 되어 있다.",
+            "ko_hl": "순환계를"
+          },
+          {
+            "en": "A gentle massage can stimulate circulation in tired muscles.",
+            "answer": "circulation",
+            "ko": "가벼운 마사지는 지친 근육의 혈액 순환을 촉진할 수 있다.",
+            "ko_hl": "순환을"
+          }
+        ]
+      },
+      {
+        "key": "spread",
+        "ko": "유통, 유포, 발행 부수",
+        "gloss": "the passing of things such as money or information among people; the number of copies sold",
+        "examples": [
+          {
+            "en": "The government withdrew the old coins from circulation last year.",
+            "answer": "circulation",
+            "ko": "정부는 작년에 옛 동전을 유통에서 회수했다.",
+            "ko_hl": "유통에서"
+          },
+          {
+            "en": "The student newspaper has a circulation of about five thousand copies.",
+            "answer": "circulation",
+            "ko": "그 학생 신문의 발행 부수는 약 5천 부이다.",
+            "ko_hl": "발행 부수는"
+          },
+          {
+            "en": "Rumors about the exam were already in circulation before the professor spoke.",
+            "answer": "circulation",
+            "ko": "교수가 말하기 전부터 시험에 관한 소문이 이미 나돌고 있었다.",
+            "ko_hl": "나돌고"
+          },
+          {
+            "en": "Printed pamphlets helped new scientific ideas gain wide circulation in Europe.",
+            "answer": "circulation",
+            "ko": "인쇄된 소책자는 새로운 과학 사상이 유럽에서 널리 유포되도록 도왔다.",
+            "ko_hl": "유포되도록"
+          },
+          {
+            "en": "Library books in high demand are kept in circulation for shorter periods.",
+            "answer": "circulation",
+            "ko": "수요가 많은 도서관 책은 대출 기간이 더 짧다.",
+            "ko_hl": "대출"
+          },
+          {
+            "en": "The magazine's circulation fell sharply as readers moved online.",
+            "answer": "circulation",
+            "ko": "독자들이 온라인으로 옮겨 가면서 그 잡지의 판매 부수가 급감했다.",
+            "ko_hl": "판매 부수가"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "correctly",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "accurately",
+        "ko": "정확하게, 올바르게",
+        "gloss": "in a way that is right or accurate",
+        "examples": [
+          {
+            "en": "Only half of the students correctly answered the final question.",
+            "answer": "correctly",
+            "ko": "학생 중 절반만 마지막 문제에 정확하게 답했다.",
+            "ko_hl": "정확하게"
+          },
+          {
+            "en": "If the seeds are planted correctly, they should sprout within a week.",
+            "answer": "correctly",
+            "ko": "씨앗을 올바르게 심으면 일주일 안에 싹이 날 것이다.",
+            "ko_hl": "올바르게"
+          },
+          {
+            "en": "The early map correctly showed the coastline but placed the mountains too far north.",
+            "answer": "correctly",
+            "ko": "그 초기 지도는 해안선은 정확히 그렸지만 산맥은 너무 북쪽에 두었다.",
+            "ko_hl": "정확히"
+          },
+          {
+            "en": "Make sure the equipment is correctly calibrated before starting the experiment.",
+            "answer": "correctly",
+            "ko": "실험을 시작하기 전에 장비가 제대로 보정되었는지 확인하라.",
+            "ko_hl": "제대로"
+          },
+          {
+            "en": "She correctly predicted that the river would flood after the heavy rains.",
+            "answer": "correctly",
+            "ko": "그녀는 폭우 뒤에 강이 범람할 것이라고 정확하게 예측했다.",
+            "ko_hl": "정확하게"
+          },
+          {
+            "en": "Few visitors can pronounce the village's long name correctly.",
+            "answer": "correctly",
+            "ko": "그 마을의 긴 이름을 올바르게 발음할 수 있는 방문객은 거의 없다.",
+            "ko_hl": "올바르게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "necessity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "need",
+        "ko": "필요(성), 필연",
+        "gloss": "the fact of being needed or unavoidable",
+        "examples": [
+          {
+            "en": "The necessity of clean water for good health is universally recognized.",
+            "answer": "necessity",
+            "ko": "건강을 위한 깨끗한 물의 필요성은 보편적으로 인정된다.",
+            "ko_hl": "필요성은"
+          },
+          {
+            "en": "Early settlers built their own tools out of necessity.",
+            "answer": "necessity",
+            "ko": "초기 정착민들은 필요에 의해 도구를 직접 만들었다.",
+            "ko_hl": "필요에 의해"
+          },
+          {
+            "en": "The professor stressed the necessity of citing every source in the essay.",
+            "answer": "necessity",
+            "ko": "교수는 에세이에서 모든 출처를 밝힐 필요성을 강조했다.",
+            "ko_hl": "필요성을"
+          },
+          {
+            "en": "There is no necessity to book a table on weekday evenings.",
+            "answer": "necessity",
+            "ko": "평일 저녁에는 자리를 예약할 필요가 없다.",
+            "ko_hl": "필요가"
+          },
+          {
+            "en": "Of necessity, the expedition carried only the lightest equipment.",
+            "answer": "necessity",
+            "ko": "탐험대는 어쩔 수 없이 가장 가벼운 장비만 가지고 갔다.",
+            "ko_hl": "어쩔 수 없이"
+          },
+          {
+            "en": "Economic necessity forced many families to move to the cities.",
+            "answer": "necessity",
+            "ko": "경제적 필요 때문에 많은 가족이 도시로 이주할 수밖에 없었다.",
+            "ko_hl": "필요"
+          }
+        ]
+      },
+      {
+        "key": "essential-item",
+        "ko": "필수품",
+        "gloss": "something that you must have",
+        "examples": [
+          {
+            "en": "In the desert, a reliable supply of water is an absolute necessity.",
+            "answer": "necessity",
+            "ko": "사막에서 믿을 만한 물 공급은 절대적인 필수품이다.",
+            "ko_hl": "필수품이다"
+          },
+          {
+            "en": "Salt was once a necessity so valuable that it was used as payment.",
+            "answer": "necessity",
+            "ko": "소금은 한때 대가로 지급될 만큼 귀중한 필수품이었다.",
+            "ko_hl": "필수품이었다"
+          },
+          {
+            "en": "For most university students, a laptop has become a necessity.",
+            "answer": "necessity",
+            "ko": "대부분의 대학생에게 노트북은 필수품이 되었다.",
+            "ko_hl": "필수품이"
+          },
+          {
+            "en": "Rising prices made it hard for poor families to afford basic necessities.",
+            "answer": "necessities",
+            "ko": "물가가 오르면서 가난한 가정은 기본 생필품을 사기도 어려워졌다.",
+            "ko_hl": "생필품을"
+          },
+          {
+            "en": "Warm boots are a necessity rather than a luxury in northern winters.",
+            "answer": "necessity",
+            "ko": "북쪽 지방의 겨울에 따뜻한 장화는 사치품이 아니라 필수품이다.",
+            "ko_hl": "필수품이다"
+          },
+          {
+            "en": "The shelter provides food, blankets and other daily necessities.",
+            "answer": "necessities",
+            "ko": "그 쉼터는 음식, 담요, 그 밖의 생활필수품을 제공한다.",
+            "ko_hl": "생활필수품을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "metaphor",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "figure",
+        "ko": "은유, 비유",
+        "gloss": "a figure of speech that describes something as if it were something else",
+        "examples": [
+          {
+            "en": "The poet uses the metaphor of a river to describe the passage of time.",
+            "answer": "metaphor",
+            "ko": "그 시인은 시간의 흐름을 묘사하기 위해 강이라는 은유를 쓴다.",
+            "ko_hl": "은유를"
+          },
+          {
+            "en": "Calling the brain a computer is a common but limited metaphor.",
+            "answer": "metaphor",
+            "ko": "뇌를 컴퓨터라고 부르는 것은 흔하지만 한계가 있는 비유이다.",
+            "ko_hl": "비유이다"
+          },
+          {
+            "en": "Scientists often rely on metaphors to explain complex ideas to the public.",
+            "answer": "metaphors",
+            "ko": "과학자들은 복잡한 개념을 대중에게 설명할 때 흔히 비유에 기댄다.",
+            "ko_hl": "비유에"
+          },
+          {
+            "en": "In the novel, the locked garden serves as a metaphor for the heroine's isolation.",
+            "answer": "metaphor",
+            "ko": "소설에서 잠긴 정원은 여주인공의 고립을 나타내는 은유로 쓰인다.",
+            "ko_hl": "은유로"
+          },
+          {
+            "en": "Students were asked to find every metaphor in the opening paragraph.",
+            "answer": "metaphor",
+            "ko": "학생들은 첫 단락에 나오는 은유를 모두 찾으라는 과제를 받았다.",
+            "ko_hl": "은유를"
+          },
+          {
+            "en": "The ladder is a familiar metaphor for climbing the social hierarchy.",
+            "answer": "metaphor",
+            "ko": "사다리는 사회적 위계를 오르는 것을 뜻하는 익숙한 비유이다.",
+            "ko_hl": "비유이다"
+          }
+        ]
+      }
+    ]
   }
 ]
