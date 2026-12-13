@@ -2333,5 +2333,146 @@
     ]
    }
   ]
+ },
+ {
+  "lemma": "orient",
+  "pos": "verb",
+  "senses": [
+   {
+    "key": "direct-toward",
+    "ko": "(~에) 맞추다, (~을) 지향하게 하다",
+    "gloss": "to aim or design something for a particular purpose or group",
+    "examples": [
+     {
+      "en": "The course is oriented toward students who have no background in programming.",
+      "answer": "oriented",
+      "ko": "그 강좌는 프로그래밍 배경지식이 없는 학생들에 맞춰져 있다.",
+      "ko_hl": "맞춰져"
+     },
+     {
+      "en": "The company oriented its research toward renewable energy in the 1990s.",
+      "answer": "oriented",
+      "ko": "그 회사는 1990년대에 연구 방향을 재생 에너지 쪽으로 맞추었다.",
+      "ko_hl": "맞추었다"
+     },
+     {
+      "en": "Many small museums orient their exhibits toward families with young children.",
+      "answer": "orient",
+      "ko": "많은 소규모 박물관은 어린 자녀를 둔 가족에 맞추어 전시를 구성한다.",
+      "ko_hl": "맞추어"
+     },
+     {
+      "en": "Traditional farming villages were oriented toward producing food for local markets.",
+      "answer": "oriented",
+      "ko": "전통적인 농촌 마을은 지역 시장에 내다 팔 식량 생산을 지향했다.",
+      "ko_hl": "지향했다"
+     },
+     {
+      "en": "The new library is oriented more toward group study than silent reading.",
+      "answer": "oriented",
+      "ko": "새 도서관은 조용한 독서보다 그룹 스터디를 더 지향한다.",
+      "ko_hl": "지향한다"
+     },
+     {
+      "en": "Some economies are strongly oriented toward exports rather than domestic demand.",
+      "answer": "oriented",
+      "ko": "어떤 경제는 내수보다 수출 지향적인 성격이 강하다.",
+      "ko_hl": "지향적인"
+     }
+    ]
+   },
+   {
+    "key": "position",
+    "ko": "(방향·위치를) 맞추다, 방향을 잡다",
+    "gloss": "to place something facing a certain direction, or to find one's position",
+    "examples": [
+     {
+      "en": "Ancient builders oriented the temple so that sunlight entered on the longest day of the year.",
+      "answer": "oriented",
+      "ko": "고대 건축가들은 한 해 중 낮이 가장 긴 날에 햇빛이 들어오도록 신전의 방향을 맞추었다.",
+      "ko_hl": "방향을 맞추었다"
+     },
+     {
+      "en": "Hikers use a compass and a map to orient themselves in thick forest.",
+      "answer": "orient",
+      "ko": "등산객들은 울창한 숲에서 방향을 잡기 위해 나침반과 지도를 사용한다.",
+      "ko_hl": "방향을 잡기"
+     },
+     {
+      "en": "Migrating birds may orient by sensing the Earth's magnetic field.",
+      "answer": "orient",
+      "ko": "철새는 지구 자기장을 감지하여 방향을 찾는 것일 수 있다.",
+      "ko_hl": "방향을 찾는"
+     },
+     {
+      "en": "The solar panels are oriented south to collect the most sunlight.",
+      "answer": "oriented",
+      "ko": "태양광 패널은 햇빛을 최대한 받도록 남쪽을 향해 설치되어 있다.",
+      "ko_hl": "향해"
+     },
+     {
+      "en": "New students spend the first week orienting themselves to the campus layout.",
+      "answer": "orienting",
+      "ko": "신입생들은 첫 주를 캠퍼스 배치를 익히며 보낸다.",
+      "ko_hl": "익히며"
+     },
+     {
+      "en": "Magnetic particles in the cooling lava oriented themselves along the Earth's magnetic field.",
+      "answer": "oriented",
+      "ko": "식어 가는 용암 속의 자성 입자들은 지구 자기장을 따라 배열되었다.",
+      "ko_hl": "배열되었다"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "lemma": "elaborate",
+  "pos": "adjective",
+  "senses": [
+   {
+    "key": "detailed",
+    "ko": "정교한, 공들인, 복잡한",
+    "gloss": "carefully planned and containing many parts or details",
+    "examples": [
+     {
+      "en": "The ancient palace was decorated with elaborate carvings of animals and plants.",
+      "answer": "elaborate",
+      "ko": "그 고대 궁전은 동식물을 새긴 정교한 조각으로 장식되어 있었다.",
+      "ko_hl": "정교한"
+     },
+     {
+      "en": "Bowerbirds build elaborate structures decorated with colorful objects to attract mates.",
+      "answer": "elaborate",
+      "ko": "바우어새는 짝을 유혹하기 위해 알록달록한 물건으로 장식한 공들인 구조물을 짓는다.",
+      "ko_hl": "공들인"
+     },
+     {
+      "en": "The students designed an elaborate experiment with twelve separate conditions.",
+      "answer": "elaborate",
+      "ko": "학생들은 열두 가지 개별 조건을 둔 복잡한 실험을 설계했다.",
+      "ko_hl": "복잡한"
+     },
+     {
+      "en": "Wedding ceremonies in some cultures involve elaborate rituals that last several days.",
+      "answer": "elaborate",
+      "ko": "일부 문화의 결혼식은 며칠 동안 이어지는 정교한 의식을 수반한다.",
+      "ko_hl": "정교한"
+     },
+     {
+      "en": "The thief's elaborate plan failed because of a simple mistake.",
+      "answer": "elaborate",
+      "ko": "그 도둑의 치밀한 계획은 단순한 실수 하나 때문에 실패했다.",
+      "ko_hl": "치밀한"
+     },
+     {
+      "en": "The costumes for the opera were more elaborate than anything the theater had produced before.",
+      "answer": "elaborate",
+      "ko": "그 오페라의 의상은 극장이 이전에 제작한 어떤 것보다도 화려하고 정교했다.",
+      "ko_hl": "화려하고 정교했다"
+     }
+    ]
+   }
+  ]
  }
 ]

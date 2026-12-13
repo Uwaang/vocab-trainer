@@ -934,10 +934,10 @@
             "ko_hl": "정확한지"
           },
           {
-            "en": "Ancient astronomers predicted eclipses with remarkable accuracy.",
+            "en": "Using only simple instruments, ancient astronomers predicted eclipses with remarkable accuracy.",
             "answer": "accuracy",
-            "ko": "고대 천문학자들은 놀라운 정확성으로 일식과 월식을 예측했다.",
-            "ko_hl": "정확성으로"
+            "ko": "고대 천문학자들은 간단한 도구만으로 놀라운 정확성을 보이며 일식과 월식을 예측했다.",
+            "ko_hl": "정확성"
           }
         ]
       }
