@@ -52,6 +52,9 @@ void main() {
     await tester.tap(find.byKey(const Key('study_submit')));
     await _settle(tester);
     expect(find.text('정답!'), findsOneWidget);
+    // A scheduled answer tells when the sense comes back.
+    expect(find.byKey(const Key('study_review_in')), findsOneWidget);
+    expect(find.textContaining(RegExp('(일|개월|년) 뒤 복습')), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('study_next')));
     await _settle(tester);
@@ -81,6 +84,8 @@ void main() {
     await tester.enterText(find.byKey(const Key('study_answer_field')), 'w2');
     await tester.tap(find.byKey(const Key('study_submit')));
     await _settle(tester);
+    // A retry does not reschedule the card, so no interval is shown.
+    expect(find.byKey(const Key('study_review_in')), findsNothing);
     await tester.tap(find.byKey(const Key('study_next')));
     await _settle(tester);
 

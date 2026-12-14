@@ -1,7 +1,7 @@
 name: flutter_app
 description: Template project for Flutter apps.
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
-version: 0.1.0+10000 # build number = MAJOR*10000000 + MINOR*10000 + PATCH
+version: 0.2.0+20000 # build number = MAJOR*10000000 + MINOR*10000 + PATCH
 
 
 environment:

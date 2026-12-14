@@ -5,6 +5,7 @@ The rules for writing batch files are in docs/PROJECT_GUIDELINES.md, section "Wo
     python3 tool/wordbook.py plan  [--size 40]   # list words that still need generating
     python3 tool/wordbook.py check FILE ...      # validate generated batch files
     python3 tool/wordbook.py build               # validate all batches and write the asset
+    python3 tool/wordbook.py build --max-band 10 # same, but ship only words in bands 1-10
 """
 import argparse
 import csv
@@ -169,7 +170,9 @@ def main(argv=None):
     p_plan.add_argument('--size', type=int, default=40)
     p_check = sub.add_parser('check')
     p_check.add_argument('files', nargs='+', type=Path)
-    sub.add_parser('build')
+    p_build = sub.add_parser('build')
+    p_build.add_argument('--max-band', type=int, default=None,
+                         help='ship only words whose NAWL band is at most this (all batches are still validated)')
     args = parser.parse_args(argv)
     nawl = load_nawl()
 
@@ -197,12 +200,13 @@ def main(argv=None):
     if errors:
         print(f'build failed: {len(errors)} errors')
         return 1
-    kept = [w for w in words if 'skip' not in w]
+    kept = [w for w in words if 'skip' not in w and (args.max_band is None or w['band'] <= args.max_band)]
     ASSET_PATH.parent.mkdir(parents=True, exist_ok=True)
     ASSET_PATH.write_text(json.dumps({**META, 'words': kept}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     senses = sum(len(w['senses']) for w in kept)
     examples = sum(len(s['examples']) for w in kept for s in w['senses'])
-    print(f'wrote {ASSET_PATH.relative_to(ROOT)}: {len(kept)} words ({len(words) - len(kept)} skipped), '
+    print(f'wrote {ASSET_PATH.relative_to(ROOT)}: {len(kept)} words ({sum("skip" in w for w in words)} skipped, '
+          f'{len(words) - len(kept) - sum("skip" in w for w in words)} above the band limit), '
           f'{senses} senses, {examples} examples')
     return 0
 

@@ -20,57 +20,57 @@ class CustomTextTheme {
     : // Subtitle: Display
       displayLarge = TextStyle(
         fontSize: 57,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w800,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       displayMedium = TextStyle(
         fontSize: 45,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w800,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       displaySmall = TextStyle(
         fontSize: 36,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w800,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       // Subtitle: Headline
       headlineLarge = TextStyle(
         fontSize: 32,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w800,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       headlineMedium = TextStyle(
         fontSize: 28,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w700,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       headlineSmall = TextStyle(
         fontSize: 24,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w700,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       // Subtitle: Title
       titleLarge = TextStyle(
         fontSize: 22,
-        fontWeight: FontWeight.w400,
+        fontWeight: FontWeight.w700,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       titleMedium = TextStyle(
         fontSize: 16,
-        fontWeight: FontWeight.w500,
+        fontWeight: FontWeight.w600,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),
       titleSmall = TextStyle(
         fontSize: 14,
-        fontWeight: FontWeight.w500,
+        fontWeight: FontWeight.w600,
         color: colorScheme.onSurface,
         decorationColor: colorScheme.onSurface, // Used for autofill, suggestion underline, etc.
       ),

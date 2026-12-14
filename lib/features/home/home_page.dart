@@ -20,7 +20,7 @@ class HomePage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final state = ref.watch(homeStateProvider);
     return Scaffold(
-      appBar: AppBar(title: Text(context.locale.homeTitle), centerTitle: false),
+      appBar: AppBar(title: Text(context.locale.appName)),
       body: state.mapContentState(
         provider: homeStateProvider,
         data: (data) => RefreshIndicator(

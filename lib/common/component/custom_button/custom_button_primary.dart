@@ -30,7 +30,7 @@ class CustomButtonPrimary extends StatelessWidget {
           ? SizedBox(
               width: 24,
               height: 24,
-              child: CustomProgressIndicator(color: Theme.of(context).colorScheme.primary),
+              child: CustomProgressIndicator(color: Theme.of(context).colorScheme.onPrimary),
             )
           : Text(text, textAlign: TextAlign.center),
     );

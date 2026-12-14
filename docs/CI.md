@@ -13,6 +13,7 @@ Workflow: `.github/workflows/platform-builds.yml`
 - Upload build artifacts for seven days using GitHub-hosted runners. Windows ZIP includes runtime files (not an installer); Android now includes both a profile AAB and an installable synthetic/debug-signed `app-production-profile.apk` under the same `compile-only-android` artifact.
 - The `Artifact download guide` job adds an Actions run summary listing the seven artifact names, their purposes and download location. This is **not** an automatic GitHub Release or production CD deployment.
 - Use only generated **non-secret placeholders** via `tool/create_ci_env.dart` and `tool/prepare_native_ci.py`; Android profile AAB uses synthetic/debug signing. These are **not** store-signed artifacts.
+- The Android build caches Gradle dependencies through `actions/setup-java` (`cache: gradle`); so does the release workflow below. Uncached runs re-download everything and have failed on Maven Central `429 Too Many Requests`; if a cold cache still hits a rate limit, re-run the failed job once.
 - A change consisting entirely of Markdown, agent guidance or archived workflow images is excluded using `paths-ignore`. Other changes still get the full quality and build matrix.
 - `workflow_dispatch` remains available for an authorized manual build. Branch-protection required checks should be reviewed before marking an entire skipped workflow as required.
 
@@ -68,6 +69,7 @@ Workflow: `.github/workflows/release-android.yml`. It is separate from the compi
 - **Gates:** the tagged commit must be on `main`, and the Platform Builds run for that exact commit (push or manual dispatch) must have succeeded; it waits while that run is in progress. A docs-only commit skipped by `paths-ignore` has no such run: dispatch Platform Builds on `main` first.
 - `tool/android_release_version.py` maps the tag to `versionName=MAJOR.MINOR.PATCH` and `versionCode=MAJOR*10000000 + MINOR*10000 + PATCH` (MINOR < 1000, PATCH < 10000). Pre-1.0 tags are allowed: the first release `v0.1.0` is `10000`, matching the pubspec build number, and later `v1.0.0` (`10000000`) still installs over every 0.x release. `v0.0.0` is rejected.
 - Builds the production-flavor release APK with placeholder environment files (mock-only Auth), signs it through the `ANDROID_RELEASE_*` variables read by `android/app/build.gradle`, refuses an APK signed by the public debug keystore, and attaches `<repository>-vX.Y.Z.apk` to the GitHub Release. Notes come from `.github/release-notes/<tag>.md` when present.
+- Restores the Gradle dependency cache (`cache: gradle`) saved by Platform Builds on `main`; the keystore is written to `$RUNNER_TEMP`, outside the cached Gradle home.
 - iOS, macOS, Windows, Linux and Web are not released here. Another platform can attach assets to the same tag's Release in a separate workflow.
 
 One-time key, secret and Obtainium steps are in [Project setup](PROJECT_SETUP.md#obtainium-android-releases-opt-in-one-time-per-repository).

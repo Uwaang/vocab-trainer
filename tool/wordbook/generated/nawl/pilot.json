@@ -17,7 +17,7 @@
         "key": "understand", "ko": "(정보·지식을) 받아들이다, 이해하다", "gloss": "to take in and understand information or ideas",
         "examples": [
           {"en": "It took me a while to absorb all the information in the lecture.", "answer": "absorb", "ko": "강의의 모든 정보를 받아들이는 데 시간이 좀 걸렸다.", "ko_hl": "받아들이는"},
-          {"en": "Children absorb new languages remarkably quickly.", "answer": "absorb", "ko": "아이들은 새로운 언어를 놀라울 만큼 빨리 습득한다.", "ko_hl": "습득한다"},
+          {"en": "Young children usually absorb new languages far more quickly than adults do.", "answer": "absorb", "ko": "어린아이들은 보통 어른보다 훨씬 빨리 새로운 언어를 습득한다.", "ko_hl": "습득한다"},
           {"en": "Students need time to absorb complex theories before applying them.", "answer": "absorb", "ko": "학생들은 복잡한 이론을 적용하기 전에 그것을 소화할 시간이 필요하다.", "ko_hl": "소화할"},
           {"en": "She read the report twice to fully absorb its conclusions.", "answer": "absorb", "ko": "그녀는 결론을 완전히 이해하려고 보고서를 두 번 읽었다.", "ko_hl": "이해하려고"},
           {"en": "Visitors cannot absorb everything in the museum in a single day.", "answer": "absorb", "ko": "방문객이 하루 만에 박물관의 모든 것을 다 받아들일 수는 없다.", "ko_hl": "받아들일"},
@@ -32,11 +32,11 @@
       {
         "key": "build-up", "ko": "쌓이다, 축적하다, 모으다", "gloss": "to gradually gather or increase in amount over time",
         "examples": [
-          {"en": "Dust had accumulated on the old bookshelves.", "answer": "accumulated", "ko": "오래된 책장에 먼지가 쌓여 있었다.", "ko_hl": "쌓여 있었다"},
+          {"en": "A thick layer of dust had accumulated on the old bookshelves in the attic.", "answer": "accumulated", "ko": "다락방의 오래된 책장에 두꺼운 먼지가 쌓여 있었다.", "ko_hl": "쌓여 있었다"},
           {"en": "Over millions of years, layers of sediment accumulated at the bottom of the lake.", "answer": "accumulated", "ko": "수백만 년에 걸쳐 호수 바닥에 퇴적물 층이 쌓였다.", "ko_hl": "쌓였다"},
           {"en": "Scientists have accumulated a large body of evidence on the issue.", "answer": "accumulated", "ko": "과학자들은 그 문제에 관해 방대한 증거를 축적해 왔다.", "ko_hl": "축적해 왔다"},
           {"en": "Toxic chemicals can accumulate in the bodies of fish.", "answer": "accumulate", "ko": "유독성 화학 물질은 물고기의 몸속에 축적될 수 있다.", "ko_hl": "축적될"},
-          {"en": "He accumulated considerable wealth during his career.", "answer": "accumulated", "ko": "그는 경력 동안 상당한 재산을 모았다.", "ko_hl": "모았다"},
+          {"en": "Over a long career in banking, he accumulated considerable wealth and property.", "answer": "accumulated", "ko": "그는 은행에서 오래 일하는 동안 상당한 재산과 부동산을 모았다.", "ko_hl": "모았다"},
           {"en": "Small errors tend to accumulate when calculations are repeated many times.", "answer": "accumulate", "ko": "계산을 여러 번 반복하면 작은 오차가 누적되는 경향이 있다.", "ko_hl": "누적되는"}
         ]
       }
@@ -59,7 +59,7 @@
       {
         "key": "sharp", "ko": "(감각·지각이) 예민한, 날카로운", "gloss": "(of senses or perception) highly sensitive or sharp",
         "examples": [
-          {"en": "Dogs have an acute sense of smell.", "answer": "acute", "ko": "개는 예민한 후각을 가지고 있다.", "ko_hl": "예민한"},
+          {"en": "Dogs have an acute sense of smell, which makes them useful for detecting drugs.", "answer": "acute", "ko": "개는 예민한 후각을 가지고 있어 마약 탐지에 유용하다.", "ko_hl": "예민한"},
           {"en": "Owls rely on their acute hearing to hunt at night.", "answer": "acute", "ko": "올빼미는 예민한 청각에 의존해 밤에 사냥한다.", "ko_hl": "예민한"},
           {"en": "She made several acute observations about the novel's structure.", "answer": "acute", "ko": "그녀는 그 소설의 구조에 대해 몇 가지 날카로운 견해를 밝혔다.", "ko_hl": "날카로운"},
           {"en": "He has an acute awareness of his own limitations.", "answer": "acute", "ko": "그는 자신의 한계를 예리하게 인식하고 있다.", "ko_hl": "예리하게"},
@@ -76,7 +76,7 @@
         "key": "harmful", "ko": "불리한, 부정적인, 해로운", "gloss": "having a harmful or unfavorable effect",
         "examples": [
           {"en": "Doctors must report any adverse reactions to the new medication.", "answer": "adverse", "ko": "의사들은 신약에 대한 모든 이상 반응을 보고해야 한다.", "ko_hl": "이상"},
-          {"en": "Adverse weather conditions delayed the launch.", "answer": "Adverse", "ko": "좋지 않은 기상 조건 때문에 발사가 지연되었다.", "ko_hl": "좋지 않은"},
+          {"en": "Adverse weather conditions forced the space agency to delay the launch by two days.", "answer": "Adverse", "ko": "좋지 않은 기상 조건 때문에 우주국은 발사를 이틀 미뤄야 했다.", "ko_hl": "좋지 않은"},
           {"en": "The policy had an adverse impact on small businesses.", "answer": "adverse", "ko": "그 정책은 소규모 기업에 부정적인 영향을 미쳤다.", "ko_hl": "부정적인"},
           {"en": "Children living in poverty often face adverse circumstances.", "answer": "adverse", "ko": "빈곤 속에 사는 아이들은 흔히 불리한 환경에 처한다.", "ko_hl": "불리한"},
           {"en": "The study found no adverse effects from moderate exercise.", "answer": "adverse", "ko": "그 연구는 적당한 운동으로 인한 해로운 영향을 발견하지 못했다.", "ko_hl": "해로운"},
@@ -96,7 +96,7 @@
           {"en": "Managers must decide how to allocate limited resources.", "answer": "allocate", "ko": "관리자들은 한정된 자원을 어떻게 배분할지 결정해야 한다.", "ko_hl": "배분할지"},
           {"en": "Ten minutes were allocated for questions after the presentation.", "answer": "allocated", "ko": "발표 후 질문 시간으로 10분이 할당되었다.", "ko_hl": "할당되었다"},
           {"en": "The land was allocated to farmers who had lost their homes in the flood.", "answer": "allocated", "ko": "그 땅은 홍수로 집을 잃은 농민들에게 분배되었다.", "ko_hl": "분배되었다"},
-          {"en": "Researchers randomly allocated participants to two groups.", "answer": "allocated", "ko": "연구자들은 참가자들을 두 집단에 무작위로 배정했다.", "ko_hl": "배정했다"}
+          {"en": "Researchers randomly allocated the participants to either the treatment group or the control group.", "answer": "allocated", "ko": "연구자들은 참가자들을 처치 집단과 통제 집단 중 하나에 무작위로 배정했다.", "ko_hl": "배정했다"}
         ]
       }
     ]
@@ -111,7 +111,7 @@
           {"en": "Critics argued that the decision was arbitrary and unfair.", "answer": "arbitrary", "ko": "비평가들은 그 결정이 자의적이고 불공정하다고 주장했다.", "ko_hl": "자의적이고"},
           {"en": "The rules seemed arbitrary to the new employees.", "answer": "arbitrary", "ko": "새 직원들에게는 그 규칙들이 제멋대로인 것처럼 보였다.", "ko_hl": "제멋대로인"},
           {"en": "The boundaries between the two categories are somewhat arbitrary.", "answer": "arbitrary", "ko": "두 범주 사이의 경계는 다소 임의적이다.", "ko_hl": "임의적이다"},
-          {"en": "Citizens must be protected from arbitrary arrest.", "answer": "arbitrary", "ko": "시민은 자의적인 체포로부터 보호받아야 한다.", "ko_hl": "자의적인"},
+          {"en": "In a democracy, citizens must be protected from arbitrary arrest by the police.", "answer": "arbitrary", "ko": "민주주의에서 시민은 경찰의 자의적인 체포로부터 보호받아야 한다.", "ko_hl": "자의적인"},
           {"en": "The researchers assigned each sample an arbitrary number.", "answer": "arbitrary", "ko": "연구자들은 각 표본에 임의의 번호를 부여했다.", "ko_hl": "임의의"}
         ]
       }
@@ -126,7 +126,7 @@
           {"en": "The national assembly passed the new law last week.", "answer": "assembly", "ko": "국회는 지난주 새 법안을 통과시켰다.", "ko_hl": "국회"},
           {"en": "The school holds a general assembly every Monday morning.", "answer": "assembly", "ko": "그 학교는 매주 월요일 아침 전교 조회를 연다.", "ko_hl": "조회"},
           {"en": "Freedom of assembly is protected by the constitution.", "answer": "assembly", "ko": "집회의 자유는 헌법으로 보호된다.", "ko_hl": "집회"},
-          {"en": "The assembly voted to approve the budget.", "answer": "assembly", "ko": "의회는 표결을 통해 예산안을 승인했다.", "ko_hl": "의회"},
+          {"en": "After a long debate, the national assembly voted to approve the new budget.", "answer": "assembly", "ko": "긴 토론 끝에 국회는 표결을 통해 새 예산안을 승인했다.", "ko_hl": "국회"},
           {"en": "Delegates from fifty countries attended the assembly in Geneva.", "answer": "assembly", "ko": "50개국 대표들이 제네바에서 열린 총회에 참석했다.", "ko_hl": "총회"},
           {"en": "Hundreds of people gathered in the square for a peaceful assembly.", "answer": "assembly", "ko": "수백 명이 평화 집회를 위해 광장에 모였다.", "ko_hl": "집회"}
         ]
@@ -134,7 +134,7 @@
       {
         "key": "construction", "ko": "조립", "gloss": "the process of putting the parts of something together",
         "examples": [
-          {"en": "The furniture comes with simple assembly instructions.", "answer": "assembly", "ko": "그 가구에는 간단한 조립 설명서가 들어 있다.", "ko_hl": "조립"},
+          {"en": "The bookcase comes flat-packed with simple assembly instructions and all the screws you need.", "answer": "assembly", "ko": "그 책장은 납작하게 포장되어 있으며 간단한 조립 설명서와 필요한 나사가 모두 들어 있다.", "ko_hl": "조립"},
           {"en": "Car assembly is now largely done by robots.", "answer": "assembly", "ko": "자동차 조립은 이제 대부분 로봇이 한다.", "ko_hl": "조립"},
           {"en": "The assembly of the telescope took several months.", "answer": "assembly", "ko": "망원경을 조립하는 데 몇 달이 걸렸다.", "ko_hl": "조립하는"},
           {"en": "Workers on the assembly line repeat the same task all day.", "answer": "assembly", "ko": "조립 라인의 노동자들은 하루 종일 같은 작업을 반복한다.", "ko_hl": "조립"},
@@ -162,10 +162,10 @@
         "key": "officials", "ko": "(주로 복수) 당국", "gloss": "an official organization or government department with power to control something",
         "examples": [
           {"en": "The authorities closed the road after the accident.", "answer": "authorities", "ko": "당국은 사고 후 도로를 폐쇄했다.", "ko_hl": "당국"},
-          {"en": "Local authorities are responsible for collecting garbage.", "answer": "authorities", "ko": "지역 당국이 쓰레기 수거를 책임진다.", "ko_hl": "당국"},
+          {"en": "In most cities, local authorities are responsible for collecting garbage and recycling.", "answer": "authorities", "ko": "대부분의 도시에서는 지역 당국이 쓰레기 수거와 재활용을 책임진다.", "ko_hl": "당국"},
           {"en": "Health authorities warned the public about the virus.", "answer": "authorities", "ko": "보건 당국은 그 바이러스에 대해 대중에게 경고했다.", "ko_hl": "당국"},
           {"en": "The incident was reported to the authorities immediately.", "answer": "authorities", "ko": "그 사건은 즉시 당국에 신고되었다.", "ko_hl": "당국"},
-          {"en": "Tax authorities are investigating the company.", "answer": "authorities", "ko": "세무 당국이 그 회사를 조사하고 있다.", "ko_hl": "당국"},
+          {"en": "Tax authorities are investigating the company over several years of unpaid taxes.", "answer": "authorities", "ko": "세무 당국이 그 회사의 수년간의 체납 세금을 조사하고 있다.", "ko_hl": "당국"},
           {"en": "Authorities have not yet identified the cause of the fire.", "answer": "Authorities", "ko": "당국은 아직 화재 원인을 밝혀내지 못했다.", "ko_hl": "당국"}
         ]
       }
@@ -189,11 +189,11 @@
         "key": "large-quantity", "ko": "(in bulk) 대량(으로)", "gloss": "in large quantities, usually at a lower price",
         "examples": [
           {"en": "Rice is cheaper when you buy it in bulk.", "answer": "bulk", "ko": "쌀은 대량으로 사면 더 싸다.", "ko_hl": "대량으로"},
-          {"en": "Restaurants usually order vegetables in bulk.", "answer": "bulk", "ko": "식당들은 보통 채소를 대량으로 주문한다.", "ko_hl": "대량으로"},
+          {"en": "To keep costs down, restaurants usually order fresh vegetables in bulk.", "answer": "bulk", "ko": "비용을 줄이기 위해 식당들은 보통 신선한 채소를 대량으로 주문한다.", "ko_hl": "대량으로"},
           {"en": "The company sells office supplies in bulk to schools.", "answer": "bulk", "ko": "그 회사는 학교에 사무용품을 대량으로 판매한다.", "ko_hl": "대량으로"},
-          {"en": "Buying in bulk can reduce packaging waste.", "answer": "bulk", "ko": "대량 구매는 포장 쓰레기를 줄일 수 있다.", "ko_hl": "대량"},
+          {"en": "Buying rice and pasta in bulk can reduce the amount of packaging waste.", "answer": "bulk", "ko": "쌀과 파스타를 대량으로 구매하면 포장 쓰레기의 양을 줄일 수 있다.", "ko_hl": "대량으로"},
           {"en": "Bulk orders are shipped within five business days.", "answer": "Bulk", "ko": "대량 주문은 영업일 기준 5일 이내에 발송된다.", "ko_hl": "대량"},
-          {"en": "Grain is transported in bulk by ship.", "answer": "bulk", "ko": "곡물은 배로 대량 운송된다.", "ko_hl": "대량"}
+          {"en": "Most of the world's grain is transported in bulk by large cargo ships.", "answer": "bulk", "ko": "세계 곡물의 대부분은 대형 화물선으로 대량 운송된다.", "ko_hl": "대량"}
         ]
       }
     ]
@@ -206,7 +206,7 @@
         "examples": [
           {"en": "White light can be split into a spectrum of colors.", "answer": "spectrum", "ko": "백색광은 여러 색의 스펙트럼으로 나뉠 수 있다.", "ko_hl": "스펙트럼"},
           {"en": "Humans can see only a small part of the electromagnetic spectrum.", "answer": "spectrum", "ko": "인간은 전자기 스펙트럼의 작은 부분만 볼 수 있다.", "ko_hl": "스펙트럼"},
-          {"en": "A prism separates sunlight into its spectrum.", "answer": "spectrum", "ko": "프리즘은 햇빛을 스펙트럼으로 분리한다.", "ko_hl": "스펙트럼"},
+          {"en": "A glass prism separates white sunlight into its full spectrum of colours.", "answer": "spectrum", "ko": "유리 프리즘은 흰 햇빛을 여러 색의 스펙트럼으로 분리한다.", "ko_hl": "스펙트럼"},
           {"en": "Astronomers study the spectrum of a star to learn what it is made of.", "answer": "spectrum", "ko": "천문학자들은 별의 구성 성분을 알아내기 위해 그 별의 스펙트럼을 연구한다.", "ko_hl": "스펙트럼"},
           {"en": "Ultraviolet light lies just beyond the violet end of the visible spectrum.", "answer": "spectrum", "ko": "자외선은 가시 스펙트럼의 보라색 끝 바로 너머에 있다.", "ko_hl": "스펙트럼"},
           {"en": "Each chemical element produces a unique spectrum when heated.", "answer": "spectrum", "ko": "각 화학 원소는 가열될 때 고유한 스펙트럼을 만들어 낸다.", "ko_hl": "스펙트럼"}

@@ -28,8 +28,9 @@ void main() {
         expect(theme.textTheme.titleMedium?.fontSize, 16);
         expect(theme.textTheme.bodyMedium?.color, legacyColors.onSurface);
 
-        // Do not override every Material 3 ElevatedButton with a branded style.
-        expect(theme.elevatedButtonTheme.style, isNull);
+        // Buttons share one app-wide shape and height through the theme, not per widget.
+        expect(theme.elevatedButtonTheme.style?.minimumSize?.resolve({}), const Size(64, 56));
+        expect(theme.filledButtonTheme.style?.backgroundColor?.resolve({}), theme.colorScheme.primary);
         expect(theme.colorScheme.surfaceContainerLow, legacyColors.surfaceVariant);
         expect(theme.colorScheme.outlineVariant, legacyColors.divider);
         expect(theme.extension<AppSemanticColors>()!.success, legacyColors.success);

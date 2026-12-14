@@ -1,0 +1,836 @@
+[
+  {
+    "lemma": "gravity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "force",
+        "ko": "중력",
+        "gloss": "the force that pulls objects toward each other, especially toward the earth",
+        "examples": [
+          {
+            "en": "Without gravity, the water in a glass would simply float away.",
+            "answer": "gravity",
+            "ko": "중력이 없다면 컵 속의 물은 그냥 둥둥 떠다닐 것이다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "The moon's gravity pulls on the oceans and creates the daily tides.",
+            "answer": "gravity",
+            "ko": "달의 중력이 바다를 끌어당겨 매일의 조수를 만든다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "Astronauts must exercise daily because weak gravity in orbit weakens their bones.",
+            "answer": "gravity",
+            "ko": "궤도의 약한 중력은 뼈를 약하게 만들기 때문에 우주비행사는 매일 운동해야 한다.",
+            "ko_hl": "중력은"
+          },
+          {
+            "en": "Newton proposed that gravity acts between any two objects that have mass.",
+            "answer": "gravity",
+            "ko": "뉴턴은 질량을 가진 두 물체 사이에 중력이 작용한다고 제안했다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "A ball rolls down the ramp faster as gravity steadily accelerates it.",
+            "answer": "gravity",
+            "ko": "중력이 꾸준히 가속시키면서 공은 경사로를 점점 빨리 굴러 내려간다.",
+            "ko_hl": "중력이"
+          },
+          {
+            "en": "Engineers designed the water system to rely on gravity instead of electric pumps.",
+            "answer": "gravity",
+            "ko": "기술자들은 그 급수 시설이 전기 펌프 대신 중력을 이용하도록 설계했다.",
+            "ko_hl": "중력을"
+          }
+        ]
+      },
+      {
+        "key": "seriousness",
+        "ko": "심각성, 중대함",
+        "gloss": "the serious or worrying nature of a situation",
+        "examples": [
+          {
+            "en": "The students did not fully grasp the gravity of the water shortage until the wells dried up.",
+            "answer": "gravity",
+            "ko": "학생들은 우물이 마를 때까지 물 부족의 심각성을 제대로 깨닫지 못했다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Doctors explained the gravity of the infection to the patient's family.",
+            "answer": "gravity",
+            "ko": "의사들은 환자 가족에게 감염의 심각성을 설명했다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Given the gravity of the error, the journal withdrew the published article.",
+            "answer": "gravity",
+            "ko": "오류가 중대했기 때문에 학술지는 게재된 논문을 철회했다.",
+            "ko_hl": "중대했기"
+          },
+          {
+            "en": "The committee discussed the gravity of the cheating case before deciding on a penalty.",
+            "answer": "gravity",
+            "ko": "위원회는 처벌을 정하기 전에 부정행위 사건의 심각성을 논의했다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Historians still debate the gravity of the famine in that remote region.",
+            "answer": "gravity",
+            "ko": "역사가들은 그 외딴 지역 기근의 심각성을 여전히 논쟁한다.",
+            "ko_hl": "심각성을"
+          },
+          {
+            "en": "Her quiet tone reflected the gravity of the news she had to deliver.",
+            "answer": "gravity",
+            "ko": "그녀의 조용한 어조에는 전해야 할 소식의 중대함이 묻어 있었다.",
+            "ko_hl": "중대함이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "pole",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "rod",
+        "ko": "막대, 기둥",
+        "gloss": "a long, thin piece of wood or metal, often fixed upright",
+        "examples": [
+          {
+            "en": "Workers set a wooden pole in the ground to hold the tent upright.",
+            "answer": "pole",
+            "ko": "일꾼들은 텐트를 세우기 위해 땅에 나무 막대를 박았다.",
+            "ko_hl": "막대를"
+          },
+          {
+            "en": "The flag hung motionless from the top of the tall metal pole.",
+            "answer": "pole",
+            "ko": "깃발이 높은 금속 깃대 꼭대기에 움직임 없이 걸려 있었다.",
+            "ko_hl": "깃대"
+          },
+          {
+            "en": "Fishermen on the river still use simple bamboo poles and short lines.",
+            "answer": "poles",
+            "ko": "그 강의 어부들은 지금도 단순한 대나무 장대와 짧은 줄을 사용한다.",
+            "ko_hl": "장대"
+          },
+          {
+            "en": "Old telephone poles line the country road for several miles.",
+            "answer": "poles",
+            "ko": "오래된 전신주가 시골길을 따라 몇 마일이나 늘어서 있다.",
+            "ko_hl": "전신주가"
+          },
+          {
+            "en": "The athlete planted her pole and vaulted cleanly over the bar.",
+            "answer": "pole",
+            "ko": "그 선수는 장대를 짚고 가로대를 깔끔하게 넘었다.",
+            "ko_hl": "장대를"
+          },
+          {
+            "en": "Climbing beans need a sturdy pole to wrap their stems around.",
+            "answer": "pole",
+            "ko": "덩굴콩은 줄기를 감을 튼튼한 지지대가 필요하다.",
+            "ko_hl": "지지대가"
+          }
+        ]
+      },
+      {
+        "key": "earth-end",
+        "ko": "(지구의) 극",
+        "gloss": "either of the two points at the top and bottom of the earth's axis",
+        "examples": [
+          {
+            "en": "Explorers raced to become the first to reach the South Pole.",
+            "answer": "Pole",
+            "ko": "탐험가들은 남극에 처음 도달하기 위해 경쟁했다.",
+            "ko_hl": "남극에"
+          },
+          {
+            "en": "Sea ice near the North Pole has shrunk noticeably in recent decades.",
+            "answer": "Pole",
+            "ko": "최근 수십 년 동안 북극 근처의 해빙이 눈에 띄게 줄었다.",
+            "ko_hl": "북극"
+          },
+          {
+            "en": "Near either pole, the sun may stay above the horizon for months.",
+            "answer": "pole",
+            "ko": "어느 쪽 극 근처에서든 해가 몇 달 동안 지평선 위에 머물 수 있다.",
+            "ko_hl": "극"
+          },
+          {
+            "en": "A compass needle points toward the magnetic pole rather than the geographic one.",
+            "answer": "pole",
+            "ko": "나침반 바늘은 지리적 극이 아니라 자극을 가리킨다.",
+            "ko_hl": "자극을"
+          },
+          {
+            "en": "Researchers drilled ice cores near the pole to study ancient climates.",
+            "answer": "pole",
+            "ko": "연구자들은 고대 기후를 연구하기 위해 극지방 근처에서 빙하 코어를 채취했다.",
+            "ko_hl": "극지방"
+          },
+          {
+            "en": "Migrating birds fly from one pole region toward the other each year.",
+            "answer": "pole",
+            "ko": "철새들은 매년 한쪽 극 지역에서 다른 쪽으로 날아간다.",
+            "ko_hl": "극"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "puzzle",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "mystery",
+        "ko": "수수께끼, 난제",
+        "gloss": "something that is hard to understand or explain",
+        "examples": [
+          {
+            "en": "Why some birds migrate at night remains a puzzle for biologists.",
+            "answer": "puzzle",
+            "ko": "어떤 새들이 밤에 이동하는 이유는 생물학자들에게 여전히 수수께끼이다.",
+            "ko_hl": "수수께끼이다"
+          },
+          {
+            "en": "The sudden collapse of the ancient city is still a historical puzzle.",
+            "answer": "puzzle",
+            "ko": "그 고대 도시의 갑작스러운 몰락은 여전히 역사적 수수께끼이다.",
+            "ko_hl": "수수께끼이다"
+          },
+          {
+            "en": "Economists face a puzzle: wages stayed flat while productivity rose.",
+            "answer": "puzzle",
+            "ko": "경제학자들은 생산성이 올랐는데도 임금이 정체된 난제에 직면해 있다.",
+            "ko_hl": "난제에"
+          },
+          {
+            "en": "The origin of the strange radio signal was a puzzle to the astronomers.",
+            "answer": "puzzle",
+            "ko": "그 이상한 전파 신호의 기원은 천문학자들에게 수수께끼였다.",
+            "ko_hl": "수수께끼였다"
+          },
+          {
+            "en": "Solving the puzzle of how bees navigate took decades of careful experiments.",
+            "answer": "puzzle",
+            "ko": "벌이 길을 찾는 방법이라는 난제를 푸는 데 수십 년의 세심한 실험이 필요했다.",
+            "ko_hl": "난제를"
+          },
+          {
+            "en": "Her silence after the meeting was a puzzle to all of her coworkers.",
+            "answer": "puzzle",
+            "ko": "회의 후 그녀의 침묵은 동료 모두에게 수수께끼였다.",
+            "ko_hl": "수수께끼였다"
+          }
+        ]
+      },
+      {
+        "key": "game",
+        "ko": "퍼즐",
+        "gloss": "a game or toy designed to test skill or cleverness",
+        "examples": [
+          {
+            "en": "My grandfather finishes the newspaper crossword puzzle every morning.",
+            "answer": "puzzle",
+            "ko": "할아버지는 매일 아침 신문의 십자말풀이 퍼즐을 다 푼다.",
+            "ko_hl": "퍼즐을"
+          },
+          {
+            "en": "The children spent the rainy afternoon assembling a thousand-piece puzzle.",
+            "answer": "puzzle",
+            "ko": "아이들은 비 오는 오후를 천 조각짜리 퍼즐을 맞추며 보냈다.",
+            "ko_hl": "퍼즐을"
+          },
+          {
+            "en": "Logic puzzles are often used to train reasoning skills in math classes.",
+            "answer": "puzzles",
+            "ko": "논리 퍼즐은 수학 수업에서 추론 능력을 훈련하는 데 자주 쓰인다.",
+            "ko_hl": "퍼즐은"
+          },
+          {
+            "en": "The museum shop sells wooden puzzles shaped like famous buildings.",
+            "answer": "puzzles",
+            "ko": "박물관 기념품점은 유명한 건물 모양의 나무 퍼즐을 판다.",
+            "ko_hl": "퍼즐을"
+          },
+          {
+            "en": "Researchers gave the monkeys a puzzle box with food hidden inside.",
+            "answer": "puzzle",
+            "ko": "연구자들은 원숭이들에게 안에 먹이가 숨겨진 퍼즐 상자를 주었다.",
+            "ko_hl": "퍼즐"
+          },
+          {
+            "en": "Some studies suggest that doing puzzles may help older adults stay mentally active.",
+            "answer": "puzzles",
+            "ko": "일부 연구는 퍼즐을 푸는 것이 노인의 정신 활동 유지에 도움이 될 수 있다고 시사한다.",
+            "ko_hl": "퍼즐을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "respiratory",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "breathing",
+        "ko": "호흡의, 호흡기의",
+        "gloss": "relating to breathing or the organs used for breathing",
+        "examples": [
+          {
+            "en": "Smoke from the fires caused respiratory problems for many residents.",
+            "answer": "respiratory",
+            "ko": "산불 연기는 많은 주민에게 호흡기 질환을 일으켰다.",
+            "ko_hl": "호흡기"
+          },
+          {
+            "en": "The common cold is a mild infection of the upper respiratory tract.",
+            "answer": "respiratory",
+            "ko": "감기는 상기도, 즉 위쪽 호흡기관의 가벼운 감염이다.",
+            "ko_hl": "호흡기관의"
+          },
+          {
+            "en": "Fish have gills instead of lungs as their main respiratory organs.",
+            "answer": "respiratory",
+            "ko": "물고기는 주요 호흡 기관으로 폐 대신 아가미를 가지고 있다.",
+            "ko_hl": "호흡"
+          },
+          {
+            "en": "Athletes trained at high altitude to strengthen their respiratory capacity.",
+            "answer": "respiratory",
+            "ko": "선수들은 호흡 능력을 키우기 위해 고지대에서 훈련했다.",
+            "ko_hl": "호흡"
+          },
+          {
+            "en": "The nurse measured the infant's respiratory rate while it slept.",
+            "answer": "respiratory",
+            "ko": "간호사는 아기가 자는 동안 호흡수를 쟀다.",
+            "ko_hl": "호흡수를"
+          },
+          {
+            "en": "Dust in old textile factories often led to serious respiratory illness among workers.",
+            "answer": "respiratory",
+            "ko": "옛 직물 공장의 먼지는 노동자들 사이에 심각한 호흡기 질환을 자주 일으켰다.",
+            "ko_hl": "호흡기"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "elimination",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "removal",
+        "ko": "제거, 철폐",
+        "gloss": "the act of removing or getting rid of something",
+        "examples": [
+          {
+            "en": "The elimination of trade barriers lowered prices for many imported goods.",
+            "answer": "elimination",
+            "ko": "무역 장벽의 철폐로 많은 수입품의 가격이 내려갔다.",
+            "ko_hl": "철폐로"
+          },
+          {
+            "en": "Vaccination campaigns led to the complete elimination of smallpox.",
+            "answer": "elimination",
+            "ko": "예방 접종 운동은 천연두의 완전한 박멸로 이어졌다.",
+            "ko_hl": "박멸로"
+          },
+          {
+            "en": "The kidneys are responsible for the elimination of waste from the blood.",
+            "answer": "elimination",
+            "ko": "신장은 혈액에서 노폐물을 제거하는 일을 맡는다.",
+            "ko_hl": "제거하는"
+          },
+          {
+            "en": "Careful editing led to the elimination of every unnecessary sentence in the essay.",
+            "answer": "elimination",
+            "ko": "꼼꼼한 퇴고로 에세이의 불필요한 문장이 모두 제거되었다.",
+            "ko_hl": "제거되었다"
+          },
+          {
+            "en": "Detectives reached their conclusion through a process of elimination.",
+            "answer": "elimination",
+            "ko": "형사들은 소거법을 통해 결론에 도달했다.",
+            "ko_hl": "소거법을"
+          },
+          {
+            "en": "The elimination of a top predator can disrupt an entire food web.",
+            "answer": "elimination",
+            "ko": "최상위 포식자가 사라지면 먹이 그물 전체가 흔들릴 수 있다.",
+            "ko_hl": "사라지면"
+          }
+        ]
+      },
+      {
+        "key": "contest-loss",
+        "ko": "탈락",
+        "gloss": "the act of being knocked out of a competition",
+        "examples": [
+          {
+            "en": "The team's early elimination from the tournament disappointed its fans.",
+            "answer": "elimination",
+            "ko": "토너먼트에서의 이른 탈락은 팬들을 실망시켰다.",
+            "ko_hl": "탈락은"
+          },
+          {
+            "en": "Each round of the spelling contest ends with the elimination of several students.",
+            "answer": "elimination",
+            "ko": "철자 대회의 각 라운드는 학생 몇 명의 탈락으로 끝난다.",
+            "ko_hl": "탈락으로"
+          },
+          {
+            "en": "Contestants facing elimination performed their most daring routines.",
+            "answer": "elimination",
+            "ko": "탈락 위기에 놓인 참가자들은 가장 과감한 연기를 펼쳤다.",
+            "ko_hl": "탈락"
+          },
+          {
+            "en": "The chess club uses a single-elimination format for its spring championship.",
+            "answer": "elimination",
+            "ko": "체스 동아리는 봄 선수권 대회에 단판 탈락 방식을 사용한다.",
+            "ko_hl": "탈락"
+          },
+          {
+            "en": "After her elimination in the semifinal, she stayed to cheer for her teammates.",
+            "answer": "elimination",
+            "ko": "준결승에서 탈락한 뒤 그녀는 남아서 팀 동료들을 응원했다.",
+            "ko_hl": "탈락한"
+          },
+          {
+            "en": "The judges announced the elimination of two bands after the first night.",
+            "answer": "elimination",
+            "ko": "심사위원들은 첫날 밤이 끝난 뒤 두 밴드의 탈락을 발표했다.",
+            "ko_hl": "탈락을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "exit",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "way-out",
+        "ko": "출구",
+        "gloss": "a door or passage through which you leave a place",
+        "examples": [
+          {
+            "en": "Please keep the emergency exit clear at all times.",
+            "answer": "exit",
+            "ko": "비상구는 항상 막히지 않게 해 주십시오.",
+            "ko_hl": "비상구는"
+          },
+          {
+            "en": "The nearest exit is located at the back of the lecture hall.",
+            "answer": "exit",
+            "ko": "가장 가까운 출구는 강의실 뒤쪽에 있다.",
+            "ko_hl": "출구는"
+          },
+          {
+            "en": "We missed our highway exit and had to drive another ten miles.",
+            "answer": "exit",
+            "ko": "우리는 고속도로 출구를 놓쳐서 10마일을 더 운전해야 했다.",
+            "ko_hl": "출구를"
+          },
+          {
+            "en": "Ants marked the nest exit with chemical trails for returning workers.",
+            "answer": "exit",
+            "ko": "개미들은 돌아오는 일개미를 위해 화학 물질 흔적으로 둥지 출구를 표시했다.",
+            "ko_hl": "출구를"
+          },
+          {
+            "en": "The cave has only one narrow exit, which floods during heavy rain.",
+            "answer": "exit",
+            "ko": "그 동굴에는 좁은 출구가 하나뿐인데, 폭우 때면 물에 잠긴다.",
+            "ko_hl": "출구가"
+          },
+          {
+            "en": "Signs above each exit glow green so they are visible in smoke.",
+            "answer": "exit",
+            "ko": "각 출구 위의 표지판은 연기 속에서도 보이도록 초록색으로 빛난다.",
+            "ko_hl": "출구"
+          }
+        ]
+      },
+      {
+        "key": "departure",
+        "ko": "퇴장, 떠남, 탈퇴",
+        "gloss": "the act of leaving a place, situation, or organization",
+        "examples": [
+          {
+            "en": "The actor made a dramatic exit at the end of the second act.",
+            "answer": "exit",
+            "ko": "그 배우는 2막 끝에 극적으로 퇴장했다.",
+            "ko_hl": "퇴장했다"
+          },
+          {
+            "en": "The sudden exit of several investors left the startup short of money.",
+            "answer": "exit",
+            "ko": "몇몇 투자자가 갑자기 빠져나가자 그 신생 기업은 자금이 부족해졌다.",
+            "ko_hl": "빠져나가자"
+          },
+          {
+            "en": "Exit interviews help companies understand why employees choose to leave.",
+            "answer": "Exit",
+            "ko": "퇴사 면담은 회사가 직원들이 떠나는 이유를 이해하는 데 도움이 된다.",
+            "ko_hl": "퇴사"
+          },
+          {
+            "en": "The country's exit from the trade agreement took several years to complete.",
+            "answer": "exit",
+            "ko": "그 나라가 무역 협정에서 탈퇴하는 데는 몇 년이 걸렸다.",
+            "ko_hl": "탈퇴하는"
+          },
+          {
+            "en": "Her quiet exit from the party went unnoticed by most of the guests.",
+            "answer": "exit",
+            "ko": "그녀가 파티에서 조용히 빠져나간 것을 대부분의 손님은 눈치채지 못했다.",
+            "ko_hl": "빠져나간"
+          },
+          {
+            "en": "The firm's exit from the market opened opportunities for smaller competitors.",
+            "answer": "exit",
+            "ko": "그 회사의 시장 철수는 더 작은 경쟁사들에게 기회를 열어 주었다.",
+            "ko_hl": "철수는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "corruption",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "dishonesty",
+        "ko": "부패, 비리",
+        "gloss": "dishonest or illegal behavior by people in positions of power",
+        "examples": [
+          {
+            "en": "Investigators uncovered corruption in the city's building permit office.",
+            "answer": "corruption",
+            "ko": "조사관들은 시의 건축 허가 부서에서 비리를 적발했다.",
+            "ko_hl": "비리를"
+          },
+          {
+            "en": "Historians argue that widespread corruption weakened the late empire.",
+            "answer": "corruption",
+            "ko": "역사가들은 만연한 부패가 제국 말기를 약화시켰다고 주장한다.",
+            "ko_hl": "부패가"
+          },
+          {
+            "en": "Low wages for officials can make corruption more tempting.",
+            "answer": "corruption",
+            "ko": "공무원의 낮은 임금은 부패의 유혹을 더 키울 수 있다.",
+            "ko_hl": "부패의"
+          },
+          {
+            "en": "Independent auditors help reduce corruption in large public projects.",
+            "answer": "corruption",
+            "ko": "독립 감사인은 대규모 공공사업의 부패를 줄이는 데 도움을 준다.",
+            "ko_hl": "부패를"
+          },
+          {
+            "en": "The novel follows a young clerk who discovers corruption at the bank where he works.",
+            "answer": "corruption",
+            "ko": "그 소설은 자신이 일하는 은행에서 비리를 발견한 젊은 직원을 따라간다.",
+            "ko_hl": "비리를"
+          },
+          {
+            "en": "Economists study how corruption discourages foreign investment in poorer regions.",
+            "answer": "corruption",
+            "ko": "경제학자들은 부패가 가난한 지역의 외국인 투자를 어떻게 위축시키는지 연구한다.",
+            "ko_hl": "부패가"
+          }
+        ]
+      },
+      {
+        "key": "damage",
+        "ko": "(데이터 등의) 손상, 변형",
+        "gloss": "damage to data or text that causes errors or changes",
+        "examples": [
+          {
+            "en": "A power failure during saving caused corruption of the database file.",
+            "answer": "corruption",
+            "ko": "저장 중 정전으로 데이터베이스 파일이 손상되었다.",
+            "ko_hl": "손상되었다"
+          },
+          {
+            "en": "The software checks each download for data corruption before installing it.",
+            "answer": "corruption",
+            "ko": "그 소프트웨어는 설치 전에 다운로드 파일마다 데이터 손상 여부를 검사한다.",
+            "ko_hl": "손상"
+          },
+          {
+            "en": "Scholars noticed corruption in the ancient manuscript where copyists had made errors.",
+            "answer": "corruption",
+            "ko": "학자들은 필경사들이 실수한 부분에서 고대 필사본의 변형을 발견했다.",
+            "ko_hl": "변형을"
+          },
+          {
+            "en": "Regular backups protect research data against accidental corruption.",
+            "answer": "corruption",
+            "ko": "정기적인 백업은 연구 데이터를 우발적인 손상으로부터 보호한다.",
+            "ko_hl": "손상으로부터"
+          },
+          {
+            "en": "Corruption of the video file made the last few minutes impossible to play.",
+            "answer": "Corruption",
+            "ko": "동영상 파일이 손상되어 마지막 몇 분을 재생할 수 없었다.",
+            "ko_hl": "손상되어"
+          },
+          {
+            "en": "Some place names changed over centuries through gradual corruption of the original words.",
+            "answer": "corruption",
+            "ko": "어떤 지명은 수 세기에 걸쳐 원래 단어가 점차 변형되면서 바뀌었다.",
+            "ko_hl": "변형되면서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "circulate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "flow",
+        "ko": "순환하다, 돌다",
+        "gloss": "to move continuously around a system or area",
+        "examples": [
+          {
+            "en": "Blood circulates through the body roughly once every minute.",
+            "answer": "circulates",
+            "ko": "혈액은 대략 1분에 한 번씩 온몸을 순환한다.",
+            "ko_hl": "순환한다"
+          },
+          {
+            "en": "Ceiling fans help warm air circulate more evenly in winter.",
+            "answer": "circulate",
+            "ko": "천장 선풍기는 겨울에 따뜻한 공기가 더 고르게 돌도록 돕는다.",
+            "ko_hl": "돌도록"
+          },
+          {
+            "en": "Ocean currents circulate heat from the tropics toward the poles.",
+            "answer": "circulate",
+            "ko": "해류는 열을 열대 지방에서 극지방 쪽으로 순환시킨다.",
+            "ko_hl": "순환시킨다"
+          },
+          {
+            "en": "Open the windows so that fresh air can circulate through the room.",
+            "answer": "circulate",
+            "ko": "신선한 공기가 방 안을 돌 수 있도록 창문을 열어라.",
+            "ko_hl": "돌 수"
+          },
+          {
+            "en": "Coolant circulating through the engine keeps it from overheating.",
+            "answer": "circulating",
+            "ko": "엔진 속을 순환하는 냉각수가 엔진의 과열을 막는다.",
+            "ko_hl": "순환하는"
+          },
+          {
+            "en": "Coins circulated widely along the trade routes of the ancient world.",
+            "answer": "circulated",
+            "ko": "동전은 고대 세계의 교역로를 따라 널리 유통되었다.",
+            "ko_hl": "유통되었다"
+          }
+        ]
+      },
+      {
+        "key": "spread",
+        "ko": "(소문·정보 등이) 퍼지다, 돌리다",
+        "gloss": "to spread or pass information among people",
+        "examples": [
+          {
+            "en": "Rumors about the exam began to circulate on campus a week early.",
+            "answer": "circulate",
+            "ko": "시험에 관한 소문이 일주일 전부터 캠퍼스에 퍼지기 시작했다.",
+            "ko_hl": "퍼지기"
+          },
+          {
+            "en": "The professor circulated a draft of the syllabus for comments.",
+            "answer": "circulated",
+            "ko": "교수는 의견을 받으려고 강의 계획서 초안을 돌렸다.",
+            "ko_hl": "돌렸다"
+          },
+          {
+            "en": "Pamphlets circulated quickly once printing presses became common.",
+            "answer": "circulated",
+            "ko": "인쇄기가 흔해지자 소책자가 빠르게 퍼졌다.",
+            "ko_hl": "퍼졌다"
+          },
+          {
+            "en": "A false story about the bridge circulated online for several days.",
+            "answer": "circulated",
+            "ko": "그 다리에 관한 거짓 이야기가 며칠 동안 인터넷에 돌았다.",
+            "ko_hl": "돌았다"
+          },
+          {
+            "en": "The committee will circulate the meeting minutes to all members by Friday.",
+            "answer": "circulate",
+            "ko": "위원회는 금요일까지 회의록을 모든 위원에게 배포할 것이다.",
+            "ko_hl": "배포할"
+          },
+          {
+            "en": "Scientists often circulate early versions of papers among colleagues before publication.",
+            "answer": "circulate",
+            "ko": "과학자들은 출판 전에 논문 초기본을 동료들에게 회람시키는 경우가 많다.",
+            "ko_hl": "회람시키는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "obscure",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "little-known",
+        "ko": "잘 알려지지 않은, 무명의",
+        "gloss": "not well known or not famous",
+        "examples": [
+          {
+            "en": "The poem was written by an obscure monk in the twelfth century.",
+            "answer": "obscure",
+            "ko": "그 시는 12세기의 이름 없는 한 수도사가 썼다.",
+            "ko_hl": "이름 없는"
+          },
+          {
+            "en": "She found the quotation in an obscure journal from the 1920s.",
+            "answer": "obscure",
+            "ko": "그녀는 그 인용문을 1920년대의 잘 알려지지 않은 학술지에서 찾았다.",
+            "ko_hl": "잘 알려지지 않은"
+          },
+          {
+            "en": "The festival celebrates obscure regional dishes that few tourists have tried.",
+            "answer": "obscure",
+            "ko": "그 축제는 관광객이 거의 먹어 보지 못한 생소한 지역 음식을 기린다.",
+            "ko_hl": "생소한"
+          },
+          {
+            "en": "Many great painters died obscure and poor before their work was appreciated.",
+            "answer": "obscure",
+            "ko": "많은 위대한 화가들은 작품이 인정받기 전에 무명으로 가난하게 죽었다.",
+            "ko_hl": "무명으로"
+          },
+          {
+            "en": "The study focused on an obscure species of beetle found on one island.",
+            "answer": "obscure",
+            "ko": "그 연구는 한 섬에서만 발견되는 잘 알려지지 않은 딱정벌레 종에 초점을 맞췄다.",
+            "ko_hl": "잘 알려지지 않은"
+          },
+          {
+            "en": "The band rose from obscure origins to fill large concert halls.",
+            "answer": "obscure",
+            "ko": "그 밴드는 무명 시절을 거쳐 대형 공연장을 가득 채우게 되었다.",
+            "ko_hl": "무명"
+          }
+        ]
+      },
+      {
+        "key": "unclear",
+        "ko": "불분명한, 이해하기 어려운",
+        "gloss": "difficult to understand or not clearly known",
+        "examples": [
+          {
+            "en": "The origins of the custom remain obscure despite years of research.",
+            "answer": "obscure",
+            "ko": "수년간의 연구에도 그 관습의 기원은 여전히 불분명하다.",
+            "ko_hl": "불분명하다"
+          },
+          {
+            "en": "The reasons for the bird's sudden decline are still obscure.",
+            "answer": "obscure",
+            "ko": "그 새가 갑자기 줄어든 이유는 아직 분명하지 않다.",
+            "ko_hl": "분명하지 않다"
+          },
+          {
+            "en": "The contract was written in obscure language that confused most readers.",
+            "answer": "obscure",
+            "ko": "그 계약서는 대부분의 독자를 혼란스럽게 하는 난해한 말로 쓰여 있었다.",
+            "ko_hl": "난해한"
+          },
+          {
+            "en": "For obscure reasons, the experiment worked only on cold mornings.",
+            "answer": "obscure",
+            "ko": "알 수 없는 이유로 그 실험은 추운 아침에만 성공했다.",
+            "ko_hl": "알 수 없는"
+          },
+          {
+            "en": "Philosophers have long criticized the author's obscure writing style.",
+            "answer": "obscure",
+            "ko": "철학자들은 오랫동안 그 저자의 난해한 문체를 비판해 왔다.",
+            "ko_hl": "난해한"
+          },
+          {
+            "en": "How the ancient tool was actually used is still somewhat obscure to archaeologists.",
+            "answer": "obscure",
+            "ko": "그 고대 도구가 실제로 어떻게 쓰였는지는 고고학자들에게 아직 다소 불분명하다.",
+            "ko_hl": "불분명하다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "contradict",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "oppose",
+        "ko": "반박하다, 모순되다",
+        "gloss": "to say or show that something is the opposite of what is true or stated",
+        "examples": [
+          {
+            "en": "The new fossil evidence contradicts the earlier theory about bird evolution.",
+            "answer": "contradicts",
+            "ko": "새로운 화석 증거는 조류 진화에 관한 이전 이론과 모순된다.",
+            "ko_hl": "모순된다"
+          },
+          {
+            "en": "The witness's second statement contradicted her first one.",
+            "answer": "contradicted",
+            "ko": "그 증인의 두 번째 진술은 첫 번째 진술과 모순되었다.",
+            "ko_hl": "모순되었다"
+          },
+          {
+            "en": "It is risky to contradict a professor in front of the whole class.",
+            "answer": "contradict",
+            "ko": "반 전체 앞에서 교수의 말을 반박하는 것은 위험하다.",
+            "ko_hl": "반박하는"
+          },
+          {
+            "en": "The survey results seem to contradict what most people assume about sleep.",
+            "answer": "contradict",
+            "ko": "그 설문 결과는 수면에 대해 대부분의 사람이 생각하는 바와 반대되는 것 같다.",
+            "ko_hl": "반대되는"
+          },
+          {
+            "en": "His actions often contradicted the values he claimed to hold.",
+            "answer": "contradicted",
+            "ko": "그의 행동은 그가 지녔다고 주장한 가치와 자주 어긋났다.",
+            "ko_hl": "어긋났다"
+          },
+          {
+            "en": "No one dared to contradict the old sailor when he described the storm.",
+            "answer": "contradict",
+            "ko": "그 늙은 선원이 폭풍을 묘사할 때 감히 그의 말에 반박하는 사람은 없었다.",
+            "ko_hl": "반박하는"
+          }
+        ]
+      }
+    ]
+  }
+]

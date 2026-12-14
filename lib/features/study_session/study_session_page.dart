@@ -44,12 +44,24 @@ class StudySessionPage extends ConsumerWidget {
             tooltip: context.locale.studyExitConfirm,
             onPressed: () => context.router.maybePop(),
           ),
-          title: data == null || inSummary ? null : Text(context.locale.studyProgress(data.position, data.total)),
-          bottom: data == null || inSummary
+          titleSpacing: 0,
+          title: data == null || inSummary
               ? null
-              : PreferredSize(
-                  preferredSize: const Size.fromHeight(4),
-                  child: LinearProgressIndicator(value: data.total == 0 ? 0 : (data.position - 1) / data.total),
+              : Row(
+                  children: [
+                    Expanded(
+                      child: LinearProgressIndicator(value: data.total == 0 ? 0 : (data.position - 1) / data.total),
+                    ),
+                    const SizedBox(width: 12),
+                    Text(
+                      context.locale.studyProgress(data.position, data.total),
+                      style: Theme.of(context).textTheme.labelLarge?.copyWith(
+                        color: Theme.of(context).colorScheme.onSurfaceVariant,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(width: 20),
+                  ],
                 ),
         ),
         body: SafeArea(

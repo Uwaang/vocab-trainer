@@ -1,0 +1,2734 @@
+[
+  {
+    "lemma": "aggregate",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "total",
+        "ko": "총계, 총합, 집합체",
+        "gloss": "a whole formed by adding together many separate parts or amounts",
+        "examples": [
+          {
+            "en": "The final grade is an aggregate of scores from quizzes, essays, and the exam.",
+            "answer": "aggregate",
+            "ko": "최종 성적은 퀴즈, 에세이, 시험 점수를 합한 총합이다.",
+            "ko_hl": "총합"
+          },
+          {
+            "en": "In aggregate, small household savings can finance large national projects.",
+            "answer": "aggregate",
+            "ko": "가계의 작은 저축도 모두 합치면 대규모 국가 사업의 재원이 될 수 있다.",
+            "ko_hl": "모두 합치면"
+          },
+          {
+            "en": "A coral reef is an aggregate of countless tiny animals and their skeletons.",
+            "answer": "aggregate",
+            "ko": "산호초는 수많은 작은 동물과 그 골격이 모인 집합체이다.",
+            "ko_hl": "집합체"
+          },
+          {
+            "en": "Economists measure the aggregate of all goods and services a country produces each year.",
+            "answer": "aggregate",
+            "ko": "경제학자들은 한 나라가 매년 생산하는 모든 재화와 서비스의 총계를 측정한다.",
+            "ko_hl": "총계"
+          },
+          {
+            "en": "The survey reports only aggregates, so no individual student can be identified.",
+            "answer": "aggregates",
+            "ko": "그 설문 조사는 합계만 보고하므로 어떤 학생 개인도 식별될 수 없다.",
+            "ko_hl": "합계"
+          },
+          {
+            "en": "Taken as an aggregate, the eight short films form a portrait of one city.",
+            "answer": "aggregate",
+            "ko": "여덟 편의 단편 영화를 하나로 묶어 보면 한 도시의 초상이 된다.",
+            "ko_hl": "하나로 묶어"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "equality",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "equal-rights",
+        "ko": "평등",
+        "gloss": "the state in which people have the same rights, status, and opportunities",
+        "examples": [
+          {
+            "en": "The nineteenth-century movement for women's equality began with demands for the right to vote.",
+            "answer": "equality",
+            "ko": "19세기 여성 평등 운동은 투표권 요구에서 시작되었다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "Many historians see the abolition of slavery as a major step toward equality.",
+            "answer": "equality",
+            "ko": "많은 역사가는 노예제 폐지를 평등을 향한 중요한 한 걸음으로 본다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "The university promotes equality by offering scholarships to students from low-income families.",
+            "answer": "equality",
+            "ko": "그 대학은 저소득층 학생에게 장학금을 지급해 평등을 증진한다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "Sociologists study how education can reduce or reinforce gaps in social equality.",
+            "answer": "equality",
+            "ko": "사회학자들은 교육이 사회적 평등의 격차를 줄이는지 아니면 강화하는지 연구한다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "The constitution guarantees equality before the law regardless of religion or birthplace.",
+            "answer": "equality",
+            "ko": "헌법은 종교나 출생지와 관계없이 법 앞의 평등을 보장한다.",
+            "ko_hl": "평등"
+          },
+          {
+            "en": "In that small village, equality of opportunity was more an ideal than a reality.",
+            "answer": "equality",
+            "ko": "그 작은 마을에서 기회의 평등은 현실이라기보다 이상에 가까웠다.",
+            "ko_hl": "평등"
+          }
+        ]
+      },
+      {
+        "key": "same-value",
+        "ko": "(수량·값이) 같음, 등식",
+        "gloss": "the condition of two quantities or values being the same",
+        "examples": [
+          {
+            "en": "The equality of the two angles proves that the triangle is isosceles.",
+            "answer": "equality",
+            "ko": "두 각이 같다는 것은 그 삼각형이 이등변삼각형임을 증명한다.",
+            "ko_hl": "같다는"
+          },
+          {
+            "en": "In the equation, the equality holds only when x is zero.",
+            "answer": "equality",
+            "ko": "그 방정식에서 등식은 x가 0일 때만 성립한다.",
+            "ko_hl": "등식"
+          },
+          {
+            "en": "The scale reached equality when both pans held exactly the same weight.",
+            "answer": "equality",
+            "ko": "양쪽 접시에 정확히 똑같은 무게를 올리자 저울 양쪽이 같아졌다.",
+            "ko_hl": "같아졌다"
+          },
+          {
+            "en": "Chemists check the equality of atoms on both sides of a balanced reaction.",
+            "answer": "equality",
+            "ko": "화학자들은 균형 잡힌 반응식 양변의 원자 수가 같은지 확인한다.",
+            "ko_hl": "같은지"
+          },
+          {
+            "en": "A statistical test can show whether the equality of two group means is plausible.",
+            "answer": "equality",
+            "ko": "통계 검정은 두 집단의 평균이 같다고 볼 수 있는지를 보여 줄 수 있다.",
+            "ko_hl": "같다고"
+          },
+          {
+            "en": "Students must prove the equality of the two expressions using only basic algebra.",
+            "answer": "equality",
+            "ko": "학생들은 기초 대수만으로 두 식이 같음을 증명해야 한다.",
+            "ko_hl": "같음"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "corpus",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "text-collection",
+        "ko": "말뭉치, 코퍼스",
+        "gloss": "a large collection of written or spoken texts used for language research",
+        "examples": [
+          {
+            "en": "Linguists searched a corpus of ten million words to see how often the phrase appears.",
+            "answer": "corpus",
+            "ko": "언어학자들은 그 구문이 얼마나 자주 나오는지 보려고 천만 단어 규모의 말뭉치를 검색했다.",
+            "ko_hl": "말뭉치"
+          },
+          {
+            "en": "The dictionary's example sentences were checked against a corpus of modern newspapers.",
+            "answer": "corpus",
+            "ko": "그 사전의 예문은 현대 신문 코퍼스와 대조하여 검토되었다.",
+            "ko_hl": "코퍼스"
+          },
+          {
+            "en": "A spoken corpus captures hesitations and repetitions that written texts usually leave out.",
+            "answer": "corpus",
+            "ko": "구어 말뭉치는 글에서는 보통 빠지는 머뭇거림과 반복까지 담아낸다.",
+            "ko_hl": "말뭉치"
+          },
+          {
+            "en": "Our class built a small corpus of student essays to study common grammar errors.",
+            "answer": "corpus",
+            "ko": "우리 반은 흔한 문법 오류를 연구하려고 학생 에세이로 작은 말뭉치를 만들었다.",
+            "ko_hl": "말뭉치"
+          },
+          {
+            "en": "Translation software learns patterns from corpora containing the same texts in two languages.",
+            "answer": "corpora",
+            "ko": "번역 소프트웨어는 같은 글을 두 언어로 담은 말뭉치들에서 패턴을 학습한다.",
+            "ko_hl": "말뭉치들"
+          },
+          {
+            "en": "The researchers compared word frequencies in a corpus of academic lectures and novels.",
+            "answer": "corpus",
+            "ko": "연구진은 학술 강의와 소설로 이루어진 말뭉치에서 단어 빈도를 비교했다.",
+            "ko_hl": "말뭉치"
+          }
+        ]
+      },
+      {
+        "key": "body-of-work",
+        "ko": "(한 작가·분야의) 작품 전체, 전집",
+        "gloss": "the complete body of writings or works by an author or in a field",
+        "examples": [
+          {
+            "en": "Scholars have studied the entire corpus of the poet's letters for clues about her life.",
+            "answer": "corpus",
+            "ko": "학자들은 그 시인의 삶에 관한 단서를 찾으려고 그녀의 편지 전체를 연구해 왔다.",
+            "ko_hl": "전체"
+          },
+          {
+            "en": "Only a small part of the ancient playwright's corpus survived the fall of Rome.",
+            "answer": "corpus",
+            "ko": "그 고대 극작가의 작품 가운데 로마 몰락 이후까지 남은 것은 일부에 불과하다.",
+            "ko_hl": "작품"
+          },
+          {
+            "en": "The composer's corpus includes symphonies, operas, and dozens of short songs.",
+            "answer": "corpus",
+            "ko": "그 작곡가의 작품 세계는 교향곡, 오페라, 수십 곡의 짧은 가곡을 아우른다.",
+            "ko_hl": "작품 세계"
+          },
+          {
+            "en": "A growing corpus of research links sleep quality to academic performance.",
+            "answer": "corpus",
+            "ko": "수면의 질과 학업 성취를 연결하는 연구 문헌이 점점 늘어나고 있다.",
+            "ko_hl": "문헌"
+          },
+          {
+            "en": "Medieval law was preserved in a large corpus of handwritten legal texts.",
+            "answer": "corpus",
+            "ko": "중세의 법은 손으로 쓴 방대한 법률 문헌 총서로 보존되었다.",
+            "ko_hl": "총서"
+          },
+          {
+            "en": "The museum digitized the painter's whole corpus so students could view it online.",
+            "answer": "corpus",
+            "ko": "박물관은 학생들이 온라인으로 볼 수 있도록 그 화가의 전 작품을 디지털화했다.",
+            "ko_hl": "전 작품"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "organ",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "body-part",
+        "ko": "(신체의) 기관, 장기",
+        "gloss": "a part of a body, such as the heart or liver, that has a particular function",
+        "examples": [
+          {
+            "en": "The liver is the largest internal organ in the human body.",
+            "answer": "organ",
+            "ko": "간은 인체에서 가장 큰 내부 장기이다.",
+            "ko_hl": "장기"
+          },
+          {
+            "en": "Fish breathe through gills, organs that pull oxygen from water.",
+            "answer": "organs",
+            "ko": "물고기는 물에서 산소를 뽑아내는 기관인 아가미로 호흡한다.",
+            "ko_hl": "기관"
+          },
+          {
+            "en": "A single donor can save several lives by giving more than one organ.",
+            "answer": "organ",
+            "ko": "한 명의 기증자가 장기를 여러 개 기증하면 여러 생명을 살릴 수 있다.",
+            "ko_hl": "장기"
+          },
+          {
+            "en": "In plants, flowers serve as the reproductive organs that produce seeds.",
+            "answer": "organs",
+            "ko": "식물에서 꽃은 씨앗을 만드는 생식 기관 역할을 한다.",
+            "ko_hl": "기관"
+          },
+          {
+            "en": "Smoking damages nearly every organ, not only the lungs.",
+            "answer": "organ",
+            "ko": "흡연은 폐뿐 아니라 거의 모든 장기를 손상시킨다.",
+            "ko_hl": "장기"
+          },
+          {
+            "en": "Some sharks have a special sense organ that detects weak electric fields.",
+            "answer": "organ",
+            "ko": "어떤 상어는 약한 전기장을 감지하는 특수 감각 기관을 가지고 있다.",
+            "ko_hl": "기관"
+          }
+        ]
+      },
+      {
+        "key": "instrument",
+        "ko": "오르간, 파이프 오르간",
+        "gloss": "a large keyboard instrument that produces sound by pushing air through pipes",
+        "examples": [
+          {
+            "en": "The cathedral's organ has more than five thousand pipes.",
+            "answer": "organ",
+            "ko": "그 대성당의 오르간에는 파이프가 5천 개가 넘는다.",
+            "ko_hl": "오르간"
+          },
+          {
+            "en": "Bach wrote many of his greatest works for the organ.",
+            "answer": "organ",
+            "ko": "바흐는 그의 가장 위대한 작품 중 다수를 오르간을 위해 썼다.",
+            "ko_hl": "오르간"
+          },
+          {
+            "en": "A music student practices the organ in the campus chapel every evening.",
+            "answer": "organ",
+            "ko": "한 음대생이 매일 저녁 캠퍼스 예배당에서 오르간을 연습한다.",
+            "ko_hl": "오르간"
+          },
+          {
+            "en": "Unlike a piano, an organ can hold a note for as long as the key is pressed.",
+            "answer": "organ",
+            "ko": "피아노와 달리 오르간은 건반을 누르고 있는 동안 계속 음을 낼 수 있다.",
+            "ko_hl": "오르간"
+          },
+          {
+            "en": "Repairing an old pipe organ can take skilled workers several years.",
+            "answer": "organ",
+            "ko": "오래된 파이프 오르간을 수리하는 데 숙련된 기술자들이 몇 년이 걸리기도 한다.",
+            "ko_hl": "파이프 오르간"
+          },
+          {
+            "en": "Early silent films were often accompanied by a theater organ instead of recorded sound.",
+            "answer": "organ",
+            "ko": "초기 무성 영화에는 녹음된 소리 대신 극장 오르간 반주가 흔히 곁들여졌다.",
+            "ko_hl": "오르간"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "gradient",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "gradual-change",
+        "ko": "(온도·농도 등의) 기울기, 변화도",
+        "gloss": "a gradual change in a quantity such as temperature or concentration across a distance",
+        "examples": [
+          {
+            "en": "Water moves into the root because of a concentration gradient between soil and cells.",
+            "answer": "gradient",
+            "ko": "토양과 세포 사이의 농도 기울기 때문에 물이 뿌리 안으로 이동한다.",
+            "ko_hl": "기울기"
+          },
+          {
+            "en": "A steep temperature gradient forms where warm ocean water meets cold currents.",
+            "answer": "gradient",
+            "ko": "따뜻한 바닷물이 차가운 해류와 만나는 곳에는 가파른 온도 변화도가 형성된다.",
+            "ko_hl": "변화도"
+          },
+          {
+            "en": "Air pressure gradients drive the winds that circulate around the planet.",
+            "answer": "gradients",
+            "ko": "기압 경도가 지구를 순환하는 바람을 일으킨다.",
+            "ko_hl": "경도"
+          },
+          {
+            "en": "The study found a clear income gradient in health from poorer to richer neighborhoods.",
+            "answer": "gradient",
+            "ko": "그 연구는 가난한 동네에서 부유한 동네로 갈수록 건강이 좋아지는 뚜렷한 소득별 격차를 발견했다.",
+            "ko_hl": "격차"
+          },
+          {
+            "en": "The painter used a soft color gradient to make the sky fade from blue to orange.",
+            "answer": "gradient",
+            "ko": "화가는 부드러운 색상 그러데이션으로 하늘이 파랑에서 주황으로 옅어지게 표현했다.",
+            "ko_hl": "그러데이션"
+          },
+          {
+            "en": "Nerve cells rely on an electrical gradient across their membranes to send signals.",
+            "answer": "gradient",
+            "ko": "신경 세포는 신호를 보내기 위해 세포막 양쪽의 전기적 기울기에 의존한다.",
+            "ko_hl": "기울기"
+          }
+        ]
+      },
+      {
+        "key": "slope",
+        "ko": "경사, 경사도",
+        "gloss": "the degree to which a road, railway, or piece of land slopes",
+        "examples": [
+          {
+            "en": "The trail becomes difficult where the gradient increases near the summit.",
+            "answer": "gradient",
+            "ko": "정상 부근에서 경사가 심해지는 곳부터 등산로가 험해진다.",
+            "ko_hl": "경사"
+          },
+          {
+            "en": "Early railways avoided steep gradients because locomotives lacked the power to climb them.",
+            "answer": "gradients",
+            "ko": "초기 철도는 기관차가 오를 힘이 부족해 가파른 경사를 피했다.",
+            "ko_hl": "경사"
+          },
+          {
+            "en": "Engineers measured the gradient of the riverbed to predict how fast water would flow.",
+            "answer": "gradient",
+            "ko": "기술자들은 물이 얼마나 빨리 흐를지 예측하려고 강바닥의 경사도를 측정했다.",
+            "ko_hl": "경사도"
+          },
+          {
+            "en": "Cyclists on campus avoid the hill behind the library because of its gentle but long gradient.",
+            "answer": "gradient",
+            "ko": "캠퍼스의 자전거 이용자들은 도서관 뒤 언덕을 피하는데, 경사는 완만하지만 길기 때문이다.",
+            "ko_hl": "경사"
+          },
+          {
+            "en": "Farmers built terraces to reduce the gradient of the hillside and prevent erosion.",
+            "answer": "gradient",
+            "ko": "농부들은 산비탈의 경사를 줄이고 침식을 막으려고 계단식 밭을 만들었다.",
+            "ko_hl": "경사"
+          },
+          {
+            "en": "In mathematics, the gradient of a straight line shows how steeply it rises.",
+            "answer": "gradient",
+            "ko": "수학에서 직선의 기울기는 그 선이 얼마나 가파르게 올라가는지를 보여 준다.",
+            "ko_hl": "기울기"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "methodology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "research-methods",
+        "ko": "방법론, 연구 방법",
+        "gloss": "the set of methods and principles used to carry out research or a particular activity",
+        "examples": [
+          {
+            "en": "The reviewers questioned the methodology because the sample included only twenty participants.",
+            "answer": "methodology",
+            "ko": "표본에 참가자가 스무 명뿐이어서 심사자들은 그 방법론에 의문을 제기했다.",
+            "ko_hl": "방법론"
+          },
+          {
+            "en": "Each thesis must include a chapter explaining the methodology used to collect data.",
+            "answer": "methodology",
+            "ko": "모든 학위 논문에는 자료 수집에 사용한 연구 방법을 설명하는 장이 있어야 한다.",
+            "ko_hl": "연구 방법"
+          },
+          {
+            "en": "Archaeologists have refined their methodology for dating ancient pottery fragments.",
+            "answer": "methodology",
+            "ko": "고고학자들은 고대 토기 조각의 연대를 측정하는 방법론을 다듬어 왔다.",
+            "ko_hl": "방법론"
+          },
+          {
+            "en": "Two studies reached opposite conclusions mainly because their methodologies differed.",
+            "answer": "methodologies",
+            "ko": "두 연구는 주로 방법론이 달랐기 때문에 정반대의 결론에 도달했다.",
+            "ko_hl": "방법론"
+          },
+          {
+            "en": "The company adopted a new methodology for testing software before each release.",
+            "answer": "methodology",
+            "ko": "그 회사는 출시 전마다 소프트웨어를 시험하는 새로운 방식을 도입했다.",
+            "ko_hl": "방식"
+          },
+          {
+            "en": "A clear methodology allows other scientists to repeat an experiment and check the results.",
+            "answer": "methodology",
+            "ko": "명확한 방법론이 있으면 다른 과학자들이 실험을 반복해 결과를 확인할 수 있다.",
+            "ko_hl": "방법론"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "entity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "separate-thing",
+        "ko": "독립체, 실체, 개체",
+        "gloss": "something that exists as a separate and distinct unit",
+        "examples": [
+          {
+            "en": "After the merger, the two banks no longer existed as separate legal entities.",
+            "answer": "entities",
+            "ko": "합병 이후 두 은행은 더 이상 별개의 법인으로 존재하지 않았다.",
+            "ko_hl": "법인"
+          },
+          {
+            "en": "Early biologists debated whether viruses should be considered living entities.",
+            "answer": "entities",
+            "ko": "초기 생물학자들은 바이러스를 살아 있는 개체로 보아야 하는지 논쟁했다.",
+            "ko_hl": "개체"
+          },
+          {
+            "en": "The university's hospital operates as an independent entity with its own budget.",
+            "answer": "entity",
+            "ko": "그 대학 병원은 자체 예산을 가진 독립체로 운영된다.",
+            "ko_hl": "독립체"
+          },
+          {
+            "en": "Philosophers ask whether the mind is a distinct entity or simply a product of the brain.",
+            "answer": "entity",
+            "ko": "철학자들은 마음이 별개의 실체인지 아니면 단지 뇌의 산물인지 묻는다.",
+            "ko_hl": "실체인지"
+          },
+          {
+            "en": "For centuries, the region was not a single political entity but a group of small kingdoms.",
+            "answer": "entity",
+            "ko": "수 세기 동안 그 지역은 하나의 정치적 단일체가 아니라 작은 왕국들의 집합이었다.",
+            "ko_hl": "단일체"
+          },
+          {
+            "en": "In the database, each customer is stored as a separate entity with a unique number.",
+            "answer": "entity",
+            "ko": "데이터베이스에서 각 고객은 고유 번호를 지닌 별도의 개체로 저장된다.",
+            "ko_hl": "개체"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "tumor",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "abnormal-growth",
+        "ko": "종양",
+        "gloss": "an abnormal mass of cells growing in or on part of the body",
+        "examples": [
+          {
+            "en": "Doctors removed the tumor before it could spread to other organs.",
+            "answer": "tumor",
+            "ko": "의사들은 종양이 다른 장기로 퍼지기 전에 그것을 제거했다.",
+            "ko_hl": "종양"
+          },
+          {
+            "en": "Not every tumor is cancerous; many are harmless growths.",
+            "answer": "tumor",
+            "ko": "모든 종양이 암인 것은 아니며 상당수는 무해한 혹이다.",
+            "ko_hl": "종양"
+          },
+          {
+            "en": "Researchers are testing a drug that cuts off the blood supply to tumors.",
+            "answer": "tumors",
+            "ko": "연구자들은 종양으로 가는 혈액 공급을 차단하는 약을 시험하고 있다.",
+            "ko_hl": "종양"
+          },
+          {
+            "en": "The scan revealed a small tumor that had not caused any symptoms.",
+            "answer": "tumor",
+            "ko": "검사 결과 아무 증상도 일으키지 않은 작은 종양이 발견되었다.",
+            "ko_hl": "종양"
+          },
+          {
+            "en": "Some plants develop tumors after being infected by certain soil bacteria.",
+            "answer": "tumors",
+            "ko": "어떤 식물은 특정 토양 세균에 감염된 뒤 혹 같은 종양이 생긴다.",
+            "ko_hl": "종양"
+          },
+          {
+            "en": "Radiation therapy aims to shrink a tumor while sparing the surrounding healthy tissue.",
+            "answer": "tumor",
+            "ko": "방사선 치료는 주변의 건강한 조직은 보존하면서 종양을 줄이는 것을 목표로 한다.",
+            "ko_hl": "종양"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "fiber",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "thread",
+        "ko": "섬유, 실",
+        "gloss": "a thin thread of natural or artificial material, used to make cloth or rope",
+        "examples": [
+          {
+            "en": "Cotton fibers absorb moisture, which makes the fabric comfortable in hot weather.",
+            "answer": "fibers",
+            "ko": "면 섬유는 수분을 흡수해 더운 날씨에 옷감을 쾌적하게 해 준다.",
+            "ko_hl": "섬유"
+          },
+          {
+            "en": "Ancient weavers twisted plant fiber into strong rope for fishing nets.",
+            "answer": "fiber",
+            "ko": "고대의 직조공들은 식물 섬유를 꼬아 고기잡이 그물에 쓸 튼튼한 밧줄을 만들었다.",
+            "ko_hl": "섬유"
+          },
+          {
+            "en": "Optical fibers carry internet data as pulses of light across the ocean floor.",
+            "answer": "fibers",
+            "ko": "광섬유는 인터넷 데이터를 빛의 펄스로 바꿔 해저를 가로질러 전달한다.",
+            "ko_hl": "광섬유"
+          },
+          {
+            "en": "A single muscle fiber can be longer than several centimeters.",
+            "answer": "fiber",
+            "ko": "근섬유 한 가닥은 길이가 몇 센티미터를 넘기도 한다.",
+            "ko_hl": "근섬유"
+          },
+          {
+            "en": "Investigators matched a fiber found at the scene to the suspect's coat.",
+            "answer": "fiber",
+            "ko": "수사관들은 현장에서 발견된 섬유 한 올을 용의자의 외투와 대조해 일치시켰다.",
+            "ko_hl": "섬유"
+          },
+          {
+            "en": "Synthetic fibers such as nylon were first developed in the twentieth century.",
+            "answer": "fibers",
+            "ko": "나일론 같은 합성 섬유는 20세기에 처음 개발되었다.",
+            "ko_hl": "섬유"
+          }
+        ]
+      },
+      {
+        "key": "dietary",
+        "ko": "식이 섬유",
+        "gloss": "the part of plant foods that the body cannot digest, which helps digestion",
+        "examples": [
+          {
+            "en": "Whole grains contain more fiber than white bread.",
+            "answer": "fiber",
+            "ko": "통곡물에는 흰 빵보다 식이 섬유가 더 많이 들어 있다.",
+            "ko_hl": "식이 섬유"
+          },
+          {
+            "en": "Doctors recommend a diet high in fiber to keep the digestive system healthy.",
+            "answer": "fiber",
+            "ko": "의사들은 소화 기관을 건강하게 유지하려면 섬유질이 풍부한 식단을 권한다.",
+            "ko_hl": "섬유질"
+          },
+          {
+            "en": "Fiber slows the absorption of sugar, which helps control blood sugar levels.",
+            "answer": "Fiber",
+            "ko": "섬유질은 당의 흡수를 늦춰 혈당 조절에 도움을 준다.",
+            "ko_hl": "섬유질"
+          },
+          {
+            "en": "Many students eat too little fiber because they rely on fast food during exams.",
+            "answer": "fiber",
+            "ko": "많은 학생이 시험 기간에 패스트푸드에 의존하다 보니 섬유질을 너무 적게 섭취한다.",
+            "ko_hl": "섬유질"
+          },
+          {
+            "en": "Beans and lentils are an inexpensive source of protein and fiber.",
+            "answer": "fiber",
+            "ko": "콩과 렌틸콩은 단백질과 식이 섬유를 값싸게 얻을 수 있는 공급원이다.",
+            "ko_hl": "식이 섬유"
+          },
+          {
+            "en": "Gut bacteria break down some types of fiber and produce useful compounds.",
+            "answer": "fiber",
+            "ko": "장내 세균은 일부 식이 섬유를 분해해 유익한 화합물을 만든다.",
+            "ko_hl": "식이 섬유"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "paradigm",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "model",
+        "ko": "패러다임, 이론적 틀",
+        "gloss": "a set of ideas, assumptions, and methods that shapes how a field thinks about a subject",
+        "examples": [
+          {
+            "en": "The theory of plate tectonics created a new paradigm in geology during the 1960s.",
+            "answer": "paradigm",
+            "ko": "판 구조론은 1960년대에 지질학에 새로운 패러다임을 만들었다.",
+            "ko_hl": "패러다임"
+          },
+          {
+            "en": "Within the old paradigm, illness was blamed on bad air rather than germs.",
+            "answer": "paradigm",
+            "ko": "옛 패러다임 안에서는 질병의 원인을 세균이 아니라 나쁜 공기 탓으로 돌렸다.",
+            "ko_hl": "패러다임"
+          },
+          {
+            "en": "A paradigm shift occurs when evidence no longer fits the accepted way of thinking.",
+            "answer": "paradigm",
+            "ko": "증거가 기존의 사고방식에 더 이상 들어맞지 않을 때 패러다임의 전환이 일어난다.",
+            "ko_hl": "패러다임"
+          },
+          {
+            "en": "The professor argued that economics still relies on an outdated paradigm of rational choice.",
+            "answer": "paradigm",
+            "ko": "교수는 경제학이 여전히 합리적 선택이라는 낡은 이론적 틀에 의존한다고 주장했다.",
+            "ko_hl": "이론적 틀"
+          },
+          {
+            "en": "Online courses have challenged the traditional paradigm of classroom teaching.",
+            "answer": "paradigm",
+            "ko": "온라인 강좌는 교실 수업이라는 전통적 패러다임에 도전해 왔다.",
+            "ko_hl": "패러다임"
+          },
+          {
+            "en": "Competing paradigms in psychology explain the same behavior in very different ways.",
+            "answer": "paradigms",
+            "ko": "심리학에서 서로 경쟁하는 패러다임들은 같은 행동을 매우 다르게 설명한다.",
+            "ko_hl": "패러다임들"
+          }
+        ]
+      },
+      {
+        "key": "example",
+        "ko": "전형, 모범 사례",
+        "gloss": "a typical example or model of something",
+        "examples": [
+          {
+            "en": "The old town hall is a paradigm of nineteenth-century civic architecture.",
+            "answer": "paradigm",
+            "ko": "옛 시청 건물은 19세기 공공 건축의 전형이다.",
+            "ko_hl": "전형"
+          },
+          {
+            "en": "Her careful lab notebook became a paradigm for the other students to follow.",
+            "answer": "paradigm",
+            "ko": "그녀의 꼼꼼한 실험 노트는 다른 학생들이 따를 모범 사례가 되었다.",
+            "ko_hl": "모범 사례"
+          },
+          {
+            "en": "Fruit flies serve as a paradigm for studying how genes control development.",
+            "answer": "paradigm",
+            "ko": "초파리는 유전자가 발생을 어떻게 조절하는지 연구하는 대표적 모델 역할을 한다.",
+            "ko_hl": "대표적 모델"
+          },
+          {
+            "en": "The treaty is often cited as a paradigm of peaceful conflict resolution.",
+            "answer": "paradigm",
+            "ko": "그 조약은 평화적 분쟁 해결의 본보기로 자주 인용된다.",
+            "ko_hl": "본보기"
+          },
+          {
+            "en": "The novel offers a paradigm of the coming-of-age story in modern literature.",
+            "answer": "paradigm",
+            "ko": "그 소설은 현대 문학에서 성장 소설의 전형을 보여 준다.",
+            "ko_hl": "전형"
+          },
+          {
+            "en": "Teachers presented the river cleanup as a paradigm of community cooperation.",
+            "answer": "paradigm",
+            "ko": "교사들은 그 강 정화 활동을 지역 사회 협력의 모범 사례로 소개했다.",
+            "ko_hl": "모범 사례"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "psychology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "science",
+        "ko": "심리학",
+        "gloss": "the scientific study of the mind and behavior",
+        "examples": [
+          {
+            "en": "She decided to major in psychology after taking an introductory course on memory.",
+            "answer": "psychology",
+            "ko": "그녀는 기억에 관한 입문 강좌를 들은 뒤 심리학을 전공하기로 했다.",
+            "ko_hl": "심리학"
+          },
+          {
+            "en": "Psychology became a separate science when researchers began testing ideas in laboratories.",
+            "answer": "Psychology",
+            "ko": "연구자들이 실험실에서 생각을 검증하기 시작하면서 심리학은 독립된 학문이 되었다.",
+            "ko_hl": "심리학"
+          },
+          {
+            "en": "Developmental psychology examines how children's thinking changes as they grow.",
+            "answer": "psychology",
+            "ko": "발달 심리학은 아이들의 사고가 자라면서 어떻게 변하는지 탐구한다.",
+            "ko_hl": "심리학"
+          },
+          {
+            "en": "The psychology department is recruiting volunteers for a study on sleep and attention.",
+            "answer": "psychology",
+            "ko": "심리학과는 수면과 주의력에 관한 연구에 참여할 지원자를 모집하고 있다.",
+            "ko_hl": "심리학과"
+          },
+          {
+            "en": "Findings from psychology are now used to design safer road signs.",
+            "answer": "psychology",
+            "ko": "오늘날 심리학의 연구 결과는 더 안전한 도로 표지판을 설계하는 데 쓰인다.",
+            "ko_hl": "심리학"
+          },
+          {
+            "en": "Early psychology relied heavily on people describing their own thoughts.",
+            "answer": "psychology",
+            "ko": "초기 심리학은 사람들이 자기 생각을 직접 묘사하는 방식에 크게 의존했다.",
+            "ko_hl": "심리학"
+          }
+        ]
+      },
+      {
+        "key": "mindset",
+        "ko": "심리, 사고방식",
+        "gloss": "the way a particular person or group thinks and behaves",
+        "examples": [
+          {
+            "en": "Advertisers study the psychology of shoppers to decide where to place products.",
+            "answer": "psychology",
+            "ko": "광고주들은 상품을 어디에 진열할지 정하기 위해 쇼핑객의 심리를 연구한다.",
+            "ko_hl": "심리"
+          },
+          {
+            "en": "Coaches say that the psychology of a team matters as much as its skill.",
+            "answer": "psychology",
+            "ko": "코치들은 팀의 심리 상태가 실력만큼 중요하다고 말한다.",
+            "ko_hl": "심리 상태"
+          },
+          {
+            "en": "The novel offers deep insight into the psychology of a lonely soldier.",
+            "answer": "psychology",
+            "ko": "그 소설은 외로운 병사의 심리를 깊이 있게 보여 준다.",
+            "ko_hl": "심리"
+          },
+          {
+            "en": "Understanding crowd psychology helps planners prevent panic during emergencies.",
+            "answer": "psychology",
+            "ko": "군중 심리를 이해하면 계획자들이 비상시 공황을 막는 데 도움이 된다.",
+            "ko_hl": "심리"
+          },
+          {
+            "en": "Historians try to grasp the psychology of people who lived through famine.",
+            "answer": "psychology",
+            "ko": "역사가들은 기근을 겪은 사람들의 심리를 파악하려고 노력한다.",
+            "ko_hl": "심리"
+          },
+          {
+            "en": "Investors' psychology can drive prices far above the real value of a company.",
+            "answer": "psychology",
+            "ko": "투자자들의 심리는 주가를 회사의 실제 가치보다 훨씬 높이 끌어올릴 수 있다.",
+            "ko_hl": "심리"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "infinite",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "without-limit",
+        "ko": "무한한, 끝없는",
+        "gloss": "having no limits or end in size, number, or time",
+        "examples": [
+          {
+            "en": "Mathematicians proved long ago that there is an infinite number of prime numbers.",
+            "answer": "infinite",
+            "ko": "수학자들은 오래전에 소수가 무한히 많다는 것을 증명했다.",
+            "ko_hl": "무한히"
+          },
+          {
+            "en": "Some ancient philosophers believed the universe was infinite in both space and time.",
+            "answer": "infinite",
+            "ko": "일부 고대 철학자들은 우주가 공간과 시간 모두에서 무한하다고 믿었다.",
+            "ko_hl": "무한하다고"
+          },
+          {
+            "en": "A line in geometry has infinite length, while a segment has two endpoints.",
+            "answer": "infinite",
+            "ko": "기하학에서 직선은 길이가 무한하지만 선분에는 두 끝점이 있다.",
+            "ko_hl": "무한하지만"
+          },
+          {
+            "en": "Early economists warned that natural resources are not infinite and must be managed.",
+            "answer": "infinite",
+            "ko": "초기 경제학자들은 천연자원이 무한하지 않으므로 관리해야 한다고 경고했다.",
+            "ko_hl": "무한하지"
+          },
+          {
+            "en": "The program crashed because a coding error created an infinite loop.",
+            "answer": "infinite",
+            "ko": "코딩 오류로 무한 루프가 생기면서 프로그램이 멈췄다.",
+            "ko_hl": "무한"
+          },
+          {
+            "en": "Standing between two mirrors, you can see an infinite series of reflections.",
+            "answer": "infinite",
+            "ko": "두 거울 사이에 서면 끝없이 이어지는 반사된 모습을 볼 수 있다.",
+            "ko_hl": "끝없이"
+          }
+        ]
+      },
+      {
+        "key": "very-great",
+        "ko": "(매우) 엄청난, 무궁무진한",
+        "gloss": "extremely great in amount or degree",
+        "examples": [
+          {
+            "en": "Teaching a room full of young children every day requires infinite patience.",
+            "answer": "infinite",
+            "ko": "매일 어린아이들로 가득한 교실을 가르치려면 한없는 인내심이 필요하다.",
+            "ko_hl": "한없는"
+          },
+          {
+            "en": "The twelve notes of the scale can be combined in an almost infinite variety of melodies.",
+            "answer": "infinite",
+            "ko": "음계의 열두 음은 거의 무궁무진한 선율로 조합될 수 있다.",
+            "ko_hl": "무궁무진한"
+          },
+          {
+            "en": "With infinite care, the conservator cleaned the damaged painting one tiny section at a time.",
+            "answer": "infinite",
+            "ko": "복원가는 지극한 정성으로 손상된 그림을 아주 작은 부분씩 닦아 냈다.",
+            "ko_hl": "지극한"
+          },
+          {
+            "en": "The librarian seemed to have infinite knowledge of where every rare book was kept.",
+            "answer": "infinite",
+            "ko": "그 사서는 희귀본이 어디에 있는지 끝도 없이 잘 아는 듯했다.",
+            "ko_hl": "끝도 없이"
+          },
+          {
+            "en": "Children's imaginations offer infinite possibilities for creative play.",
+            "answer": "infinite",
+            "ko": "아이들의 상상력은 창의적 놀이에 무한한 가능성을 열어 준다.",
+            "ko_hl": "무한한"
+          },
+          {
+            "en": "The detective listened with infinite attention to every detail of the story.",
+            "answer": "infinite",
+            "ko": "그 형사는 이야기의 세부 하나하나에 한없는 주의를 기울이며 들었다.",
+            "ko_hl": "한없는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "diverse",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "varied",
+        "ko": "다양한, 여러 가지의",
+        "gloss": "including many different types of people or things",
+        "examples": [
+          {
+            "en": "Tropical rainforests support the most diverse ecosystems on Earth.",
+            "answer": "diverse",
+            "ko": "열대 우림은 지구에서 가장 다양한 생태계를 지탱한다.",
+            "ko_hl": "다양한"
+          },
+          {
+            "en": "The campus has a diverse student body representing over ninety countries.",
+            "answer": "diverse",
+            "ko": "그 캠퍼스에는 90개국 이상 출신의 다양한 학생들이 있다.",
+            "ko_hl": "다양한"
+          },
+          {
+            "en": "The museum's collection is remarkably diverse, ranging from ancient coins to modern sculpture.",
+            "answer": "diverse",
+            "ko": "그 박물관의 소장품은 고대 동전부터 현대 조각까지 놀라울 만큼 다채롭다.",
+            "ko_hl": "다채롭다"
+          },
+          {
+            "en": "Port cities often developed diverse cuisines by mixing ingredients from many cultures.",
+            "answer": "diverse",
+            "ko": "항구 도시들은 여러 문화의 재료를 섞어 다양한 요리를 발전시키곤 했다.",
+            "ko_hl": "다양한"
+          },
+          {
+            "en": "A diverse investment portfolio reduces the risk of losing everything at once.",
+            "answer": "diverse",
+            "ko": "다양하게 구성된 투자 포트폴리오는 한꺼번에 전부 잃을 위험을 줄인다.",
+            "ko_hl": "다양하게"
+          },
+          {
+            "en": "The panel included experts from diverse fields such as biology, law, and design.",
+            "answer": "diverse",
+            "ko": "토론자들은 생물학, 법학, 디자인 등 다양한 분야의 전문가들로 구성되었다.",
+            "ko_hl": "다양한"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "diagnostic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "identify-problem",
+        "ko": "진단의, 진단용의",
+        "gloss": "used to identify an illness or the cause of a problem",
+        "examples": [
+          {
+            "en": "Blood samples are sent to a diagnostic laboratory for testing.",
+            "answer": "diagnostic",
+            "ko": "혈액 표본은 검사를 위해 진단 검사실로 보내진다.",
+            "ko_hl": "진단"
+          },
+          {
+            "en": "The mechanic used a diagnostic tool to find the fault in the engine.",
+            "answer": "diagnostic",
+            "ko": "정비사는 엔진의 결함을 찾으려고 진단 장비를 사용했다.",
+            "ko_hl": "진단"
+          },
+          {
+            "en": "New students take a diagnostic test so teachers can place them in the right class.",
+            "answer": "diagnostic",
+            "ko": "신입생들은 교사가 알맞은 반에 배정할 수 있도록 진단 평가를 치른다.",
+            "ko_hl": "진단"
+          },
+          {
+            "en": "Modern imaging has greatly improved the diagnostic accuracy of heart disease.",
+            "answer": "diagnostic",
+            "ko": "현대 영상 기술은 심장병 진단의 정확도를 크게 높였다.",
+            "ko_hl": "진단"
+          },
+          {
+            "en": "Fever alone has little diagnostic value because many illnesses cause it.",
+            "answer": "diagnostic",
+            "ko": "발열은 여러 질병에서 나타나므로 그 자체로는 진단적 가치가 거의 없다.",
+            "ko_hl": "진단적"
+          },
+          {
+            "en": "The software runs diagnostic checks every night to detect failing hard drives.",
+            "answer": "diagnostic",
+            "ko": "그 소프트웨어는 고장 나 가는 하드 드라이브를 찾아내려고 매일 밤 진단 점검을 실행한다.",
+            "ko_hl": "진단"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "continuity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "unbroken",
+        "ko": "연속성, 지속성",
+        "gloss": "the state of continuing over a period without interruption or change",
+        "examples": [
+          {
+            "en": "The village festival shows a striking continuity of tradition over five hundred years.",
+            "answer": "continuity",
+            "ko": "그 마을 축제는 500년에 걸친 전통의 놀라운 연속성을 보여 준다.",
+            "ko_hl": "연속성"
+          },
+          {
+            "en": "Keeping the same teacher for several years gives young students a sense of continuity.",
+            "answer": "continuity",
+            "ko": "몇 년 동안 같은 교사를 유지하면 어린 학생들이 연속성을 느낄 수 있다.",
+            "ko_hl": "연속성"
+          },
+          {
+            "en": "Historians debate whether the revolution was a sharp break or showed continuity with the past.",
+            "answer": "continuity",
+            "ko": "역사가들은 그 혁명이 급격한 단절이었는지 과거와의 연속성을 보였는지 논쟁한다.",
+            "ko_hl": "연속성"
+          },
+          {
+            "en": "Backup generators ensure continuity of power to the hospital during storms.",
+            "answer": "continuity",
+            "ko": "예비 발전기는 폭풍이 올 때 병원에 전력이 끊기지 않도록 보장한다.",
+            "ko_hl": "끊기지 않도록"
+          },
+          {
+            "en": "Climate researchers value the continuity of weather records kept at the station since 1850.",
+            "answer": "continuity",
+            "ko": "기후 연구자들은 1850년부터 그 관측소에서 이어져 온 기상 기록의 연속성을 높이 평가한다.",
+            "ko_hl": "연속성"
+          },
+          {
+            "en": "Fossils reveal continuity between ancient whales and land mammals.",
+            "answer": "continuity",
+            "ko": "화석은 고대 고래와 육상 포유류 사이의 연속성을 드러낸다.",
+            "ko_hl": "연속성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "variability",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "change",
+        "ko": "변동성, 가변성",
+        "gloss": "the degree to which something changes or differs",
+        "examples": [
+          {
+            "en": "Rainfall variability makes farming risky in semi-arid regions.",
+            "answer": "variability",
+            "ko": "강수량의 변동성 때문에 반건조 지역에서 농사는 위험 부담이 크다.",
+            "ko_hl": "변동성"
+          },
+          {
+            "en": "Genetic variability allows a population to adapt when the environment changes.",
+            "answer": "variability",
+            "ko": "유전적 변이성은 환경이 변할 때 개체군이 적응할 수 있게 해 준다.",
+            "ko_hl": "변이성"
+          },
+          {
+            "en": "The researchers measured heart rate variability while students prepared for exams.",
+            "answer": "variability",
+            "ko": "연구진은 학생들이 시험을 준비하는 동안 심박 변이도를 측정했다.",
+            "ko_hl": "변이도"
+          },
+          {
+            "en": "Large variability in the data made it hard to draw firm conclusions.",
+            "answer": "variability",
+            "ko": "자료의 편차가 커서 확고한 결론을 내리기 어려웠다.",
+            "ko_hl": "편차"
+          },
+          {
+            "en": "Wind power suffers from variability because the wind does not blow steadily.",
+            "answer": "variability",
+            "ko": "바람이 일정하게 불지 않기 때문에 풍력 발전은 변동성 문제를 겪는다.",
+            "ko_hl": "변동성"
+          },
+          {
+            "en": "Teachers noticed great variability in how quickly children learned to read.",
+            "answer": "variability",
+            "ko": "교사들은 아이들이 글을 깨치는 속도에 큰 차이가 있음을 알아차렸다.",
+            "ko_hl": "차이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "outer",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "outside",
+        "ko": "바깥쪽의, 외부의",
+        "gloss": "on or near the outside of something, or far from the center",
+        "examples": [
+          {
+            "en": "The outer layer of the skin protects the body from germs.",
+            "answer": "outer",
+            "ko": "피부의 바깥층은 세균으로부터 몸을 보호한다.",
+            "ko_hl": "바깥층"
+          },
+          {
+            "en": "Pluto orbits in the cold outer region of the solar system.",
+            "answer": "outer",
+            "ko": "명왕성은 태양계의 차가운 외곽 지역을 돈다.",
+            "ko_hl": "외곽"
+          },
+          {
+            "en": "Workers repaired the outer wall of the castle after the earthquake.",
+            "answer": "outer",
+            "ko": "지진 뒤 일꾼들이 성의 바깥 성벽을 보수했다.",
+            "ko_hl": "바깥"
+          },
+          {
+            "en": "New housing has spread to the outer suburbs where land is cheaper.",
+            "answer": "outer",
+            "ko": "새 주택들이 땅값이 더 싼 외곽 교외 지역으로 퍼져 나갔다.",
+            "ko_hl": "외곽"
+          },
+          {
+            "en": "Tree rings near the outer edge of the trunk record the most recent years.",
+            "answer": "outer",
+            "ko": "줄기의 바깥 가장자리에 가까운 나이테일수록 가장 최근의 해를 기록한다.",
+            "ko_hl": "바깥"
+          },
+          {
+            "en": "The outer shell of the egg is made mostly of calcium carbonate.",
+            "answer": "outer",
+            "ko": "달걀의 겉껍데기는 주로 탄산칼슘으로 이루어져 있다.",
+            "ko_hl": "겉껍데기"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "notation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "symbols",
+        "ko": "표기법, 기호 체계",
+        "gloss": "a system of written signs or symbols used to represent things such as numbers or music",
+        "examples": [
+          {
+            "en": "Scientific notation lets chemists write very large numbers in a compact form.",
+            "answer": "notation",
+            "ko": "과학적 표기법 덕분에 화학자들은 아주 큰 수를 간결하게 쓸 수 있다.",
+            "ko_hl": "표기법"
+          },
+          {
+            "en": "Medieval monks developed an early musical notation to record church songs.",
+            "answer": "notation",
+            "ko": "중세 수도사들은 교회 노래를 기록하려고 초기 기보법을 고안했다.",
+            "ko_hl": "기보법"
+          },
+          {
+            "en": "Chess players use a simple notation to record every move of a game.",
+            "answer": "notation",
+            "ko": "체스 선수들은 간단한 기호 체계를 이용해 경기의 모든 수를 기록한다.",
+            "ko_hl": "기호 체계"
+          },
+          {
+            "en": "The adoption of Arabic notation made arithmetic much easier for European merchants.",
+            "answer": "notation",
+            "ko": "아라비아 숫자 표기법을 받아들이면서 유럽 상인들의 계산이 훨씬 쉬워졌다.",
+            "ko_hl": "표기법"
+          },
+          {
+            "en": "Linguists use a special phonetic notation to show how words are pronounced.",
+            "answer": "notation",
+            "ko": "언어학자들은 단어의 발음을 보여 주기 위해 특수한 음성 표기법을 사용한다.",
+            "ko_hl": "표기법"
+          },
+          {
+            "en": "The textbook explains its notation in an appendix so students are not confused.",
+            "answer": "notation",
+            "ko": "그 교재는 학생들이 혼동하지 않도록 부록에서 기호 사용법을 설명한다.",
+            "ko_hl": "기호 사용법"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "probe",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "investigate",
+        "ko": "(철저히) 조사하다, 캐묻다",
+        "gloss": "to try to discover information, especially by asking careful questions or examining closely",
+        "examples": [
+          {
+            "en": "The committee probed the causes of the bridge collapse for over a year.",
+            "answer": "probed",
+            "ko": "위원회는 1년 넘게 다리 붕괴의 원인을 조사했다.",
+            "ko_hl": "조사했다"
+          },
+          {
+            "en": "Journalists probed deeper into the company's financial records.",
+            "answer": "probed",
+            "ko": "기자들은 그 회사의 재무 기록을 더 깊이 파고들었다.",
+            "ko_hl": "파고들었다"
+          },
+          {
+            "en": "The interviewer probed each candidate's reasons for choosing a career in teaching.",
+            "answer": "probed",
+            "ko": "면접관은 각 지원자에게 교직을 택한 이유를 캐물었다.",
+            "ko_hl": "캐물었다"
+          },
+          {
+            "en": "This study probes how sleep affects the way the brain stores memories.",
+            "answer": "probes",
+            "ko": "이 연구는 수면이 뇌의 기억 저장 방식에 어떤 영향을 주는지 탐구한다.",
+            "ko_hl": "탐구한다"
+          },
+          {
+            "en": "Historians continue to probe the reasons behind the sudden decline of the ancient city.",
+            "answer": "probe",
+            "ko": "역사가들은 그 고대 도시가 갑자기 쇠퇴한 이유를 계속 규명하려 한다.",
+            "ko_hl": "규명하려"
+          },
+          {
+            "en": "Good tutors probe a student's answer to find out what they really understand.",
+            "answer": "probe",
+            "ko": "좋은 튜터는 학생이 실제로 무엇을 이해하는지 알아내려고 답을 꼼꼼히 따져 묻는다.",
+            "ko_hl": "따져 묻는다"
+          }
+        ]
+      },
+      {
+        "key": "examine-physically",
+        "ko": "(기구로) 탐사하다, 살피다",
+        "gloss": "to examine or explore something physically, often with a tool or instrument",
+        "examples": [
+          {
+            "en": "The spacecraft will probe the thick atmosphere of Venus.",
+            "answer": "probe",
+            "ko": "그 우주선은 금성의 두꺼운 대기를 탐사할 것이다.",
+            "ko_hl": "탐사할"
+          },
+          {
+            "en": "The dentist probed the tooth gently to check for decay.",
+            "answer": "probed",
+            "ko": "치과의사는 충치가 있는지 보려고 이를 기구로 살살 살폈다.",
+            "ko_hl": "살폈다"
+          },
+          {
+            "en": "Using long sticks, rescuers probed the snow for buried hikers.",
+            "answer": "probed",
+            "ko": "구조대원들은 긴 막대로 눈 속을 찔러 보며 매몰된 등산객을 찾았다.",
+            "ko_hl": "찔러 보며"
+          },
+          {
+            "en": "Birds such as the kiwi probe the soil with their beaks to find worms.",
+            "answer": "probe",
+            "ko": "키위 같은 새는 부리로 흙을 더듬어 벌레를 찾는다.",
+            "ko_hl": "더듬어"
+          },
+          {
+            "en": "Engineers used sensors to probe the old dam for hidden cracks.",
+            "answer": "probe",
+            "ko": "기술자들은 센서를 사용해 오래된 댐에 숨은 균열이 있는지 점검했다.",
+            "ko_hl": "점검했다"
+          },
+          {
+            "en": "Geologists probed the seafloor with sound waves to map buried layers.",
+            "answer": "probed",
+            "ko": "지질학자들은 묻힌 지층을 지도로 그리기 위해 음파로 해저를 탐사했다.",
+            "ko_hl": "탐사했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "migration",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "animals",
+        "ko": "(동물의) 이동, 이주",
+        "gloss": "the seasonal movement of animals from one region to another",
+        "examples": [
+          {
+            "en": "Every autumn, the migration of geese fills the sky above the lake.",
+            "answer": "migration",
+            "ko": "가을마다 기러기들의 이동이 호수 위 하늘을 가득 메운다.",
+            "ko_hl": "이동"
+          },
+          {
+            "en": "Scientists attach tiny trackers to birds to map their migration routes.",
+            "answer": "migration",
+            "ko": "과학자들은 새의 이동 경로를 지도로 그리려고 작은 추적 장치를 붙인다.",
+            "ko_hl": "이동 경로"
+          },
+          {
+            "en": "Salmon migration upstream can be blocked by dams.",
+            "answer": "migration",
+            "ko": "연어의 상류 이동은 댐에 막힐 수 있다.",
+            "ko_hl": "이동"
+          },
+          {
+            "en": "Some butterflies complete a migration of thousands of kilometers over several generations.",
+            "answer": "migration",
+            "ko": "어떤 나비는 여러 세대에 걸쳐 수천 킬로미터의 이주를 완수한다.",
+            "ko_hl": "이주"
+          },
+          {
+            "en": "Changes in day length signal to many animals that migration should begin.",
+            "answer": "migration",
+            "ko": "낮 길이의 변화는 많은 동물에게 이동을 시작할 때라는 신호가 된다.",
+            "ko_hl": "이동"
+          },
+          {
+            "en": "The documentary follows the great migration of wildebeest across the plains.",
+            "answer": "migration",
+            "ko": "그 다큐멘터리는 평원을 가로지르는 누 떼의 대이동을 따라간다.",
+            "ko_hl": "대이동"
+          }
+        ]
+      },
+      {
+        "key": "people",
+        "ko": "(사람의) 이주, 이민",
+        "gloss": "the movement of people from one place to another to live or work",
+        "examples": [
+          {
+            "en": "Industrialization caused a mass migration of workers from farms to cities.",
+            "answer": "migration",
+            "ko": "산업화로 노동자들이 농장에서 도시로 대거 이주했다.",
+            "ko_hl": "이주했다"
+          },
+          {
+            "en": "Economists study how migration affects wages in both sending and receiving countries.",
+            "answer": "migration",
+            "ko": "경제학자들은 이주가 송출국과 수용국 모두의 임금에 미치는 영향을 연구한다.",
+            "ko_hl": "이주"
+          },
+          {
+            "en": "Ancient human migration out of Africa spread our species across the world.",
+            "answer": "migration",
+            "ko": "고대 인류의 아프리카 밖 이주로 우리 종은 전 세계로 퍼졌다.",
+            "ko_hl": "이주"
+          },
+          {
+            "en": "The census recorded steady migration toward coastal regions during the last decade.",
+            "answer": "migration",
+            "ko": "인구 조사는 지난 10년 동안 해안 지역으로 인구가 꾸준히 이동했다고 기록했다.",
+            "ko_hl": "이동했다고"
+          },
+          {
+            "en": "Many folk songs tell stories of hardship and hope during migration to a new land.",
+            "answer": "migration",
+            "ko": "많은 민요는 새 땅으로 이주하는 동안의 고난과 희망을 이야기한다.",
+            "ko_hl": "이주하는"
+          },
+          {
+            "en": "Seasonal migration for harvest work is common in many rural areas.",
+            "answer": "migration",
+            "ko": "추수 일을 위한 계절성 이주는 여러 농촌 지역에서 흔하다.",
+            "ko_hl": "이주"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mathematical",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-math",
+        "ko": "수학의, 수학적인",
+        "gloss": "relating to or using mathematics",
+        "examples": [
+          {
+            "en": "Newton developed new mathematical tools to describe the motion of planets.",
+            "answer": "mathematical",
+            "ko": "뉴턴은 행성의 운동을 기술하기 위해 새로운 수학적 도구를 개발했다.",
+            "ko_hl": "수학적"
+          },
+          {
+            "en": "The model uses a mathematical equation to predict population growth.",
+            "answer": "mathematical",
+            "ko": "그 모델은 인구 증가를 예측하려고 수학 방정식을 사용한다.",
+            "ko_hl": "수학"
+          },
+          {
+            "en": "Many students find mathematical proofs difficult in their first year.",
+            "answer": "mathematical",
+            "ko": "많은 학생이 1학년 때 수학 증명을 어려워한다.",
+            "ko_hl": "수학"
+          },
+          {
+            "en": "Music and architecture both rely on mathematical patterns such as symmetry and ratio.",
+            "answer": "mathematical",
+            "ko": "음악과 건축은 모두 대칭과 비율 같은 수학적 패턴에 의존한다.",
+            "ko_hl": "수학적"
+          },
+          {
+            "en": "Early astronomers kept careful records but lacked the mathematical methods to explain them.",
+            "answer": "mathematical",
+            "ko": "초기 천문학자들은 꼼꼼히 기록했지만 그것을 설명할 수학적 방법은 부족했다.",
+            "ko_hl": "수학적"
+          },
+          {
+            "en": "Children develop basic mathematical skills by counting objects during play.",
+            "answer": "mathematical",
+            "ko": "아이들은 놀이 중에 물건을 세면서 기초 수리 능력을 기른다.",
+            "ko_hl": "수리"
+          }
+        ]
+      },
+      {
+        "key": "exact",
+        "ko": "(수학적으로) 정확한, 확실한",
+        "gloss": "very exact or certain, as in mathematics",
+        "examples": [
+          {
+            "en": "The dancers moved across the stage with mathematical precision.",
+            "answer": "mathematical",
+            "ko": "무용수들은 수학처럼 정밀하게 무대를 가로질렀다.",
+            "ko_hl": "수학처럼"
+          },
+          {
+            "en": "There is a mathematical certainty that the experiment will fail without a power supply.",
+            "answer": "mathematical",
+            "ko": "전원이 없으면 그 실험은 틀림없이 실패할 것이다.",
+            "ko_hl": "틀림없이"
+          },
+          {
+            "en": "The garden was laid out with mathematical regularity, every row perfectly straight.",
+            "answer": "mathematical",
+            "ko": "그 정원은 모든 줄이 반듯하게 자로 잰 듯 규칙적으로 배치되었다.",
+            "ko_hl": "자로 잰 듯"
+          },
+          {
+            "en": "Her schedule was planned with mathematical exactness, down to the minute.",
+            "answer": "mathematical",
+            "ko": "그녀의 일정은 분 단위까지 한 치의 오차 없이 짜여 있었다.",
+            "ko_hl": "한 치의 오차 없이"
+          },
+          {
+            "en": "Ants arrange their nest chambers with almost mathematical order.",
+            "answer": "mathematical",
+            "ko": "개미는 거의 계산된 듯한 질서로 둥지의 방들을 배치한다.",
+            "ko_hl": "계산된 듯한"
+          },
+          {
+            "en": "With two games left and a ten-point gap, winning the title was a mathematical impossibility.",
+            "answer": "mathematical",
+            "ko": "두 경기만 남은 상황에서 승점이 10점이나 뒤져 있어 우승은 산술적으로 불가능했다.",
+            "ko_hl": "산술적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "likelihood",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "probability",
+        "ko": "가능성, 공산",
+        "gloss": "the chance that something will happen",
+        "examples": [
+          {
+            "en": "Regular exercise reduces the likelihood of developing heart disease.",
+            "answer": "likelihood",
+            "ko": "규칙적인 운동은 심장병에 걸릴 가능성을 줄인다.",
+            "ko_hl": "가능성"
+          },
+          {
+            "en": "Forecasters said there was a high likelihood of snow by the weekend.",
+            "answer": "likelihood",
+            "ko": "기상 예보관들은 주말까지 눈이 올 가능성이 높다고 말했다.",
+            "ko_hl": "가능성"
+          },
+          {
+            "en": "In all likelihood, the ancient tools were made by the region's first farmers.",
+            "answer": "likelihood",
+            "ko": "십중팔구 그 고대 도구들은 그 지역 최초의 농민들이 만들었을 것이다.",
+            "ko_hl": "십중팔구"
+          },
+          {
+            "en": "Students who attend office hours have a greater likelihood of passing the course.",
+            "answer": "likelihood",
+            "ko": "교수 면담 시간에 찾아가는 학생은 그 과목을 통과할 확률이 더 높다.",
+            "ko_hl": "확률"
+          },
+          {
+            "en": "The likelihood of an earthquake along this fault is difficult to estimate.",
+            "answer": "likelihood",
+            "ko": "이 단층을 따라 지진이 일어날 확률은 추정하기 어렵다.",
+            "ko_hl": "확률"
+          },
+          {
+            "en": "Planting several crop types lowers the likelihood that a single pest destroys the harvest.",
+            "answer": "likelihood",
+            "ko": "여러 작물을 심으면 해충 하나가 수확을 망칠 공산이 줄어든다.",
+            "ko_hl": "공산"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "comparable",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "similar",
+        "ko": "비슷한, 비교할 만한, 필적하는",
+        "gloss": "similar in size, amount, or quality, so that a comparison is reasonable",
+        "examples": [
+          {
+            "en": "The two universities have comparable tuition fees and student numbers.",
+            "answer": "comparable",
+            "ko": "두 대학은 등록금과 학생 수가 비슷하다.",
+            "ko_hl": "비슷하다"
+          },
+          {
+            "en": "No other ancient city had a water system comparable to Rome's.",
+            "answer": "comparable",
+            "ko": "다른 어떤 고대 도시도 로마에 필적하는 상수도 체계를 갖추지 못했다.",
+            "ko_hl": "필적하는"
+          },
+          {
+            "en": "The new vaccine produced results comparable with those of the older one.",
+            "answer": "comparable",
+            "ko": "새 백신은 기존 백신과 대등한 결과를 냈다.",
+            "ko_hl": "대등한"
+          },
+          {
+            "en": "Workers in comparable jobs should receive similar pay.",
+            "answer": "comparable",
+            "ko": "비슷한 일을 하는 노동자는 유사한 수준의 임금을 받아야 한다.",
+            "ko_hl": "비슷한"
+          },
+          {
+            "en": "A blue whale's heart is roughly comparable in size to a small car.",
+            "answer": "comparable",
+            "ko": "대왕고래의 심장은 크기가 작은 자동차와 거의 맞먹는다.",
+            "ko_hl": "맞먹는다"
+          },
+          {
+            "en": "To make the data comparable, the researchers converted all prices to the same currency.",
+            "answer": "comparable",
+            "ko": "자료를 비교할 수 있게 하려고 연구진은 모든 가격을 같은 통화로 환산했다.",
+            "ko_hl": "비교할 수 있게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "magnitude",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "size",
+        "ko": "(엄청난) 규모, 크기, 중요성",
+        "gloss": "the great size, extent, or importance of something",
+        "examples": [
+          {
+            "en": "Few people understood the magnitude of the problem until the river dried up.",
+            "answer": "magnitude",
+            "ko": "강이 말라붙기 전까지 그 문제의 심각한 규모를 이해한 사람은 거의 없었다.",
+            "ko_hl": "규모"
+          },
+          {
+            "en": "The magnitude of the pyramids still amazes visitors today.",
+            "answer": "magnitude",
+            "ko": "피라미드의 거대한 크기는 오늘날에도 방문객들을 놀라게 한다.",
+            "ko_hl": "크기"
+          },
+          {
+            "en": "A project of this magnitude requires years of careful planning.",
+            "answer": "magnitude",
+            "ko": "이만한 규모의 사업에는 수년간의 신중한 계획이 필요하다.",
+            "ko_hl": "규모"
+          },
+          {
+            "en": "The physicist calculated both the direction and magnitude of the force.",
+            "answer": "magnitude",
+            "ko": "물리학자는 그 힘의 방향과 크기를 모두 계산했다.",
+            "ko_hl": "크기"
+          },
+          {
+            "en": "The two estimates differ by an order of magnitude, one being ten times larger.",
+            "answer": "magnitude",
+            "ko": "두 추정치는 한 자릿수만큼 차이가 나서 하나가 다른 것의 열 배이다.",
+            "ko_hl": "자릿수만큼"
+          },
+          {
+            "en": "Students were surprised by the magnitude of change in the city over one century.",
+            "answer": "magnitude",
+            "ko": "학생들은 한 세기 동안 그 도시가 겪은 변화의 폭에 놀랐다.",
+            "ko_hl": "폭"
+          }
+        ]
+      },
+      {
+        "key": "earthquake-star",
+        "ko": "(지진의) 규모, (별의) 등급",
+        "gloss": "a number measuring the strength of an earthquake or the brightness of a star",
+        "examples": [
+          {
+            "en": "An earthquake of magnitude 7.1 struck the coast early in the morning.",
+            "answer": "magnitude",
+            "ko": "이른 아침 해안에 규모 7.1의 지진이 발생했다.",
+            "ko_hl": "규모"
+          },
+          {
+            "en": "Each step up in magnitude means the ground shakes about ten times more.",
+            "answer": "magnitude",
+            "ko": "지진 규모가 한 단계 올라갈 때마다 땅의 흔들림은 약 열 배 커진다.",
+            "ko_hl": "규모"
+          },
+          {
+            "en": "Stars of the sixth magnitude are barely visible to the naked eye.",
+            "answer": "magnitude",
+            "ko": "6등급 별은 맨눈으로 겨우 보인다.",
+            "ko_hl": "등급"
+          },
+          {
+            "en": "Seismologists revised the magnitude of the earthquake after collecting more data.",
+            "answer": "magnitude",
+            "ko": "지진학자들은 자료를 더 모은 뒤 그 지진의 규모를 수정했다.",
+            "ko_hl": "규모"
+          },
+          {
+            "en": "Ancient astronomers sorted visible stars into six classes of magnitude by brightness.",
+            "answer": "magnitude",
+            "ko": "고대 천문학자들은 눈에 보이는 별을 밝기에 따라 여섯 등급으로 나누었다.",
+            "ko_hl": "등급"
+          },
+          {
+            "en": "Most small-magnitude earthquakes go unnoticed by people living nearby.",
+            "answer": "magnitude",
+            "ko": "규모가 작은 지진은 대부분 근처 주민들이 알아채지 못한다.",
+            "ko_hl": "규모"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "array",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "range",
+        "ko": "다수, 여러 가지, (다양한) 집합",
+        "gloss": "a large group or range of different things",
+        "examples": [
+          {
+            "en": "The market offers a wide array of spices from across the region.",
+            "answer": "array",
+            "ko": "그 시장은 지역 곳곳에서 온 다양한 향신료를 판다.",
+            "ko_hl": "다양한"
+          },
+          {
+            "en": "Coral reefs support a dazzling array of fish and invertebrates.",
+            "answer": "array",
+            "ko": "산호초에는 눈부시게 많은 종류의 물고기와 무척추동물이 산다.",
+            "ko_hl": "많은 종류"
+          },
+          {
+            "en": "Students can choose from an array of clubs, from chess to rock climbing.",
+            "answer": "array",
+            "ko": "학생들은 체스부터 암벽 등반까지 여러 가지 동아리 중에서 고를 수 있다.",
+            "ko_hl": "여러 가지"
+          },
+          {
+            "en": "The researchers faced a bewildering array of possible explanations.",
+            "answer": "array",
+            "ko": "연구진은 당황스러울 만큼 갖가지 가능한 설명에 직면했다.",
+            "ko_hl": "갖가지"
+          },
+          {
+            "en": "Modern phones contain an array of sensors that measure light, motion, and location.",
+            "answer": "array",
+            "ko": "현대의 휴대 전화에는 빛, 움직임, 위치를 측정하는 여러 센서가 들어 있다.",
+            "ko_hl": "여러"
+          },
+          {
+            "en": "The exhibition displays an impressive array of tools used by early farmers.",
+            "answer": "array",
+            "ko": "그 전시회는 초기 농민들이 쓰던 인상적인 도구들을 한데 모아 보여 준다.",
+            "ko_hl": "한데 모아"
+          }
+        ]
+      },
+      {
+        "key": "arrangement",
+        "ko": "(규칙적인) 배열, 배치",
+        "gloss": "an ordered arrangement of things, such as numbers in rows or a set of devices",
+        "examples": [
+          {
+            "en": "The telescope array consists of sixty-six dishes spread across the desert.",
+            "answer": "array",
+            "ko": "그 망원경 배열은 사막에 흩어진 66개의 접시 안테나로 이루어져 있다.",
+            "ko_hl": "배열"
+          },
+          {
+            "en": "In the program, the scores are stored in an array of ten numbers.",
+            "answer": "array",
+            "ko": "그 프로그램에서 점수들은 숫자 열 개로 된 배열에 저장된다.",
+            "ko_hl": "배열"
+          },
+          {
+            "en": "Solar panels were installed in a large array on the roof of the gym.",
+            "answer": "array",
+            "ko": "태양광 패널이 체육관 지붕 위에 대규모로 배치되어 설치되었다.",
+            "ko_hl": "배치되어"
+          },
+          {
+            "en": "Children learn multiplication by counting dots arranged in a rectangular array.",
+            "answer": "array",
+            "ko": "아이들은 직사각형 모양으로 배열된 점을 세면서 곱셈을 배운다.",
+            "ko_hl": "배열된"
+          },
+          {
+            "en": "An array of microphones recorded the songs of whales from different directions.",
+            "answer": "array",
+            "ko": "여러 방향에서 고래의 노래를 녹음하도록 마이크들이 배열되어 있었다.",
+            "ko_hl": "배열되어"
+          },
+          {
+            "en": "Crystals form when atoms settle into a regular three-dimensional array.",
+            "answer": "array",
+            "ko": "결정은 원자들이 규칙적인 3차원 배열로 자리 잡을 때 형성된다.",
+            "ko_hl": "배열"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inclusion",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "including",
+        "ko": "포함, 포함된 것",
+        "gloss": "the act of including something, or a thing that is included",
+        "examples": [
+          {
+            "en": "The inclusion of maps makes the history textbook much easier to follow.",
+            "answer": "inclusion",
+            "ko": "지도가 포함되어 있어서 그 역사 교과서는 훨씬 이해하기 쉽다.",
+            "ko_hl": "포함되어"
+          },
+          {
+            "en": "The editor questioned the inclusion of a poem that seemed unrelated to the others.",
+            "answer": "inclusion",
+            "ko": "편집자는 다른 시들과 관계없어 보이는 시 한 편을 넣은 것에 의문을 제기했다.",
+            "ko_hl": "넣은 것"
+          },
+          {
+            "en": "Each study was checked against strict criteria for inclusion in the review.",
+            "answer": "inclusion",
+            "ko": "각 연구는 검토 대상에 포함될지를 엄격한 기준에 따라 심사받았다.",
+            "ko_hl": "포함될지를"
+          },
+          {
+            "en": "The new species is a candidate for inclusion on the list of endangered animals.",
+            "answer": "inclusion",
+            "ko": "그 새로운 종은 멸종 위기 동물 목록에 포함될 후보이다.",
+            "ko_hl": "포함될"
+          },
+          {
+            "en": "The festival's most surprising inclusion was a film made entirely by teenagers.",
+            "answer": "inclusion",
+            "ko": "그 영화제에서 가장 놀라운 초청작은 전적으로 십대들이 만든 영화였다.",
+            "ko_hl": "초청작"
+          },
+          {
+            "en": "Tiny inclusions of gas trapped in the rock reveal the ancient atmosphere.",
+            "answer": "inclusions",
+            "ko": "암석 속에 갇힌 미세한 기체 포유물은 고대의 대기를 보여 준다.",
+            "ko_hl": "포유물"
+          }
+        ]
+      },
+      {
+        "key": "belonging",
+        "ko": "(사회적) 포용, 통합",
+        "gloss": "the practice of making sure that all people, including those often excluded, can take part",
+        "examples": [
+          {
+            "en": "The school promotes the inclusion of students with disabilities in regular classes.",
+            "answer": "inclusion",
+            "ko": "그 학교는 장애 학생들을 일반 학급에 통합하는 것을 장려한다.",
+            "ko_hl": "통합하는"
+          },
+          {
+            "en": "Social inclusion programs help immigrants find jobs and housing.",
+            "answer": "inclusion",
+            "ko": "사회 통합 프로그램은 이민자들이 일자리와 집을 구하도록 돕는다.",
+            "ko_hl": "통합"
+          },
+          {
+            "en": "Architects now design buildings with the inclusion of wheelchair users in mind.",
+            "answer": "inclusion",
+            "ko": "건축가들은 이제 휠체어 이용자를 포용하는 것을 염두에 두고 건물을 설계한다.",
+            "ko_hl": "포용하는"
+          },
+          {
+            "en": "Researchers found that a sense of inclusion improves first-year students' grades.",
+            "answer": "inclusion",
+            "ko": "연구자들은 소속감이 신입생의 성적을 높인다는 것을 발견했다.",
+            "ko_hl": "소속감"
+          },
+          {
+            "en": "Financial inclusion means giving poor households access to basic banking.",
+            "answer": "inclusion",
+            "ko": "금융 포용이란 가난한 가구도 기본적인 은행 서비스를 이용할 수 있게 하는 것이다.",
+            "ko_hl": "포용"
+          },
+          {
+            "en": "The sports club values inclusion and welcomes players of every skill level.",
+            "answer": "inclusion",
+            "ko": "그 스포츠 클럽은 포용을 중시하며 모든 실력 수준의 선수를 환영한다.",
+            "ko_hl": "포용"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "emission",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "release",
+        "ko": "(빛·열·가스 등의) 배출, 방출",
+        "gloss": "the act of sending out gas, heat, light, or radiation",
+        "examples": [
+          {
+            "en": "Factories must report their carbon emissions to the government each year.",
+            "answer": "emissions",
+            "ko": "공장들은 매년 정부에 탄소 배출량을 보고해야 한다.",
+            "ko_hl": "배출량"
+          },
+          {
+            "en": "Electric buses have helped the city cut its emissions from transport.",
+            "answer": "emissions",
+            "ko": "전기 버스 덕분에 그 도시는 교통 부문의 배출을 줄였다.",
+            "ko_hl": "배출"
+          },
+          {
+            "en": "The emission of light by fireflies results from a chemical reaction.",
+            "answer": "emission",
+            "ko": "반딧불이의 빛 방출은 화학 반응의 결과이다.",
+            "ko_hl": "방출"
+          },
+          {
+            "en": "Volcanoes release sulfur emissions that can cool the climate for a few years.",
+            "answer": "emissions",
+            "ko": "화산은 몇 년 동안 기후를 냉각시킬 수 있는 황 배출물을 내보낸다.",
+            "ko_hl": "배출물"
+          },
+          {
+            "en": "Radioactive atoms decay through the emission of tiny particles.",
+            "answer": "emission",
+            "ko": "방사성 원자는 미세한 입자를 방출하며 붕괴한다.",
+            "ko_hl": "방출하며"
+          },
+          {
+            "en": "Cows produce methane emissions as they digest grass.",
+            "answer": "emissions",
+            "ko": "소는 풀을 소화하면서 메탄을 배출한다.",
+            "ko_hl": "배출한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inference",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "conclusion",
+        "ko": "추론, 추리, 추론한 결론",
+        "gloss": "a conclusion reached from evidence and reasoning, or the process of reaching it",
+        "examples": [
+          {
+            "en": "The detective's inference was based on footprints in the mud.",
+            "answer": "inference",
+            "ko": "형사의 추론은 진흙에 난 발자국에 근거한 것이었다.",
+            "ko_hl": "추론"
+          },
+          {
+            "en": "Reading tests often ask students to make an inference about a character's feelings.",
+            "answer": "inference",
+            "ko": "독해 시험은 등장인물의 감정에 대해 추론해 보라고 자주 요구한다.",
+            "ko_hl": "추론해"
+          },
+          {
+            "en": "From the shape of its teeth, scientists drew the inference that the animal ate plants.",
+            "answer": "inference",
+            "ko": "과학자들은 이빨 모양을 보고 그 동물이 초식을 했다는 결론을 끌어냈다.",
+            "ko_hl": "결론"
+          },
+          {
+            "en": "Statistical inference allows researchers to generalize from a sample to a population.",
+            "answer": "inference",
+            "ko": "통계적 추론을 통해 연구자들은 표본에서 모집단으로 일반화할 수 있다.",
+            "ko_hl": "추론"
+          },
+          {
+            "en": "The inference that the city was abandoned suddenly comes from meals left on the tables.",
+            "answer": "inference",
+            "ko": "그 도시가 갑자기 버려졌다는 추정은 식탁 위에 남겨진 음식에서 나온다.",
+            "ko_hl": "추정"
+          },
+          {
+            "en": "By inference, the letter must have been written after the war ended.",
+            "answer": "inference",
+            "ko": "추론해 보면 그 편지는 전쟁이 끝난 뒤에 쓰였음이 틀림없다.",
+            "ko_hl": "추론해"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "non",
+    "skip": "A prefix written in compounds (non-native, nonprofit); it has no standalone meaning as a vocabulary item"
+  },
+  {
+    "lemma": "consciousness",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "awake",
+        "ko": "의식",
+        "gloss": "the state of being awake and aware of one's surroundings",
+        "examples": [
+          {
+            "en": "The patient lost consciousness for a few minutes after the fall.",
+            "answer": "consciousness",
+            "ko": "환자는 넘어진 뒤 몇 분 동안 의식을 잃었다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "The climber regained consciousness in a tent at the base camp.",
+            "answer": "consciousness",
+            "ko": "그 등반가는 베이스캠프의 텐트에서 의식을 되찾았다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Anesthesia temporarily removes consciousness so that surgery causes no pain.",
+            "answer": "consciousness",
+            "ko": "마취는 수술 중 고통이 없도록 일시적으로 의식을 없앤다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Scientists are still trying to explain how the brain produces consciousness.",
+            "answer": "consciousness",
+            "ko": "과학자들은 뇌가 어떻게 의식을 만들어 내는지 여전히 설명하려 애쓰고 있다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Some animals, such as dolphins, may keep partial consciousness while they sleep.",
+            "answer": "consciousness",
+            "ko": "돌고래 같은 일부 동물은 잠자는 동안에도 부분적으로 의식을 유지할 수 있다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Philosophers have long debated whether machines could ever achieve consciousness.",
+            "answer": "consciousness",
+            "ko": "철학자들은 기계가 언젠가 의식을 가질 수 있는지 오래전부터 논쟁해 왔다.",
+            "ko_hl": "의식"
+          }
+        ]
+      },
+      {
+        "key": "awareness",
+        "ko": "(사회적·집단적) 의식, 인식",
+        "gloss": "awareness or understanding of a particular issue, or the shared beliefs of a group",
+        "examples": [
+          {
+            "en": "The documentary raised public consciousness about plastic waste in the ocean.",
+            "answer": "consciousness",
+            "ko": "그 다큐멘터리는 바다의 플라스틱 쓰레기에 대한 대중의 의식을 높였다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Shared stories help create a national consciousness among people who never meet.",
+            "answer": "consciousness",
+            "ko": "공유된 이야기는 서로 만난 적 없는 사람들 사이에 국민 의식을 형성한다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Workers' growing class consciousness led to the formation of early labor unions.",
+            "answer": "consciousness",
+            "ko": "노동자들의 계급 의식이 커지면서 초기 노동조합이 결성되었다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Health consciousness has increased demand for fresh vegetables in city markets.",
+            "answer": "consciousness",
+            "ko": "건강에 대한 인식이 높아지면서 도시 시장에서 신선한 채소 수요가 늘었다.",
+            "ko_hl": "인식"
+          },
+          {
+            "en": "The novel entered the consciousness of an entire generation of readers.",
+            "answer": "consciousness",
+            "ko": "그 소설은 한 세대 전체 독자들의 의식 속에 자리 잡았다.",
+            "ko_hl": "의식"
+          },
+          {
+            "en": "Environmental consciousness on campus led to a ban on plastic cups.",
+            "answer": "consciousness",
+            "ko": "캠퍼스의 환경 의식이 높아져 플라스틱 컵 사용이 금지되었다.",
+            "ko_hl": "의식"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "simultaneously",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "same-time",
+        "ko": "동시에",
+        "gloss": "at the same time",
+        "examples": [
+          {
+            "en": "The two experiments were run simultaneously in separate laboratories.",
+            "answer": "simultaneously",
+            "ko": "두 실험은 서로 다른 실험실에서 동시에 진행되었다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "In ancient times, several distant cultures developed writing simultaneously but independently.",
+            "answer": "simultaneously",
+            "ko": "고대에 멀리 떨어진 여러 문화가 서로 독립적으로 거의 동시에 문자를 발전시켰다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "The interpreter translates the speech simultaneously as the speaker talks.",
+            "answer": "simultaneously",
+            "ko": "통역사는 연사가 말하는 동안 연설을 동시에 통역한다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "It is difficult to study effectively while simultaneously checking messages.",
+            "answer": "simultaneously",
+            "ko": "메시지를 확인하면서 동시에 효과적으로 공부하기는 어렵다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "When the starting gun fires, all the runners leave the blocks almost simultaneously.",
+            "answer": "simultaneously",
+            "ko": "출발 신호가 울리면 모든 주자가 거의 동시에 출발대를 떠난다.",
+            "ko_hl": "동시에"
+          },
+          {
+            "en": "The orchestra and the choir began simultaneously at the conductor's signal.",
+            "answer": "simultaneously",
+            "ko": "지휘자의 신호에 오케스트라와 합창단이 동시에 시작했다.",
+            "ko_hl": "동시에"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "disturbance",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "interruption",
+        "ko": "방해, 교란",
+        "gloss": "something that interrupts or upsets a normal state, activity, or system",
+        "examples": [
+          {
+            "en": "Visitors must keep quiet to avoid any disturbance to nesting birds.",
+            "answer": "disturbance",
+            "ko": "방문객들은 둥지를 튼 새들을 방해하지 않도록 조용히 해야 한다.",
+            "ko_hl": "방해하지"
+          },
+          {
+            "en": "Forest fires are a natural disturbance that allows new plants to grow.",
+            "answer": "disturbance",
+            "ko": "산불은 새로운 식물이 자랄 수 있게 하는 자연적 교란이다.",
+            "ko_hl": "교란"
+          },
+          {
+            "en": "The library's study rooms are designed to minimize disturbance from outside noise.",
+            "answer": "disturbance",
+            "ko": "도서관의 열람실은 바깥 소음으로 인한 방해를 최소화하도록 설계되었다.",
+            "ko_hl": "방해"
+          },
+          {
+            "en": "A small atmospheric disturbance over the ocean can grow into a hurricane.",
+            "answer": "disturbance",
+            "ko": "바다 위의 작은 대기 요란이 허리케인으로 발달할 수 있다.",
+            "ko_hl": "요란"
+          },
+          {
+            "en": "Archaeologists found signs of disturbance in the tomb, suggesting earlier robbers.",
+            "answer": "disturbance",
+            "ko": "고고학자들은 무덤에서 누가 손을 댄 흔적을 발견해 이전에 도굴꾼이 있었음을 짐작했다.",
+            "ko_hl": "손을 댄"
+          },
+          {
+            "en": "Shift work can cause serious sleep disturbances in nurses and factory workers.",
+            "answer": "disturbances",
+            "ko": "교대 근무는 간호사와 공장 노동자에게 심각한 수면 장애를 일으킬 수 있다.",
+            "ko_hl": "장애"
+          }
+        ]
+      },
+      {
+        "key": "public-disorder",
+        "ko": "소란, 소동",
+        "gloss": "a situation in which people behave noisily or violently in public",
+        "examples": [
+          {
+            "en": "Police were called to a disturbance outside the stadium after the match.",
+            "answer": "disturbance",
+            "ko": "경기 후 경기장 밖에서 소란이 일어나 경찰이 출동했다.",
+            "ko_hl": "소란"
+          },
+          {
+            "en": "Food shortages led to disturbances in several towns during the winter of 1789.",
+            "answer": "disturbances",
+            "ko": "1789년 겨울 식량 부족으로 여러 마을에서 소요가 일어났다.",
+            "ko_hl": "소요"
+          },
+          {
+            "en": "The student was fined for causing a disturbance in the dormitory late at night.",
+            "answer": "disturbance",
+            "ko": "그 학생은 밤늦게 기숙사에서 소동을 일으켜 벌금을 물었다.",
+            "ko_hl": "소동"
+          },
+          {
+            "en": "Historians link the disturbances in the port city to rising bread prices.",
+            "answer": "disturbances",
+            "ko": "역사가들은 그 항구 도시의 소요 사태를 빵값 상승과 연결 짓는다.",
+            "ko_hl": "소요 사태"
+          },
+          {
+            "en": "Neighbors complained about a disturbance coming from the apartment upstairs.",
+            "answer": "disturbance",
+            "ko": "이웃들은 위층 아파트에서 나는 소란에 대해 불평했다.",
+            "ko_hl": "소란"
+          },
+          {
+            "en": "The meeting ended early after a disturbance broke out at the back of the hall.",
+            "answer": "disturbance",
+            "ko": "강당 뒤쪽에서 소동이 벌어지자 회의는 일찍 끝났다.",
+            "ko_hl": "소동"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "hierarchy",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "ranking-system",
+        "ko": "위계, 계층 (구조)",
+        "gloss": "a system in which people or things are arranged in levels of importance or power",
+        "examples": [
+          {
+            "en": "Medieval society had a strict hierarchy, with the king at the top and peasants at the bottom.",
+            "answer": "hierarchy",
+            "ko": "중세 사회에는 왕이 맨 위에, 농민이 맨 아래에 있는 엄격한 위계가 있었다.",
+            "ko_hl": "위계"
+          },
+          {
+            "en": "Wolves live in packs with a clear social hierarchy.",
+            "answer": "hierarchy",
+            "ko": "늑대는 사회적 서열이 분명한 무리를 지어 산다.",
+            "ko_hl": "서열"
+          },
+          {
+            "en": "Some companies have flattened their hierarchy so employees can talk directly to managers.",
+            "answer": "hierarchy",
+            "ko": "일부 회사는 직원들이 관리자와 직접 소통할 수 있도록 위계 구조를 단순화했다.",
+            "ko_hl": "위계 구조"
+          },
+          {
+            "en": "Maslow's hierarchy of needs places physical survival below the need for respect.",
+            "answer": "hierarchy",
+            "ko": "매슬로의 욕구 단계설은 신체적 생존을 존중 욕구보다 아래에 둔다.",
+            "ko_hl": "단계설"
+          },
+          {
+            "en": "Biologists classify living things in a hierarchy from species to kingdom.",
+            "answer": "hierarchy",
+            "ko": "생물학자들은 생물을 종에서 계에 이르는 계층 체계로 분류한다.",
+            "ko_hl": "계층 체계"
+          },
+          {
+            "en": "A clear hierarchy of headings helps readers follow a long report.",
+            "answer": "hierarchy",
+            "ko": "제목의 단계가 분명하면 독자가 긴 보고서를 따라가기 쉽다.",
+            "ko_hl": "단계"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rotation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "turning",
+        "ko": "회전, 자전",
+        "gloss": "the action of turning around a central point or axis",
+        "examples": [
+          {
+            "en": "The Earth completes one rotation on its axis roughly every twenty-four hours.",
+            "answer": "rotation",
+            "ko": "지구는 대략 24시간마다 자전축을 중심으로 한 번 자전한다.",
+            "ko_hl": "자전한다"
+          },
+          {
+            "en": "The rotation of the wheel was measured with a small sensor.",
+            "answer": "rotation",
+            "ko": "바퀴의 회전은 작은 센서로 측정되었다.",
+            "ko_hl": "회전"
+          },
+          {
+            "en": "Venus has a very slow rotation, so a single day there lasts longer than its year.",
+            "answer": "rotation",
+            "ko": "금성은 자전이 매우 느려서 그곳의 하루가 1년보다 길다.",
+            "ko_hl": "자전"
+          },
+          {
+            "en": "Figure skaters pull in their arms to speed up their rotation.",
+            "answer": "rotation",
+            "ko": "피겨 스케이트 선수들은 팔을 몸에 붙여 회전 속도를 높인다.",
+            "ko_hl": "회전"
+          },
+          {
+            "en": "The geometry exercise asks students to draw the shape after a rotation of ninety degrees.",
+            "answer": "rotation",
+            "ko": "그 기하 문제는 학생들에게 도형을 90도 회전시킨 모습을 그리게 한다.",
+            "ko_hl": "회전시킨"
+          },
+          {
+            "en": "Injuries to the shoulder can limit the rotation of the arm.",
+            "answer": "rotation",
+            "ko": "어깨 부상은 팔의 회전 범위를 제한할 수 있다.",
+            "ko_hl": "회전"
+          }
+        ]
+      },
+      {
+        "key": "taking-turns",
+        "ko": "교대, 순환 (근무), 윤작",
+        "gloss": "the practice of regularly changing the people or things that do a job or occupy a place",
+        "examples": [
+          {
+            "en": "Crop rotation keeps the soil fertile by planting different crops each season.",
+            "answer": "rotation",
+            "ko": "윤작은 계절마다 다른 작물을 심어 토양을 비옥하게 유지한다.",
+            "ko_hl": "윤작"
+          },
+          {
+            "en": "Nurses work in rotation so that the ward is staffed around the clock.",
+            "answer": "rotation",
+            "ko": "간호사들은 병동에 24시간 인력이 있도록 교대로 근무한다.",
+            "ko_hl": "교대로"
+          },
+          {
+            "en": "Medical students complete a rotation in each major department of the hospital.",
+            "answer": "rotation",
+            "ko": "의대생들은 병원의 주요 진료과마다 순환 실습을 마친다.",
+            "ko_hl": "순환 실습"
+          },
+          {
+            "en": "The coach uses a rotation of five pitchers throughout the season.",
+            "answer": "rotation",
+            "ko": "그 감독은 시즌 내내 다섯 명의 투수를 돌아가며 기용한다.",
+            "ko_hl": "돌아가며"
+          },
+          {
+            "en": "The museum keeps fragile drawings in rotation, showing each one for only a few months.",
+            "answer": "rotation",
+            "ko": "그 박물관은 연약한 소묘들을 순환 전시하여 각 작품을 몇 달씩만 보여 준다.",
+            "ko_hl": "순환 전시하여"
+          },
+          {
+            "en": "Roommates agreed on a weekly rotation for cleaning the kitchen.",
+            "answer": "rotation",
+            "ko": "룸메이트들은 부엌 청소를 매주 돌아가며 맡기로 합의했다.",
+            "ko_hl": "돌아가며"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "validity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "soundness",
+        "ko": "타당성, 정당성",
+        "gloss": "the quality of being based on sound reasoning or evidence",
+        "examples": [
+          {
+            "en": "Critics questioned the validity of the study because it lacked a control group.",
+            "answer": "validity",
+            "ko": "비평가들은 그 연구에 대조군이 없다는 이유로 타당성에 의문을 제기했다.",
+            "ko_hl": "타당성"
+          },
+          {
+            "en": "The validity of an argument depends on whether its conclusion follows from its premises.",
+            "answer": "validity",
+            "ko": "논증의 타당성은 결론이 전제로부터 도출되는지에 달려 있다.",
+            "ko_hl": "타당성"
+          },
+          {
+            "en": "Researchers tested the validity of the questionnaire before using it widely.",
+            "answer": "validity",
+            "ko": "연구자들은 설문지를 널리 쓰기 전에 그 타당도를 검증했다.",
+            "ko_hl": "타당도"
+          },
+          {
+            "en": "New fossil evidence has confirmed the validity of the theory.",
+            "answer": "validity",
+            "ko": "새로운 화석 증거가 그 이론의 타당성을 확인해 주었다.",
+            "ko_hl": "타당성"
+          },
+          {
+            "en": "Historians doubt the validity of accounts written long after the events they describe.",
+            "answer": "validity",
+            "ko": "역사가들은 사건이 일어난 지 한참 뒤에 쓰인 기록의 타당성을 의심한다.",
+            "ko_hl": "타당성"
+          },
+          {
+            "en": "Teachers debated the validity of using a single exam to judge a student's ability.",
+            "answer": "validity",
+            "ko": "교사들은 시험 한 번으로 학생의 능력을 판단하는 것이 타당한지 논쟁했다.",
+            "ko_hl": "타당한지"
+          }
+        ]
+      },
+      {
+        "key": "legal-effect",
+        "ko": "(법적) 유효성, 효력",
+        "gloss": "the state of being legally or officially acceptable",
+        "examples": [
+          {
+            "en": "The court ruled on the validity of the contract signed by the two companies.",
+            "answer": "validity",
+            "ko": "법원은 두 회사가 서명한 계약의 유효성에 대해 판결했다.",
+            "ko_hl": "유효성"
+          },
+          {
+            "en": "Check the validity of your passport before booking international flights.",
+            "answer": "validity",
+            "ko": "국제선 항공편을 예약하기 전에 여권의 유효 기간을 확인하라.",
+            "ko_hl": "유효 기간"
+          },
+          {
+            "en": "The validity of the student ID card ends at graduation.",
+            "answer": "validity",
+            "ko": "학생증의 효력은 졸업과 함께 끝난다.",
+            "ko_hl": "효력"
+          },
+          {
+            "en": "Lawyers challenged the validity of the will because it had no witness signatures.",
+            "answer": "validity",
+            "ko": "변호사들은 증인 서명이 없다는 이유로 그 유언장의 효력을 다투었다.",
+            "ko_hl": "효력"
+          },
+          {
+            "en": "The validity of the election results was confirmed by independent observers.",
+            "answer": "validity",
+            "ko": "선거 결과의 유효성은 독립적인 참관인들에 의해 확인되었다.",
+            "ko_hl": "유효성"
+          },
+          {
+            "en": "Each ticket has a validity of thirty days from the date of purchase.",
+            "answer": "validity",
+            "ko": "각 승차권은 구입일로부터 30일 동안 유효하다.",
+            "ko_hl": "유효하다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "periodic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "regular-intervals",
+        "ko": "주기적인, 정기적인",
+        "gloss": "happening repeatedly over a period of time, often at regular intervals",
+        "examples": [
+          {
+            "en": "The region suffers periodic droughts that last several years.",
+            "answer": "periodic",
+            "ko": "그 지역은 수년간 이어지는 주기적인 가뭄을 겪는다.",
+            "ko_hl": "주기적인"
+          },
+          {
+            "en": "Periodic inspections help prevent accidents in old buildings.",
+            "answer": "Periodic",
+            "ko": "정기 점검은 오래된 건물의 사고를 예방하는 데 도움이 된다.",
+            "ko_hl": "정기"
+          },
+          {
+            "en": "Some insects appear in periodic swarms every thirteen or seventeen years.",
+            "answer": "periodic",
+            "ko": "어떤 곤충은 13년이나 17년마다 주기적으로 떼 지어 나타난다.",
+            "ko_hl": "주기적으로"
+          },
+          {
+            "en": "The professor gives periodic quizzes to check whether students keep up with the readings.",
+            "answer": "periodic",
+            "ko": "그 교수는 학생들이 읽기 과제를 잘 따라가는지 확인하려고 정기적으로 퀴즈를 낸다.",
+            "ko_hl": "정기적으로"
+          },
+          {
+            "en": "Mendeleev arranged the elements in a periodic table based on their repeating properties.",
+            "answer": "periodic",
+            "ko": "멘델레예프는 원소들을 반복되는 성질에 따라 주기율표로 배열했다.",
+            "ko_hl": "주기율표"
+          },
+          {
+            "en": "The software sends periodic reminders until the form is completed.",
+            "answer": "periodic",
+            "ko": "그 소프트웨어는 양식이 완성될 때까지 주기적으로 알림을 보낸다.",
+            "ko_hl": "주기적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "archaeology",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "study-of-past",
+        "ko": "고고학",
+        "gloss": "the study of past human societies through the objects and remains they left",
+        "examples": [
+          {
+            "en": "Archaeology has shown that the city was larger than ancient writers claimed.",
+            "answer": "Archaeology",
+            "ko": "고고학은 그 도시가 고대 저술가들이 주장한 것보다 컸음을 보여 주었다.",
+            "ko_hl": "고고학"
+          },
+          {
+            "en": "She switched her major to archaeology after a summer excavation in Greece.",
+            "answer": "archaeology",
+            "ko": "그녀는 그리스에서 여름 발굴에 참여한 뒤 고고학으로 전공을 바꿨다.",
+            "ko_hl": "고고학"
+          },
+          {
+            "en": "Underwater archaeology studies shipwrecks and settlements that were flooded by rising seas.",
+            "answer": "archaeology",
+            "ko": "수중 고고학은 난파선과 해수면 상승으로 물에 잠긴 정착지를 연구한다.",
+            "ko_hl": "고고학"
+          },
+          {
+            "en": "Modern archaeology uses satellite images to locate buried structures.",
+            "answer": "archaeology",
+            "ko": "현대 고고학은 위성 사진을 이용해 묻힌 구조물의 위치를 찾는다.",
+            "ko_hl": "고고학"
+          },
+          {
+            "en": "The museum's archaeology wing displays tools from the Stone Age.",
+            "answer": "archaeology",
+            "ko": "그 박물관의 고고학관에는 석기 시대의 도구들이 전시되어 있다.",
+            "ko_hl": "고고학관"
+          },
+          {
+            "en": "Archaeology can reveal how ordinary people lived, not just kings and generals.",
+            "answer": "Archaeology",
+            "ko": "고고학은 왕과 장군뿐 아니라 평범한 사람들이 어떻게 살았는지도 밝혀낼 수 있다.",
+            "ko_hl": "고고학"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "atom",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "particle",
+        "ko": "원자",
+        "gloss": "the smallest unit of a chemical element, made of a nucleus and electrons",
+        "examples": [
+          {
+            "en": "The nucleus sits at the centre of the atom and holds most of its mass.",
+            "answer": "atom",
+            "ko": "핵은 원자의 중심에 자리하며 질량의 대부분을 차지한다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Every atom has a nucleus surrounded by a cloud of electrons.",
+            "answer": "atom",
+            "ko": "모든 원자는 전자구름에 둘러싸인 원자핵을 가지고 있다.",
+            "ko_hl": "원자는"
+          },
+          {
+            "en": "Ancient Greek thinkers imagined that matter was made of tiny particles they called atoms.",
+            "answer": "atoms",
+            "ko": "고대 그리스 사상가들은 물질이 그들이 원자라고 부른 작은 입자로 이루어졌다고 상상했다.",
+            "ko_hl": "원자라고"
+          },
+          {
+            "en": "Splitting the atom released enormous amounts of energy.",
+            "answer": "atom",
+            "ko": "원자를 쪼개자 엄청난 양의 에너지가 방출되었다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Carbon atoms can bond with each other to form long chains.",
+            "answer": "atoms",
+            "ko": "탄소 원자들은 서로 결합해 긴 사슬을 만들 수 있다.",
+            "ko_hl": "원자들"
+          },
+          {
+            "en": "Special microscopes now allow scientists to see individual atoms on a surface.",
+            "answer": "atoms",
+            "ko": "특수 현미경 덕분에 과학자들은 이제 표면의 원자를 하나하나 볼 수 있다.",
+            "ko_hl": "원자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "modification",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "change",
+        "ko": "수정, 변경, 변형",
+        "gloss": "a small change made to something to improve it or make it suitable",
+        "examples": [
+          {
+            "en": "With a few modifications, the old classroom became a modern science lab.",
+            "answer": "modifications",
+            "ko": "몇 가지를 개조하자 낡은 교실이 현대적인 과학 실험실로 바뀌었다.",
+            "ko_hl": "개조하자"
+          },
+          {
+            "en": "The committee approved the plan with only minor modification.",
+            "answer": "modification",
+            "ko": "위원회는 약간만 수정하여 그 계획을 승인했다.",
+            "ko_hl": "수정하여"
+          },
+          {
+            "en": "Genetic modification can make crops resistant to certain insects.",
+            "answer": "modification",
+            "ko": "유전자 변형으로 작물이 특정 곤충에 저항력을 갖게 할 수 있다.",
+            "ko_hl": "변형"
+          },
+          {
+            "en": "Behavior modification programs reward children for completing their homework.",
+            "answer": "modification",
+            "ko": "행동 수정 프로그램은 숙제를 끝낸 아이들에게 보상을 준다.",
+            "ko_hl": "수정"
+          },
+          {
+            "en": "The architect's modification of the design let more sunlight into the building.",
+            "answer": "modification",
+            "ko": "건축가가 설계를 변경하여 건물 안으로 햇빛이 더 많이 들어오게 되었다.",
+            "ko_hl": "변경하여"
+          },
+          {
+            "en": "Over centuries, the spoken language underwent gradual modification in each region.",
+            "answer": "modification",
+            "ko": "수 세기에 걸쳐 그 구어는 지역마다 서서히 변형을 겪었다.",
+            "ko_hl": "변형"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "partition",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "division",
+        "ko": "분할, 분단",
+        "gloss": "the act of dividing something, especially a country, into separate parts",
+        "examples": [
+          {
+            "en": "The partition of the country in 1947 forced millions of people to move.",
+            "answer": "partition",
+            "ko": "1947년의 국가 분할로 수백만 명이 이주해야 했다.",
+            "ko_hl": "분할"
+          },
+          {
+            "en": "Many families were separated by the partition of the city after the war.",
+            "answer": "partition",
+            "ko": "전쟁 후 그 도시가 분단되면서 많은 가족이 헤어졌다.",
+            "ko_hl": "분단되면서"
+          },
+          {
+            "en": "The treaty called for the partition of the territory between three empires.",
+            "answer": "partition",
+            "ko": "그 조약은 영토를 세 제국 사이에 나누어 갖도록 규정했다.",
+            "ko_hl": "나누어 갖도록"
+          },
+          {
+            "en": "Mathematicians study how many ways a number can be written as a partition into smaller numbers.",
+            "answer": "partition",
+            "ko": "수학자들은 하나의 수를 더 작은 수들로 분할해 나타내는 방법이 몇 가지인지 연구한다.",
+            "ko_hl": "분할해"
+          },
+          {
+            "en": "The partition of the hard drive created separate areas for the system and personal files.",
+            "answer": "partition",
+            "ko": "하드 드라이브를 분할하여 시스템 파일과 개인 파일을 위한 별도 영역을 만들었다.",
+            "ko_hl": "분할하여"
+          },
+          {
+            "en": "Historians still debate whether partition could have been avoided.",
+            "answer": "partition",
+            "ko": "역사가들은 분할을 피할 수 있었는지 여전히 논쟁한다.",
+            "ko_hl": "분할"
+          }
+        ]
+      },
+      {
+        "key": "wall",
+        "ko": "칸막이, 칸막이벽",
+        "gloss": "a thin wall or screen that separates one part of a room from another",
+        "examples": [
+          {
+            "en": "A glass partition separates the reading room from the busy lobby.",
+            "answer": "partition",
+            "ko": "유리 칸막이가 열람실과 붐비는 로비를 분리한다.",
+            "ko_hl": "칸막이"
+          },
+          {
+            "en": "The office was divided by low partitions so that colleagues could still see each other.",
+            "answer": "partitions",
+            "ko": "그 사무실은 동료들이 서로 볼 수 있도록 낮은 칸막이로 나뉘어 있었다.",
+            "ko_hl": "칸막이"
+          },
+          {
+            "en": "Traditional houses used sliding paper partitions to change the size of rooms.",
+            "answer": "partitions",
+            "ko": "전통 가옥은 미닫이 종이 칸막이로 방의 크기를 바꾸었다.",
+            "ko_hl": "칸막이"
+          },
+          {
+            "en": "The builders removed a partition to turn two small rooms into one studio.",
+            "answer": "partition",
+            "ko": "인부들은 작은 방 두 개를 하나의 작업실로 만들려고 칸막이벽을 철거했다.",
+            "ko_hl": "칸막이벽"
+          },
+          {
+            "en": "Sound passed easily through the thin partition between the dormitory rooms.",
+            "answer": "partition",
+            "ko": "기숙사 방 사이의 얇은 칸막이를 통해 소리가 쉽게 넘어왔다.",
+            "ko_hl": "칸막이"
+          },
+          {
+            "en": "In some cells, a partition forms across the middle just before the cell divides.",
+            "answer": "partition",
+            "ko": "어떤 세포에서는 분열 직전에 가운데를 가로지르는 격벽이 생긴다.",
+            "ko_hl": "격벽"
+          }
+        ]
+      }
+    ]
+  }
+]

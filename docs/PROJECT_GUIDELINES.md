@@ -36,6 +36,7 @@ Not every feature needs every file. Simple screens in the template only use `*_p
 ## Material 3 Design System
 - Flutter's **Material 3** is the default design foundation; do not add a second widget/theme framework without an explicit use case.
 - `AppTheme.getThemeData` in `lib/app/theme/app_theme.dart` owns both light/dark `ColorScheme` and `TextTheme`, plus shared Material component themes. New screens should prefer `Theme.of(context).colorScheme` and `Theme.of(context).textTheme`.
+- The palette is set role by role (not `ColorScheme.fromSeed`, which mutes and tints every role): indigo `primary` for learning actions, amber `tertiary` for streak/XP/rewards, slate neutrals with `surface` as the page background and `surfaceContainerLowest` (white) for cards, and `AppSemanticColors.success` (green) for the correct-answer highlight. Keep primary to roughly a tenth of a screen (buttons, blanks, progress); cards use `AppTheme.cardRadius`, controls `AppTheme.controlRadius`.
 - Existing `CustomColorScheme` and `CustomTextTheme` are compatibility getters, backed by the current `ThemeData` at runtime. Their initial palette/type styles build the Material theme once. Additional semantic feedback colors live in `AppSemanticColors` (`ThemeExtension`); do not create a second runtime theme from brightness.
 - Typography uses the platform sans-serif from Material 3 typography for every text role; no display font is bundled, so Latin and Hangul headings share one family. A derived app that needs a brand font should declare it under `flutter: fonts:` in `pubspec.yaml`, run `make gen`, and set `fontFamily` in `CustomTextTheme` (`lib/app/theme/custom_text_theme.dart`); prefer a font that covers the app's languages (for Korean, one with Hangul glyphs).
 - Avoid speculative spacing/radius tokens. Introduce shared design tokens only after a genuinely repeated use arises; reserve `ThemeExtension` for colors or values that cannot be expressed by standard Material 3 properties.
@@ -177,6 +178,7 @@ A batch file is a JSON array of word entries:
 - Write each batch to `tool/wordbook/generated/nawl/<id>.json`, then run `python3 tool/wordbook.py check <file>` and fix every `ERROR`; review `WARN` lines (usually an irregular form missing from the NAWL list).
 - Before committing a batch, a second reviewer (not its writer) confirms that every example uses the stated sense and that the translation and highlight read naturally.
 - `python3 tool/wordbook.py build` validates all batches and rewrites the asset; commit the batch files together with the rebuilt asset.
+- While later bands are still being written, `build --max-band N` ships only bands 1–N (every batch is still validated). The current asset is built with `--max-band 10`; band 10 is partial until its remaining batches are written.
 
 ## Code Generation
 - The repo uses `freezed`, `json_serializable`, `riverpod_generator`, `auto_route_generator`, and FlutterGen.
