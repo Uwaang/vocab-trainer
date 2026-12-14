@@ -2453,52 +2453,7 @@
   },
   {
     "lemma": "sin",
-    "pos": "noun",
-    "senses": [
-      {
-        "key": "wrongdoing",
-        "ko": "죄, 죄악, (도덕적) 잘못",
-        "gloss": "an act that breaks a moral or religious rule, or a serious wrong",
-        "examples": [
-          {
-            "en": "In many medieval stories, pride is treated as the most dangerous sin.",
-            "answer": "sin",
-            "ko": "중세의 많은 이야기에서 교만은 가장 위험한 죄로 다루어진다.",
-            "ko_hl": "죄로"
-          },
-          {
-            "en": "The novel's hero spends his life trying to make up for a youthful sin.",
-            "answer": "sin",
-            "ko": "그 소설의 주인공은 젊은 시절에 지은 죄를 속죄하려고 평생을 보낸다.",
-            "ko_hl": "죄를"
-          },
-          {
-            "en": "Puritan laws punished behavior that was considered a sin, such as dancing on Sundays.",
-            "answer": "sin",
-            "ko": "청교도의 법은 일요일에 춤추는 것처럼 죄악으로 여겨진 행동을 처벌했다.",
-            "ko_hl": "죄악으로"
-          },
-          {
-            "en": "The painting shows a village gossip confessing her sins to a priest.",
-            "answer": "sins",
-            "ko": "그 그림은 동네의 수다쟁이 여인이 사제에게 자신의 죄를 고백하는 모습을 보여 준다.",
-            "ko_hl": "죄를"
-          },
-          {
-            "en": "In some old traditions, wasting food was regarded as a sin.",
-            "answer": "sin",
-            "ko": "일부 옛 전통에서는 음식을 낭비하는 것이 죄로 여겨졌다.",
-            "ko_hl": "죄로"
-          },
-          {
-            "en": "Dante's poem sorts sinners into circles according to the seriousness of their sins.",
-            "answer": "sins",
-            "ko": "단테의 시는 죄의 경중에 따라 죄인들을 여러 고리로 나눈다.",
-            "ko_hl": "죄의"
-          }
-        ]
-      }
-    ]
+    "skip": "In academic word lists mostly the abbreviation of sine; the religious noun is not academic vocabulary"
   },
   {
     "lemma": "classification",

@@ -1265,9 +1265,9 @@
             "ko_hl": "회칙"
           },
           {
-            "en": "Some countries have no single written constitution.",
+            "en": "Some countries, such as the United Kingdom, have no single written constitution.",
             "answer": "constitution",
-            "ko": "어떤 나라에는 하나로 성문화된 헌법이 없다.",
+            "ko": "영국 같은 일부 나라에는 하나로 성문화된 헌법이 없다.",
             "ko_hl": "헌법"
           },
           {

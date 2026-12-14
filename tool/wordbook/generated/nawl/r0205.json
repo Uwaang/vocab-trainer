@@ -2551,10 +2551,10 @@
         "gloss": "the smallest unit of a chemical element, made of a nucleus and electrons",
         "examples": [
           {
-            "en": "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+            "en": "The nucleus sits at the centre of the atom and holds most of its mass.",
             "answer": "atom",
-            "ko": "물 분자는 수소 원자 두 개와 산소 원자 하나로 이루어져 있다.",
-            "ko_hl": "원자 하나"
+            "ko": "핵은 원자의 중심에 자리하며 질량의 대부분을 차지한다.",
+            "ko_hl": "원자"
           },
           {
             "en": "Every atom has a nucleus surrounded by a cloud of electrons.",
