@@ -157,12 +157,12 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
       answer: item.answer,
       revealed: phase.revealed,
       forms: [item.word.lemma, ...item.word.forms],
-      formHintShown: phase.lastHint?.kind == HintKind.wordForm,
+      previous: phase.lastHint,
     );
     setStateData(
       current.copyWith(
         phase: phase.copyWith(
-          hints: phase.hints + (step.usesHint ? 1 : 0),
+          hints: phase.hints + (step.charged ? 1 : 0),
           revealed: step.revealed,
           lastHint: step,
         ),
@@ -178,7 +178,9 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
     final outcome = AnswerGrader.grade(input: input, answer: item.answer);
 
     if (outcome == GradeOutcome.nearMiss && !phase.nearMissShown) {
-      setStateData(current.copyWith(phase: phase.copyWith(nearMissShown: true, lastHint: null)));
+      // A near miss already counts as help, so the slips are marked right away at no hint cost.
+      final marks = AnswerGrader.locate(input: input, answer: item.answer, revealed: phase.revealed);
+      setStateData(current.copyWith(phase: phase.copyWith(nearMissShown: true, lastHint: marks)));
       ref.read(studySessionEventNotifierProvider.notifier).send(const StudySessionEvent.nearMiss());
       return;
     }

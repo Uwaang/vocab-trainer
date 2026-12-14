@@ -27,13 +27,33 @@ void main() {
     });
   });
 
+  group('AnswerGrader.spellingErrors', () {
+    List<SpellingError> errors(String input) => AnswerGrader.spellingErrors(input: input, answer: 'absorbed');
+
+    test('finds a wrong, a missing, an extra and a swapped letter where they were typed', () {
+      expect(errors('absorved'), [const SpellingError(kind: SpellingErrorKind.wrong, start: 5, end: 6, letters: 'b')]);
+      expect(errors('absrbed'), [const SpellingError(kind: SpellingErrorKind.missing, start: 3, end: 3, letters: 'o')]);
+      expect(errors('abssorbed'), [const SpellingError(kind: SpellingErrorKind.extra, start: 2, end: 3, letters: '')]);
+      expect(errors('abosrbed'), [const SpellingError(kind: SpellingErrorKind.swapped, start: 2, end: 4, letters: 'so')]);
+    });
+
+    test('positions count leading spaces and ignore case', () {
+      expect(errors('  ABSORVED'), [const SpellingError(kind: SpellingErrorKind.wrong, start: 7, end: 8, letters: 'b')]);
+    });
+
+    test('neighbouring slips of one kind merge', () {
+      expect(errors('absorbxx'), [const SpellingError(kind: SpellingErrorKind.wrong, start: 6, end: 8, letters: 'ed')]);
+      expect(errors('absorb'), [const SpellingError(kind: SpellingErrorKind.missing, start: 6, end: 6, letters: 'ed')]);
+    });
+  });
+
   group('AnswerGrader.nextHint', () {
-    HintStep next(String input, {int revealed = 0, bool formHintShown = false}) => AnswerGrader.nextHint(
+    HintStep next(String input, {int revealed = 0, HintStep? previous}) => AnswerGrader.nextHint(
       input: input,
       answer: 'absorbed',
       revealed: revealed,
       forms: const ['absorb', 'absorbs', 'absorbing', 'absorbed'],
-      formHintShown: formHintShown,
+      previous: previous,
     );
 
     test('an empty field gets the first letter', () {
@@ -43,55 +63,65 @@ void main() {
       expect(step.fillsField, isTrue);
     });
 
-    test('a correct start gets the next letter', () {
-      final step = next('abs');
-      expect(step.kind, HintKind.nextLetter);
-      expect(step.revealed, 4);
+    test('a slip is marked first, then its letter is named, and the input is never changed', () {
+      final located = next('absorved');
+      expect(located.kind, HintKind.located);
+      expect(located.fillsField, isFalse);
+      expect(located.errors.single.cursor, 6);
+      final told = next('absorved', previous: located);
+      expect(told.kind, HintKind.letterTold);
+      expect(told.fillsField, isFalse);
+      expect(told.errors.single.letters, 'b');
+      expect(told.charged, isTrue);
+      // Nothing more to say about the same input; it costs nothing.
+      expect(next('absorved', previous: told).charged, isFalse);
+      // A changed input is located afresh.
+      expect(next('absorbex', previous: told).kind, HintKind.located);
     });
 
-    test('a wrong ending keeps the matching start and adds one letter', () {
-      final step = next('abzorb');
-      expect(step.kind, HintKind.keptPrefix);
-      expect(step.kept, 2);
-      expect(step.revealed, 3);
+    test('a near miss on submit is marked without spending a hint', () {
+      final step = AnswerGrader.locate(input: 'absrbed', answer: 'absorbed');
+      expect(step.kind, HintKind.located);
+      expect(step.charged, isFalse);
+      expect(next('absrbed', previous: step).kind, HintKind.letterTold);
     });
 
-    test('a wrong first letter gets the first letter', () {
-      final step = next('xyz');
-      expect(step.kind, HintKind.wrongStart);
-      expect(step.revealed, 1);
-    });
-
-    test('the right word in another form is told to change form before letters are revealed', () {
+    test('the right word in another form gets a form hint, then its ending', () {
       final form = next('Absorbing');
       expect(form.kind, HintKind.wordForm);
-      expect(form.fillsField, isFalse);
-      expect(form.revealed, 0);
-      final after = next('absorbing', formHintShown: true);
-      expect(after.kind, HintKind.keptPrefix);
-      expect(after.kept, 6);
-      expect(after.revealed, 7);
+      expect(form.errors, isEmpty);
+      final ending = next('absorbing', previous: form);
+      expect(ending.kind, HintKind.formEnding);
+      expect(ending.ending, 'ed');
+      expect(ending.errors.single, const SpellingError(kind: SpellingErrorKind.wrong, start: 6, end: 9, letters: 'ed'));
     });
 
-    test('earlier hints are never taken back', () {
+    test('a longer form of the answer gets its extra letters marked, not an empty ending', () {
+      final form = AnswerGrader.nextHint(input: 'absorbeds', answer: 'absorbed', forms: const ['absorbeds']);
+      expect(form.kind, HintKind.wordForm);
+      final step = AnswerGrader.nextHint(input: 'absorbeds', answer: 'absorbed', forms: const ['absorbeds'], previous: form);
+      expect(step.kind, HintKind.located);
+      expect(step.errors.single, const SpellingError(kind: SpellingErrorKind.extra, start: 8, end: 9, letters: ''));
+    });
+
+    test('input far from the answer falls back to leading letters', () {
+      expect(next('xyz').kind, HintKind.wrongStart);
+      final kept = next('abzzzzzz');
+      expect(kept.kind, HintKind.keptPrefix);
+      expect(kept.revealed, 3);
       expect(next('x', revealed: 3).revealed, 4);
     });
 
-    test('the last letter is never revealed', () {
-      final step = next('absorbe');
+    test('leading letters never include the last one', () {
+      final step = next('', revealed: 7);
       expect(step.kind, HintKind.lastLetter);
       expect(step.revealed, 7);
-      expect(next('', revealed: 7).kind, HintKind.lastLetter);
     });
 
-    test('extra letters after the answer and an already correct answer reveal nothing', () {
-      final long = AnswerGrader.nextHint(input: 'absorbedly', answer: 'absorbed');
-      expect(long.kind, HintKind.tooLong);
-      expect(long.kept, 8);
-      expect(long.fillsField, isFalse);
+    test('an already correct answer costs nothing', () {
       final done = next(' ABSORBED ');
       expect(done.kind, HintKind.alreadyCorrect);
-      expect(done.usesHint, isFalse);
+      expect(done.charged, isFalse);
     });
   });
 }

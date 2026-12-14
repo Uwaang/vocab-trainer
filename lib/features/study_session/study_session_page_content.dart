@@ -368,7 +368,7 @@ class _QuestionView extends StatefulWidget {
 }
 
 class _QuestionViewState extends State<_QuestionView> {
-  final _controller = TextEditingController();
+  final _controller = _MarkedTextController();
   final _focusNode = FocusNode();
   final _hintButtonFocus = FocusNode(canRequestFocus: false, skipTraversal: true);
 
@@ -376,25 +376,30 @@ class _QuestionViewState extends State<_QuestionView> {
   void didUpdateWidget(covariant _QuestionView oldWidget) {
     super.didUpdateWidget(oldWidget);
     final step = widget.phase.lastHint;
-    if (step != null && !identical(step, oldWidget.phase.lastHint)) {
-      _focusNode.requestFocus();
-      if (step.fillsField) {
-        final hint = AnswerGrader.hint(widget.phase.item.answer, step.revealed);
-        void fill() => _controller.value = TextEditingValue(
-          text: hint,
-          selection: TextSelection.collapsed(offset: hint.length),
-        );
-        fill();
-        // Regaining focus selects the whole field on some platforms; typing on would erase the hint.
-        WidgetsBinding.instance.addPostFrameCallback((_) {
-          if (mounted && _controller.text == hint) fill();
-        });
-      }
+    if (step == null || identical(step, oldWidget.phase.lastHint)) return;
+    _focusNode.requestFocus();
+    final TextEditingValue value;
+    if (step.fillsField) {
+      final hint = AnswerGrader.hint(widget.phase.item.answer, step.revealed);
+      _controller.clearMarks();
+      value = TextEditingValue(
+        text: hint,
+        selection: TextSelection.collapsed(offset: hint.length),
+      );
+    } else {
+      _controller.mark(step.errors);
+      final text = _controller.text;
+      final cursor = step.errors.isEmpty ? text.length : step.errors.first.cursor.clamp(0, text.length);
+      value = TextEditingValue(
+        text: text,
+        selection: TextSelection.collapsed(offset: cursor),
+      );
     }
-    if (widget.phase.nearMissShown && !oldWidget.phase.nearMissShown) {
-      _controller.selection = TextSelection(baseOffset: 0, extentOffset: _controller.text.length);
-      _focusNode.requestFocus();
-    }
+    _controller.value = value;
+    // Regaining focus selects the whole field on some platforms; typing on would erase the input.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && _controller.text == value.text) _controller.value = value;
+    });
   }
 
   @override
@@ -416,16 +421,33 @@ class _QuestionViewState extends State<_QuestionView> {
     final locale = context.locale;
     final step = widget.phase.lastHint;
     if (step == null) return widget.phase.nearMissShown ? locale.studyNearMiss : null;
-    return switch (step.kind) {
+    final first = step.errors.isEmpty ? null : step.errors.first;
+    final position = (first?.start ?? 0) + 1;
+    final message = switch (step.kind) {
       HintKind.firstLetter => locale.studyHintFirstLetter,
       HintKind.nextLetter => locale.studyHintNextLetter,
       HintKind.keptPrefix => locale.studyHintKeptPrefix(step.kept),
       HintKind.wrongStart => locale.studyHintWrongStart,
-      HintKind.wordForm => locale.studyHintWordForm,
-      HintKind.tooLong => locale.studyHintTooLong(step.kept),
       HintKind.lastLetter => locale.studyHintLastLetter,
+      HintKind.wordForm => locale.studyHintWordForm,
+      HintKind.formEnding => locale.studyHintEnding(step.ending),
       HintKind.alreadyCorrect => locale.studyHintAlreadyCorrect,
+      HintKind.located when step.errors.length > 1 => locale.studyHintSeveral(step.errors.length),
+      HintKind.located => switch (first?.kind) {
+        SpellingErrorKind.missing => locale.studyHintMissingLetter(position),
+        SpellingErrorKind.extra => locale.studyHintExtraLetter(position),
+        SpellingErrorKind.swapped => locale.studyHintSwapped,
+        _ => locale.studyHintWrongLetter(position),
+      },
+      HintKind.letterTold => switch (first?.kind) {
+        SpellingErrorKind.missing => locale.studyHintTellMissing(first!.letters, position),
+        SpellingErrorKind.extra => locale.studyHintTellExtra(position),
+        SpellingErrorKind.swapped => locale.studyHintTellSwapped(first!.letters),
+        _ => locale.studyHintTellWrong(first?.letters ?? '', position),
+      },
     };
+    final free = step.kind == HintKind.located && !step.charged;
+    return free ? locale.studyNearMissAt(message) : message;
   }
 
   @override
@@ -515,14 +537,16 @@ class _QuestionViewState extends State<_QuestionView> {
               helperMaxLines: 2,
               helperStyle: TextStyle(color: theme.colorScheme.onTertiaryContainer, fontWeight: FontWeight.w700),
             ),
+            // Keep the keyboard up after "done"; the field is refocused for a near miss or a hint.
+            onEditingComplete: () {},
             onSubmitted: (_) => _submit(),
           ),
           const SizedBox(height: 8),
-          Row(
-            children: [
-              // A tap here is not "outside" the answer field, so a mouse click keeps it focused.
-              TextFieldTapRegion(
-                child: OutlinedButton.icon(
+          // Taps on these buttons are not "outside" the answer field, so a mouse click keeps it focused.
+          TextFieldTapRegion(
+            child: Row(
+              children: [
+                OutlinedButton.icon(
                   key: const Key('study_hint'),
                   // Keeps the keyboard and the cursor in the answer field.
                   focusNode: _hintButtonFocus,
@@ -530,17 +554,17 @@ class _QuestionViewState extends State<_QuestionView> {
                   icon: Icon(Icons.lightbulb_rounded, color: hintsLeft > 0 ? theme.colorScheme.tertiary : null),
                   label: Text(locale.studyHintsLeft(hintsLeft)),
                 ),
-              ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: CustomButtonPrimary(
-                  key: const Key('study_submit'),
-                  text: locale.studySubmit,
-                  isLoading: phase.isSaving,
-                  onPressed: _submit,
+                const SizedBox(width: 12),
+                Expanded(
+                  child: CustomButtonPrimary(
+                    key: const Key('study_submit'),
+                    text: locale.studySubmit,
+                    isLoading: phase.isSaving,
+                    onPressed: _submit,
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ],
       ),
@@ -702,6 +726,7 @@ class _FeedbackViewState extends State<_FeedbackView> {
               labelText: locale.studyRetypePrompt,
               errorText: _retypeError ? locale.studyAnswerWas(item.answer) : null,
             ),
+            onEditingComplete: () {},
             onSubmitted: (_) => _confirmRetype(),
           ),
           const SizedBox(height: 8),
@@ -932,5 +957,63 @@ class KoreanTranslation extends StatelessWidget {
         ],
       ),
     );
+  }
+}
+
+/// The answer field's controller: marks spelling slips until the learner edits the text.
+class _MarkedTextController extends TextEditingController {
+  List<SpellingError> _marks = const [];
+  String? _markedText;
+
+  void mark(List<SpellingError> marks) {
+    _marks = marks;
+    _markedText = text;
+    notifyListeners();
+  }
+
+  void clearMarks() {
+    _marks = const [];
+    _markedText = null;
+  }
+
+  @override
+  TextSpan buildTextSpan({required BuildContext context, required bool withComposing, TextStyle? style}) {
+    if (_marks.isEmpty || text != _markedText) return super.buildTextSpan(context: context, withComposing: withComposing, style: style);
+    final scheme = Theme.of(context).colorScheme;
+    final slip = TextStyle(
+      color: scheme.error,
+      backgroundColor: scheme.errorContainer,
+      decoration: TextDecoration.underline,
+      decorationColor: scheme.error,
+      decorationStyle: TextDecorationStyle.wavy,
+    );
+    // A missing letter opens a gap after the letter before it, underlined; the cursor waits after it.
+    final gap = TextStyle(
+      letterSpacing: 14,
+      decoration: TextDecoration.underline,
+      decorationColor: scheme.error,
+      decorationStyle: TextDecorationStyle.dashed,
+      decorationThickness: 2,
+    );
+    final children = <InlineSpan>[];
+    var at = 0;
+    for (final mark in [..._marks]..sort((a, b) => a.start.compareTo(b.start))) {
+      final start = mark.start.clamp(at, text.length);
+      final end = mark.end.clamp(start, text.length);
+      if (mark.kind == SpellingErrorKind.missing) {
+        if (start > at) {
+          children
+            ..add(TextSpan(text: text.substring(at, start - 1)))
+            ..add(TextSpan(text: text.substring(start - 1, start), style: gap));
+          at = start;
+        }
+        continue;
+      }
+      if (start > at) children.add(TextSpan(text: text.substring(at, start)));
+      children.add(TextSpan(text: text.substring(start, end), style: slip));
+      at = end;
+    }
+    if (at < text.length) children.add(TextSpan(text: text.substring(at)));
+    return TextSpan(style: style, children: children);
   }
 }

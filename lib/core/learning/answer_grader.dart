@@ -1,5 +1,7 @@
 import 'dart:math';
 
+import 'package:flutter/foundation.dart';
+
 enum GradeOutcome { correct, nearMiss, wrong }
 
 /// Grades typed answers: case and spacing are ignored, spelling must be exact.
@@ -24,27 +26,93 @@ abstract final class AnswerGrader {
 
   /// Works out the next hint from what the learner has typed so far.
   ///
-  /// [revealed] is how many leading letters earlier hints already gave away; [forms] are the
-  /// target word's inflections, so typing the right word in the wrong form gets a form hint first.
-  /// Letters are only ever revealed up to the second-to-last one, so a hint never gives the answer.
+  /// Spelling slips are located and marked without touching the input; pressing again on the same
+  /// input names the letters that belong there (it never types them in). The right word in another
+  /// form gets a form hint, then its ending. Input far from the answer falls back to filling in
+  /// leading letters, at most up to the second-to-last one. [previous] is the last hint shown.
   static HintStep nextHint({
     required String input,
     required String answer,
     int revealed = 0,
     Iterable<String> forms = const [],
-    bool formHintShown = false,
+    HintStep? previous,
   }) {
     final given = normalize(input);
     final expected = normalize(answer);
-    if (given == expected) return HintStep(kind: HintKind.alreadyCorrect, revealed: revealed);
-    if (given.isNotEmpty && !formHintShown && forms.map(normalize).contains(given)) {
-      return HintStep(kind: HintKind.wordForm, revealed: revealed);
+    if (given == expected) {
+      return HintStep(kind: HintKind.alreadyCorrect, revealed: revealed, input: given, charged: false);
     }
+    final again = previous != null && previous.input == given && given.isNotEmpty;
+    if (again) {
+      switch (previous.kind) {
+        case HintKind.located:
+          return previous.copyWith(kind: HintKind.letterTold, charged: true);
+        case HintKind.wordForm:
+          return _ending(input, expected, revealed);
+        case HintKind.letterTold || HintKind.formEnding:
+          // Everything there is to say about this input has been said.
+          return previous.copyWith(charged: false);
+        case _:
+          break;
+      }
+    }
+    if (given.isNotEmpty && forms.map(normalize).contains(given)) {
+      return HintStep(kind: HintKind.wordForm, revealed: revealed, input: given);
+    }
+    final errors = spellingErrors(input: input, answer: answer);
+    final edits = distance(given, expected);
+    if (given.isNotEmpty && edits <= max(1, expected.length ~/ 3)) {
+      return HintStep(kind: HintKind.located, revealed: revealed, input: given, errors: errors);
+    }
+    return _leadingLetters(given, expected, revealed);
+  }
+
+  /// Marks the spelling slips in [input] without spending a hint, for a near miss on submit.
+  static HintStep locate({required String input, required String answer, int revealed = 0}) => HintStep(
+    kind: HintKind.located,
+    revealed: revealed,
+    input: normalize(input),
+    errors: spellingErrors(input: input, answer: answer),
+    charged: false,
+  );
+
+  static HintStep _ending(String input, String expected, int revealed) {
+    final given = normalize(input);
     final kept = commonPrefixLength(given, expected);
-    if (kept == expected.length) return HintStep(kind: HintKind.tooLong, revealed: revealed, kept: kept);
+    // Irregular forms share too little to name an ending without giving the word away.
+    if (kept < 2) return _leadingLetters(given, expected, revealed);
+    // The answer plus extra letters (a plural for a singular): mark the extra letters instead.
+    if (kept == expected.length) {
+      return HintStep(
+        kind: HintKind.located,
+        revealed: revealed,
+        input: given,
+        errors: spellingErrors(input: input, answer: expected),
+      );
+    }
+    final lead = input.length - input.trimLeft().length;
+    final body = input.trim();
+    final errors = [
+      if (kept < body.length)
+        SpellingError(kind: SpellingErrorKind.wrong, start: lead + kept, end: lead + body.length, letters: expected.substring(kept))
+      else
+        SpellingError(kind: SpellingErrorKind.missing, start: lead + kept, end: lead + kept, letters: expected.substring(kept)),
+    ];
+    return HintStep(
+      kind: HintKind.formEnding,
+      revealed: revealed,
+      input: given,
+      kept: kept,
+      ending: expected.substring(kept),
+      errors: errors,
+    );
+  }
+
+  static HintStep _leadingLetters(String given, String expected, int revealed) {
+    final kept = commonPrefixLength(given, expected);
     final floor = max(kept, revealed);
     if (floor >= expected.length - 1) {
-      return HintStep(kind: HintKind.lastLetter, revealed: expected.length - 1, kept: kept);
+      return HintStep(kind: HintKind.lastLetter, revealed: max(revealed, expected.length - 1), kept: kept, input: given);
     }
     final typedOnlyCorrect = given.length == kept;
     final kind = switch ((typedOnlyCorrect, kept)) {
@@ -53,7 +121,59 @@ abstract final class AnswerGrader {
       (false, 0) => HintKind.wrongStart,
       (false, _) => HintKind.keptPrefix,
     };
-    return HintStep(kind: kind, revealed: floor + 1, kept: kept);
+    return HintStep(kind: kind, revealed: floor + 1, kept: kept, input: given);
+  }
+
+  /// Where [input] differs from [answer], in positions of [input] as typed.
+  ///
+  /// Follows one cheapest edit path (substitutions, missing and extra letters, swapped neighbours)
+  /// and merges neighbouring slips of the same kind into one.
+  static List<SpellingError> spellingErrors({required String input, required String answer}) {
+    final lead = input.length - input.trimLeft().length;
+    final a = input.trim().toLowerCase().replaceAll(RegExp('[‘’ʼ]'), "'");
+    final b = normalize(answer);
+    final rows = _table(a, b);
+    final found = <SpellingError>[];
+    var i = a.length;
+    var j = b.length;
+    while (i > 0 || j > 0) {
+      final here = rows[i][j];
+      if (i > 0 && j > 0 && a[i - 1] == b[j - 1] && here == rows[i - 1][j - 1]) {
+        i--;
+        j--;
+      } else if (i > 1 && j > 1 && a[i - 1] == b[j - 2] && a[i - 2] == b[j - 1] && here == rows[i - 2][j - 2] + 1) {
+        found.add(SpellingError(kind: SpellingErrorKind.swapped, start: i - 2, end: i, letters: b.substring(j - 2, j)));
+        i -= 2;
+        j -= 2;
+      } else if (i > 0 && j > 0 && here == rows[i - 1][j - 1] + 1) {
+        found.add(SpellingError(kind: SpellingErrorKind.wrong, start: i - 1, end: i, letters: b[j - 1]));
+        i--;
+        j--;
+      } else if (i > 0 && here == rows[i - 1][j] + 1) {
+        found.add(SpellingError(kind: SpellingErrorKind.extra, start: i - 1, end: i, letters: ''));
+        i--;
+      } else {
+        found.add(SpellingError(kind: SpellingErrorKind.missing, start: i, end: i, letters: b[j - 1]));
+        j--;
+      }
+    }
+    final merged = <SpellingError>[];
+    for (final error in found.reversed) {
+      final last = merged.isEmpty ? null : merged.last;
+      if (last != null && last.kind == error.kind && last.kind != SpellingErrorKind.swapped && last.end == error.start) {
+        merged[merged.length - 1] = SpellingError(
+          kind: last.kind,
+          start: last.start,
+          end: error.end,
+          letters: last.letters + error.letters,
+        );
+      } else {
+        merged.add(error);
+      }
+    }
+    return [
+      for (final e in merged) SpellingError(kind: e.kind, start: e.start + lead, end: e.end + lead, letters: e.letters),
+    ];
   }
 
   /// How many leading characters [a] and [b] share.
@@ -67,7 +187,9 @@ abstract final class AnswerGrader {
   }
 
   /// Optimal string alignment distance (Damerau-Levenshtein with adjacent swaps).
-  static int distance(String a, String b) {
+  static int distance(String a, String b) => _table(a, b)[a.length][b.length];
+
+  static List<List<int>> _table(String a, String b) {
     final rows = List.generate(a.length + 1, (i) => List<int>.filled(b.length + 1, 0));
     for (var i = 0; i <= a.length; i++) {
       rows[i][0] = i;
@@ -85,7 +207,7 @@ abstract final class AnswerGrader {
         rows[i][j] = value;
       }
     }
-    return rows[a.length][b.length];
+    return rows;
   }
 }
 
@@ -97,42 +219,103 @@ enum HintKind {
   /// What was typed is right so far: the next letter is added.
   nextLetter,
 
-  /// The start is right but later letters are not: the wrong part is replaced by the next letter.
+  /// Far off, but the start is right: the wrong part is replaced by the next letter.
   keptPrefix,
 
-  /// Wrong from the first letter: the first letter is filled in.
+  /// Far off from the first letter: the first letter is filled in.
   wrongStart,
+
+  /// Only the last letter is missing; it is never filled in.
+  lastLetter,
+
+  /// Close to the answer: the slips are marked in the field, nothing is changed.
+  located,
+
+  /// The same input again after [located]: the letters that belong there are named.
+  letterTold,
 
   /// The right word in another form: nothing is revealed, the learner is told to change the form.
   wordForm,
 
-  /// The answer is typed plus extra letters.
-  tooLong,
-
-  /// Only the last letter is missing; it is never revealed.
-  lastLetter,
+  /// The same form again after [wordForm]: the ending is named and the part to change is marked.
+  formEnding,
 
   /// What was typed is already the answer; no hint is used.
   alreadyCorrect,
 }
 
+enum SpellingErrorKind { wrong, missing, extra, swapped }
+
+/// One slip in the typed text: [start]..[end] in the input as typed ([start] == [end] for a gap).
+@immutable
+class SpellingError {
+  const SpellingError({required this.kind, required this.start, required this.end, required this.letters});
+
+  final SpellingErrorKind kind;
+  final int start;
+  final int end;
+
+  /// The letters of the answer that belong here (empty for extra letters).
+  final String letters;
+
+  /// Where the cursor goes to fix this slip: after it, so backspace removes the wrong letters.
+  int get cursor => end;
+
+  @override
+  bool operator ==(Object other) =>
+      other is SpellingError && other.kind == kind && other.start == start && other.end == end && other.letters == letters;
+
+  @override
+  int get hashCode => Object.hash(kind, start, end, letters);
+
+  @override
+  String toString() => 'SpellingError($kind, $start-$end, "$letters")';
+}
+
 class HintStep {
-  const HintStep({required this.kind, required this.revealed, this.kept = 0});
+  const HintStep({
+    required this.kind,
+    required this.revealed,
+    this.input = '',
+    this.kept = 0,
+    this.errors = const [],
+    this.ending = '',
+    this.charged = true,
+  });
 
   final HintKind kind;
 
-  /// Leading letters of the answer now given away; the field is set to them when this grows.
+  /// Leading letters of the answer now given away; the field is set to them when [fillsField].
   final int revealed;
 
-  /// Leading letters of the learner's input that matched the answer.
+  /// The normalized input this hint was worked out from.
+  final String input;
+
+  /// Leading letters of the input that matched the answer.
   final int kept;
 
-  /// Whether this step counts against the hint allowance and the rating.
-  bool get usesHint => kind != HintKind.alreadyCorrect;
+  /// Slips to mark in the field; the cursor goes to the first one.
+  final List<SpellingError> errors;
+
+  /// The answer's ending, for [HintKind.formEnding].
+  final String ending;
+
+  /// Whether this step counts against the hint allowance.
+  final bool charged;
 
   /// Whether the answer field is replaced by the first [revealed] letters of the answer.
   bool get fillsField => switch (kind) {
     HintKind.firstLetter || HintKind.nextLetter || HintKind.keptPrefix || HintKind.wrongStart || HintKind.lastLetter => true,
-    HintKind.wordForm || HintKind.tooLong || HintKind.alreadyCorrect => false,
+    _ => false,
   };
+
+  HintStep copyWith({HintKind? kind, bool? charged}) => HintStep(
+    kind: kind ?? this.kind,
+    revealed: revealed,
+    input: input,
+    kept: kept,
+    errors: errors,
+    ending: ending,
+    charged: charged ?? this.charged,
+  );
 }
