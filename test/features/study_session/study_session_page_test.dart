@@ -54,7 +54,7 @@ void main() {
     expect(find.text('정답!'), findsOneWidget);
     // A scheduled answer tells when the sense comes back.
     expect(find.byKey(const Key('study_review_in')), findsOneWidget);
-    expect(find.textContaining(RegExp(r'(일|개월|년) 뒤 복습')), findsOneWidget);
+    expect(find.textContaining(RegExp('(일|개월|년) 뒤 복습')), findsOneWidget);
 
     await tester.tap(find.byKey(const Key('study_next')));
     await _settle(tester);
