@@ -105,16 +105,20 @@ class SettingsPageContent extends StatelessWidget {
                 ),
               ),
             ],
+            // Three segments do not fit beside the title on a phone: place them below it.
             ListTile(
               title: Text(locale.settingsTheme),
-              trailing: SegmentedButton<ThemeMode>(
-                segments: [
-                  ButtonSegment(value: ThemeMode.system, label: Text(locale.settingsThemeSystem)),
-                  ButtonSegment(value: ThemeMode.light, label: Text(locale.settingsThemeLight)),
-                  ButtonSegment(value: ThemeMode.dark, label: Text(locale.settingsThemeDark)),
-                ],
-                selected: {state.themeMode},
-                onSelectionChanged: (selected) => onThemeChanged(selected.first),
+              subtitle: Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: SegmentedButton<ThemeMode>(
+                  segments: [
+                    ButtonSegment(value: ThemeMode.system, label: Text(locale.settingsThemeSystem)),
+                    ButtonSegment(value: ThemeMode.light, label: Text(locale.settingsThemeLight)),
+                    ButtonSegment(value: ThemeMode.dark, label: Text(locale.settingsThemeDark)),
+                  ],
+                  selected: {state.themeMode},
+                  onSelectionChanged: (selected) => onThemeChanged(selected.first),
+                ),
               ),
             ),
             const Divider(),

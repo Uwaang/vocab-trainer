@@ -2,6 +2,8 @@ import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_app/app/navigation/app_router.dart';
+import 'package:flutter_app/app/theme/app_theme.dart';
+import 'package:flutter_app/app/theme/custom_color_scheme.dart';
 import 'package:flutter_app/common/component/custom_button/custom_button_primary.dart';
 import 'package:flutter_app/common/data/entity/wordbook/example_entity.dart';
 import 'package:flutter_app/common/data/entity/wordbook/sense_entity.dart';
@@ -61,23 +63,27 @@ class StudySessionPageContent extends ConsumerWidget {
 
 /// A scrollable body with a fixed action area at the bottom.
 class _PhaseLayout extends StatelessWidget {
-  const _PhaseLayout({required this.content, required this.actions});
+  const _PhaseLayout({required this.content, required this.actions, this.header});
 
   final List<Widget> content;
   final List<Widget> actions;
+
+  /// Pinned above the scrolling content, so focusing a field below cannot scroll it away.
+  final Widget? header;
 
   @override
   Widget build(BuildContext context) {
     return Column(
       children: [
+        if (header != null) Padding(padding: const EdgeInsets.fromLTRB(16, 12, 16, 0), child: header),
         Expanded(
           child: ListView(
-            padding: const EdgeInsets.fromLTRB(20, 24, 20, 16),
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
             children: content,
           ),
         ),
         Padding(
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 20),
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: actions),
         ),
       ],
@@ -95,26 +101,155 @@ class _SenseHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    return Row(
-      children: [
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 16, 12, 16),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text.rich(
+                    TextSpan(
+                      children: [
+                        TextSpan(text: item.word.lemma, style: theme.textTheme.headlineSmall),
+                        TextSpan(
+                          text: '  ${item.word.pos}',
+                          style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(item.sense.ko, style: theme.textTheme.titleMedium?.copyWith(color: theme.colorScheme.primary)),
+                  const SizedBox(height: 2),
+                  Text(
+                    item.sense.gloss,
+                    style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                  ),
+                ],
+              ),
+            ),
+            if (ttsAvailable && onSpeak != null)
+              IconButton.filledTonal(
+                icon: const Icon(Icons.volume_up_rounded),
+                tooltip: context.locale.studyListen,
+                onPressed: onSpeak,
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A small rounded label used on and above the quiz card.
+class _Tag extends StatelessWidget {
+  const _Tag({required this.label, required this.background, required this.foreground, this.icon});
+
+  final String label;
+  final Color background;
+  final Color foreground;
+  final IconData? icon;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(color: background, borderRadius: BorderRadius.circular(20)),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (icon != null) ...[Icon(icon, size: 14, color: foreground), const SizedBox(width: 4)],
+            Text(
+              label,
+              style: Theme.of(context).textTheme.labelMedium?.copyWith(color: foreground, fontWeight: FontWeight.w700),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// One card holding the Korean translation (tinted top half) and the English sentence (bottom half).
+class _QuizCard extends StatelessWidget {
+  const _QuizCard({required this.example, required this.english, this.tags = const [], this.memo});
+
+  final ExampleEntity example;
+  final Widget english;
+  final List<Widget> tags;
+  final String? memo;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          ColoredBox(
+            color: theme.colorScheme.surfaceContainerLow,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  if (tags.isNotEmpty) ...[
+                    Wrap(spacing: 6, runSpacing: 6, children: tags),
+                    const SizedBox(height: 10),
+                  ],
+                  KoreanTranslation(example: example, style: theme.textTheme.titleMedium?.copyWith(height: 1.5)),
+                  if (memo != null) ...[
+                    const SizedBox(height: 8),
+                    Text(
+                      '＊ $memo',
+                      style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ),
+          Padding(padding: const EdgeInsets.fromLTRB(20, 20, 20, 24), child: english),
+        ],
+      ),
+    );
+  }
+}
+
+/// The answer verdict shown above the revealed card.
+class _VerdictBanner extends StatelessWidget {
+  const _VerdictBanner({required this.icon, required this.label, required this.background, required this.foreground});
+
+  final IconData icon;
+  final String label;
+  final Color background;
+  final Color foreground;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      liveRegion: true,
+      child: DecoratedBox(
+        decoration: BoxDecoration(color: background, borderRadius: BorderRadius.circular(AppTheme.controlRadius)),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+          child: Row(
             children: [
-              Text('${item.word.lemma}  ·  ${item.word.pos}', style: theme.textTheme.headlineSmall),
-              const SizedBox(height: 4),
-              Text(item.sense.ko, style: theme.textTheme.titleMedium?.copyWith(color: theme.colorScheme.primary)),
-              Text(item.sense.gloss, style: theme.textTheme.bodyMedium),
+              Icon(icon, color: foreground),
+              const SizedBox(width: 10),
+              Text(
+                label,
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(color: foreground, fontWeight: FontWeight.w800),
+              ),
             ],
           ),
         ),
-        if (ttsAvailable && onSpeak != null)
-          IconButton(
-            icon: const Icon(Icons.volume_up_outlined),
-            tooltip: context.locale.studyListen,
-            onPressed: onSpeak,
-          ),
-      ],
+      ),
     );
   }
 }
@@ -142,7 +277,12 @@ class _IntroView extends StatelessWidget {
       content: [
         Align(
           alignment: Alignment.centerLeft,
-          child: Chip(label: Text(locale.studyIntroLabel), avatar: const Icon(Icons.fiber_new_outlined)),
+          child: _Tag(
+            label: locale.studyIntroLabel,
+            icon: Icons.auto_awesome_rounded,
+            background: theme.colorScheme.tertiaryContainer,
+            foreground: theme.colorScheme.onTertiaryContainer,
+          ),
         ),
         const SizedBox(height: 12),
         _SenseHeader(item: item, ttsAvailable: ttsAvailable, onSpeak: onSpeak),
@@ -150,9 +290,9 @@ class _IntroView extends StatelessWidget {
         for (final example in previews)
           Padding(
             padding: const EdgeInsets.only(bottom: 12),
-            child: Card.outlined(
+            child: Card(
               child: Padding(
-                padding: const EdgeInsets.all(12),
+                padding: const EdgeInsets.all(16),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
@@ -238,33 +378,59 @@ class _QuestionViewState extends State<_QuestionView> {
       },
       child: _PhaseLayout(
         content: [
-          if (item.isRetry)
-            Align(
-              alignment: Alignment.centerLeft,
-              child: Chip(label: Text(locale.studyRetryLabel), avatar: const Icon(Icons.replay)),
-            ),
-          if (example != null) ...[
-            ExampleSentence(
+          if (example != null)
+            _QuizCard(
               example: example,
-              revealed: false,
-              hint: AnswerGrader.hint(item.answer, phase.hints),
-              showLength: widget.showBlankLength,
-              style: theme.textTheme.titleLarge,
+              tags: [
+                if (item.isRetry)
+                  _Tag(
+                    label: locale.studyRetryLabel,
+                    icon: Icons.replay_rounded,
+                    background: theme.colorScheme.errorContainer,
+                    foreground: theme.colorScheme.onErrorContainer,
+                  ),
+              ],
+              english: ExampleSentence(
+                example: example,
+                revealed: false,
+                hint: AnswerGrader.hint(item.answer, phase.hints),
+                showLength: widget.showBlankLength,
+                style: theme.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w400, height: 1.6),
+              ),
+            )
+          else
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(20),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (item.isRetry) ...[
+                      _Tag(
+                        label: locale.studyRetryLabel,
+                        icon: Icons.replay_rounded,
+                        background: theme.colorScheme.errorContainer,
+                        foreground: theme.colorScheme.onErrorContainer,
+                      ),
+                      const SizedBox(height: 10),
+                    ],
+                    Text(
+                      locale.studyMeaningPrompt,
+                      style: theme.textTheme.labelLarge?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                    ),
+                    const SizedBox(height: 12),
+                    Text(item.sense.ko, style: theme.textTheme.headlineSmall),
+                    const SizedBox(height: 4),
+                    Text(item.sense.gloss, style: theme.textTheme.bodyLarge),
+                    if (widget.showBlankLength) ...[
+                      const SizedBox(height: 8),
+                      Text(locale.studyBlankWithLength(item.answer.length), style: theme.textTheme.bodyMedium),
+                    ],
+                  ],
+                ),
+              ),
             ),
-            const SizedBox(height: 16),
-            KoreanTranslation(example: example, style: theme.textTheme.titleMedium),
-          ] else ...[
-            Text(locale.studyMeaningPrompt, style: theme.textTheme.labelLarge),
-            const SizedBox(height: 12),
-            Text(item.sense.ko, style: theme.textTheme.headlineSmall),
-            const SizedBox(height: 4),
-            Text(item.sense.gloss, style: theme.textTheme.bodyLarge),
-            if (widget.showBlankLength) ...[
-              const SizedBox(height: 8),
-              Text(locale.studyBlankWithLength(item.answer.length), style: theme.textTheme.bodyMedium),
-            ],
-          ],
-          const SizedBox(height: 24),
+          const SizedBox(height: 16),
           TextField(
             key: const Key('study_answer_field'),
             controller: _controller,
@@ -275,10 +441,11 @@ class _QuestionViewState extends State<_QuestionView> {
             keyboardType: TextInputType.visiblePassword,
             textInputAction: TextInputAction.done,
             enabled: !phase.isSaving,
+            style: theme.textTheme.titleLarge,
             decoration: InputDecoration(
-              labelText: locale.studyAnswerHint,
-              border: const OutlineInputBorder(),
+              hintText: locale.studyAnswerHint,
               helperText: phase.nearMissShown ? locale.studyNearMiss : null,
+              helperStyle: TextStyle(color: theme.colorScheme.tertiary, fontWeight: FontWeight.w700),
             ),
             onSubmitted: (_) => _submit(),
           ),
@@ -289,7 +456,7 @@ class _QuestionViewState extends State<_QuestionView> {
               OutlinedButton.icon(
                 key: const Key('study_hint'),
                 onPressed: hintsLeft > 0 && !phase.isSaving ? widget.onHint : null,
-                icon: const Icon(Icons.lightbulb_outline),
+                icon: Icon(Icons.lightbulb_rounded, color: hintsLeft > 0 ? theme.colorScheme.tertiary : null),
                 label: Text(locale.studyHintsLeft(hintsLeft)),
               ),
               const SizedBox(width: 12),
@@ -355,44 +522,65 @@ class _FeedbackViewState extends State<_FeedbackView> {
     final item = phase.item;
     final example = item.example;
     final waitingForRetype = phase.needsRetype && !phase.retypeDone;
-    final (icon, label, color) = switch (phase.verdict) {
-      AnswerVerdict.correct => (Icons.check_circle, locale.studyCorrect, theme.colorScheme.primary),
-      AnswerVerdict.helped => (Icons.check_circle_outline, locale.studyCorrectWithHelp, theme.colorScheme.tertiary),
-      AnswerVerdict.wrong => (Icons.cancel, locale.studyWrong, theme.colorScheme.error),
+    final success = Theme.of(context).extension<AppSemanticColors>()!.success;
+    final (icon, label, background, foreground) = switch (phase.verdict) {
+      AnswerVerdict.correct => (Icons.check_circle_rounded, locale.studyCorrect, success.withValues(alpha: 0.12), success),
+      AnswerVerdict.helped => (
+        Icons.check_circle_outline_rounded,
+        locale.studyCorrectWithHelp,
+        theme.colorScheme.tertiaryContainer,
+        theme.colorScheme.onTertiaryContainer,
+      ),
+      AnswerVerdict.wrong => (
+        Icons.cancel_rounded,
+        locale.studyWrong,
+        theme.colorScheme.errorContainer,
+        theme.colorScheme.onErrorContainer,
+      ),
     };
     final otherSenses = item.word.senses.where((s) => s.id != item.sense.id).toList();
 
     return _PhaseLayout(
+      header: _VerdictBanner(icon: icon, label: label, background: background, foreground: foreground),
       content: [
-        Semantics(
-          liveRegion: true,
-          child: Row(
-            children: [
-              Icon(icon, color: color),
-              const SizedBox(width: 8),
-              Text(
-                label,
-                style: theme.textTheme.titleLarge?.copyWith(color: color, fontWeight: FontWeight.bold),
-              ),
-            ],
-          ),
-        ),
         if (phase.verdict == AnswerVerdict.wrong) ...[
-          const SizedBox(height: 8),
-          Text(locale.studyAnswerWas(item.answer), style: theme.textTheme.titleMedium),
-          Text(locale.studyYourAnswer(phase.input), style: theme.textTheme.bodyMedium),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(locale.studyAnswerWas(item.answer), style: theme.textTheme.titleMedium),
+                Text(
+                  locale.studyYourAnswer(phase.input),
+                  style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 12),
         ],
-        const SizedBox(height: 16),
         if (example != null) ...[
-          ExampleSentence(example: example, revealed: true, style: theme.textTheme.titleLarge),
-          const SizedBox(height: 8),
-          KoreanTranslation(example: example, style: theme.textTheme.titleMedium),
-          const SizedBox(height: 20),
+          _QuizCard(
+            example: example,
+            memo: item.sense.ko,
+            english: ExampleSentence(
+              example: example,
+              revealed: true,
+              style: theme.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w400, height: 1.6),
+            ),
+          ),
+          const SizedBox(height: 12),
         ],
         _SenseHeader(item: item, ttsAvailable: widget.ttsAvailable, onSpeak: widget.onSpeak),
         if (otherSenses.isNotEmpty) ...[
           const SizedBox(height: 16),
-          Text(locale.studyOtherSenses, style: theme.textTheme.labelLarge),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 4),
+            child: Text(
+              locale.studyOtherSenses,
+              style: theme.textTheme.labelLarge?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+            ),
+          ),
           for (final sense in otherSenses) _OtherSense(sense: sense),
         ],
         Align(
@@ -416,7 +604,6 @@ class _FeedbackViewState extends State<_FeedbackView> {
             enabled: waitingForRetype,
             decoration: InputDecoration(
               labelText: locale.studyRetypePrompt,
-              border: const OutlineInputBorder(),
               errorText: _retypeError ? locale.studyAnswerWas(item.answer) : null,
             ),
             onSubmitted: (_) => _confirmRetype(),
@@ -452,7 +639,7 @@ class _OtherSense extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListTile(
-      contentPadding: EdgeInsets.zero,
+      contentPadding: const EdgeInsets.symmetric(horizontal: 4),
       dense: true,
       title: Text(sense.ko),
       subtitle: Text(sense.gloss),
@@ -474,7 +661,18 @@ class _SummaryView extends StatelessWidget {
     final empty = summary.answered == 0;
     return _PhaseLayout(
       content: [
-        Icon(empty ? Icons.check_circle_outline : Icons.celebration_outlined, size: 56, color: theme.colorScheme.primary),
+        const SizedBox(height: 24),
+        Center(
+          child: CircleAvatar(
+            radius: 44,
+            backgroundColor: empty ? theme.colorScheme.primaryContainer : theme.colorScheme.tertiaryContainer,
+            child: Icon(
+              empty ? Icons.check_rounded : Icons.celebration_rounded,
+              size: 44,
+              color: empty ? theme.colorScheme.onPrimaryContainer : theme.colorScheme.onTertiaryContainer,
+            ),
+          ),
+        ),
         const SizedBox(height: 16),
         Text(
           empty ? locale.studySummaryEmpty : locale.studySummaryTitle,
@@ -485,11 +683,11 @@ class _SummaryView extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             locale.studySummaryXp(summary.xp),
-            style: theme.textTheme.titleLarge?.copyWith(color: theme.colorScheme.primary),
+            style: theme.textTheme.headlineSmall?.copyWith(color: theme.colorScheme.tertiary, fontWeight: FontWeight.w800),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 24),
-          Card.outlined(
+          Card(
             child: Column(
               children: [
                 ListTile(title: Text(locale.studySummaryAnswered), trailing: Text('${summary.answered}')),
@@ -541,9 +739,20 @@ class ExampleSentence extends StatelessWidget {
 
     final InlineSpan target;
     if (revealed) {
-      target = TextSpan(
-        text: example.answer,
-        style: base?.copyWith(fontWeight: FontWeight.bold, decoration: TextDecoration.underline),
+      target = WidgetSpan(
+        alignment: PlaceholderAlignment.baseline,
+        baseline: TextBaseline.alphabetic,
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 6),
+          decoration: BoxDecoration(
+            color: theme.colorScheme.primaryContainer,
+            borderRadius: BorderRadius.circular(8),
+          ),
+          child: Text(
+            example.answer,
+            style: base?.copyWith(color: theme.colorScheme.onPrimaryContainer, fontWeight: FontWeight.w700),
+          ),
+        ),
       );
     } else {
       final length = example.answer.length;
@@ -557,9 +766,11 @@ class ExampleSentence extends StatelessWidget {
           child: ExcludeSemantics(
             child: Container(
               constraints: const BoxConstraints(minWidth: 72),
-              padding: const EdgeInsets.symmetric(horizontal: 4),
+              padding: const EdgeInsets.symmetric(horizontal: 8),
               decoration: BoxDecoration(
-                border: Border(bottom: BorderSide(color: theme.colorScheme.primary, width: 2)),
+                color: theme.colorScheme.primaryContainer.withValues(alpha: 0.6),
+                borderRadius: BorderRadius.circular(8),
+                border: Border.all(color: theme.colorScheme.primary.withValues(alpha: 0.4), width: 1.5),
               ),
               child: Text(
                 shown,
@@ -609,9 +820,8 @@ class KoreanTranslation extends StatelessWidget {
           TextSpan(
             text: ko.substring(start, end),
             style: TextStyle(
-              fontWeight: FontWeight.bold,
-              backgroundColor: theme.colorScheme.primaryContainer,
-              color: theme.colorScheme.onPrimaryContainer,
+              fontWeight: FontWeight.w800,
+              color: theme.extension<AppSemanticColors>()?.success ?? theme.colorScheme.primary,
             ),
           ),
           TextSpan(text: ko.substring(end)),

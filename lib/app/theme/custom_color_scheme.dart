@@ -35,41 +35,42 @@ class CustomColorScheme {
       shimmerBackground = extras.shimmerBackground,
       shimmerForeground = extras.shimmerForeground;
 
+  // Indigo + amber on slate (Tailwind CSS indigo / amber / slate scales).
   CustomColorScheme._light()
     : brightness = Brightness.light,
-      primary = const Color(0xFF0A59F8),
+      primary = const Color(0xFF4F46E5),
       onPrimary = const Color(0xFFFFFFFF),
-      secondary = const Color(0xFF000000),
+      secondary = const Color(0xFF475569),
       onSecondary = const Color(0xFFFFFFFF),
-      surface = const Color(0xFFFFFFFF),
-      surfaceVariant = const Color(0xFFF7F7F7),
-      onSurface = const Color(0xFF000000),
-      snackbarBackground = const Color(0xFF041028),
+      surface = const Color(0xFFF1F5F9),
+      surfaceVariant = const Color(0xFFF8FAFC),
+      onSurface = const Color(0xFF0F172A),
+      snackbarBackground = const Color(0xFF1E293B),
       snackbarText = const Color(0xFFFFFFFF),
-      success = const Color(0xFF10B452),
-      error = const Color(0xFFE51934),
-      shadow = const Color(0x66000000),
-      divider = const Color(0xFFEBEBEB),
-      shimmerBackground = const Color(0xFFF0F0F0),
-      shimmerForeground = const Color(0xFFF7F7F7);
+      success = const Color(0xFF16A34A),
+      error = const Color(0xFFDC2626),
+      shadow = const Color(0x1F0F172A),
+      divider = const Color(0xFFE2E8F0),
+      shimmerBackground = const Color(0xFFE2E8F0),
+      shimmerForeground = const Color(0xFFF1F5F9);
 
   CustomColorScheme._dark()
     : brightness = Brightness.dark,
-      primary = const Color(0xFF0A59F8),
-      onPrimary = const Color(0xFFFFFFFF),
-      secondary = const Color(0xFFFFFFFF),
-      onSecondary = const Color(0xFF000000),
-      surface = const Color(0xFF000000),
-      surfaceVariant = const Color(0x1AFFFFFF),
-      onSurface = const Color(0xFFFFFFFF),
-      snackbarBackground = const Color(0xFF041028),
+      primary = const Color(0xFF818CF8),
+      onPrimary = const Color(0xFF1E1B4B),
+      secondary = const Color(0xFFCBD5E1),
+      onSecondary = const Color(0xFF0F172A),
+      surface = const Color(0xFF0F172A),
+      surfaceVariant = const Color(0xFF1E293B),
+      onSurface = const Color(0xFFF1F5F9),
+      snackbarBackground = const Color(0xFF334155),
       snackbarText = const Color(0xFFFFFFFF),
-      success = const Color(0xFF10B452),
-      error = const Color(0xFFE51934),
+      success = const Color(0xFF4ADE80),
+      error = const Color(0xFFF87171),
       shadow = const Color(0x66000000),
-      divider = const Color(0xFFEBEBEB),
-      shimmerBackground = const Color(0xFF1F1F1F),
-      shimmerForeground = const Color(0x1AFFFFFF);
+      divider = const Color(0xFF334155),
+      shimmerBackground = const Color(0xFF1E293B),
+      shimmerForeground = const Color(0xFF334155);
 
   // Title: Theme specific colors
   final Brightness brightness;

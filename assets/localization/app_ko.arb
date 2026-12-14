@@ -58,6 +58,12 @@
   "homeFreezes": "보호권 {count}",
   "homeLeagueTitle": "이번 주 리그",
   "homeLeagueXp": "이번 주 {xp} XP · 지난 4주 평균 {avg} XP",
+  "homeStreakTitle": "연속 학습",
+  "homeWeekdayLetters": "월화수목금토일",
+  "homeTodayXpLabel": "오늘 XP",
+  "homeWeekXpLabel": "이번 주 XP",
+  "homeLeagueTierLabel": "리그",
+  "homeStreakSemantics": "최근 7일 중 목표 달성 {count}일",
 
   "@@x---LEAGUE": 0,
   "leagueBronze": "브론즈",
