@@ -146,7 +146,7 @@ class _SenseHeader extends StatelessWidget {
 
 /// A small rounded label used on and above the quiz card.
 class _Tag extends StatelessWidget {
-  const _Tag({required this.label, required this.background, required this.foreground, this.icon});
+  const _Tag({required this.label, required this.background, required this.foreground, this.icon, super.key});
 
   final String label;
   final Color background;
@@ -539,6 +539,24 @@ class _FeedbackViewState extends State<_FeedbackView> {
       ),
     };
     final otherSenses = item.word.senses.where((s) => s.id != item.sense.id).toList();
+    final days = phase.reviewInDays;
+    final tags = [
+      if (days != null)
+        _Tag(
+          key: const Key('study_review_in'),
+          label: _reviewLabel(context, days),
+          icon: Icons.event_repeat_rounded,
+          background: theme.colorScheme.primaryContainer,
+          foreground: theme.colorScheme.onPrimaryContainer,
+        ),
+      if (phase.combo >= 2)
+        _Tag(
+          label: locale.studyCombo(phase.combo),
+          icon: Icons.local_fire_department_rounded,
+          background: theme.colorScheme.tertiaryContainer,
+          foreground: theme.colorScheme.onTertiaryContainer,
+        ),
+    ];
 
     return _PhaseLayout(
       header: _VerdictBanner(icon: icon, label: label, background: background, foreground: foreground),
@@ -559,9 +577,14 @@ class _FeedbackViewState extends State<_FeedbackView> {
           ),
           const SizedBox(height: 12),
         ],
+        if (example == null && tags.isNotEmpty) ...[
+          Wrap(spacing: 6, runSpacing: 6, children: tags),
+          const SizedBox(height: 12),
+        ],
         if (example != null) ...[
           _QuizCard(
             example: example,
+            tags: tags,
             memo: item.sense.ko,
             english: ExampleSentence(
               example: example,
@@ -629,6 +652,15 @@ class _FeedbackViewState extends State<_FeedbackView> {
       ],
     );
   }
+}
+
+/// "N일 뒤 복습", switching to months and years for long FSRS intervals.
+String _reviewLabel(BuildContext context, int days) {
+  final locale = context.locale;
+  if (days <= 0) return locale.studyReviewToday;
+  if (days < 30) return locale.studyReviewInDays(days);
+  if (days < 365) return locale.studyReviewInMonths((days / 30).round());
+  return locale.studyReviewInYears((days / 365).round());
 }
 
 class _OtherSense extends StatelessWidget {

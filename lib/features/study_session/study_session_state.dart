@@ -17,6 +17,7 @@ import 'package:flutter_app/core/flogger.dart';
 import 'package:flutter_app/core/learning/answer_grader.dart';
 import 'package:flutter_app/core/learning/example_picker.dart';
 import 'package:flutter_app/core/learning/rewards.dart';
+import 'package:flutter_app/core/learning/study_day.dart';
 import 'package:flutter_app/core/learning/study_plan.dart';
 import 'package:flutter_app/core/riverpod/state_handler.dart';
 import 'package:flutter_app/core/tts/tts_service.dart';
@@ -57,6 +58,12 @@ sealed class StudyPhase with _$StudyPhase {
     required String input,
     required bool needsRetype,
     @Default(false) bool retypeDone,
+
+    /// Study days until this sense is due again; null when the answer did not reschedule it (a retry).
+    int? reviewInDays,
+
+    /// First-try correct answers in a row this session, including this one.
+    @Default(0) int combo,
   }) = StudyPhaseFeedback;
 
   const factory StudyPhase.summary({required SessionSummary summary}) = StudyPhaseSummary;
@@ -83,6 +90,9 @@ abstract class StudySessionState with _$StudySessionState {
     required int total,
     @Default(SessionSummary()) SessionSummary stats,
     @Default(false) bool ttsAvailable,
+
+    /// First-try correct answers in a row; reset by any other verdict.
+    @Default(0) int combo,
   }) = _StudySessionState;
 }
 
@@ -191,8 +201,11 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
 
     final stats = current.stats;
     final latest = currentData ?? current;
+    final combo = verdict == AnswerVerdict.correct ? latest.combo + 1 : 0;
+    final due = item.isRetry ? null : result.card?.due;
     setStateData(
       latest.copyWith(
+        combo: combo,
         stats: stats.copyWith(
           answered: stats.answered + 1,
           correctFirst: stats.correctFirst + (verdict == AnswerVerdict.correct ? 1 : 0),
@@ -205,6 +218,8 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
           verdict: verdict,
           input: input.trim(),
           needsRetype: verdict == AnswerVerdict.wrong && latest.settings.retypeOnWrong,
+          reviewInDays: due == null ? null : StudyDay.daysBetween(StudyDay.of(_deps.clock()), StudyDay.of(due)),
+          combo: combo,
         ),
       ),
     );
