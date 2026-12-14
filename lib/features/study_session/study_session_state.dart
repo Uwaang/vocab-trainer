@@ -47,7 +47,15 @@ sealed class StudyPhase with _$StudyPhase {
 
   const factory StudyPhase.question({
     required QueueItem item,
+
+    /// Hints used so far; any hint lowers the rating.
     @Default(0) int hints,
+
+    /// Leading letters of the answer that hints have given away (shown in the blank).
+    @Default(0) int revealed,
+
+    /// The latest hint, shown under the field until the next hint or near miss.
+    HintStep? lastHint,
     @Default(false) bool nearMissShown,
     @Default(false) bool isSaving,
   }) = StudyPhaseQuestion;
@@ -137,13 +145,29 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
     setStateData(current.copyWith(phase: StudyPhase.question(item: phase.item)));
   }
 
-  /// Reveals one more leading letter, at most [AnswerGrader.maxHints].
-  void useHint() {
+  /// Gives a hint based on what is typed in the field, at most [AnswerGrader.maxHints].
+  void useHint(String input) {
     final current = currentData;
     final phase = current?.phase;
     if (current == null || phase is! StudyPhaseQuestion || phase.isSaving) return;
-    if (phase.hints >= AnswerGrader.maxHints || phase.hints >= phase.item.answer.length - 1) return;
-    setStateData(current.copyWith(phase: phase.copyWith(hints: phase.hints + 1)));
+    if (phase.hints >= AnswerGrader.maxHints) return;
+    final item = phase.item;
+    final step = AnswerGrader.nextHint(
+      input: input,
+      answer: item.answer,
+      revealed: phase.revealed,
+      forms: [item.word.lemma, ...item.word.forms],
+      formHintShown: phase.lastHint?.kind == HintKind.wordForm,
+    );
+    setStateData(
+      current.copyWith(
+        phase: phase.copyWith(
+          hints: phase.hints + (step.usesHint ? 1 : 0),
+          revealed: step.revealed,
+          lastHint: step,
+        ),
+      ),
+    );
   }
 
   Future<void> submit(String input) async {
@@ -154,7 +178,7 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
     final outcome = AnswerGrader.grade(input: input, answer: item.answer);
 
     if (outcome == GradeOutcome.nearMiss && !phase.nearMissShown) {
-      setStateData(current.copyWith(phase: phase.copyWith(nearMissShown: true)));
+      setStateData(current.copyWith(phase: phase.copyWith(nearMissShown: true, lastHint: null)));
       ref.read(studySessionEventNotifierProvider.notifier).send(const StudySessionEvent.nearMiss());
       return;
     }
@@ -233,7 +257,7 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
     }
     final promoted = result.promotedTo;
     if (promoted != null) events.send(StudySessionEvent.leaguePromoted(promoted));
-    if (latest.settings.autoPlayTts) await speak();
+    if (latest.settings.autoPlayTts) await speak(item.example?.en ?? item.word.lemma);
   }
 
   /// Checks the copied answer after a wrong answer; returns whether it matched.
@@ -287,18 +311,13 @@ class StudySessionNotifier extends _$StudySessionNotifier with AutoDisposeStateH
     }
   }
 
-  /// Reads the current sentence aloud, or the word for meaning questions.
-  Future<void> speak() async {
+  /// Reads [text] aloud: the word or a sentence, depending on which speaker button was pressed.
+  Future<void> speak(String text) async {
     final current = currentData;
     final tts = _tts;
     if (current == null || tts == null || !tts.isAvailable) return;
-    final item = switch (current.phase) {
-      StudyPhaseIntro(:final item) || StudyPhaseQuestion(:final item) || StudyPhaseFeedback(:final item) => item,
-      StudyPhaseSummary() => null,
-    };
-    if (item == null) return;
-    final text = current.phase is StudyPhaseFeedback ? item.example?.en ?? item.word.lemma : item.word.lemma;
     try {
+      await tts.stop();
       await tts.speak(text, rate: current.settings.speechRate);
     } on Exception catch (error) {
       Flogger.e('[StudySession] Speech failed: $error');

@@ -93,15 +93,21 @@ void main() {
     expect(find.byKey(const Key('study_done')), findsOneWidget);
   });
 
-  testWidgets('a hint fills in the first letter and counts as help', (tester) async {
+  testWidgets('a hint builds on what was typed and counts as help', (tester) async {
     await pumpSession(tester);
     await tester.tap(find.byKey(const Key('study_intro_start')));
     await _settle(tester);
 
+    // A wrong guess is replaced by the first letter, with a note on what was wrong.
+    await tester.enterText(find.byKey(const Key('study_answer_field')), 'zz');
     await tester.tap(find.byKey(const Key('study_hint')));
     await _settle(tester);
     final field = tester.widget<TextField>(find.byKey(const Key('study_answer_field')));
     expect(field.controller!.text, 'w');
+    // The cursor stays after the filled letter, so typing continues the word instead of replacing it.
+    expect(field.controller!.selection, const TextSelection.collapsed(offset: 1));
+    expect(field.focusNode!.hasFocus, isTrue);
+    expect(find.text('첫 글자부터 달라요. 첫 글자를 채웠어요.'), findsOneWidget);
 
     await tester.enterText(find.byKey(const Key('study_answer_field')), 'w1');
     await tester.tap(find.byKey(const Key('study_submit')));

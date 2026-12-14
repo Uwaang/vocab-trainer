@@ -62,6 +62,9 @@ class StudySessionPageContent extends ConsumerWidget {
 }
 
 /// A scrollable body with a fixed action area at the bottom.
+///
+/// Text fields belong in [actions]: the bottom area stays above the keyboard, so focusing a field
+/// never scrolls the sentence and its translation out of view.
 class _PhaseLayout extends StatelessWidget {
   const _PhaseLayout({required this.content, required this.actions, this.header});
 
@@ -73,6 +76,7 @@ class _PhaseLayout extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final keyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 0;
     return Column(
       children: [
         if (header != null) Padding(padding: const EdgeInsets.fromLTRB(16, 12, 16, 0), child: header),
@@ -83,7 +87,7 @@ class _PhaseLayout extends StatelessWidget {
           ),
         ),
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 8, 16, 20),
+          padding: EdgeInsets.fromLTRB(16, 8, 16, keyboardOpen ? 8 : 20),
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: actions),
         ),
       ],
@@ -96,11 +100,14 @@ class _SenseHeader extends StatelessWidget {
 
   final QueueItem item;
   final bool ttsAvailable;
-  final VoidCallback? onSpeak;
+
+  /// Reads the word itself aloud.
+  final ValueChanged<String>? onSpeak;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final speak = onSpeak;
     return Card(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(20, 16, 12, 16),
@@ -131,11 +138,12 @@ class _SenseHeader extends StatelessWidget {
                 ],
               ),
             ),
-            if (ttsAvailable && onSpeak != null)
+            if (ttsAvailable && speak != null)
               IconButton.filledTonal(
-                icon: const Icon(Icons.volume_up_rounded),
-                tooltip: context.locale.studyListen,
-                onPressed: onSpeak,
+                key: const Key('study_speak_word'),
+                icon: const Icon(Icons.record_voice_over_rounded),
+                tooltip: context.locale.studyListenWord,
+                onPressed: () => speak(item.word.lemma),
               ),
           ],
         ),
@@ -176,12 +184,15 @@ class _Tag extends StatelessWidget {
 
 /// One card holding the Korean translation (tinted top half) and the English sentence (bottom half).
 class _QuizCard extends StatelessWidget {
-  const _QuizCard({required this.example, required this.english, this.tags = const [], this.memo});
+  const _QuizCard({required this.example, required this.english, this.tags = const [], this.memo, this.onSpeak});
 
   final ExampleEntity example;
   final Widget english;
   final List<Widget> tags;
   final String? memo;
+
+  /// Reads the sentence aloud; only offered once the answer is shown.
+  final ValueChanged<String>? onSpeak;
 
   @override
   Widget build(BuildContext context) {
@@ -214,11 +225,32 @@ class _QuizCard extends StatelessWidget {
               ),
             ),
           ),
-          Padding(padding: const EdgeInsets.fromLTRB(20, 20, 20, 24), child: english),
+          Padding(
+            padding: EdgeInsets.fromLTRB(20, 20, onSpeak == null ? 20 : 8, 24),
+            child: _withSentenceSpeaker(context, english, example.en, onSpeak),
+          ),
         ],
       ),
     );
   }
+}
+
+/// Puts a sentence speaker button next to [sentence], so it is clear the sentence is read, not the word.
+Widget _withSentenceSpeaker(BuildContext context, Widget sentence, String text, ValueChanged<String>? onSpeak) {
+  if (onSpeak == null) return sentence;
+  return Row(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Expanded(child: sentence),
+      IconButton(
+        key: const Key('study_speak_sentence'),
+        icon: const Icon(Icons.volume_up_rounded),
+        color: Theme.of(context).colorScheme.primary,
+        tooltip: context.locale.studyListen,
+        onPressed: () => onSpeak(text),
+      ),
+    ],
+  );
 }
 
 /// The answer verdict shown above the revealed card.
@@ -265,7 +297,7 @@ class _IntroView extends StatelessWidget {
 
   final QueueItem item;
   final bool ttsAvailable;
-  final VoidCallback onSpeak;
+  final ValueChanged<String> onSpeak;
   final VoidCallback onStart;
 
   @override
@@ -292,14 +324,19 @@ class _IntroView extends StatelessWidget {
             padding: const EdgeInsets.only(bottom: 12),
             child: Card(
               child: Padding(
-                padding: const EdgeInsets.all(16),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    ExampleSentence(example: example, revealed: true, style: theme.textTheme.bodyLarge),
-                    const SizedBox(height: 4),
-                    KoreanTranslation(example: example, style: theme.textTheme.bodyMedium),
-                  ],
+                padding: EdgeInsets.fromLTRB(16, 16, ttsAvailable ? 4 : 16, 16),
+                child: _withSentenceSpeaker(
+                  context,
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      ExampleSentence(example: example, revealed: true, style: theme.textTheme.bodyLarge),
+                      const SizedBox(height: 4),
+                      KoreanTranslation(example: example, style: theme.textTheme.bodyMedium),
+                    ],
+                  ),
+                  example.en,
+                  ttsAvailable ? onSpeak : null,
                 ),
               ),
             ),
@@ -324,7 +361,7 @@ class _QuestionView extends StatefulWidget {
   final StudyPhaseQuestion phase;
   final bool showBlankLength;
   final Future<void> Function(String input) onSubmit;
-  final VoidCallback onHint;
+  final ValueChanged<String> onHint;
 
   @override
   State<_QuestionView> createState() => _QuestionViewState();
@@ -333,16 +370,26 @@ class _QuestionView extends StatefulWidget {
 class _QuestionViewState extends State<_QuestionView> {
   final _controller = TextEditingController();
   final _focusNode = FocusNode();
+  final _hintButtonFocus = FocusNode(canRequestFocus: false, skipTraversal: true);
 
   @override
   void didUpdateWidget(covariant _QuestionView oldWidget) {
     super.didUpdateWidget(oldWidget);
-    final hint = AnswerGrader.hint(widget.phase.item.answer, widget.phase.hints);
-    if (widget.phase.hints > oldWidget.phase.hints && !_controller.text.startsWith(hint)) {
-      _controller.value = TextEditingValue(
-        text: hint,
-        selection: TextSelection.collapsed(offset: hint.length),
-      );
+    final step = widget.phase.lastHint;
+    if (step != null && !identical(step, oldWidget.phase.lastHint)) {
+      _focusNode.requestFocus();
+      if (step.fillsField) {
+        final hint = AnswerGrader.hint(widget.phase.item.answer, step.revealed);
+        void fill() => _controller.value = TextEditingValue(
+          text: hint,
+          selection: TextSelection.collapsed(offset: hint.length),
+        );
+        fill();
+        // Regaining focus selects the whole field on some platforms; typing on would erase the hint.
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          if (mounted && _controller.text == hint) fill();
+        });
+      }
     }
     if (widget.phase.nearMissShown && !oldWidget.phase.nearMissShown) {
       _controller.selection = TextSelection(baseOffset: 0, extentOffset: _controller.text.length);
@@ -354,12 +401,31 @@ class _QuestionViewState extends State<_QuestionView> {
   void dispose() {
     _controller.dispose();
     _focusNode.dispose();
+    _hintButtonFocus.dispose();
     super.dispose();
   }
 
   Future<void> _submit() async {
     await widget.onSubmit(_controller.text);
     if (mounted) _focusNode.requestFocus();
+  }
+
+  void _hint() => widget.onHint(_controller.text);
+
+  String? _helper(BuildContext context) {
+    final locale = context.locale;
+    final step = widget.phase.lastHint;
+    if (step == null) return widget.phase.nearMissShown ? locale.studyNearMiss : null;
+    return switch (step.kind) {
+      HintKind.firstLetter => locale.studyHintFirstLetter,
+      HintKind.nextLetter => locale.studyHintNextLetter,
+      HintKind.keptPrefix => locale.studyHintKeptPrefix(step.kept),
+      HintKind.wrongStart => locale.studyHintWrongStart,
+      HintKind.wordForm => locale.studyHintWordForm,
+      HintKind.tooLong => locale.studyHintTooLong(step.kept),
+      HintKind.lastLetter => locale.studyHintLastLetter,
+      HintKind.alreadyCorrect => locale.studyHintAlreadyCorrect,
+    };
   }
 
   @override
@@ -373,8 +439,8 @@ class _QuestionViewState extends State<_QuestionView> {
 
     return CallbackShortcuts(
       bindings: {
-        const SingleActivator(LogicalKeyboardKey.keyH, control: true): widget.onHint,
-        const SingleActivator(LogicalKeyboardKey.keyH, meta: true): widget.onHint,
+        const SingleActivator(LogicalKeyboardKey.keyH, control: true): _hint,
+        const SingleActivator(LogicalKeyboardKey.keyH, meta: true): _hint,
       },
       child: _PhaseLayout(
         content: [
@@ -393,7 +459,7 @@ class _QuestionViewState extends State<_QuestionView> {
               english: ExampleSentence(
                 example: example,
                 revealed: false,
-                hint: AnswerGrader.hint(item.answer, phase.hints),
+                hint: AnswerGrader.hint(item.answer, phase.revealed),
                 showLength: widget.showBlankLength,
                 style: theme.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w400, height: 1.6),
               ),
@@ -430,7 +496,8 @@ class _QuestionViewState extends State<_QuestionView> {
                 ),
               ),
             ),
-          const SizedBox(height: 16),
+        ],
+        actions: [
           TextField(
             key: const Key('study_answer_field'),
             controller: _controller,
@@ -444,20 +511,25 @@ class _QuestionViewState extends State<_QuestionView> {
             style: theme.textTheme.titleLarge,
             decoration: InputDecoration(
               hintText: locale.studyAnswerHint,
-              helperText: phase.nearMissShown ? locale.studyNearMiss : null,
-              helperStyle: TextStyle(color: theme.colorScheme.tertiary, fontWeight: FontWeight.w700),
+              helperText: _helper(context),
+              helperMaxLines: 2,
+              helperStyle: TextStyle(color: theme.colorScheme.onTertiaryContainer, fontWeight: FontWeight.w700),
             ),
             onSubmitted: (_) => _submit(),
           ),
-        ],
-        actions: [
+          const SizedBox(height: 8),
           Row(
             children: [
-              OutlinedButton.icon(
-                key: const Key('study_hint'),
-                onPressed: hintsLeft > 0 && !phase.isSaving ? widget.onHint : null,
-                icon: Icon(Icons.lightbulb_rounded, color: hintsLeft > 0 ? theme.colorScheme.tertiary : null),
-                label: Text(locale.studyHintsLeft(hintsLeft)),
+              // A tap here is not "outside" the answer field, so a mouse click keeps it focused.
+              TextFieldTapRegion(
+                child: OutlinedButton.icon(
+                  key: const Key('study_hint'),
+                  // Keeps the keyboard and the cursor in the answer field.
+                  focusNode: _hintButtonFocus,
+                  onPressed: hintsLeft > 0 && !phase.isSaving ? _hint : null,
+                  icon: Icon(Icons.lightbulb_rounded, color: hintsLeft > 0 ? theme.colorScheme.tertiary : null),
+                  label: Text(locale.studyHintsLeft(hintsLeft)),
+                ),
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -488,7 +560,7 @@ class _FeedbackView extends StatefulWidget {
 
   final StudyPhaseFeedback phase;
   final bool ttsAvailable;
-  final VoidCallback onSpeak;
+  final ValueChanged<String> onSpeak;
   final bool Function(String input) onRetype;
   final VoidCallback onNext;
 
@@ -586,6 +658,7 @@ class _FeedbackViewState extends State<_FeedbackView> {
             example: example,
             tags: tags,
             memo: item.sense.ko,
+            onSpeak: widget.ttsAvailable ? widget.onSpeak : null,
             english: ExampleSentence(
               example: example,
               revealed: true,
@@ -614,8 +687,9 @@ class _FeedbackViewState extends State<_FeedbackView> {
             label: Text(locale.studyWordDetail),
           ),
         ),
-        if (phase.needsRetype) ...[
-          const SizedBox(height: 8),
+      ],
+      actions: [
+        if (waitingForRetype) ...[
           TextField(
             key: const Key('study_retype_field'),
             controller: _retypeController,
@@ -624,16 +698,14 @@ class _FeedbackViewState extends State<_FeedbackView> {
             autocorrect: false,
             enableSuggestions: false,
             keyboardType: TextInputType.visiblePassword,
-            enabled: waitingForRetype,
             decoration: InputDecoration(
               labelText: locale.studyRetypePrompt,
               errorText: _retypeError ? locale.studyAnswerWas(item.answer) : null,
             ),
             onSubmitted: (_) => _confirmRetype(),
           ),
+          const SizedBox(height: 8),
         ],
-      ],
-      actions: [
         if (waitingForRetype)
           CustomButtonPrimary(key: const Key('study_retype_submit'), text: locale.studySubmit, onPressed: _confirmRetype)
         else
