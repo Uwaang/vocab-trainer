@@ -1,0 +1,2693 @@
+[
+  {
+    "lemma": "hedge",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "bushes",
+        "ko": "산울타리, 생울타리",
+        "gloss": "a row of bushes or small trees planted closely together to form a boundary",
+        "examples": [
+          {
+            "en": "Small birds often build their nests deep inside a thick hedge.",
+            "answer": "hedge",
+            "ko": "작은 새들은 흔히 빽빽한 산울타리 깊숙한 곳에 둥지를 튼다.",
+            "ko_hl": "산울타리"
+          },
+          {
+            "en": "Farmers planted hawthorn hedges to keep cattle from wandering into neighboring fields.",
+            "answer": "hedges",
+            "ko": "농부들은 소가 이웃 밭으로 넘어가지 못하게 산사나무 산울타리를 심었다.",
+            "ko_hl": "산울타리"
+          },
+          {
+            "en": "My neighbor trims the hedge along the sidewalk every June.",
+            "answer": "hedge",
+            "ko": "이웃집 사람은 해마다 6월이면 보도를 따라 난 산울타리를 다듬는다.",
+            "ko_hl": "산울타리"
+          },
+          {
+            "en": "When old hedges are removed to enlarge fields, soil erosion by wind often increases.",
+            "answer": "hedges",
+            "ko": "밭을 넓히려고 오래된 산울타리를 없애면 바람에 의한 토양 침식이 심해지는 경우가 많다.",
+            "ko_hl": "산울타리"
+          },
+          {
+            "en": "Visitors to the palace garden can get lost in a maze made of tall hedges.",
+            "answer": "hedges",
+            "ko": "궁전 정원을 찾은 사람들은 높은 산울타리로 만든 미로에서 길을 잃기도 한다.",
+            "ko_hl": "산울타리"
+          },
+          {
+            "en": "Unlike a wooden fence, a hedge must be watered and cut back regularly.",
+            "answer": "hedge",
+            "ko": "나무 담장과 달리 산울타리는 정기적으로 물을 주고 가지를 쳐 주어야 한다.",
+            "ko_hl": "산울타리"
+          }
+        ]
+      },
+      {
+        "key": "protection",
+        "ko": "(손실·위험에 대한) 대비책, 위험 회피 수단",
+        "gloss": "something that protects against possible loss, especially of money",
+        "examples": [
+          {
+            "en": "Many investors buy gold as a hedge against inflation.",
+            "answer": "hedge",
+            "ko": "많은 투자자가 인플레이션에 대한 대비책으로 금을 산다.",
+            "ko_hl": "대비책"
+          },
+          {
+            "en": "Growing several different crops serves as a hedge against the failure of any one of them.",
+            "answer": "hedge",
+            "ko": "여러 작물을 함께 기르는 것은 그중 하나가 흉작일 때를 위한 대비책이 된다.",
+            "ko_hl": "대비책"
+          },
+          {
+            "en": "Airlines sometimes sign long-term fuel contracts as a hedge against rising oil prices.",
+            "answer": "hedge",
+            "ko": "항공사들은 유가 상승의 위험을 피하는 수단으로 장기 연료 계약을 맺기도 한다.",
+            "ko_hl": "위험을 피하는 수단"
+          },
+          {
+            "en": "She kept her part-time job as a hedge in case the new business failed.",
+            "answer": "hedge",
+            "ko": "그녀는 새 사업이 실패할 경우의 대비책으로 시간제 일자리를 그만두지 않았다.",
+            "ko_hl": "대비책"
+          },
+          {
+            "en": "For ancient villages, stored grain was a practical hedge against years of drought.",
+            "answer": "hedge",
+            "ko": "고대 마을에서 비축 곡물은 여러 해 이어지는 가뭄에 대한 현실적인 대비책이었다.",
+            "ko_hl": "대비책"
+          },
+          {
+            "en": "Owning property abroad may provide a hedge when the local currency loses value.",
+            "answer": "hedge",
+            "ko": "해외 부동산은 자국 통화의 가치가 떨어질 때 손실을 막아 주는 수단이 될 수 있다.",
+            "ko_hl": "손실을 막아 주는 수단"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "spray",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "scatter-liquid",
+        "ko": "(액체를) 뿌리다, 분사하다, 살포하다",
+        "gloss": "to force liquid out in a stream of very small drops, or to cover something this way",
+        "examples": [
+          {
+            "en": "Orchard workers spray the apple trees to protect them from insects.",
+            "answer": "spray",
+            "ko": "과수원 일꾼들은 해충을 막기 위해 사과나무에 약을 뿌린다.",
+            "ko_hl": "뿌린다"
+          },
+          {
+            "en": "A skunk can spray a foul-smelling liquid several meters when it feels threatened.",
+            "answer": "spray",
+            "ko": "스컹크는 위협을 느끼면 악취가 나는 액체를 몇 미터까지 분사할 수 있다.",
+            "ko_hl": "분사할"
+          },
+          {
+            "en": "Firefighters sprayed water on the roofs of nearby houses to stop the flames from spreading.",
+            "answer": "sprayed",
+            "ko": "소방관들은 불길이 번지지 않도록 인근 주택의 지붕에 물을 뿌렸다.",
+            "ko_hl": "뿌렸다"
+          },
+          {
+            "en": "Some prehistoric artists made hand outlines by spraying pigment from their mouths onto cave walls.",
+            "answer": "spraying",
+            "ko": "일부 선사 시대 예술가들은 입에 머금은 안료를 동굴 벽에 내뿜어 손 윤곽을 남겼다.",
+            "ko_hl": "내뿜어"
+          },
+          {
+            "en": "Before driving in winter, he sprays the windshield with a liquid that melts ice.",
+            "answer": "sprays",
+            "ko": "그는 겨울에 운전하기 전에 앞 유리에 얼음을 녹이는 액체를 뿌린다.",
+            "ko_hl": "뿌린다"
+          },
+          {
+            "en": "Seedlings in the campus greenhouse are sprayed with a fine mist every hour.",
+            "answer": "sprayed",
+            "ko": "교내 온실의 모종에는 한 시간마다 고운 물안개가 분사된다.",
+            "ko_hl": "분사된다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cinema",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "film-art",
+        "ko": "(예술·산업으로서의) 영화",
+        "gloss": "films considered as an art form or an industry",
+        "examples": [
+          {
+            "en": "Early cinema had no recorded sound, so musicians often played during the show.",
+            "answer": "cinema",
+            "ko": "초기 영화에는 녹음된 소리가 없어서 상영 중에 연주자들이 음악을 연주하곤 했다.",
+            "ko_hl": "영화"
+          },
+          {
+            "en": "Her course on Italian cinema examines how postwar directors portrayed poverty.",
+            "answer": "cinema",
+            "ko": "그녀의 이탈리아 영화 강의는 전후 감독들이 빈곤을 어떻게 그렸는지 살펴본다.",
+            "ko_hl": "영화"
+          },
+          {
+            "en": "Close-ups gave cinema a way of showing emotion that stage plays lacked.",
+            "answer": "cinema",
+            "ko": "클로즈업 덕분에 영화는 연극에 없던 감정 표현 방식을 갖게 되었다.",
+            "ko_hl": "영화"
+          },
+          {
+            "en": "Few inventions changed popular cinema as rapidly as synchronized sound did in the late 1920s.",
+            "answer": "cinema",
+            "ko": "1920년대 후반의 동시 녹음 기술만큼 대중 영화를 빠르게 바꾼 발명은 드물다.",
+            "ko_hl": "영화"
+          },
+          {
+            "en": "Historians of cinema study old posters and tickets as well as the films themselves.",
+            "answer": "cinema",
+            "ko": "영화사 연구자들은 작품뿐 아니라 오래된 포스터와 입장권도 연구한다.",
+            "ko_hl": "영화"
+          },
+          {
+            "en": "Many techniques of modern cinema, including rapid editing, were developed during the silent era.",
+            "answer": "cinema",
+            "ko": "빠른 편집을 비롯한 현대 영화의 여러 기법은 무성 시대에 개발되었다.",
+            "ko_hl": "영화"
+          }
+        ]
+      },
+      {
+        "key": "theater",
+        "ko": "영화관, 극장",
+        "gloss": "a building where films are shown to the public",
+        "examples": [
+          {
+            "en": "We bought popcorn and found our seats just before the cinema went dark.",
+            "answer": "cinema",
+            "ko": "우리는 팝콘을 사서 영화관이 어두워지기 직전에 자리를 찾아 앉았다.",
+            "ko_hl": "영화관"
+          },
+          {
+            "en": "Small-town cinemas lost much of their audience when families began buying televisions.",
+            "answer": "cinemas",
+            "ko": "가정에서 텔레비전을 사기 시작하자 소도시 극장들은 관객을 많이 잃었다.",
+            "ko_hl": "극장"
+          },
+          {
+            "en": "An old cinema near the station has been converted into a bookstore.",
+            "answer": "cinema",
+            "ko": "역 근처의 오래된 극장이 서점으로 개조되었다.",
+            "ko_hl": "극장"
+          },
+          {
+            "en": "Students get a discount at the local cinema on Tuesday evenings.",
+            "answer": "cinema",
+            "ko": "학생들은 화요일 저녁에 동네 영화관에서 할인을 받는다.",
+            "ko_hl": "영화관"
+          },
+          {
+            "en": "Soundproof walls keep noise from passing between the screening rooms of a large cinema.",
+            "answer": "cinema",
+            "ko": "대형 영화관에서는 방음벽이 상영관 사이로 소리가 새는 것을 막아 준다.",
+            "ko_hl": "영화관"
+          },
+          {
+            "en": "During hot summers in the 1930s, crowds went to cinemas partly for the air conditioning.",
+            "answer": "cinemas",
+            "ko": "1930년대의 무더운 여름에 사람들이 극장에 몰린 데는 냉방 시설도 한몫했다.",
+            "ko_hl": "극장"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "plug",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "block-hole",
+        "ko": "(구멍 등을) 막다, 메우다",
+        "gloss": "to fill or block a hole or gap so that nothing can pass through",
+        "examples": [
+          {
+            "en": "Engineers used cement to plug the leaking oil well.",
+            "answer": "plug",
+            "ko": "기술자들은 시멘트로 기름이 새는 유정을 막았다.",
+            "ko_hl": "막았다"
+          },
+          {
+            "en": "Tiny blood cells called platelets gather at a wound and plug it within minutes.",
+            "answer": "plug",
+            "ko": "혈소판이라는 작은 혈액 세포는 상처에 모여 몇 분 안에 그곳을 막는다.",
+            "ko_hl": "막는다"
+          },
+          {
+            "en": "He plugged the gap under the door with a towel to keep out the smoke.",
+            "answer": "plugged",
+            "ko": "그는 연기가 들어오지 못하도록 문 밑의 틈을 수건으로 막았다.",
+            "ko_hl": "막았다"
+          },
+          {
+            "en": "Hardened lava sometimes plugs a volcano's vent, allowing pressure to build beneath it.",
+            "answer": "plugs",
+            "ko": "굳은 용암이 화산의 분출구를 막아 그 아래에 압력이 쌓이기도 한다.",
+            "ko_hl": "막아"
+          },
+          {
+            "en": "Fallen leaves had plugged the drain, and rainwater flooded the parking lot.",
+            "answer": "plugged",
+            "ko": "낙엽이 배수구를 막는 바람에 빗물이 주차장에 넘쳤다.",
+            "ko_hl": "막는"
+          },
+          {
+            "en": "Before painting, plug any nail holes in the wall with a little filler.",
+            "answer": "plug",
+            "ko": "페인트를 칠하기 전에 벽의 못 구멍을 충전재로 조금씩 메워라.",
+            "ko_hl": "메워라"
+          }
+        ]
+      },
+      {
+        "key": "connect-power",
+        "ko": "(plug in) (전원·기기에) 연결하다, 플러그를 꽂다",
+        "gloss": "to connect a piece of equipment to a power supply or to another device",
+        "examples": [
+          {
+            "en": "Make sure the microscope lamp is plugged in before you start the lab.",
+            "answer": "plugged",
+            "ko": "실험을 시작하기 전에 현미경 조명의 플러그가 꽂혀 있는지 확인하라.",
+            "ko_hl": "플러그가 꽂혀"
+          },
+          {
+            "en": "She plugged her laptop into the projector and opened the first slide.",
+            "answer": "plugged",
+            "ko": "그녀는 노트북을 프로젝터에 연결하고 첫 번째 슬라이드를 열었다.",
+            "ko_hl": "연결하고"
+          },
+          {
+            "en": "Drivers of electric cars can plug in overnight, when demand for electricity is low.",
+            "answer": "plug",
+            "ko": "전기차 운전자는 전력 수요가 적은 밤사이에 차를 충전기에 연결해 둘 수 있다.",
+            "ko_hl": "충전기에 연결해"
+          },
+          {
+            "en": "Never plug a heater into an outlet with wet hands.",
+            "answer": "plug",
+            "ko": "젖은 손으로 전기난로를 콘센트에 꽂아서는 절대 안 된다.",
+            "ko_hl": "꽂아서는"
+          },
+          {
+            "en": "The refrigerator was silent because nobody had plugged it back in after cleaning.",
+            "answer": "plugged",
+            "ko": "청소한 뒤 아무도 플러그를 다시 꽂지 않아서 냉장고가 조용했다.",
+            "ko_hl": "꽂지"
+          },
+          {
+            "en": "Musicians were plugging their guitars into amplifiers while the audience took their seats.",
+            "answer": "plugging",
+            "ko": "관객이 자리에 앉는 동안 연주자들은 기타를 앰프에 연결하고 있었다.",
+            "ko_hl": "연결하고"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "naked",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "unclothed",
+        "ko": "벌거벗은, 나체의",
+        "gloss": "not wearing any clothes",
+        "examples": [
+          {
+            "en": "Greek athletes competed naked in the ancient Olympic Games.",
+            "answer": "naked",
+            "ko": "고대 올림픽에서 그리스 선수들은 벌거벗은 채 경기를 치렀다.",
+            "ko_hl": "벌거벗은"
+          },
+          {
+            "en": "Renaissance sculptors studied naked models to understand how muscles move.",
+            "answer": "naked",
+            "ko": "르네상스 조각가들은 근육의 움직임을 이해하기 위해 나체 모델을 관찰했다.",
+            "ko_hl": "나체"
+          },
+          {
+            "en": "The toddler ran naked through the house, refusing to put on his pajamas.",
+            "answer": "naked",
+            "ko": "그 아기는 잠옷을 입지 않겠다며 발가벗고 온 집 안을 뛰어다녔다.",
+            "ko_hl": "발가벗고"
+          },
+          {
+            "en": "In the folktale, a child points out that the proud ruler is completely naked.",
+            "answer": "naked",
+            "ko": "그 민담에서는 한 아이가 거만한 통치자가 완전히 벌거벗었다고 지적한다.",
+            "ko_hl": "벌거벗었다고"
+          },
+          {
+            "en": "Some hospital patients feel naked in the thin gowns they are given to wear.",
+            "answer": "naked",
+            "ko": "어떤 입원 환자들은 병원에서 주는 얇은 가운을 입으면 벌거벗은 듯한 기분을 느낀다.",
+            "ko_hl": "벌거벗은"
+          },
+          {
+            "en": "Church officials once ordered painters to add cloth to naked figures in religious murals.",
+            "answer": "naked",
+            "ko": "교회 당국은 한때 화가들에게 종교 벽화 속 나체 인물에 천을 그려 넣으라고 명령했다.",
+            "ko_hl": "나체"
+          }
+        ]
+      },
+      {
+        "key": "naked-eye",
+        "ko": "(the naked eye) 맨눈의, 육안의",
+        "gloss": "(of the eye) without the help of a telescope, microscope, or other instrument",
+        "examples": [
+          {
+            "en": "Most bacteria are far too small to be seen with the naked eye.",
+            "answer": "naked",
+            "ko": "대부분의 세균은 너무 작아서 맨눈으로는 볼 수 없다.",
+            "ko_hl": "맨눈"
+          },
+          {
+            "en": "On a clear night, about five planets are visible to the naked eye.",
+            "answer": "naked",
+            "ko": "맑은 밤에는 행성 다섯 개 정도를 맨눈으로 볼 수 있다.",
+            "ko_hl": "맨눈"
+          },
+          {
+            "en": "Tycho Brahe recorded star positions with remarkable accuracy using only his naked eye.",
+            "answer": "naked",
+            "ko": "튀코 브라헤는 오로지 맨눈으로 별의 위치를 놀랄 만큼 정확하게 기록했다.",
+            "ko_hl": "맨눈"
+          },
+          {
+            "en": "Cracks invisible to the naked eye can weaken an aircraft wing over time.",
+            "answer": "naked",
+            "ko": "맨눈에 보이지 않는 균열이 시간이 지나며 항공기 날개를 약하게 만들 수 있다.",
+            "ko_hl": "맨눈"
+          },
+          {
+            "en": "To the naked eye, the forged painting looked identical to the original.",
+            "answer": "naked",
+            "ko": "맨눈으로 보기에 그 위조 그림은 원작과 똑같았다.",
+            "ko_hl": "맨눈"
+          },
+          {
+            "en": "Dust mites are barely detectable by the naked eye, yet millions may live in a mattress.",
+            "answer": "naked",
+            "ko": "집먼지진드기는 맨눈으로 거의 알아볼 수 없지만 매트리스 하나에 수백만 마리가 살기도 한다.",
+            "ko_hl": "맨눈"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "indifference",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "lack-of-interest",
+        "ko": "무관심, 냉담",
+        "gloss": "a lack of interest, concern, or feeling about something",
+        "examples": [
+          {
+            "en": "Public indifference to local elections often results in very low voter turnout.",
+            "answer": "indifference",
+            "ko": "지방 선거에 대한 대중의 무관심은 매우 낮은 투표율로 이어지는 일이 많다.",
+            "ko_hl": "무관심"
+          },
+          {
+            "en": "His shrug suggested complete indifference to the outcome of the game.",
+            "answer": "indifference",
+            "ko": "그가 어깨를 으쓱한 것은 경기 결과에 전혀 관심이 없다는 뜻으로 보였다.",
+            "ko_hl": "관심이 없다는"
+          },
+          {
+            "en": "Critics greeted the composer's first symphony with indifference, and it was soon forgotten.",
+            "answer": "indifference",
+            "ko": "평론가들은 그 작곡가의 첫 교향곡에 냉담한 반응을 보였고, 곡은 곧 잊혔다.",
+            "ko_hl": "냉담한"
+          },
+          {
+            "en": "Teachers worry more about student indifference than about occasional disagreement in class.",
+            "answer": "indifference",
+            "ko": "교사들은 수업 중에 가끔 생기는 의견 충돌보다 학생들의 무관심을 더 걱정한다.",
+            "ko_hl": "무관심"
+          },
+          {
+            "en": "Many nineteenth-century novels condemn the indifference of the wealthy toward the suffering of the poor.",
+            "answer": "indifference",
+            "ko": "19세기 소설 중에는 가난한 이들의 고통에 대한 부유층의 무관심을 비판하는 작품이 많다.",
+            "ko_hl": "무관심"
+          },
+          {
+            "en": "Years of official indifference allowed factories to go on polluting the river.",
+            "answer": "indifference",
+            "ko": "당국이 여러 해 동안 무관심했던 탓에 공장들은 계속 강을 오염시켰다.",
+            "ko_hl": "무관심"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "erase",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "remove",
+        "ko": "지우다, 삭제하다, 없애다",
+        "gloss": "to remove writing, recorded information, or all signs of something",
+        "examples": [
+          {
+            "en": "Please erase the board before the next class comes in.",
+            "answer": "erase",
+            "ko": "다음 수업 학생들이 들어오기 전에 칠판을 지워 주기 바란다.",
+            "ko_hl": "지워"
+          },
+          {
+            "en": "A strong magnet can erase the data stored on an old hard drive.",
+            "answer": "erase",
+            "ko": "강한 자석은 오래된 하드 드라이브에 저장된 데이터를 지울 수 있다.",
+            "ko_hl": "지울"
+          },
+          {
+            "en": "Wind and rain have erased most of the carvings on the temple's outer walls.",
+            "answer": "erased",
+            "ko": "비바람에 사원 외벽의 조각이 대부분 지워졌다.",
+            "ko_hl": "지워졌다"
+          },
+          {
+            "en": "Medieval scribes sometimes erased old texts so that the parchment could be used again.",
+            "answer": "erased",
+            "ko": "중세 필경사들은 양피지를 다시 쓰기 위해 옛 글을 지우기도 했다.",
+            "ko_hl": "지우기도"
+          },
+          {
+            "en": "One poor harvest could erase a farming family's savings from the previous decade.",
+            "answer": "erase",
+            "ko": "단 한 번의 흉작이 농가가 지난 10년간 모은 돈을 날려 버릴 수도 있었다.",
+            "ko_hl": "날려 버릴"
+          },
+          {
+            "en": "Time did not erase her memory of leaving the village as a child.",
+            "answer": "erase",
+            "ko": "세월이 흘러도 어린 시절 마을을 떠나던 그녀의 기억은 지워지지 않았다.",
+            "ko_hl": "지워지지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "powder",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "fine-grains",
+        "ko": "가루, 분말",
+        "gloss": "a dry substance made of very fine grains",
+        "examples": [
+          {
+            "en": "Grind the dried leaves into a fine powder before weighing them.",
+            "answer": "powder",
+            "ko": "말린 잎의 무게를 재기 전에 고운 가루로 빻아라.",
+            "ko_hl": "가루"
+          },
+          {
+            "en": "Milk powder lasts for months because bacteria cannot grow without moisture.",
+            "answer": "powder",
+            "ko": "세균은 수분 없이 번식할 수 없으므로 우유 가루는 몇 달씩 보관할 수 있다.",
+            "ko_hl": "가루"
+          },
+          {
+            "en": "Moon dust is a gray powder produced by countless meteorite impacts.",
+            "answer": "powder",
+            "ko": "달의 먼지는 수많은 운석 충돌로 생긴 회색 가루다.",
+            "ko_hl": "가루"
+          },
+          {
+            "en": "Artists in ancient Egypt mixed colored mineral powders with plant gum to make paint.",
+            "answer": "powders",
+            "ko": "고대 이집트 화가들은 색이 있는 광물 가루를 식물성 고무질과 섞어 물감을 만들었다.",
+            "ko_hl": "가루"
+          },
+          {
+            "en": "He sprinkled cocoa powder over the cake just before serving it.",
+            "answer": "powder",
+            "ko": "그는 케이크를 내기 직전에 코코아 가루를 뿌렸다.",
+            "ko_hl": "가루"
+          },
+          {
+            "en": "Detectives brushed a dark powder onto the glass to reveal fingerprints.",
+            "answer": "powder",
+            "ko": "형사들은 지문을 드러내기 위해 유리에 검은 분말을 솔로 발랐다.",
+            "ko_hl": "분말"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "micro",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "small-scale",
+        "ko": "미시적인, 아주 작은 규모의",
+        "gloss": "relating to a very small scale or to individual parts rather than the whole",
+        "examples": [
+          {
+            "en": "At the micro level, economists examine how individual households decide what to buy.",
+            "answer": "micro",
+            "ko": "미시적 수준에서 경제학자들은 개별 가구가 무엇을 살지 어떻게 결정하는지 살펴본다.",
+            "ko_hl": "미시적"
+          },
+          {
+            "en": "Sociologists who take a micro approach observe face-to-face conversations rather than whole societies.",
+            "answer": "micro",
+            "ko": "미시적 접근법을 취하는 사회학자들은 사회 전체가 아니라 얼굴을 맞댄 대화를 관찰한다.",
+            "ko_hl": "미시적"
+          },
+          {
+            "en": "Historians of the plague study both macro trends across Europe and micro changes within single villages.",
+            "answer": "micro",
+            "ko": "흑사병을 연구하는 역사학자들은 유럽 전체의 거시적 추세와 개별 마을 안의 미시적 변화를 모두 살펴본다.",
+            "ko_hl": "미시적"
+          },
+          {
+            "en": "On a micro scale, even polished metal has peaks and valleys.",
+            "answer": "micro",
+            "ko": "아주 미세한 규모에서 보면 매끈하게 다듬은 금속에도 봉우리와 골짜기가 있다.",
+            "ko_hl": "아주 미세한"
+          },
+          {
+            "en": "Policies that look sound nationally may cause problems at the micro level of a single school.",
+            "answer": "micro",
+            "ko": "전국적으로는 타당해 보이는 정책도 개별 학교라는 미시적 차원에서는 문제를 일으킬 수 있다.",
+            "ko_hl": "미시적"
+          },
+          {
+            "en": "A business plan should consider micro factors, such as local customers, alongside broad economic trends.",
+            "answer": "micro",
+            "ko": "사업 계획에서는 전반적인 경제 동향과 함께 지역 고객 같은 미시적 요인도 고려해야 한다.",
+            "ko_hl": "미시적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "clip",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "short-video",
+        "ko": "(영상·음성의) 짧은 부분, 클립",
+        "gloss": "a short piece of a film, video, or recording",
+        "examples": [
+          {
+            "en": "The professor played a short clip of a humpback whale singing.",
+            "answer": "clip",
+            "ko": "교수는 혹등고래가 노래하는 짧은 영상을 틀어 주었다.",
+            "ko_hl": "영상"
+          },
+          {
+            "en": "News programs repeated the same ten-second clip of the bridge collapsing.",
+            "answer": "clip",
+            "ko": "뉴스 프로그램들은 다리가 무너지는 10초짜리 영상을 되풀이해 내보냈다.",
+            "ko_hl": "영상"
+          },
+          {
+            "en": "Participants watched clips from silent comedies and rated how funny each one was.",
+            "answer": "clips",
+            "ko": "참가자들은 무성 코미디 영화의 짧은 장면들을 보고 각각 얼마나 재미있는지 평가했다.",
+            "ko_hl": "짧은 장면들"
+          },
+          {
+            "en": "Audio clips of regional accents are stored in the university's language archive.",
+            "answer": "clips",
+            "ko": "지역별 억양을 담은 음성 클립이 그 대학의 언어 자료실에 보관되어 있다.",
+            "ko_hl": "클립"
+          },
+          {
+            "en": "A viral clip of a dancing parrot led scientists to study rhythm in birds.",
+            "answer": "clip",
+            "ko": "춤추는 앵무새의 동영상이 화제가 되면서 과학자들은 새의 리듬감을 연구하게 되었다.",
+            "ko_hl": "동영상"
+          },
+          {
+            "en": "Each online lesson begins with a two-minute video clip introducing the topic.",
+            "answer": "clip",
+            "ko": "온라인 수업은 매번 주제를 소개하는 2분짜리 동영상 클립으로 시작한다.",
+            "ko_hl": "클립"
+          }
+        ]
+      },
+      {
+        "key": "fastener",
+        "ko": "클립, 집게, 고정 핀",
+        "gloss": "a small metal or plastic object used to hold things together or in place",
+        "examples": [
+          {
+            "en": "Fasten the pages with a paper clip instead of a staple.",
+            "answer": "clip",
+            "ko": "스테이플러 대신 종이 클립으로 서류를 묶어라.",
+            "ko_hl": "클립"
+          },
+          {
+            "en": "Surgeons may close a small blood vessel with a tiny titanium clip.",
+            "answer": "clip",
+            "ko": "외과 의사는 작은 혈관을 아주 작은 티타늄 클립으로 막기도 한다.",
+            "ko_hl": "클립"
+          },
+          {
+            "en": "Her hair was held back by a silver clip shaped like a leaf.",
+            "answer": "clip",
+            "ko": "그녀의 머리는 나뭇잎 모양의 은색 핀으로 뒤로 고정되어 있었다.",
+            "ko_hl": "핀"
+          },
+          {
+            "en": "Attach the red clip to the battery before connecting the black one.",
+            "answer": "clip",
+            "ko": "검은색을 연결하기 전에 빨간색 집게를 배터리에 물려라.",
+            "ko_hl": "집게"
+          },
+          {
+            "en": "Metal clips on the microscope stage hold the glass slide in place.",
+            "answer": "clips",
+            "ko": "현미경 재물대의 금속 클립이 유리 슬라이드를 고정해 준다.",
+            "ko_hl": "클립"
+          },
+          {
+            "en": "The pen's clip broke off, so it kept slipping out of his shirt pocket.",
+            "answer": "clip",
+            "ko": "펜의 클립이 부러지는 바람에 펜이 자꾸 셔츠 주머니에서 빠져나왔다.",
+            "ko_hl": "클립"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "solute",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "dissolved-substance",
+        "ko": "용질",
+        "gloss": "a substance that is dissolved in a liquid to form a solution",
+        "examples": [
+          {
+            "en": "In seawater, salt is the main solute and water is the solvent.",
+            "answer": "solute",
+            "ko": "바닷물에서는 소금이 주된 용질이고 물이 용매다.",
+            "ko_hl": "용질"
+          },
+          {
+            "en": "Stirring helps a solid solute dissolve faster by bringing fresh solvent into contact with it.",
+            "answer": "solute",
+            "ko": "저어 주면 새로운 용매가 계속 닿아 고체 용질이 더 빨리 녹는다.",
+            "ko_hl": "용질"
+          },
+          {
+            "en": "Adding a solute such as sugar lowers the temperature at which water freezes.",
+            "answer": "solute",
+            "ko": "설탕 같은 용질을 넣으면 물이 어는 온도가 낮아진다.",
+            "ko_hl": "용질"
+          },
+          {
+            "en": "Water moves across a cell membrane toward the side with more solutes.",
+            "answer": "solutes",
+            "ko": "물은 세포막을 통과해 용질이 더 많은 쪽으로 이동한다.",
+            "ko_hl": "용질"
+          },
+          {
+            "en": "Kidneys control how much water and which solutes leave the body in urine.",
+            "answer": "solutes",
+            "ko": "신장은 소변으로 나가는 물의 양과 용질의 종류를 조절한다.",
+            "ko_hl": "용질"
+          },
+          {
+            "en": "To find the concentration, divide the amount of solute by the volume of the solution.",
+            "answer": "solute",
+            "ko": "농도를 구하려면 용질의 양을 용액의 부피로 나누면 된다.",
+            "ko_hl": "용질"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "dissection",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "cutting-open",
+        "ko": "해부",
+        "gloss": "the act of cutting up a dead animal, body, or plant in order to study it",
+        "examples": [
+          {
+            "en": "Careful dissection of an owl's ear shows that its two openings sit at different heights.",
+            "answer": "dissection",
+            "ko": "올빼미의 귀를 꼼꼼히 해부해 보면 양쪽 귓구멍의 높이가 다르다는 것을 알 수 있다.",
+            "ko_hl": "해부"
+          },
+          {
+            "en": "Leonardo da Vinci based many of his anatomical drawings on the dissection of human bodies.",
+            "answer": "dissection",
+            "ko": "레오나르도 다빈치의 인체 그림 상당수는 시신을 직접 해부한 경험을 바탕으로 했다.",
+            "ko_hl": "해부"
+          },
+          {
+            "en": "Students wear gloves and safety glasses during the frog dissection.",
+            "answer": "dissection",
+            "ko": "학생들은 개구리 해부 실습을 하는 동안 장갑과 보안경을 착용한다.",
+            "ko_hl": "해부"
+          },
+          {
+            "en": "Computer models now allow some schools to replace animal dissection entirely.",
+            "answer": "dissection",
+            "ko": "이제 일부 학교는 컴퓨터 모형 덕분에 동물 해부를 완전히 대체할 수 있다.",
+            "ko_hl": "해부"
+          },
+          {
+            "en": "Human dissection was restricted in many ancient societies, which slowed basic medical research.",
+            "answer": "dissection",
+            "ko": "많은 고대 사회에서 인체 해부가 제한되어 의학의 기초 연구가 더디게 발전했다.",
+            "ko_hl": "해부"
+          },
+          {
+            "en": "Flower dissections help beginners identify the petals, stamens, and ovary.",
+            "answer": "dissections",
+            "ko": "꽃 해부는 초보자가 꽃잎과 수술, 씨방을 구별하는 데 도움이 된다.",
+            "ko_hl": "해부"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "censor",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "remove-content",
+        "ko": "검열하다, 검열하여 삭제하다",
+        "gloss": "to examine books, films, letters, etc. and remove parts considered unacceptable",
+        "examples": [
+          {
+            "en": "During the war, officers censored soldiers' letters to hide the location of troops.",
+            "answer": "censored",
+            "ko": "전쟁 중에 장교들은 부대 위치를 숨기려고 병사들의 편지를 검열했다.",
+            "ko_hl": "검열했다"
+          },
+          {
+            "en": "Several scenes were censored before the play could be performed in public.",
+            "answer": "censored",
+            "ko": "몇몇 장면이 검열로 삭제된 뒤에야 그 연극은 대중 앞에서 공연될 수 있었다.",
+            "ko_hl": "검열로 삭제된"
+          },
+          {
+            "en": "Governments that censor newspapers often claim to be protecting public order.",
+            "answer": "censor",
+            "ko": "신문을 검열하는 정부는 흔히 공공질서를 지키기 위해서라고 주장한다.",
+            "ko_hl": "검열하는"
+          },
+          {
+            "en": "Librarians objected when the school board tried to censor a classic novel.",
+            "answer": "censor",
+            "ko": "교육 위원회가 고전 소설을 검열하려 하자 사서들이 반대했다.",
+            "ko_hl": "검열하려"
+          },
+          {
+            "en": "Some authors censor themselves because they fear how readers will react.",
+            "answer": "censor",
+            "ko": "어떤 작가들은 독자의 반응이 두려워 스스로를 검열한다.",
+            "ko_hl": "검열한다"
+          },
+          {
+            "en": "Some sixteenth-century printers published books under false names to avoid being censored.",
+            "answer": "censored",
+            "ko": "16세기의 일부 인쇄업자는 검열당하지 않으려고 가짜 이름으로 책을 펴냈다.",
+            "ko_hl": "검열당하지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "portrayal",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "depiction",
+        "ko": "묘사, 표현",
+        "gloss": "the way in which someone or something is described or shown in a work of art, book, film, etc.",
+        "examples": [
+          {
+            "en": "Historians question the film's portrayal of Vikings as nothing more than violent raiders.",
+            "answer": "portrayal",
+            "ko": "역사학자들은 바이킹을 난폭한 약탈자로만 그린 그 영화의 묘사에 의문을 제기한다.",
+            "ko_hl": "묘사"
+          },
+          {
+            "en": "Her novel was praised for its honest portrayal of life in a mining town.",
+            "answer": "portrayal",
+            "ko": "그녀의 소설은 탄광 마을의 삶을 솔직하게 묘사했다는 찬사를 받았다.",
+            "ko_hl": "묘사"
+          },
+          {
+            "en": "Media portrayals of scientists can influence whether children consider careers in research.",
+            "answer": "portrayals",
+            "ko": "대중 매체가 과학자를 그리는 방식은 아이들이 연구직을 꿈꾸는 데 영향을 줄 수 있다.",
+            "ko_hl": "그리는 방식"
+          },
+          {
+            "en": "Roman portrayals of emperors on coins emphasized strength rather than physical accuracy.",
+            "answer": "portrayals",
+            "ko": "로마 주화에 새겨진 황제의 모습은 외모의 정확성보다 힘을 강조했다.",
+            "ko_hl": "모습"
+          },
+          {
+            "en": "Audiences admired the actor's sensitive portrayal of an aging king.",
+            "answer": "portrayal",
+            "ko": "관객들은 늙어 가는 왕을 섬세하게 표현한 그 배우의 연기에 감탄했다.",
+            "ko_hl": "표현"
+          },
+          {
+            "en": "Advertisements from the 1950s offer a narrow portrayal of family roles.",
+            "answer": "portrayal",
+            "ko": "1950년대 광고는 가족의 역할을 편협하게 묘사한다.",
+            "ko_hl": "묘사"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "statistics",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "numerical-data",
+        "ko": "통계, 통계 자료",
+        "gloss": "numbers that represent facts or measurements collected about something",
+        "examples": [
+          {
+            "en": "Government statistics show that people are marrying later than their parents did.",
+            "answer": "statistics",
+            "ko": "정부 통계에 따르면 사람들은 부모 세대보다 늦게 결혼한다.",
+            "ko_hl": "통계"
+          },
+          {
+            "en": "Crime statistics can be misleading if many offenses are never reported.",
+            "answer": "statistics",
+            "ko": "신고되지 않는 범죄가 많으면 범죄 통계는 오해를 부를 수 있다.",
+            "ko_hl": "통계"
+          },
+          {
+            "en": "Her article supports its claims with statistics on rainfall and crop yields.",
+            "answer": "statistics",
+            "ko": "그녀의 글은 강수량과 작물 수확량에 관한 통계로 주장을 뒷받침한다.",
+            "ko_hl": "통계"
+          },
+          {
+            "en": "Coaches study player statistics before deciding who will start the game.",
+            "answer": "statistics",
+            "ko": "감독들은 선발 선수를 정하기 전에 선수들의 통계 자료를 살펴본다.",
+            "ko_hl": "통계 자료"
+          },
+          {
+            "en": "Nightingale used hospital statistics to prove that poor sanitation was killing soldiers.",
+            "answer": "statistics",
+            "ko": "나이팅게일은 병원 통계를 이용해 열악한 위생이 병사들의 목숨을 앗아 가고 있음을 입증했다.",
+            "ko_hl": "통계"
+          },
+          {
+            "en": "Behind the unemployment statistics are real families struggling to pay rent.",
+            "answer": "statistics",
+            "ko": "실업 통계 뒤에는 집세를 내느라 애쓰는 실제 가정들이 있다.",
+            "ko_hl": "통계"
+          }
+        ]
+      },
+      {
+        "key": "field-of-study",
+        "ko": "통계학",
+        "gloss": "the science of collecting and analyzing numerical data",
+        "examples": [
+          {
+            "en": "Psychology majors must take at least one course in statistics.",
+            "answer": "statistics",
+            "ko": "심리학 전공생은 통계학 과목을 적어도 하나 들어야 한다.",
+            "ko_hl": "통계학"
+          },
+          {
+            "en": "Statistics teaches us how to draw conclusions about a population from a small sample.",
+            "answer": "Statistics",
+            "ko": "통계학은 작은 표본으로 모집단에 대한 결론을 이끌어 내는 법을 가르쳐 준다.",
+            "ko_hl": "통계학"
+          },
+          {
+            "en": "Gambling problems in the 1600s inspired the ideas of probability on which statistics depends.",
+            "answer": "statistics",
+            "ko": "1600년대의 도박 문제에서 통계학의 토대가 되는 확률 개념이 싹텄다.",
+            "ko_hl": "통계학"
+          },
+          {
+            "en": "He holds a degree in statistics and designs clinical trials for a hospital.",
+            "answer": "statistics",
+            "ko": "그는 통계학 학위가 있으며 병원에서 임상 시험을 설계한다.",
+            "ko_hl": "통계학"
+          },
+          {
+            "en": "Modern statistics relies heavily on computers to handle enormous sets of data.",
+            "answer": "statistics",
+            "ko": "현대 통계학은 방대한 데이터를 다루기 위해 컴퓨터에 크게 의존한다.",
+            "ko_hl": "통계학"
+          },
+          {
+            "en": "Without some knowledge of statistics, biologists could not judge whether a result was due to chance.",
+            "answer": "statistics",
+            "ko": "통계학을 어느 정도 알지 못하면 생물학자는 어떤 결과가 우연인지 판단할 수 없을 것이다.",
+            "ko_hl": "통계학"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "thumb",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "finger",
+        "ko": "엄지손가락, 엄지",
+        "gloss": "the short, thick digit at the side of the hand, set apart from the fingers",
+        "examples": [
+          {
+            "en": "Humans can touch the tip of the thumb to each of the other fingers.",
+            "answer": "thumb",
+            "ko": "인간은 엄지손가락 끝을 나머지 손가락 하나하나에 갖다 댈 수 있다.",
+            "ko_hl": "엄지손가락"
+          },
+          {
+            "en": "She hit her thumb with a hammer while hanging a picture.",
+            "answer": "thumb",
+            "ko": "그녀는 그림을 걸다가 망치로 엄지손가락을 내리쳤다.",
+            "ko_hl": "엄지손가락"
+          },
+          {
+            "en": "An opposable thumb allows many primates to grip branches and tools firmly.",
+            "answer": "thumb",
+            "ko": "많은 영장류는 다른 손가락과 맞닿는 엄지 덕분에 나뭇가지와 도구를 단단히 쥘 수 있다.",
+            "ko_hl": "엄지"
+          },
+          {
+            "en": "Babies often suck their thumbs to comfort themselves before falling asleep.",
+            "answer": "thumbs",
+            "ko": "아기들은 잠들기 전에 마음을 달래려고 흔히 엄지손가락을 빤다.",
+            "ko_hl": "엄지손가락"
+          },
+          {
+            "en": "Typing messages for hours each day can strain the joints of the thumb.",
+            "answer": "thumb",
+            "ko": "매일 몇 시간씩 메시지를 입력하면 엄지손가락 관절에 무리가 갈 수 있다.",
+            "ko_hl": "엄지손가락"
+          },
+          {
+            "en": "Potters press a thumb into a ball of clay to begin shaping a simple bowl.",
+            "answer": "thumb",
+            "ko": "도예가는 둥근 점토 덩어리를 엄지로 눌러 단순한 그릇의 모양을 잡기 시작한다.",
+            "ko_hl": "엄지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "acidic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "containing-acid",
+        "ko": "산성의",
+        "gloss": "containing acid or having the properties of an acid",
+        "examples": [
+          {
+            "en": "Blueberries grow best in acidic soil with a pH of about 4.5 to 5.5.",
+            "answer": "acidic",
+            "ko": "블루베리는 pH가 4.5에서 5.5 정도인 산성 토양에서 가장 잘 자란다.",
+            "ko_hl": "산성"
+          },
+          {
+            "en": "Rain becomes more acidic when it mixes with sulfur dioxide from power plants.",
+            "answer": "acidic",
+            "ko": "비는 발전소에서 나온 이산화황과 섞이면 산성이 더 강해진다.",
+            "ko_hl": "산성"
+          },
+          {
+            "en": "Few bacteria can survive in the highly acidic environment of the stomach.",
+            "answer": "acidic",
+            "ko": "강한 산성 환경인 위 속에서 살아남는 세균은 거의 없다.",
+            "ko_hl": "산성"
+          },
+          {
+            "en": "Old newspapers turn yellow and brittle partly because cheap paper is acidic.",
+            "answer": "acidic",
+            "ko": "오래된 신문이 누렇게 변하고 쉽게 바스러지는 것은 값싼 종이가 산성인 탓도 있다.",
+            "ko_hl": "산성"
+          },
+          {
+            "en": "Seawater is growing more acidic as it absorbs carbon dioxide, which harms shell-forming animals.",
+            "answer": "acidic",
+            "ko": "바닷물이 이산화탄소를 흡수하며 점점 산성화되어 껍데기를 만드는 동물이 피해를 본다.",
+            "ko_hl": "산성화되어"
+          },
+          {
+            "en": "Litmus paper turns red when it is dipped into an acidic solution.",
+            "answer": "acidic",
+            "ko": "리트머스 종이는 산성 용액에 담그면 붉게 변한다.",
+            "ko_hl": "산성"
+          }
+        ]
+      },
+      {
+        "key": "sour-taste",
+        "ko": "(맛이) 신, 시큼한",
+        "gloss": "having a sharp, sour taste",
+        "examples": [
+          {
+            "en": "Coffee brewed from lightly roasted beans tends to taste more acidic.",
+            "answer": "acidic",
+            "ko": "약하게 볶은 원두로 내린 커피는 대체로 신맛이 더 강하다.",
+            "ko_hl": "신맛"
+          },
+          {
+            "en": "A pinch of sugar can balance tomato sauce that tastes too acidic.",
+            "answer": "acidic",
+            "ko": "토마토소스가 너무 시면 설탕을 조금 넣어 맛의 균형을 잡을 수 있다.",
+            "ko_hl": "시면"
+          },
+          {
+            "en": "Grapes picked early in the season produce a sharp, acidic wine.",
+            "answer": "acidic",
+            "ko": "철 이르게 딴 포도로는 톡 쏘는 시큼한 포도주가 만들어진다.",
+            "ko_hl": "시큼한"
+          },
+          {
+            "en": "He made a face at the acidic taste of the unripe orange.",
+            "answer": "acidic",
+            "ko": "그는 덜 익은 오렌지의 시큼한 맛에 얼굴을 찡그렸다.",
+            "ko_hl": "시큼한"
+          },
+          {
+            "en": "Rich, oily fish is often served with something acidic, such as a slice of lemon.",
+            "answer": "acidic",
+            "ko": "기름진 생선은 흔히 레몬 조각처럼 새콤한 것을 곁들여 낸다.",
+            "ko_hl": "새콤한"
+          },
+          {
+            "en": "Judges described the yogurt as creamy but slightly too acidic for children.",
+            "answer": "acidic",
+            "ko": "심사 위원들은 그 요구르트가 부드럽지만 아이들이 먹기에는 조금 시다고 평가했다.",
+            "ko_hl": "시다고"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "uplift",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "land-rise",
+        "ko": "(지각의) 융기",
+        "gloss": "the process by which part of the earth's surface is raised",
+        "examples": [
+          {
+            "en": "Tectonic uplift raised ancient seabeds high into the Himalayas.",
+            "answer": "uplift",
+            "ko": "지각의 융기로 고대의 해저가 히말라야의 높은 곳까지 솟아올랐다.",
+            "ko_hl": "융기"
+          },
+          {
+            "en": "Erosion and uplift work against each other in shaping a mountain range.",
+            "answer": "uplift",
+            "ko": "침식과 융기는 서로 반대로 작용하면서 산맥의 모양을 만든다.",
+            "ko_hl": "융기"
+          },
+          {
+            "en": "Marine fossils found on the plateau are clear evidence of uplift.",
+            "answer": "uplift",
+            "ko": "고원에서 발견된 해양 화석은 융기의 뚜렷한 증거다.",
+            "ko_hl": "융기"
+          },
+          {
+            "en": "As uplift continued, the river cut deeper into the rock and formed a canyon.",
+            "answer": "uplift",
+            "ko": "융기가 계속되면서 강은 암석을 더 깊이 깎아 협곡을 만들었다.",
+            "ko_hl": "융기"
+          },
+          {
+            "en": "Geologists measured two meters of sudden uplift along the coast after the earthquake.",
+            "answer": "uplift",
+            "ko": "지질학자들은 지진 이후 해안을 따라 땅이 갑자기 2미터 융기한 것을 측정했다.",
+            "ko_hl": "융기"
+          },
+          {
+            "en": "Slow uplift is still occurring in Scandinavia, where heavy ice sheets once pressed down the land.",
+            "answer": "uplift",
+            "ko": "한때 무거운 빙상이 땅을 짓눌렀던 스칸디나비아에서는 지금도 느린 융기가 일어나고 있다.",
+            "ko_hl": "융기"
+          }
+        ]
+      },
+      {
+        "key": "improvement",
+        "ko": "(사회적·정신적) 향상, 고양",
+        "gloss": "an improvement in people's social, moral, or emotional condition",
+        "examples": [
+          {
+            "en": "Reformers believed that public libraries would contribute to the moral uplift of workers.",
+            "answer": "uplift",
+            "ko": "개혁가들은 공공 도서관이 노동자들의 도덕적 향상에 이바지할 것이라고 믿었다.",
+            "ko_hl": "향상"
+          },
+          {
+            "en": "Singing in a choir gave the patients an emotional uplift that lasted for days.",
+            "answer": "uplift",
+            "ko": "합창단에서 노래한 환자들은 며칠이나 이어지는 정서적 고양을 경험했다.",
+            "ko_hl": "고양"
+          },
+          {
+            "en": "Education was seen as the surest path to social uplift for immigrant families.",
+            "answer": "uplift",
+            "ko": "교육은 이민자 가정이 사회적 지위를 높이는 가장 확실한 길로 여겨졌다.",
+            "ko_hl": "지위를 높이는"
+          },
+          {
+            "en": "Community leaders promoted small businesses as a means of economic uplift.",
+            "answer": "uplift",
+            "ko": "지역 지도자들은 경제적 향상의 수단으로 소규모 사업을 장려했다.",
+            "ko_hl": "향상"
+          },
+          {
+            "en": "Sunlight after weeks of rain brought a noticeable uplift in everyone's mood.",
+            "answer": "uplift",
+            "ko": "몇 주 동안 비가 온 뒤 햇빛이 비치자 모두의 기분이 눈에 띄게 좋아졌다.",
+            "ko_hl": "좋아졌다"
+          },
+          {
+            "en": "Some critics dislike novels that aim at spiritual uplift rather than realism.",
+            "answer": "uplift",
+            "ko": "일부 평론가는 사실성보다 정신적 고양을 노리는 소설을 좋아하지 않는다.",
+            "ko_hl": "고양"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "flip",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "turn-over",
+        "ko": "뒤집다, 뒤집히다, 휙 넘기다",
+        "gloss": "to turn over quickly, or to make something turn over",
+        "examples": [
+          {
+            "en": "Flip the pancake when bubbles appear on its surface.",
+            "answer": "Flip",
+            "ko": "표면에 기포가 생기면 팬케이크를 뒤집어라.",
+            "ko_hl": "뒤집어라"
+          },
+          {
+            "en": "A sudden wave flipped the small boat, throwing both sailors into the water.",
+            "answer": "flipped",
+            "ko": "갑작스러운 파도에 작은 배가 뒤집혀 선원 두 명이 물에 빠졌다.",
+            "ko_hl": "뒤집혀"
+          },
+          {
+            "en": "Earth's magnetic field has flipped many times, with north and south changing places.",
+            "answer": "flipped",
+            "ko": "지구 자기장은 N극과 S극이 서로 자리를 바꾸며 여러 번 뒤집혔다.",
+            "ko_hl": "뒤집혔다"
+          },
+          {
+            "en": "Beetles that land on their backs often struggle to flip themselves upright.",
+            "answer": "flip",
+            "ko": "등을 대고 떨어진 딱정벌레는 몸을 바로 뒤집느라 애를 먹는 경우가 많다.",
+            "ko_hl": "뒤집느라"
+          },
+          {
+            "en": "He flipped through the textbook until he found the diagram of the heart.",
+            "answer": "flipped",
+            "ko": "그는 심장 그림이 나올 때까지 교과서를 휙휙 넘겼다.",
+            "ko_hl": "휙휙 넘겼다"
+          },
+          {
+            "en": "Students read the question on each card and then flip it over to check the answer.",
+            "answer": "flip",
+            "ko": "학생들은 카드마다 적힌 질문을 읽은 다음 카드를 뒤집어 답을 확인한다.",
+            "ko_hl": "뒤집어"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "congruent",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "same-shape",
+        "ko": "(도형이) 합동인",
+        "gloss": "(of geometric figures) having exactly the same shape and size",
+        "examples": [
+          {
+            "en": "Two triangles are congruent if all three pairs of sides are equal in length.",
+            "answer": "congruent",
+            "ko": "세 쌍의 변의 길이가 모두 같으면 두 삼각형은 합동이다.",
+            "ko_hl": "합동이다"
+          },
+          {
+            "en": "Cutting a square along its diagonal produces two congruent triangles.",
+            "answer": "congruent",
+            "ko": "정사각형을 대각선으로 자르면 합동인 삼각형 두 개가 생긴다.",
+            "ko_hl": "합동인"
+          },
+          {
+            "en": "Circles with the same radius are always congruent.",
+            "answer": "congruent",
+            "ko": "반지름이 같은 원은 언제나 합동이다.",
+            "ko_hl": "합동이다"
+          },
+          {
+            "en": "Islamic tile patterns often repeat congruent shapes across an entire wall.",
+            "answer": "congruent",
+            "ko": "이슬람 타일 무늬는 흔히 합동인 도형을 벽 전체에 반복한다.",
+            "ko_hl": "합동인"
+          },
+          {
+            "en": "Students folded the paper to check whether the two halves were congruent.",
+            "answer": "congruent",
+            "ko": "학생들은 종이를 접어 양쪽 절반이 합동인지 확인했다.",
+            "ko_hl": "합동인지"
+          },
+          {
+            "en": "Similar figures share the same angles, but they are not necessarily congruent.",
+            "answer": "congruent",
+            "ko": "닮은 도형은 각의 크기가 같지만 반드시 합동인 것은 아니다.",
+            "ko_hl": "합동인"
+          }
+        ]
+      },
+      {
+        "key": "in-agreement",
+        "ko": "(with) 일치하는, 부합하는",
+        "gloss": "in agreement or harmony with something",
+        "examples": [
+          {
+            "en": "Workers are happier when their job is congruent with their personal values.",
+            "answer": "congruent",
+            "ko": "직업이 개인의 가치관과 일치할 때 직장인은 더 행복하다.",
+            "ko_hl": "일치할"
+          },
+          {
+            "en": "Speakers seem more trustworthy if their facial expressions are congruent with their words.",
+            "answer": "congruent",
+            "ko": "표정이 말과 일치하면 화자는 더 믿음직해 보인다.",
+            "ko_hl": "일치하면"
+          },
+          {
+            "en": "These survey results are congruent with earlier findings on sleep and memory.",
+            "answer": "congruent",
+            "ko": "이 설문 결과는 수면과 기억에 관한 이전 연구 결과와 부합한다.",
+            "ko_hl": "부합한다"
+          },
+          {
+            "en": "School goals and family expectations are not always congruent, which can confuse a child.",
+            "answer": "congruent",
+            "ko": "학교의 목표와 가정의 기대가 늘 일치하는 것은 아니어서 아이가 혼란을 겪을 수 있다.",
+            "ko_hl": "일치하는"
+          },
+          {
+            "en": "Buyers remember an advertisement better when its music is congruent with the product.",
+            "answer": "congruent",
+            "ko": "구매자는 음악이 제품과 어울릴 때 광고를 더 잘 기억한다.",
+            "ko_hl": "어울릴"
+          },
+          {
+            "en": "Participants named ink colors faster when the word and the color were congruent.",
+            "answer": "congruent",
+            "ko": "참가자들은 단어와 잉크 색이 일치할 때 색 이름을 더 빨리 말했다.",
+            "ko_hl": "일치할"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "parcel",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "package",
+        "ko": "소포, 꾸러미",
+        "gloss": "something wrapped in paper or put in a box so that it can be sent or carried",
+        "examples": [
+          {
+            "en": "A parcel from her grandmother arrived just before the holidays.",
+            "answer": "parcel",
+            "ko": "연휴 직전에 할머니가 보낸 소포가 그녀에게 도착했다.",
+            "ko_hl": "소포"
+          },
+          {
+            "en": "Postal workers weigh each parcel to calculate the cost of shipping.",
+            "answer": "parcel",
+            "ko": "우체국 직원은 배송료를 계산하기 위해 소포의 무게를 하나하나 잰다.",
+            "ko_hl": "소포"
+          },
+          {
+            "en": "Online shopping has greatly increased the number of parcels delivered to homes.",
+            "answer": "parcels",
+            "ko": "온라인 쇼핑으로 가정에 배달되는 택배의 수가 크게 늘었다.",
+            "ko_hl": "택배"
+          },
+          {
+            "en": "Residents of the dormitory can collect their parcels from the front desk.",
+            "answer": "parcels",
+            "ko": "기숙사생은 안내 데스크에서 소포를 찾아갈 수 있다.",
+            "ko_hl": "소포"
+          },
+          {
+            "en": "He tied the parcel with string and wrote the address on top.",
+            "answer": "parcel",
+            "ko": "그는 꾸러미를 끈으로 묶고 위에 주소를 적었다.",
+            "ko_hl": "꾸러미"
+          },
+          {
+            "en": "Relief agencies handed out food parcels to families affected by the flood.",
+            "answer": "parcels",
+            "ko": "구호 단체들은 수해를 입은 가정에 식료품 꾸러미를 나누어 주었다.",
+            "ko_hl": "꾸러미"
+          }
+        ]
+      },
+      {
+        "key": "land",
+        "ko": "(토지의) 한 구획, 필지",
+        "gloss": "an area of land, especially one that is owned or sold as a unit",
+        "examples": [
+          {
+            "en": "The city purchased a parcel of land near the river for a new park.",
+            "answer": "parcel",
+            "ko": "시는 새 공원을 만들기 위해 강 근처의 땅 한 필지를 사들였다.",
+            "ko_hl": "필지"
+          },
+          {
+            "en": "Settlers received small parcels on the condition that they farmed them.",
+            "answer": "parcels",
+            "ko": "정착민들은 농사를 짓는다는 조건으로 작은 땅을 받았다.",
+            "ko_hl": "땅"
+          },
+          {
+            "en": "When a farm is divided among many heirs, each parcel may be too small to be profitable.",
+            "answer": "parcel",
+            "ko": "농장을 여러 상속인에게 나누면 각 구획이 너무 작아 수익이 나지 않을 수 있다.",
+            "ko_hl": "구획"
+          },
+          {
+            "en": "Tax officials keep maps showing the boundaries of every parcel in the county.",
+            "answer": "parcel",
+            "ko": "세무 공무원들은 군 안에 있는 모든 필지의 경계를 표시한 지도를 보관한다.",
+            "ko_hl": "필지"
+          },
+          {
+            "en": "Conservation groups are buying parcels of forest to create a corridor for wildlife.",
+            "answer": "parcels",
+            "ko": "환경 보호 단체들은 야생 동물의 이동 통로를 만들려고 숲을 구획 단위로 사들이고 있다.",
+            "ko_hl": "구획"
+          },
+          {
+            "en": "An empty parcel on Main Street was finally sold to a grocery company.",
+            "answer": "parcel",
+            "ko": "중심가의 비어 있던 부지가 마침내 식료품 회사에 팔렸다.",
+            "ko_hl": "부지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "lecturer",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "teacher",
+        "ko": "강사, 강연자",
+        "gloss": "a person who gives lectures, especially at a college or university",
+        "examples": [
+          {
+            "en": "Our lecturer posts her slides online after every class.",
+            "answer": "lecturer",
+            "ko": "우리 강사는 수업이 끝날 때마다 강의 슬라이드를 온라인에 올린다.",
+            "ko_hl": "강사"
+          },
+          {
+            "en": "Mark Twain earned a good income as a traveling lecturer.",
+            "answer": "lecturer",
+            "ko": "마크 트웨인은 각지를 돌아다니는 강연자로 상당한 수입을 올렸다.",
+            "ko_hl": "강연자"
+          },
+          {
+            "en": "She was hired as a lecturer in chemistry soon after finishing her doctorate.",
+            "answer": "lecturer",
+            "ko": "그녀는 박사 학위를 마치고 얼마 지나지 않아 화학과 강사로 채용되었다.",
+            "ko_hl": "강사"
+          },
+          {
+            "en": "Good lecturers pause often so that students can ask questions.",
+            "answer": "lecturers",
+            "ko": "훌륭한 강사는 학생들이 질문할 수 있도록 자주 말을 멈춘다.",
+            "ko_hl": "강사"
+          },
+          {
+            "en": "Tonight's guest lecturer will discuss how coral reefs recover from storms.",
+            "answer": "lecturer",
+            "ko": "오늘 밤 초청 강연자는 산호초가 폭풍 피해에서 회복하는 과정을 이야기할 것이다.",
+            "ko_hl": "강연자"
+          },
+          {
+            "en": "Part-time lecturers at the college asked for higher pay and longer contracts.",
+            "answer": "lecturers",
+            "ko": "그 대학의 시간제 강사들은 임금 인상과 계약 기간 연장을 요구했다.",
+            "ko_hl": "강사"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "skip",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "omit",
+        "ko": "거르다, 빼먹다, 건너뛰다",
+        "gloss": "to not do, attend, or include something that would normally come next",
+        "examples": [
+          {
+            "en": "Students who skip breakfast often find it harder to concentrate in the morning.",
+            "answer": "skip",
+            "ko": "아침을 거르는 학생들은 오전에 집중하기 더 어려워하는 경우가 많다.",
+            "ko_hl": "거르는"
+          },
+          {
+            "en": "You may skip the first chapter if you already know basic algebra.",
+            "answer": "skip",
+            "ko": "기초 대수학을 이미 안다면 첫 장은 건너뛰어도 된다.",
+            "ko_hl": "건너뛰어도"
+          },
+          {
+            "en": "He skipped Tuesday's lecture and had to borrow a classmate's notes.",
+            "answer": "skipped",
+            "ko": "그는 화요일 강의를 빼먹어서 반 친구의 필기를 빌려야 했다.",
+            "ko_hl": "빼먹어서"
+          },
+          {
+            "en": "Gifted children are sometimes allowed to skip a grade.",
+            "answer": "skip",
+            "ko": "재능이 뛰어난 아이들은 한 학년을 건너뛰는 것이 허용되기도 한다.",
+            "ko_hl": "건너뛰는"
+          },
+          {
+            "en": "Patients who skip doses of an antibiotic risk having the infection return.",
+            "answer": "skip",
+            "ko": "항생제를 거르는 환자는 감염이 재발할 위험이 있다.",
+            "ko_hl": "거르는"
+          },
+          {
+            "en": "Many tall buildings skip the number thirteen when labeling their floors.",
+            "answer": "skip",
+            "ko": "층수를 매길 때 숫자 13을 건너뛰는 고층 건물이 많다.",
+            "ko_hl": "건너뛰는"
+          }
+        ]
+      },
+      {
+        "key": "hop",
+        "ko": "깡충깡충 뛰다",
+        "gloss": "to move forward with light, quick jumping steps",
+        "examples": [
+          {
+            "en": "Two little girls skipped down the path, singing as they went.",
+            "answer": "skipped",
+            "ko": "어린 여자아이 둘이 노래를 부르며 오솔길을 깡충깡충 뛰어갔다.",
+            "ko_hl": "깡충깡충 뛰어갔다"
+          },
+          {
+            "en": "Most children learn to skip between the ages of five and seven.",
+            "answer": "skip",
+            "ko": "아이들은 대부분 다섯 살에서 일곱 살 사이에 깡충깡충 뛰는 법을 배운다.",
+            "ko_hl": "깡충깡충 뛰는"
+          },
+          {
+            "en": "Lambs were skipping around the meadow on the first warm day of spring.",
+            "answer": "skipping",
+            "ko": "봄이 되어 처음 따뜻해진 날, 새끼 양들이 풀밭에서 깡충거리고 있었다.",
+            "ko_hl": "깡충거리고"
+          },
+          {
+            "en": "Skipping requires better balance than running because each foot steps and then hops.",
+            "answer": "Skipping",
+            "ko": "깡충깡충 뛰기는 발마다 디뎠다가 한 번 더 뛰어야 해서 달리기보다 균형 감각이 더 필요하다.",
+            "ko_hl": "깡충깡충 뛰기"
+          },
+          {
+            "en": "In the final scene, the dancers skip across the stage hand in hand.",
+            "answer": "skip",
+            "ko": "마지막 장면에서 무용수들은 손을 맞잡고 깡충깡충 뛰며 무대를 가로지른다.",
+            "ko_hl": "깡충깡충 뛰며"
+          },
+          {
+            "en": "Excited by the news, the boy skipped all the way home from school.",
+            "answer": "skipped",
+            "ko": "그 소식에 신이 난 소년은 학교에서 집까지 내내 깡충깡충 뛰어갔다.",
+            "ko_hl": "깡충깡충 뛰어갔다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "poster",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "printed-notice",
+        "ko": "포스터, 벽보",
+        "gloss": "a large printed picture or notice put on a wall to advertise, inform, or decorate",
+        "examples": [
+          {
+            "en": "Colorful posters around campus announced the spring concert.",
+            "answer": "posters",
+            "ko": "교정 곳곳에 붙은 화려한 포스터가 봄 음악회를 알렸다.",
+            "ko_hl": "포스터"
+          },
+          {
+            "en": "Toulouse-Lautrec designed posters for Paris dance halls in the 1890s.",
+            "answer": "posters",
+            "ko": "툴루즈로트레크는 1890년대에 파리의 무도장을 위한 포스터를 디자인했다.",
+            "ko_hl": "포스터"
+          },
+          {
+            "en": "Governments printed posters during wartime urging citizens to save food.",
+            "answer": "posters",
+            "ko": "정부는 전시에 식량 절약을 촉구하는 포스터를 찍어 냈다.",
+            "ko_hl": "포스터"
+          },
+          {
+            "en": "Researchers at the conference stood beside their posters and answered questions.",
+            "answer": "posters",
+            "ko": "학회에서 연구자들은 자신의 포스터 옆에 서서 질문에 답했다.",
+            "ko_hl": "포스터"
+          },
+          {
+            "en": "A poster of the solar system hung above his bed.",
+            "answer": "poster",
+            "ko": "그의 침대 위에는 태양계 포스터가 걸려 있었다.",
+            "ko_hl": "포스터"
+          },
+          {
+            "en": "Clinic posters remind visitors to wash their hands before entering.",
+            "answer": "posters",
+            "ko": "진료소의 포스터는 방문객에게 들어오기 전에 손을 씻으라고 일깨운다.",
+            "ko_hl": "포스터"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "sword",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "weapon",
+        "ko": "검, 칼",
+        "gloss": "a weapon with a long metal blade and a handle",
+        "examples": [
+          {
+            "en": "Archaeologists uncovered a bronze sword in the warrior's grave.",
+            "answer": "sword",
+            "ko": "고고학자들은 전사의 무덤에서 청동 검을 발굴했다.",
+            "ko_hl": "검"
+          },
+          {
+            "en": "Japanese craftsmen folded and hammered the steel many times to make a sword.",
+            "answer": "sword",
+            "ko": "일본 장인들은 강철을 여러 번 접고 두드려 검을 만들었다.",
+            "ko_hl": "검"
+          },
+          {
+            "en": "Knights began training with wooden swords when they were still boys.",
+            "answer": "swords",
+            "ko": "기사들은 아직 소년일 때부터 나무 칼로 훈련을 시작했다.",
+            "ko_hl": "칼"
+          },
+          {
+            "en": "As firearms improved, the sword became mostly a symbol of rank.",
+            "answer": "sword",
+            "ko": "화기가 발달하면서 검은 주로 신분을 나타내는 상징이 되었다.",
+            "ko_hl": "검"
+          },
+          {
+            "en": "In the museum's armor hall, a curved sword hangs beside a battered shield.",
+            "answer": "sword",
+            "ko": "박물관의 갑옷 전시실에는 휘어진 검이 찌그러진 방패 옆에 걸려 있다.",
+            "ko_hl": "검"
+          },
+          {
+            "en": "On stage, the actors fought with dull swords to avoid injuring each other.",
+            "answer": "swords",
+            "ko": "배우들은 서로 다치지 않도록 무대에서 날이 무딘 칼로 싸웠다.",
+            "ko_hl": "칼"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "photographic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-photography",
+        "ko": "사진의, 사진술의",
+        "gloss": "relating to photographs or photography",
+        "examples": [
+          {
+            "en": "Photographic evidence helped investigators determine how the fire had started.",
+            "answer": "Photographic",
+            "ko": "사진 증거는 조사관들이 화재의 발생 경위를 밝히는 데 도움이 되었다.",
+            "ko_hl": "사진"
+          },
+          {
+            "en": "Early photographic portraits required people to sit still for a long time.",
+            "answer": "photographic",
+            "ko": "초기의 인물 사진은 사람들이 오랫동안 꼼짝 않고 앉아 있어야 찍을 수 있었다.",
+            "ko_hl": "사진"
+          },
+          {
+            "en": "Satellites provide a photographic record of how glaciers have shrunk since the 1970s.",
+            "answer": "photographic",
+            "ko": "위성은 1970년대 이후 빙하가 얼마나 줄었는지를 사진 기록으로 보여 준다.",
+            "ko_hl": "사진"
+          },
+          {
+            "en": "Silver compounds were used in photographic film because they react to light.",
+            "answer": "photographic",
+            "ko": "은 화합물은 빛에 반응하기 때문에 사진 필름에 쓰였다.",
+            "ko_hl": "사진"
+          },
+          {
+            "en": "Her exhibition combines photographic images with handwritten poems.",
+            "answer": "photographic",
+            "ko": "그녀의 전시는 사진 이미지와 손으로 쓴 시를 결합한다.",
+            "ko_hl": "사진"
+          },
+          {
+            "en": "Wildlife researchers use photographic surveys to count seals from the air.",
+            "answer": "photographic",
+            "ko": "야생 동물 연구자들은 하늘에서 물범의 수를 세기 위해 사진 조사를 활용한다.",
+            "ko_hl": "사진"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "auction",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "public-sale",
+        "ko": "경매",
+        "gloss": "a public sale in which goods are sold to the person who offers the most money",
+        "examples": [
+          {
+            "en": "A letter written by the poet sold for thousands of dollars at auction.",
+            "answer": "auction",
+            "ko": "그 시인이 쓴 편지는 경매에서 수천 달러에 팔렸다.",
+            "ko_hl": "경매"
+          },
+          {
+            "en": "Bidders at an auction sometimes pay more than an item is worth.",
+            "answer": "auction",
+            "ko": "경매에 참가한 사람들은 물건의 가치보다 많은 돈을 내기도 한다.",
+            "ko_hl": "경매"
+          },
+          {
+            "en": "Dutch flower auctions start with a high price and lower it until someone buys.",
+            "answer": "auctions",
+            "ko": "네덜란드의 꽃 경매는 높은 가격에서 시작해 사는 사람이 나올 때까지 값을 낮춘다.",
+            "ko_hl": "경매"
+          },
+          {
+            "en": "Governments often hold auctions to sell radio frequencies to phone companies.",
+            "answer": "auctions",
+            "ko": "정부는 통신 회사에 무선 주파수를 팔기 위해 흔히 경매를 연다.",
+            "ko_hl": "경매"
+          },
+          {
+            "en": "The school raised money for new computers through a charity auction.",
+            "answer": "auction",
+            "ko": "그 학교는 자선 경매를 통해 새 컴퓨터를 살 돈을 모았다.",
+            "ko_hl": "경매"
+          },
+          {
+            "en": "After the farmer retired, his tractors and tools were sold in an auction.",
+            "answer": "auction",
+            "ko": "농부가 은퇴한 뒤 그의 트랙터와 농기구는 경매로 팔렸다.",
+            "ko_hl": "경매"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "barrel",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "container",
+        "ko": "(나무·금속으로 된) 통",
+        "gloss": "a large round container with flat ends, used for storing liquids or goods",
+        "examples": [
+          {
+            "en": "Wine gains flavor as it ages in an oak barrel.",
+            "answer": "barrel",
+            "ko": "포도주는 참나무 통에서 숙성되며 풍미가 깊어진다.",
+            "ko_hl": "통"
+          },
+          {
+            "en": "Sailors stored salted meat and fresh water in wooden barrels.",
+            "answer": "barrels",
+            "ko": "선원들은 소금에 절인 고기와 식수를 나무 통에 보관했다.",
+            "ko_hl": "통"
+          },
+          {
+            "en": "Curved sides make a heavy barrel easy for one person to roll.",
+            "answer": "barrel",
+            "ko": "옆면이 둥글게 휘어 있어 무거운 통도 한 사람이 쉽게 굴릴 수 있다.",
+            "ko_hl": "통"
+          },
+          {
+            "en": "Gardeners can collect rainwater in a barrel placed under the roof gutter.",
+            "answer": "barrel",
+            "ko": "정원을 가꾸는 사람은 지붕 빗물받이 아래에 통을 놓아 빗물을 모을 수 있다.",
+            "ko_hl": "통"
+          },
+          {
+            "en": "In 1901, a schoolteacher survived a trip over Niagara Falls inside a barrel.",
+            "answer": "barrel",
+            "ko": "1901년에 한 교사가 통 속에 들어가 나이아가라 폭포에서 떨어지고도 살아남았다.",
+            "ko_hl": "통"
+          },
+          {
+            "en": "Skilled craftsmen bent heated strips of wood to build watertight barrels.",
+            "answer": "barrels",
+            "ko": "숙련된 장인들은 달군 나무판을 구부려 물이 새지 않는 통을 만들었다.",
+            "ko_hl": "통"
+          }
+        ]
+      },
+      {
+        "key": "oil-unit",
+        "ko": "(석유의 단위) 배럴",
+        "gloss": "a unit for measuring oil, equal to 42 U.S. gallons or about 159 liters",
+        "examples": [
+          {
+            "en": "Oil prices fell below thirty dollars a barrel early in 2016.",
+            "answer": "barrel",
+            "ko": "2016년 초에 유가는 배럴당 30달러 아래로 떨어졌다.",
+            "ko_hl": "배럴"
+          },
+          {
+            "en": "One barrel of crude oil contains about 159 liters.",
+            "answer": "barrel",
+            "ko": "원유 1배럴은 약 159리터다.",
+            "ko_hl": "배럴"
+          },
+          {
+            "en": "At its peak, the offshore field produced half a million barrels a day.",
+            "answer": "barrels",
+            "ko": "그 해상 유전은 전성기에 하루 50만 배럴을 생산했다.",
+            "ko_hl": "배럴"
+          },
+          {
+            "en": "Refineries turn nearly half of each barrel of crude into gasoline.",
+            "answer": "barrel",
+            "ko": "정유 공장은 원유 1배럴의 절반 가까이를 휘발유로 만든다.",
+            "ko_hl": "배럴"
+          },
+          {
+            "en": "Thousands of barrels of oil leaked into the bay after the tanker hit a reef.",
+            "answer": "barrels",
+            "ko": "유조선이 암초에 부딪힌 뒤 기름 수천 배럴이 만으로 흘러들었다.",
+            "ko_hl": "배럴"
+          },
+          {
+            "en": "Analysts estimate a country's oil reserves in billions of barrels.",
+            "answer": "barrels",
+            "ko": "분석가들은 한 나라의 석유 매장량을 수십억 배럴 단위로 추산한다.",
+            "ko_hl": "배럴"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mentor",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "adviser",
+        "ko": "멘토, 조언자, 스승",
+        "gloss": "an experienced person who advises and supports someone with less experience",
+        "examples": [
+          {
+            "en": "Each new teacher is paired with a mentor who has taught for many years.",
+            "answer": "mentor",
+            "ko": "신임 교사에게는 교직 경험이 많은 멘토가 한 명씩 배정된다.",
+            "ko_hl": "멘토"
+          },
+          {
+            "en": "Her mentor encouraged her to apply for the research grant.",
+            "answer": "mentor",
+            "ko": "그녀의 스승은 연구 지원금을 신청해 보라고 격려했다.",
+            "ko_hl": "스승"
+          },
+          {
+            "en": "Aristotle served as a mentor to the young Alexander the Great.",
+            "answer": "mentor",
+            "ko": "아리스토텔레스는 젊은 알렉산드로스 대왕의 스승이었다.",
+            "ko_hl": "스승"
+          },
+          {
+            "en": "Teenagers with a caring adult mentor are more likely to finish high school.",
+            "answer": "mentor",
+            "ko": "따뜻하게 보살펴 주는 어른 멘토가 있는 십 대는 고등학교를 마칠 가능성이 더 높다.",
+            "ko_hl": "멘토"
+          },
+          {
+            "en": "Successful entrepreneurs often credit a mentor with steering them away from early mistakes.",
+            "answer": "mentor",
+            "ko": "성공한 기업가들은 초기에 실수를 피한 것이 멘토 덕분이었다고 말하는 경우가 많다.",
+            "ko_hl": "멘토"
+          },
+          {
+            "en": "Senior nurses act as mentors during a trainee's first months on the ward.",
+            "answer": "mentors",
+            "ko": "수습 간호사가 병동에서 보내는 처음 몇 달 동안 선배 간호사들이 멘토 역할을 한다.",
+            "ko_hl": "멘토"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "nicely",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "well",
+        "ko": "잘, 멋지게, 훌륭하게",
+        "gloss": "in a pleasant, attractive, or satisfactory way",
+        "examples": [
+          {
+            "en": "The wound is healing nicely, so the bandage can come off tomorrow.",
+            "answer": "nicely",
+            "ko": "상처가 잘 아물고 있어서 내일은 붕대를 풀어도 된다.",
+            "ko_hl": "잘"
+          },
+          {
+            "en": "These survey data fit nicely with the model we proposed last year.",
+            "answer": "nicely",
+            "ko": "이 조사 자료는 우리가 작년에 제안한 모형과 잘 들어맞는다.",
+            "ko_hl": "잘"
+          },
+          {
+            "en": "Her first apartment was small but nicely furnished.",
+            "answer": "nicely",
+            "ko": "그녀의 첫 아파트는 작지만 가구가 멋지게 갖춰져 있었다.",
+            "ko_hl": "멋지게"
+          },
+          {
+            "en": "This example nicely illustrates how supply and demand affect price.",
+            "answer": "nicely",
+            "ko": "이 사례는 수요와 공급이 가격에 미치는 영향을 잘 보여 준다.",
+            "ko_hl": "잘"
+          },
+          {
+            "en": "Tomato seedlings came along nicely once the nights grew warmer.",
+            "answer": "nicely",
+            "ko": "밤 기온이 오르자 토마토 모종이 무럭무럭 자랐다.",
+            "ko_hl": "무럭무럭"
+          },
+          {
+            "en": "In the final movement, the flute contrasts nicely with the deep sound of the cellos.",
+            "answer": "nicely",
+            "ko": "마지막 악장에서 플루트는 첼로의 깊은 소리와 멋지게 대비된다.",
+            "ko_hl": "멋지게"
+          }
+        ]
+      },
+      {
+        "key": "politely",
+        "ko": "친절하게, 상냥하게, 얌전하게",
+        "gloss": "in a kind, polite, or well-behaved way",
+        "examples": [
+          {
+            "en": "If you ask nicely, the librarian may extend the due date.",
+            "answer": "nicely",
+            "ko": "공손하게 부탁하면 사서가 반납일을 늦춰 줄지도 모른다.",
+            "ko_hl": "공손하게"
+          },
+          {
+            "en": "Preschool teachers remind children to play nicely and share their toys.",
+            "answer": "nicely",
+            "ko": "유치원 교사들은 아이들에게 사이좋게 놀고 장난감을 나누어 쓰라고 일러 준다.",
+            "ko_hl": "사이좋게"
+          },
+          {
+            "en": "He nicely declined the invitation and thanked his host.",
+            "answer": "nicely",
+            "ko": "그는 초대를 상냥하게 거절하고 주최자에게 감사를 전했다.",
+            "ko_hl": "상냥하게"
+          },
+          {
+            "en": "Customers who are treated nicely are more likely to return to a shop.",
+            "answer": "nicely",
+            "ko": "친절한 대접을 받은 손님은 가게를 다시 찾을 가능성이 더 높다.",
+            "ko_hl": "친절한"
+          },
+          {
+            "en": "Speak nicely to your roommate about the noise before complaining to the dormitory manager.",
+            "answer": "nicely",
+            "ko": "기숙사 관리자에게 항의하기 전에 룸메이트에게 소음 문제를 좋게 이야기해 보라.",
+            "ko_hl": "좋게"
+          },
+          {
+            "en": "My grandmother always spoke nicely of her neighbors, even the difficult ones.",
+            "answer": "nicely",
+            "ko": "할머니는 까다로운 사람까지 포함해 이웃들에 대해 늘 좋게 말씀하셨다.",
+            "ko_hl": "좋게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "lump",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "solid-piece",
+        "ko": "덩어리, 덩이",
+        "gloss": "a piece of something solid, usually without a regular shape",
+        "examples": [
+          {
+            "en": "The potter slapped a lump of wet clay onto the wheel.",
+            "answer": "lump",
+            "ko": "도예가는 젖은 점토 덩어리를 물레 위에 철썩 올려놓았다.",
+            "ko_hl": "덩어리"
+          },
+          {
+            "en": "Stir the sauce constantly so that no lumps of flour form.",
+            "answer": "lumps",
+            "ko": "밀가루가 덩어리지지 않도록 소스를 계속 저어라.",
+            "ko_hl": "덩어리"
+          },
+          {
+            "en": "Miners loaded heavy lumps of coal into carts by hand.",
+            "answer": "lumps",
+            "ko": "광부들은 무거운 석탄 덩어리를 손으로 수레에 실었다.",
+            "ko_hl": "덩어리"
+          },
+          {
+            "en": "He dropped two lumps of sugar into his tea.",
+            "answer": "lumps",
+            "ko": "그는 차에 설탕 두 덩이를 넣었다.",
+            "ko_hl": "덩이"
+          },
+          {
+            "en": "A comet's nucleus is essentially a lump of ice, dust, and rock.",
+            "answer": "lump",
+            "ko": "혜성의 핵은 본질적으로 얼음과 먼지, 암석이 뭉친 덩어리다.",
+            "ko_hl": "덩어리"
+          },
+          {
+            "en": "Natural gold sometimes occurs as small lumps in the beds of streams.",
+            "answer": "lumps",
+            "ko": "천연 금은 개울 바닥에서 작은 덩어리로 발견되기도 한다.",
+            "ko_hl": "덩어리"
+          }
+        ]
+      },
+      {
+        "key": "swelling",
+        "ko": "혹, 멍울",
+        "gloss": "a swelling or hard area on or under the skin",
+        "examples": [
+          {
+            "en": "She saw a doctor after finding a small lump in her neck.",
+            "answer": "lump",
+            "ko": "그녀는 목에서 작은 멍울을 발견하고 병원을 찾았다.",
+            "ko_hl": "멍울"
+          },
+          {
+            "en": "Most breast lumps turn out to be harmless, but all should be examined.",
+            "answer": "lumps",
+            "ko": "유방 멍울은 대부분 해롭지 않은 것으로 밝혀지지만 모두 검사를 받아야 한다.",
+            "ko_hl": "멍울"
+          },
+          {
+            "en": "He had a painful lump on his forehead where the ball had hit him.",
+            "answer": "lump",
+            "ko": "그의 이마에는 공에 맞은 자리에 아픈 혹이 나 있었다.",
+            "ko_hl": "혹"
+          },
+          {
+            "en": "Veterinarians advise owners to check older dogs for unusual lumps under the skin.",
+            "answer": "lumps",
+            "ko": "수의사들은 나이 든 개의 피부 밑에 이상한 혹이 없는지 확인하라고 주인에게 권한다.",
+            "ko_hl": "혹"
+          },
+          {
+            "en": "An insect bite can leave a red, itchy lump for several days.",
+            "answer": "lump",
+            "ko": "벌레에 물리면 붉고 가려운 혹이 며칠 동안 남을 수 있다.",
+            "ko_hl": "혹"
+          },
+          {
+            "en": "Surgeons removed the lump and sent a sample of the tissue to the laboratory.",
+            "answer": "lump",
+            "ko": "외과 의사들은 혹을 제거하고 조직 일부를 검사실로 보냈다.",
+            "ko_hl": "혹"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quiz",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "short-test",
+        "ko": "쪽지 시험, 간단한 시험, 퀴즈",
+        "gloss": "a short, informal test or a game in which people answer questions",
+        "examples": [
+          {
+            "en": "Our biology professor gives a short quiz at the start of every Friday class.",
+            "answer": "quiz",
+            "ko": "우리 생물학 교수는 금요일 수업마다 시작할 때 짧은 쪽지 시험을 본다.",
+            "ko_hl": "쪽지 시험"
+          },
+          {
+            "en": "Taking frequent quizzes helps students remember material better than rereading it.",
+            "answer": "quizzes",
+            "ko": "쪽지 시험을 자주 보면 내용을 다시 읽는 것보다 더 잘 기억하게 된다.",
+            "ko_hl": "쪽지 시험"
+          },
+          {
+            "en": "She missed the vocabulary quiz because her bus was late.",
+            "answer": "quiz",
+            "ko": "그녀는 버스가 늦게 와서 어휘 시험을 치르지 못했다.",
+            "ko_hl": "시험"
+          },
+          {
+            "en": "Radio quiz shows attracted huge audiences in the 1940s.",
+            "answer": "quiz",
+            "ko": "1940년대에는 라디오 퀴즈 프로그램이 엄청난 청취자를 끌어모았다.",
+            "ko_hl": "퀴즈"
+          },
+          {
+            "en": "Visitors to the science museum can test their knowledge with an interactive quiz.",
+            "answer": "quiz",
+            "ko": "과학 박물관 방문객은 참여형 퀴즈로 자신의 지식을 시험해 볼 수 있다.",
+            "ko_hl": "퀴즈"
+          },
+          {
+            "en": "The lowest quiz grade will be dropped when final marks are calculated.",
+            "answer": "quiz",
+            "ko": "최종 성적을 계산할 때 가장 낮은 쪽지 시험 점수는 제외된다.",
+            "ko_hl": "쪽지 시험"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "watershed",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "drainage-area",
+        "ko": "(하천의) 유역, 집수 구역",
+        "gloss": "the area of land from which water drains into a particular river or lake",
+        "examples": [
+          {
+            "en": "Cutting down trees in the watershed sends more soil into the river.",
+            "answer": "watershed",
+            "ko": "유역의 나무를 베어 내면 강으로 흘러드는 흙이 늘어난다.",
+            "ko_hl": "유역"
+          },
+          {
+            "en": "New York City protects a distant forested watershed to keep its drinking water clean.",
+            "answer": "watershed",
+            "ko": "뉴욕시는 식수를 깨끗하게 유지하려고 멀리 떨어진 숲 지대의 집수 구역을 보호한다.",
+            "ko_hl": "집수 구역"
+          },
+          {
+            "en": "Fertilizer used anywhere in a watershed can eventually reach the lake.",
+            "answer": "watershed",
+            "ko": "유역 어디에서든 사용된 비료는 결국 호수에 다다를 수 있다.",
+            "ko_hl": "유역"
+          },
+          {
+            "en": "Ecologists mapped every stream in the watershed before the dam was removed.",
+            "answer": "watershed",
+            "ko": "생태학자들은 댐을 철거하기 전에 유역의 모든 개울을 지도에 표시했다.",
+            "ko_hl": "유역"
+          },
+          {
+            "en": "Farmers and city officials formed a council to manage the shared watershed.",
+            "answer": "watershed",
+            "ko": "농민과 시 공무원들은 함께 쓰는 유역을 관리하기 위해 협의회를 만들었다.",
+            "ko_hl": "유역"
+          },
+          {
+            "en": "Snow that falls high in the watershed supplies most of the river's summer flow.",
+            "answer": "watershed",
+            "ko": "유역의 높은 곳에 내리는 눈이 여름철 강물의 대부분을 공급한다.",
+            "ko_hl": "유역"
+          }
+        ]
+      },
+      {
+        "key": "turning-point",
+        "ko": "분수령, 전환점",
+        "gloss": "an event or period that marks an important change",
+        "examples": [
+          {
+            "en": "The invention of the printing press was a watershed in the spread of knowledge.",
+            "answer": "watershed",
+            "ko": "인쇄기의 발명은 지식의 확산에서 분수령이 되었다.",
+            "ko_hl": "분수령"
+          },
+          {
+            "en": "Winning the right to vote marked a watershed in the history of women.",
+            "answer": "watershed",
+            "ko": "투표권 획득은 여성의 역사에서 하나의 분수령이었다.",
+            "ko_hl": "분수령"
+          },
+          {
+            "en": "Her second novel proved to be a watershed in her career.",
+            "answer": "watershed",
+            "ko": "두 번째 소설은 그녀의 경력에서 전환점이 되었다.",
+            "ko_hl": "전환점"
+          },
+          {
+            "en": "Many economists regard the 1973 oil crisis as a watershed for energy policy.",
+            "answer": "watershed",
+            "ko": "많은 경제학자가 1973년 석유 파동을 에너지 정책의 분수령으로 여긴다.",
+            "ko_hl": "분수령"
+          },
+          {
+            "en": "Penicillin's mass production was a watershed moment in the treatment of infection.",
+            "answer": "watershed",
+            "ko": "페니실린의 대량 생산은 감염 치료에서 분수령이 된 순간이었다.",
+            "ko_hl": "분수령"
+          },
+          {
+            "en": "Archaeologists see the beginning of farming as a watershed between two ways of life.",
+            "answer": "watershed",
+            "ko": "고고학자들은 농경의 시작을 두 가지 생활 방식을 가르는 분수령으로 본다.",
+            "ko_hl": "분수령"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "liter",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "volume-unit",
+        "ko": "(부피의 단위) 리터",
+        "gloss": "a metric unit of volume equal to 1,000 cubic centimeters",
+        "examples": [
+          {
+            "en": "An average adult has about five liters of blood.",
+            "answer": "liters",
+            "ko": "성인의 몸에는 평균 5리터 정도의 피가 있다.",
+            "ko_hl": "리터"
+          },
+          {
+            "en": "One liter of pure water has a mass of almost exactly one kilogram.",
+            "answer": "liter",
+            "ko": "순수한 물 1리터의 질량은 거의 정확히 1킬로그램이다.",
+            "ko_hl": "리터"
+          },
+          {
+            "en": "Hikers should carry at least two liters of water on a hot day.",
+            "answer": "liters",
+            "ko": "더운 날 등산할 때는 물을 적어도 2리터는 가져가야 한다.",
+            "ko_hl": "리터"
+          },
+          {
+            "en": "This small car can travel twenty kilometers on a single liter of gasoline.",
+            "answer": "liter",
+            "ko": "이 소형차는 휘발유 1리터로 20킬로미터를 달릴 수 있다.",
+            "ko_hl": "리터"
+          },
+          {
+            "en": "Seawater contains roughly thirty-five grams of salt per liter.",
+            "answer": "liter",
+            "ko": "바닷물에는 리터당 약 35그램의 소금이 들어 있다.",
+            "ko_hl": "리터"
+          },
+          {
+            "en": "Older toilets use more than thirteen liters of water for every flush.",
+            "answer": "liters",
+            "ko": "구형 변기는 물을 한 번 내릴 때마다 13리터가 넘는 물을 쓴다.",
+            "ko_hl": "리터"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "oxidize",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "combine-with-oxygen",
+        "ko": "산화하다, 산화시키다",
+        "gloss": "to combine with oxygen or lose electrons, or to make a substance do this",
+        "examples": [
+          {
+            "en": "Iron oxidizes in damp air and forms a reddish layer of rust.",
+            "answer": "oxidizes",
+            "ko": "철은 습한 공기 속에서 산화되어 불그스름한 녹이 생긴다.",
+            "ko_hl": "산화되어"
+          },
+          {
+            "en": "A sliced apple turns brown as compounds in its flesh oxidize.",
+            "answer": "oxidize",
+            "ko": "사과를 잘라 두면 과육 속 화합물이 산화하면서 갈색으로 변한다.",
+            "ko_hl": "산화하면서"
+          },
+          {
+            "en": "Copper roofs slowly oxidize, changing from bright orange to pale green.",
+            "answer": "oxidize",
+            "ko": "구리 지붕은 서서히 산화하여 밝은 주황색에서 옅은 녹색으로 바뀐다.",
+            "ko_hl": "산화하여"
+          },
+          {
+            "en": "Cells oxidize glucose to release the energy they need.",
+            "answer": "oxidize",
+            "ko": "세포는 포도당을 산화시켜 필요한 에너지를 얻는다.",
+            "ko_hl": "산화시켜"
+          },
+          {
+            "en": "Some deep-sea bacteria survive by oxidizing sulfur compounds from volcanic vents.",
+            "answer": "oxidizing",
+            "ko": "일부 심해 세균은 화산 분출구에서 나오는 황 화합물을 산화시키며 살아간다.",
+            "ko_hl": "산화시키며"
+          },
+          {
+            "en": "Gold is valued for jewelry because it does not oxidize under normal conditions.",
+            "answer": "oxidize",
+            "ko": "금은 일반적인 조건에서 산화되지 않아 장신구 재료로 귀하게 여겨진다.",
+            "ko_hl": "산화되지"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "mercury",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "metal",
+        "ko": "수은",
+        "gloss": "a heavy, silver-colored metal that is liquid at room temperature",
+        "examples": [
+          {
+            "en": "Old thermometers contained mercury, which expands evenly as it warms.",
+            "answer": "mercury",
+            "ko": "옛날 온도계에는 온도가 오르면 고르게 팽창하는 수은이 들어 있었다.",
+            "ko_hl": "수은"
+          },
+          {
+            "en": "Large fish such as tuna can build up mercury in their bodies.",
+            "answer": "mercury",
+            "ko": "참치 같은 큰 물고기의 몸에는 수은이 쌓일 수 있다.",
+            "ko_hl": "수은"
+          },
+          {
+            "en": "Mercury is the only metal that is liquid at ordinary room temperature.",
+            "answer": "Mercury",
+            "ko": "수은은 상온에서 액체 상태인 유일한 금속이다.",
+            "ko_hl": "수은"
+          },
+          {
+            "en": "Hat makers were once poisoned by the mercury used to treat animal fur.",
+            "answer": "mercury",
+            "ko": "예전에 모자 제조공들은 동물 털을 처리하는 데 쓰인 수은에 중독되곤 했다.",
+            "ko_hl": "수은"
+          },
+          {
+            "en": "Burning coal releases small amounts of mercury into the air.",
+            "answer": "mercury",
+            "ko": "석탄을 태우면 소량의 수은이 공기 중으로 나온다.",
+            "ko_hl": "수은"
+          },
+          {
+            "en": "Miners used mercury to separate tiny grains of gold from sand.",
+            "answer": "mercury",
+            "ko": "광부들은 모래에서 미세한 금 알갱이를 분리하는 데 수은을 사용했다.",
+            "ko_hl": "수은"
+          }
+        ]
+      },
+      {
+        "key": "planet",
+        "ko": "(Mercury) 수성",
+        "gloss": "the smallest planet in the solar system and the one closest to the sun",
+        "examples": [
+          {
+            "en": "Mercury orbits the sun once every eighty-eight days.",
+            "answer": "Mercury",
+            "ko": "수성은 88일마다 태양을 한 바퀴 돈다.",
+            "ko_hl": "수성"
+          },
+          {
+            "en": "Because Mercury has almost no atmosphere, its nights are extremely cold.",
+            "answer": "Mercury",
+            "ko": "수성은 대기가 거의 없어서 밤이 극도로 춥다.",
+            "ko_hl": "수성"
+          },
+          {
+            "en": "Craters cover the surface of Mercury, making it look much like our moon.",
+            "answer": "Mercury",
+            "ko": "수성의 표면은 충돌구로 뒤덮여 있어 우리 달과 매우 비슷해 보인다.",
+            "ko_hl": "수성"
+          },
+          {
+            "en": "Einstein's theory explained a small, puzzling shift in the orbit of Mercury.",
+            "answer": "Mercury",
+            "ko": "아인슈타인의 이론은 수성 궤도에서 나타나는 작고 수수께끼 같은 변화를 설명해 냈다.",
+            "ko_hl": "수성"
+          },
+          {
+            "en": "Observers can spot Mercury only near sunrise or sunset, low in the sky.",
+            "answer": "Mercury",
+            "ko": "수성은 해 뜰 무렵이나 해 질 무렵에 하늘 낮은 곳에서만 관측할 수 있다.",
+            "ko_hl": "수성"
+          },
+          {
+            "en": "Only a few spacecraft have visited Mercury, the planet nearest the sun.",
+            "answer": "Mercury",
+            "ko": "태양에서 가장 가까운 행성인 수성을 찾아간 우주선은 몇 대뿐이다.",
+            "ko_hl": "수성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "noisy",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "loud",
+        "ko": "시끄러운, 소란스러운",
+        "gloss": "making a lot of noise or full of noise",
+        "examples": [
+          {
+            "en": "Our dormitory is too noisy for studying, so I go to the library.",
+            "answer": "noisy",
+            "ko": "우리 기숙사는 공부하기에 너무 시끄러워서 나는 도서관에 간다.",
+            "ko_hl": "시끄러워서"
+          },
+          {
+            "en": "City birds sing at a higher pitch in noisy neighborhoods.",
+            "answer": "noisy",
+            "ko": "도시의 새들은 시끄러운 동네에서 더 높은 음으로 노래한다.",
+            "ko_hl": "시끄러운"
+          },
+          {
+            "en": "Early steam engines were noisy, dirty, and difficult to control.",
+            "answer": "noisy",
+            "ko": "초기 증기 기관은 시끄럽고 더러웠으며 다루기도 어려웠다.",
+            "ko_hl": "시끄럽고"
+          },
+          {
+            "en": "Workers in noisy factories should wear ear protection throughout their shift.",
+            "answer": "noisy",
+            "ko": "소음이 심한 공장의 노동자는 근무 시간 내내 귀 보호구를 착용해야 한다.",
+            "ko_hl": "소음이 심한"
+          },
+          {
+            "en": "Theater audiences in Shakespeare's day were often noisy and ate during performances.",
+            "answer": "noisy",
+            "ko": "셰익스피어 시대의 극장 관객은 흔히 소란스러웠고 공연 중에 음식을 먹었다.",
+            "ko_hl": "소란스러웠고"
+          },
+          {
+            "en": "A noisy fan in the old computer made it hard to hear the recording.",
+            "answer": "noisy",
+            "ko": "낡은 컴퓨터의 시끄러운 냉각 팬 때문에 녹음을 알아듣기 어려웠다.",
+            "ko_hl": "시끄러운"
+          }
+        ]
+      },
+      {
+        "key": "random-variation",
+        "ko": "(데이터·신호가) 잡음이 많은",
+        "gloss": "(of data or signals) containing random variation that hides useful information",
+        "examples": [
+          {
+            "en": "Data from cheap sensors are often noisy and must be filtered before analysis.",
+            "answer": "noisy",
+            "ko": "저가 센서에서 얻은 데이터는 잡음이 많아 분석 전에 걸러 내야 하는 경우가 많다.",
+            "ko_hl": "잡음이 많아"
+          },
+          {
+            "en": "Averaging many measurements can reveal a pattern hidden in a noisy signal.",
+            "answer": "noisy",
+            "ko": "여러 측정값의 평균을 내면 잡음 섞인 신호에 숨은 패턴을 찾아낼 수 있다.",
+            "ko_hl": "잡음 섞인"
+          },
+          {
+            "en": "Monthly job figures are so noisy that economists prefer to look at longer trends.",
+            "answer": "noisy",
+            "ko": "월별 고용 수치는 불규칙한 변동이 심해서 경제학자들은 더 긴 추세를 살펴보는 편을 선호한다.",
+            "ko_hl": "불규칙한 변동이 심해서"
+          },
+          {
+            "en": "Radio telescopes receive faint, noisy signals from distant galaxies.",
+            "answer": "noisy",
+            "ko": "전파 망원경은 먼 은하에서 오는 희미하고 잡음 많은 신호를 수신한다.",
+            "ko_hl": "잡음 많은"
+          },
+          {
+            "en": "With such a small sample, the results were too noisy to support any firm conclusion.",
+            "answer": "noisy",
+            "ko": "표본이 너무 작아서 결과에 잡음이 많았고 확실한 결론을 뒷받침할 수 없었다.",
+            "ko_hl": "잡음이 많았고"
+          },
+          {
+            "en": "Brain scans produce noisy images, so researchers repeat each task many times.",
+            "answer": "noisy",
+            "ko": "뇌 스캔 영상에는 잡음이 많이 섞이기 때문에 연구자들은 각 과제를 여러 번 반복한다.",
+            "ko_hl": "잡음이 많이 섞이기"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "headquarters",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "main-office",
+        "ko": "본사, 본부",
+        "gloss": "the main offices of an organization, from which it is controlled",
+        "examples": [
+          {
+            "en": "The company moved its headquarters from Chicago to a smaller city to cut costs.",
+            "answer": "headquarters",
+            "ko": "그 회사는 비용을 줄이려고 본사를 시카고에서 더 작은 도시로 옮겼다.",
+            "ko_hl": "본사"
+          },
+          {
+            "en": "United Nations headquarters stands beside the East River in New York.",
+            "answer": "headquarters",
+            "ko": "유엔 본부는 뉴욕의 이스트강 옆에 서 있다.",
+            "ko_hl": "본부"
+          },
+          {
+            "en": "Branch managers send weekly sales reports to headquarters.",
+            "answer": "headquarters",
+            "ko": "지점장들은 매주 판매 보고서를 본사에 보낸다.",
+            "ko_hl": "본사"
+          },
+          {
+            "en": "During the battle, the general used a farmhouse as his headquarters.",
+            "answer": "headquarters",
+            "ko": "전투 중에 장군은 농가를 사령부로 사용했다.",
+            "ko_hl": "사령부"
+          },
+          {
+            "en": "Volunteers gathered at the campaign headquarters to make phone calls.",
+            "answer": "headquarters",
+            "ko": "자원봉사자들은 전화를 돌리기 위해 선거 운동 본부에 모였다.",
+            "ko_hl": "본부"
+          },
+          {
+            "en": "Architects designed the bank's new headquarters to use very little energy.",
+            "answer": "headquarters",
+            "ko": "건축가들은 그 은행의 새 본사를 에너지를 아주 적게 쓰도록 설계했다.",
+            "ko_hl": "본사"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "phenomenal",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "extraordinary",
+        "ko": "경이적인, 놀라운, 엄청난",
+        "gloss": "extremely impressive, great, or unusual",
+        "examples": [
+          {
+            "en": "Bamboo grows at a phenomenal rate, sometimes nearly a meter in one day.",
+            "answer": "phenomenal",
+            "ko": "대나무는 경이적인 속도로 자라며 하루에 1미터 가까이 크기도 한다.",
+            "ko_hl": "경이적인"
+          },
+          {
+            "en": "Her first novel was a phenomenal success and was translated into thirty languages.",
+            "answer": "phenomenal",
+            "ko": "그녀의 첫 소설은 엄청난 성공을 거두어 30개 언어로 번역되었다.",
+            "ko_hl": "엄청난"
+          },
+          {
+            "en": "Some birds have a phenomenal memory for the places where they have hidden seeds.",
+            "answer": "phenomenal",
+            "ko": "어떤 새들은 씨앗을 숨겨 둔 장소를 놀라울 만큼 잘 기억한다.",
+            "ko_hl": "놀라울 만큼"
+          },
+          {
+            "en": "Computers have become smaller and cheaper while gaining phenomenal processing power.",
+            "answer": "phenomenal",
+            "ko": "컴퓨터는 더 작고 싸지면서도 엄청난 처리 능력을 갖추게 되었다.",
+            "ko_hl": "엄청난"
+          },
+          {
+            "en": "Railroads brought phenomenal growth to Chicago in the nineteenth century.",
+            "answer": "phenomenal",
+            "ko": "19세기에 철도는 시카고에 경이적인 성장을 가져왔다.",
+            "ko_hl": "경이적인"
+          },
+          {
+            "en": "The view from the top of the canyon was simply phenomenal.",
+            "answer": "phenomenal",
+            "ko": "협곡 꼭대기에서 바라본 경치는 그야말로 굉장했다.",
+            "ko_hl": "굉장했다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "multinational",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "many-countries",
+        "ko": "다국적의",
+        "gloss": "operating in or involving several different countries",
+        "examples": [
+          {
+            "en": "Multinational companies often build factories where labor costs are low.",
+            "answer": "Multinational",
+            "ko": "다국적 기업은 흔히 인건비가 낮은 곳에 공장을 짓는다.",
+            "ko_hl": "다국적"
+          },
+          {
+            "en": "A multinational team of astronomers combined data from telescopes on four continents.",
+            "answer": "multinational",
+            "ko": "다국적 천문학자 팀은 네 대륙의 망원경에서 얻은 데이터를 결합했다.",
+            "ko_hl": "다국적"
+          },
+          {
+            "en": "Feeding a multinational crew in space means planning meals from several food traditions.",
+            "answer": "multinational",
+            "ko": "우주에서 다국적 승무원의 식사를 챙기려면 여러 음식 문화를 반영해 식단을 짜야 한다.",
+            "ko_hl": "다국적"
+          },
+          {
+            "en": "Several nations contributed soldiers to the multinational peacekeeping force.",
+            "answer": "multinational",
+            "ko": "여러 나라가 다국적 평화 유지군에 병력을 보냈다.",
+            "ko_hl": "다국적"
+          },
+          {
+            "en": "Governments struggle to tax multinational corporations that shift profits across borders.",
+            "answer": "multinational",
+            "ko": "각국 정부는 국경을 넘나들며 이익을 옮기는 다국적 기업에 세금을 매기는 데 어려움을 겪는다.",
+            "ko_hl": "다국적"
+          },
+          {
+            "en": "Cleaning up the Rhine required a multinational agreement among the countries along its banks.",
+            "answer": "multinational",
+            "ko": "라인강을 정화하려면 강을 끼고 있는 나라들 사이의 다국 간 협정이 필요했다.",
+            "ko_hl": "다국 간"
+          }
+        ]
+      }
+    ]
+  }
+]
