@@ -48692,8 +48692,8 @@
        "en": "Volunteers were randomly assigned to receive either the drug or a placebo.",
        "answer": "randomly",
        "answer_start": 16,
-       "ko": "지원자들은 신약군 또는 위약군에 무작위로 배정되었다.",
-       "ko_hl_start": 18,
+       "ko": "지원자들은 약 또는 위약을 받도록 무작위로 배정되었다.",
+       "ko_hl_start": 19,
        "ko_hl_len": 4
       },
       {
@@ -48737,8 +48737,8 @@
        "en": "The program randomly shuffles the quiz questions so that no two students see the same order.",
        "answer": "randomly",
        "answer_start": 12,
-       "ko": "그 프로그램은 어떤 학생도 같은 순서를 보지 않도록 퀴즈 문항을 무작위로 섞는다.",
-       "ko_hl_start": 36,
+       "ko": "그 프로그램은 같은 순서를 보는 학생이 없도록 퀴즈 문항을 무작위로 섞는다.",
+       "ko_hl_start": 33,
        "ko_hl_len": 4
       }
      ]
@@ -48871,7 +48871,7 @@
        "en": "Speakers in Boston often pronounce \"car\" without a clear final \"r.\"",
        "answer": "pronounce",
        "answer_start": 25,
-       "ko": "보스턴 사람들은 흔히 'car'를 끝의 'r' 소리를 분명히 내지 않고 발음한다.",
+       "ko": "보스턴 사람들은 흔히 끝의 'r' 소리를 분명히 내지 않고 'car'를 발음한다.",
        "ko_hl_start": 40,
        "ko_hl_len": 4
       },
@@ -49432,8 +49432,8 @@
        "en": "Adults who learn a second language rarely lose their foreign accent completely.",
        "answer": "accent",
        "answer_start": 61,
-       "ko": "성인이 되어 제2 언어를 배운 사람이 외국인 말투를 완전히 벗는 일은 드물다.",
-       "ko_hl_start": 25,
+       "ko": "성인이 되어 제2언어를 배운 사람이 외국인 말투를 완전히 벗는 일은 드물다.",
+       "ko_hl_start": 24,
        "ko_hl_len": 2
       },
       {
@@ -49478,7 +49478,7 @@
      "id": "accent:stress-mark",
      "key": "stress-mark",
      "lemma": "accent",
-     "ko": "강세, 강세 부호",
+     "ko": "강세, 악센트 부호",
      "gloss": "emphasis on part of a word, or a written mark above a letter",
      "examples": [
       {
@@ -49495,18 +49495,18 @@
        "en": "The French word \"café\" is written with an accent over the final letter.",
        "answer": "accent",
        "answer_start": 42,
-       "ko": "프랑스어 단어 'café'는 마지막 글자 위에 강세 부호를 붙여 쓴다.",
+       "ko": "프랑스어 단어 'café'는 마지막 글자 위에 악센트 부호를 붙여 쓴다.",
        "ko_hl_start": 26,
-       "ko_hl_len": 5
+       "ko_hl_len": 6
       },
       {
        "id": "accent:stress-mark:b7a1c7fd05",
        "en": "Spanish uses a written accent to distinguish \"sí,\" meaning yes, from \"si,\" meaning if.",
        "answer": "accent",
        "answer_start": 23,
-       "ko": "스페인어는 '예'를 뜻하는 'sí'와 '만약'을 뜻하는 'si'를 강세 부호로 구별한다.",
+       "ko": "스페인어는 '예'를 뜻하는 'sí'와 '만약'을 뜻하는 'si'를 악센트 부호로 구별한다.",
        "ko_hl_start": 37,
-       "ko_hl_len": 5
+       "ko_hl_len": 6
       },
       {
        "id": "accent:stress-mark:3de4dd0558",
@@ -49531,9 +49531,562 @@
        "en": "Leaving out an accent in a Spanish exam can cost you a point.",
        "answer": "accent",
        "answer_start": 15,
-       "ko": "스페인어 시험에서 강세 부호를 빠뜨리면 점수가 깎일 수 있다.",
+       "ko": "스페인어 시험에서 악센트 부호를 빠뜨리면 점수가 깎일 수 있다.",
        "ko_hl_start": 10,
+       "ko_hl_len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "realm",
+   "pos": "noun",
+   "rank": 485,
+   "band": 10,
+   "forms": [
+    "realm",
+    "realms"
+   ],
+   "senses": [
+    {
+     "id": "realm:area",
+     "key": "area",
+     "lemma": "realm",
+     "ko": "(활동·지식·사고의) 영역, 분야",
+     "gloss": "a general area of knowledge, activity, or thought",
+     "examples": [
+      {
+       "id": "realm:area:8281a8d9c3",
+       "en": "Questions about the meaning of life belong to the realm of philosophy.",
+       "answer": "realm",
+       "answer_start": 50,
+       "ko": "삶의 의미에 관한 물음은 철학의 영역에 속한다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:area:f7abf62a5f",
+       "en": "Human flight, once confined to the realm of fantasy, is now routine.",
+       "answer": "realm",
+       "answer_start": 35,
+       "ko": "한때 공상의 영역에 머물던 인간의 비행은 이제 일상이 되었다.",
+       "ko_hl_start": 7,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:area:a5ce081ad0",
+       "en": "In the public realm, women of the period had few opportunities to speak.",
+       "answer": "realm",
+       "answer_start": 14,
+       "ko": "그 시대 여성에게는 공적 영역에서 발언할 기회가 거의 없었다.",
+       "ko_hl_start": 14,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:area:1748805bc8",
+       "en": "A cure within ten years is certainly within the realm of possibility.",
+       "answer": "realm",
+       "answer_start": 48,
+       "ko": "10년 안에 치료법이 나오는 것은 분명 가능성의 범위 안에 있다.",
+       "ko_hl_start": 27,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:area:411c4e193f",
+       "en": "Her research has influenced scholars far beyond the realm of economics.",
+       "answer": "realm",
+       "answer_start": 52,
+       "ko": "그녀의 연구는 경제학 분야를 훌쩍 넘어 여러 학자에게 영향을 미쳤다.",
+       "ko_hl_start": 12,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:area:085f8b89a2",
+       "en": "Quantum mechanics describes the realm of atoms and subatomic particles.",
+       "answer": "realm",
+       "answer_start": 32,
+       "ko": "양자 역학은 원자와 아원자 입자의 세계를 설명한다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 2
+      }
+     ]
+    },
+    {
+     "id": "realm:kingdom",
+     "key": "kingdom",
+     "lemma": "realm",
+     "ko": "왕국",
+     "gloss": "a country ruled by a king or queen",
+     "examples": [
+      {
+       "id": "realm:kingdom:c3ca73b1b4",
+       "en": "Messengers carried news of the king's death to every corner of the realm.",
+       "answer": "realm",
+       "answer_start": 67,
+       "ko": "전령들은 왕의 서거 소식을 왕국 구석구석에 전했다.",
+       "ko_hl_start": 15,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:kingdom:55f42fc9d0",
+       "en": "Nobles swore to defend the realm against foreign invaders.",
+       "answer": "realm",
+       "answer_start": 27,
+       "ko": "귀족들은 외적의 침략으로부터 왕국을 지키겠다고 맹세했다.",
+       "ko_hl_start": 16,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:kingdom:377e5ffbe3",
+       "en": "Charlemagne divided his vast realm into counties governed by trusted officials.",
+       "answer": "realm",
+       "answer_start": 29,
+       "ko": "카롤루스 대제는 광대한 왕국을 여러 백작령으로 나누어 신임하는 관리들에게 다스리게 했다.",
+       "ko_hl_start": 13,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:kingdom:df1f624f70",
+       "en": "Heavy taxes on salt angered peasants throughout the queen's realm.",
+       "answer": "realm",
+       "answer_start": 60,
+       "ko": "소금에 매긴 무거운 세금은 여왕이 다스리는 왕국 전역에서 농민들의 분노를 샀다.",
+       "ko_hl_start": 24,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:kingdom:d9f17955a3",
+       "en": "Coins stamped with the ruler's portrait circulated across the entire realm.",
+       "answer": "realm",
+       "answer_start": 69,
+       "ko": "통치자의 초상이 새겨진 주화가 왕국 전체에서 유통되었다.",
+       "ko_hl_start": 17,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "realm:kingdom:518e16325f",
+       "en": "In the fairy tale, a dragon threatens the realm until a shepherd defeats it.",
+       "answer": "realm",
+       "answer_start": 42,
+       "ko": "그 동화에서는 양치기가 물리칠 때까지 용이 왕국을 위협한다.",
+       "ko_hl_start": 24,
+       "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "replication",
+   "pos": "noun",
+   "rank": 486,
+   "band": 10,
+   "forms": [
+    "replication",
+    "replications"
+   ],
+   "senses": [
+    {
+     "id": "replication:repeat-study",
+     "key": "repeat-study",
+     "lemma": "replication",
+     "ko": "(실험·연구의) 재현, 반복",
+     "gloss": "the process of repeating a study to see whether it gives the same results",
+     "examples": [
+      {
+       "id": "replication:repeat-study:7aee57eb5d",
+       "en": "Without replication, a single surprising experiment proves very little.",
+       "answer": "replication",
+       "answer_start": 8,
+       "ko": "재현되지 않는다면 놀라운 실험 하나가 입증하는 것은 거의 없다.",
+       "ko_hl_start": 0,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:repeat-study:f8fc6ebc87",
+       "en": "Several attempted replications of the famous psychology study have failed.",
+       "answer": "replications",
+       "answer_start": 18,
+       "ko": "그 유명한 심리학 연구를 재현하려는 시도가 여러 차례 실패했다.",
+       "ko_hl_start": 14,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:repeat-study:bae4c53009",
+       "en": "Researchers publish their methods in detail so that replication is possible.",
+       "answer": "replication",
+       "answer_start": 52,
+       "ko": "연구자들은 재현이 가능하도록 연구 방법을 자세히 공개한다.",
+       "ko_hl_start": 6,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:repeat-study:f9ea3b3907",
+       "en": "Journals rarely reward replication, preferring studies that report something new.",
+       "answer": "replication",
+       "answer_start": 23,
+       "ko": "학술지는 새로운 것을 보고하는 연구를 선호하고 재현 연구는 거의 알아주지 않는다.",
+       "ko_hl_start": 26,
        "ko_hl_len": 5
+      },
+      {
+       "id": "replication:repeat-study:8f2a5cd1fe",
+       "en": "A large replication involving twenty laboratories confirmed the original finding.",
+       "answer": "replication",
+       "answer_start": 8,
+       "ko": "스무 개 연구실이 참여한 대규모 재현 연구가 원래의 결과를 확인해 주었다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "replication:repeat-study:5567c4ef83",
+       "en": "For her thesis, she conducted a replication of a 1990s experiment on memory.",
+       "answer": "replication",
+       "answer_start": 32,
+       "ko": "그녀는 학위 논문을 위해 기억에 관한 1990년대 실험을 재현했다.",
+       "ko_hl_start": 32,
+       "ko_hl_len": 2
+      }
+     ]
+    },
+    {
+     "id": "replication:copying",
+     "key": "copying",
+     "lemma": "replication",
+     "ko": "(DNA·바이러스 등의) 복제",
+     "gloss": "the process by which DNA, a virus, or data makes an exact copy of itself",
+     "examples": [
+      {
+       "id": "replication:copying:1e9f5dd5c0",
+       "en": "DNA replication takes place before a cell divides.",
+       "answer": "replication",
+       "answer_start": 4,
+       "ko": "DNA 복제는 세포가 분열하기 전에 일어난다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:copying:3c804fac72",
+       "en": "Certain drugs slow the disease by blocking the replication of the virus.",
+       "answer": "replication",
+       "answer_start": 47,
+       "ko": "어떤 약은 바이러스의 복제를 막아 병의 진행을 늦춘다.",
+       "ko_hl_start": 12,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:copying:2759f5edac",
+       "en": "Errors during replication can introduce mutations into the genetic code.",
+       "answer": "replication",
+       "answer_start": 14,
+       "ko": "복제 과정에서 생긴 오류는 유전 암호에 돌연변이를 일으킬 수 있다.",
+       "ko_hl_start": 0,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:copying:a88979bb3d",
+       "en": "Viruses depend on the machinery of a host cell for their replication.",
+       "answer": "replication",
+       "answer_start": 57,
+       "ko": "바이러스는 복제를 위해 숙주 세포의 내부 장치에 의존한다.",
+       "ko_hl_start": 6,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:copying:48e450e518",
+       "en": "Database replication keeps identical copies of the records on several servers.",
+       "answer": "replication",
+       "answer_start": 9,
+       "ko": "데이터베이스 복제는 똑같은 기록 사본을 여러 서버에 보관해 준다.",
+       "ko_hl_start": 7,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "replication:copying:7b9b27cd01",
+       "en": "Enzymes separate the two strands of the double helix so that replication can begin.",
+       "answer": "replication",
+       "answer_start": 61,
+       "ko": "효소가 이중 나선의 두 가닥을 분리해야 복제가 시작될 수 있다.",
+       "ko_hl_start": 22,
+       "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "basin",
+   "pos": "noun",
+   "rank": 487,
+   "band": 10,
+   "forms": [
+    "basin",
+    "basins",
+    "basined"
+   ],
+   "senses": [
+    {
+     "id": "basin:land-area",
+     "key": "land-area",
+     "lemma": "basin",
+     "ko": "(강의) 유역, 분지",
+     "gloss": "a large low area of land, especially one drained by a river",
+     "examples": [
+      {
+       "id": "basin:land-area:1b91a45ad4",
+       "en": "Rain falling anywhere in the Amazon basin eventually drains into the Atlantic.",
+       "answer": "basin",
+       "answer_start": 36,
+       "ko": "아마존강 유역에 내리는 비는 어디에 떨어지든 결국 대서양으로 흘러든다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:land-area:8b13c68cc2",
+       "en": "The city lies in a basin surrounded by mountains, which trap polluted air.",
+       "answer": "basin",
+       "answer_start": 19,
+       "ko": "그 도시는 산으로 둘러싸인 분지에 있는데, 이 산들이 오염된 공기를 가둔다.",
+       "ko_hl_start": 15,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:land-area:1eb4f295b2",
+       "en": "Early farmers settled in the fertile river basin and grew millet.",
+       "answer": "basin",
+       "answer_start": 43,
+       "ko": "초기 농경민들은 비옥한 강 유역에 정착해 기장을 재배했다.",
+       "ko_hl_start": 15,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:land-area:c556598d5e",
+       "en": "Over thousands of years, the ancient lake dried up and left a salt-covered basin.",
+       "answer": "basin",
+       "answer_start": 75,
+       "ko": "수천 년에 걸쳐 고대 호수가 말라붙고 소금으로 덮인 분지가 남았다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:land-area:c8beb280eb",
+       "en": "Six countries in the river basin signed an agreement on sharing water.",
+       "answer": "basin",
+       "answer_start": 27,
+       "ko": "그 강 유역의 여섯 나라가 물을 나누어 쓰는 협정을 맺었다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:land-area:55ad9d0f36",
+       "en": "Geologists drilled into the sedimentary basin in search of natural gas.",
+       "answer": "basin",
+       "answer_start": 40,
+       "ko": "지질학자들은 천연가스를 찾아 퇴적 분지를 시추했다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 2
+      }
+     ]
+    },
+    {
+     "id": "basin:bowl",
+     "key": "bowl",
+     "lemma": "basin",
+     "ko": "대야, 세면대",
+     "gloss": "a wide open container for holding water, especially for washing",
+     "examples": [
+      {
+       "id": "basin:bowl:20d7927fea",
+       "en": "Before running water was common, people washed their faces in a basin.",
+       "answer": "basin",
+       "answer_start": 64,
+       "ko": "수도가 흔해지기 전에는 사람들이 대야에 물을 받아 세수했다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:bowl:ecf033de52",
+       "en": "A nurse filled the basin with warm water and cleaned the wound.",
+       "answer": "basin",
+       "answer_start": 19,
+       "ko": "간호사는 대야에 따뜻한 물을 채우고 상처를 닦았다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:bowl:109547abad",
+       "en": "Water dripped from the leaking ceiling into a plastic basin on the floor.",
+       "answer": "basin",
+       "answer_start": 54,
+       "ko": "새는 천장에서 바닥에 놓인 플라스틱 대야로 물이 똑똑 떨어졌다.",
+       "ko_hl_start": 20,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:bowl:32459435b3",
+       "en": "Someone had left the tap running, and the bathroom basin overflowed.",
+       "answer": "basin",
+       "answer_start": 51,
+       "ko": "누군가 수도꼭지를 틀어 놓아 욕실 세면대가 넘쳤다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "basin:bowl:dbe469644d",
+       "en": "She soaked the stained shirt overnight in a basin of soapy water.",
+       "answer": "basin",
+       "answer_start": 44,
+       "ko": "그녀는 얼룩진 셔츠를 비눗물을 채운 대야에 밤새 담가 두었다.",
+       "ko_hl_start": 20,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "basin:bowl:c5aa76b1a9",
+       "en": "Servants brought a silver basin so that guests could rinse their hands before dinner.",
+       "answer": "basin",
+       "answer_start": 26,
+       "ko": "하인들은 손님들이 식사 전에 손을 씻을 수 있도록 은 대야를 가져왔다.",
+       "ko_hl_start": 30,
+       "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "admission",
+   "pos": "noun",
+   "rank": 488,
+   "band": 10,
+   "forms": [
+    "admission",
+    "admissions"
+   ],
+   "senses": [
+    {
+     "id": "admission:entry",
+     "key": "entry",
+     "lemma": "admission",
+     "ko": "입학, 입장, 입원",
+     "gloss": "permission to enter a school, place, or organization, or the price of entering",
+     "examples": [
+      {
+       "id": "admission:entry:41cd75cf9c",
+       "en": "Competition for admission to medical school is fierce.",
+       "answer": "admission",
+       "answer_start": 16,
+       "ko": "의과 대학 입학 경쟁은 치열하다.",
+       "ko_hl_start": 6,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:entry:0c34ab715d",
+       "en": "On Sundays, the museum offers free admission to all visitors.",
+       "answer": "admission",
+       "answer_start": 35,
+       "ko": "그 박물관은 일요일마다 모든 방문객에게 무료 입장을 제공한다.",
+       "ko_hl_start": 25,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:entry:228ac4dc20",
+       "en": "Applicants should send their transcripts to the admissions office by January 15.",
+       "answer": "admissions",
+       "answer_start": 48,
+       "ko": "지원자는 1월 15일까지 입학 사무처에 성적 증명서를 보내야 한다.",
+       "ko_hl_start": 14,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:entry:6a681ef4c9",
+       "en": "Hospital admissions for heat stroke rise sharply during summer heat waves.",
+       "answer": "admissions",
+       "answer_start": 9,
+       "ko": "여름 폭염 기간에는 열사병으로 인한 병원 입원이 급증한다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:entry:73ad7d970e",
+       "en": "Until the 1970s, the college refused admission to women.",
+       "answer": "admission",
+       "answer_start": 37,
+       "ko": "그 대학은 1970년대까지 여성의 입학을 허용하지 않았다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:entry:bd621f1cf4",
+       "en": "Admission to the concert costs ten dollars, but students get in for half price.",
+       "answer": "Admission",
+       "answer_start": 0,
+       "ko": "음악회 입장료는 10달러이지만 학생은 반값에 들어갈 수 있다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 3
+      }
+     ]
+    },
+    {
+     "id": "admission:confession",
+     "key": "confession",
+     "lemma": "admission",
+     "ko": "인정, 시인",
+     "gloss": "a statement that something bad or embarrassing about yourself is true",
+     "examples": [
+      {
+       "id": "admission:confession:7b60f9fdda",
+       "en": "His silence was widely seen as an admission of guilt.",
+       "answer": "admission",
+       "answer_start": 34,
+       "ko": "그의 침묵은 유죄를 인정하는 것으로 널리 여겨졌다.",
+       "ko_hl_start": 11,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:confession:bf19d810d8",
+       "en": "By her own admission, she had not read the assigned chapter.",
+       "answer": "admission",
+       "answer_start": 11,
+       "ko": "그녀 스스로 인정했듯이 그녀는 과제로 나온 장을 읽지 않았다.",
+       "ko_hl_start": 7,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:confession:238d9d69ef",
+       "en": "In a rare admission of failure, the company said its safety tests had been inadequate.",
+       "answer": "admission",
+       "answer_start": 10,
+       "ko": "그 회사는 이례적으로 실패를 인정하며 안전 시험이 불충분했다고 밝혔다.",
+       "ko_hl_start": 16,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:confession:ca05badbcc",
+       "en": "Asking for help is not an admission of weakness.",
+       "answer": "admission",
+       "answer_start": 26,
+       "ko": "도움을 청하는 것은 약점을 인정하는 일이 아니다.",
+       "ko_hl_start": 15,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:confession:8723013a3f",
+       "en": "Detectives obtained an admission from the suspect that he had forged the painting.",
+       "answer": "admission",
+       "answer_start": 23,
+       "ko": "형사들은 용의자에게서 그림을 위조했다는 자백을 받아 냈다.",
+       "ko_hl_start": 22,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "admission:confession:737ce793e8",
+       "en": "The scientist's admission that he had invented data ended his career.",
+       "answer": "admission",
+       "answer_start": 16,
+       "ko": "자료를 조작했다는 시인으로 그 과학자의 경력은 끝이 났다.",
+       "ko_hl_start": 10,
+       "ko_hl_len": 2
       }
      ]
     }
