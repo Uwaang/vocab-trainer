@@ -15,16 +15,16 @@
             "ko_hl": "비유"
           },
           {
-            "en": "Early scientists described the atom by analogy with a tiny solar system.",
+            "en": "Early atomic physicists described the atom by analogy with a tiny solar system.",
             "answer": "analogy",
-            "ko": "초기 과학자들은 원자를 작은 태양계에 유추하여 설명했다.",
-            "ko_hl": "유추하여"
+            "ko": "초기 원자 물리학자들은 원자를 작은 태양계에 빗대어 설명했다.",
+            "ko_hl": "빗대어"
           },
           {
             "en": "Some critics argue that the analogy between brains and computers is misleading.",
             "answer": "analogy",
-            "ko": "일부 비평가들은 뇌와 컴퓨터 사이의 유비가 오해를 낳는다고 주장한다.",
-            "ko_hl": "유비"
+            "ko": "일부 비평가들은 뇌와 컴퓨터 사이의 비유가 오해를 낳는다고 주장한다.",
+            "ko_hl": "비유"
           },
           {
             "en": "Historians often draw analogies between ancient empires and modern states.",
@@ -223,9 +223,9 @@
             "ko_hl": "광맥"
           },
           {
-            "en": "Once the coal vein was exhausted, the mine closed for good.",
+            "en": "Once the tin vein was exhausted, the mine closed for good.",
             "answer": "vein",
-            "ko": "석탄 광맥이 바닥나자 그 광산은 영영 문을 닫았다.",
+            "ko": "주석 광맥이 바닥나자 그 광산은 영영 문을 닫았다.",
             "ko_hl": "광맥"
           },
           {
@@ -248,9 +248,9 @@
         "gloss": "public disagreement about something many people have strong opinions on",
         "examples": [
           {
-            "en": "The new theory caused considerable controversy among biologists.",
+            "en": "When it was first published, the theory caused considerable controversy among biologists.",
             "answer": "controversy",
-            "ko": "그 새로운 이론은 생물학자들 사이에 상당한 논란을 일으켰다.",
+            "ko": "그 이론은 처음 발표되었을 때 생물학자들 사이에 상당한 논란을 일으켰다.",
             "ko_hl": "논란"
           },
           {
@@ -278,9 +278,9 @@
             "ko_hl": "논쟁들"
           },
           {
-            "en": "The student council tried to avoid controversy by holding an open vote.",
+            "en": "To avoid controversy, the student council held an open vote.",
             "answer": "controversy",
-            "ko": "학생회는 공개 투표를 열어 논란을 피하려고 했다.",
+            "ko": "학생회는 논란을 피하려고 공개 투표를 실시했다.",
             "ko_hl": "논란"
           }
         ]
@@ -312,7 +312,7 @@
             "en": "Fields of golden wheat stretched across the plains in late summer.",
             "answer": "wheat",
             "ko": "늦여름이면 황금빛 밀밭이 평원 위로 펼쳐졌다.",
-            "ko_hl": "밀밭"
+            "ko_hl": "밀"
           },
           {
             "en": "A drought last year reduced the region's wheat harvest by a third.",
@@ -501,7 +501,7 @@
           {
             "en": "Chess rewards strategic thinking more than quick reactions.",
             "answer": "strategic",
-            "ko": "체스는 빠른 반응보다 전략적인 사고에 더 큰 보상을 준다.",
+            "ko": "체스에서는 빠른 반응보다 전략적인 사고가 더 큰 힘을 발휘한다.",
             "ko_hl": "전략적인"
           },
           {
@@ -511,10 +511,10 @@
             "ko_hl": "전략"
           },
           {
-            "en": "Wolves hunt in a strategic way, surrounding their prey from several sides.",
+            "en": "During the break, the coach made two strategic changes to the team's defense.",
             "answer": "strategic",
-            "ko": "늑대는 여러 방향에서 먹잇감을 에워싸며 전략적으로 사냥한다.",
-            "ko_hl": "전략적으로"
+            "ko": "휴식 시간에 감독은 팀 수비에 두 가지 전략적 변화를 주었다.",
+            "ko_hl": "전략적"
           },
           {
             "en": "Placing the bins at strategic locations around campus increased recycling.",
@@ -587,7 +587,7 @@
           {
             "en": "The artist made several quick sketches before starting the final painting.",
             "answer": "sketches",
-            "ko": "그 화가는 최종 그림을 시작하기 전에 빠른 밑그림을 여러 장 그렸다.",
+            "ko": "그 화가는 최종 그림을 시작하기 전에 간단한 밑그림을 여러 장 재빨리 그렸다.",
             "ko_hl": "밑그림"
           },
           {
@@ -640,9 +640,9 @@
             "ko_hl": "개략적으로"
           },
           {
-            "en": "Her biography begins with a short sketch of the author's childhood.",
+            "en": "This biography begins with a short sketch of the author's childhood.",
             "answer": "sketch",
-            "ko": "그 전기는 작가의 어린 시절을 짧게 묘사하는 대목으로 시작한다.",
+            "ko": "이 전기는 작가의 어린 시절을 짧게 묘사하는 대목으로 시작한다.",
             "ko_hl": "묘사하는"
           },
           {
@@ -685,14 +685,14 @@
           {
             "en": "The committee asked for a written justification of the extra spending.",
             "answer": "justification",
-            "ko": "위원회는 추가 지출에 대한 서면 해명을 요구했다.",
-            "ko_hl": "해명"
+            "ko": "위원회는 추가 지출의 타당한 이유를 서면으로 제출하라고 요구했다.",
+            "ko_hl": "타당한 이유"
           },
           {
             "en": "Hunger is sometimes offered as a justification for stealing bread.",
             "answer": "justification",
-            "ko": "굶주림은 때때로 빵을 훔친 것에 대한 정당화의 이유로 제시된다.",
-            "ko_hl": "정당화"
+            "ko": "굶주림은 때때로 빵을 훔친 행위를 정당화하는 이유로 제시된다.",
+            "ko_hl": "정당화하는 이유"
           },
           {
             "en": "The author spends a whole chapter on the moral justification of punishment.",
@@ -709,8 +709,8 @@
           {
             "en": "Researchers must provide a clear justification for using animals in experiments.",
             "answer": "justification",
-            "ko": "연구자들은 실험에 동물을 사용하는 데 대한 명확한 타당성을 제시해야 한다.",
-            "ko_hl": "타당성"
+            "ko": "연구자들은 실험에 동물을 사용하는 데 대한 명확한 근거를 제시해야 한다.",
+            "ko_hl": "근거"
           }
         ]
       }
@@ -790,7 +790,7 @@
             "en": "A binary star system consists of two stars orbiting each other.",
             "answer": "binary",
             "ko": "쌍성계는 서로의 주위를 도는 두 별로 이루어져 있다.",
-            "ko_hl": "쌍성계"
+            "ko_hl": "쌍성"
           },
           {
             "en": "The survey forced people into a binary choice between yes and no.",
@@ -808,7 +808,7 @@
             "en": "Each switch in the circuit has a binary state, either on or off.",
             "answer": "binary",
             "ko": "회로의 각 스위치는 켜짐 아니면 꺼짐이라는 두 가지 상태만 가진다.",
-            "ko_hl": "두 가지 상태"
+            "ko_hl": "두 가지"
           }
         ]
       }
@@ -897,10 +897,10 @@
             "ko_hl": "굴곡"
           },
           {
-            "en": "A contour line on a map connects points of equal height.",
-            "answer": "contour",
-            "ko": "지도의 등고선은 높이가 같은 지점들을 잇는다.",
-            "ko_hl": "등고선"
+            "en": "Makeup artists use dark powder to emphasize the contours of the face.",
+            "answer": "contours",
+            "ko": "분장사는 어두운 파우더로 얼굴의 윤곽을 강조한다.",
+            "ko_hl": "윤곽"
           },
           {
             "en": "The coastline's contour has changed greatly over the last century.",
@@ -983,9 +983,9 @@
             "ko_hl": "사형 집행"
           },
           {
-            "en": "Many historical novels describe the execution of queens during that era.",
+            "en": "A famous painting depicts the execution of Lady Jane Grey in 1554.",
             "answer": "execution",
-            "ko": "많은 역사 소설이 그 시대 왕비들의 처형 장면을 묘사한다.",
+            "ko": "한 유명한 그림은 1554년 제인 그레이의 처형 장면을 묘사한다.",
             "ko_hl": "처형"
           },
           {
@@ -1032,9 +1032,9 @@
             "ko_hl": "박자"
           },
           {
-            "en": "West African rhythms had a strong influence on later forms of jazz.",
+            "en": "West African rhythms had a strong influence on the development of jazz.",
             "answer": "rhythms",
-            "ko": "서아프리카의 리듬은 후대의 재즈 형식에 강한 영향을 미쳤다.",
+            "ko": "서아프리카의 리듬은 재즈의 발전에 큰 영향을 미쳤다.",
             "ko_hl": "리듬"
           },
           {
@@ -1059,7 +1059,7 @@
           {
             "en": "The body's daily rhythm controls when we feel sleepy.",
             "answer": "rhythm",
-            "ko": "몸의 하루 주기가 우리가 언제 졸음을 느끼는지를 조절한다.",
+            "ko": "우리가 언제 졸음을 느끼는지는 몸의 하루 주기가 조절한다.",
             "ko_hl": "주기"
           },
           {
@@ -1077,14 +1077,14 @@
           {
             "en": "Working at night can disrupt the natural rhythms of the body.",
             "answer": "rhythms",
-            "ko": "밤에 일하면 몸의 자연스러운 생체 리듬이 깨질 수 있다.",
-            "ko_hl": "생체 리듬"
+            "ko": "밤에 일하면 몸의 자연스러운 리듬이 깨질 수 있다.",
+            "ko_hl": "리듬"
           },
           {
             "en": "After the holidays, the campus slowly returned to its usual rhythm.",
             "answer": "rhythm",
-            "ko": "방학이 끝나자 캠퍼스는 서서히 평소의 일상적인 흐름으로 돌아갔다.",
-            "ko_hl": "흐름"
+            "ko": "방학이 끝나자 캠퍼스는 서서히 평소의 리듬으로 돌아갔다.",
+            "ko_hl": "리듬"
           },
           {
             "en": "Some flowers open and close in a rhythm that matches the time of day.",
@@ -1124,16 +1124,16 @@
             "ko_hl": "최종적인"
           },
           {
-            "en": "Most rivers in this region find their ultimate destination in the Atlantic.",
+            "en": "For most rivers in this region, the ultimate destination is the Atlantic.",
             "answer": "ultimate",
-            "ko": "이 지역 강들은 대부분 최종 목적지인 대서양으로 흘러든다.",
+            "ko": "이 지역 강들은 대부분 최종 목적지가 대서양이다.",
             "ko_hl": "최종"
           },
           {
             "en": "Climbers gave up just before reaching their ultimate objective, the summit.",
             "answer": "ultimate",
             "ko": "등반가들은 최종 목표인 정상에 오르기 직전에 포기했다.",
-            "ko_hl": "최종 목표"
+            "ko_hl": "최종"
           },
           {
             "en": "Ultimate success in learning a language depends on daily practice.",
@@ -1163,8 +1163,8 @@
           {
             "en": "Running a marathon in the desert is seen as the ultimate test of endurance.",
             "answer": "ultimate",
-            "ko": "사막에서 마라톤을 하는 것은 지구력의 최고 시험으로 여겨진다.",
-            "ko_hl": "최고"
+            "ko": "사막에서 마라톤을 하는 것은 지구력을 가늠하는 최고의 시험으로 여겨진다.",
+            "ko_hl": "최고의"
           },
           {
             "en": "Scientists are still searching for the ultimate cause of the disease.",
@@ -1182,7 +1182,7 @@
             "en": "In that culture, the elders held ultimate authority over village disputes.",
             "answer": "ultimate",
             "ko": "그 문화에서는 마을 분쟁에 대해 원로들이 최고 권한을 가졌다.",
-            "ko_hl": "최고 권한"
+            "ko_hl": "최고"
           }
         ]
       }
@@ -1204,16 +1204,16 @@
             "ko_hl": "사전"
           },
           {
-            "en": "The first major English dictionary took its author nine years to complete.",
+            "en": "Samuel Johnson spent about nine years completing his famous English dictionary of 1755.",
             "answer": "dictionary",
-            "ko": "최초의 주요 영어 사전은 저자가 완성하는 데 9년이 걸렸다.",
+            "ko": "새뮤얼 존슨은 1755년에 나온 유명한 영어 사전을 완성하는 데 약 9년을 들였다.",
             "ko_hl": "사전"
           },
           {
             "en": "Most students now use online dictionaries instead of printed ones.",
             "answer": "dictionaries",
-            "ko": "이제 대부분의 학생은 종이 사전 대신 온라인 사전을 쓴다.",
-            "ko_hl": "온라인 사전"
+            "ko": "이제 대부분의 학생은 종이책 대신 온라인 사전을 쓴다.",
+            "ko_hl": "사전"
           },
           {
             "en": "New words are added to the dictionary every year as language changes.",
@@ -1222,10 +1222,10 @@
             "ko_hl": "사전"
           },
           {
-            "en": "A medical dictionary explains terms that ordinary dictionaries leave out.",
-            "answer": "dictionaries",
-            "ko": "의학 사전은 일반 사전에서 빠진 용어를 설명해 준다.",
-            "ko_hl": "일반 사전"
+            "en": "A medical dictionary explains terms that most people never use in daily life.",
+            "answer": "dictionary",
+            "ko": "의학 사전은 대다수 사람이 일상에서 전혀 쓰지 않는 용어를 설명해 준다.",
+            "ko_hl": "사전"
           },
           {
             "en": "The linguist compiled a dictionary of a language spoken by only a few hundred people.",
@@ -1286,7 +1286,7 @@
       },
       {
         "key": "physical-health",
-        "ko": "체질, 체격",
+        "ko": "체질, 체력",
         "gloss": "the general health and strength of a person's body",
         "examples": [
           {
@@ -1316,7 +1316,7 @@
           {
             "en": "Long sea voyages tested even the strongest constitutions.",
             "answer": "constitutions",
-            "ko": "긴 항해는 가장 강한 체력을 지닌 사람들마저 시험에 들게 했다.",
+            "ko": "긴 항해는 아무리 강한 체력을 지닌 사람에게도 시련이었다.",
             "ko_hl": "체력"
           },
           {
@@ -1341,7 +1341,7 @@
           {
             "en": "The acceleration of the car pressed the passengers back into their seats.",
             "answer": "acceleration",
-            "ko": "차가 가속하자 승객들의 몸이 좌석 뒤로 밀렸다.",
+            "ko": "차가 가속하자 승객들의 몸이 등받이 쪽으로 밀렸다.",
             "ko_hl": "가속하자"
           },
           {
@@ -1360,7 +1360,7 @@
             "en": "Sports cars are often compared by their acceleration from zero to one hundred kilometers per hour.",
             "answer": "acceleration",
             "ko": "스포츠카는 흔히 시속 0에서 100킬로미터까지의 가속 성능으로 비교된다.",
-            "ko_hl": "가속 성능"
+            "ko_hl": "가속"
           },
           {
             "en": "Some scientists warn of an acceleration in the melting of polar ice.",

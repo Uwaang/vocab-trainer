@@ -45874,20 +45874,20 @@
        "ko_hl_len": 2
       },
       {
-       "id": "analogy:comparison:e0f685722b",
-       "en": "Early scientists described the atom by analogy with a tiny solar system.",
+       "id": "analogy:comparison:70cdde9f43",
+       "en": "Early atomic physicists described the atom by analogy with a tiny solar system.",
        "answer": "analogy",
-       "answer_start": 39,
-       "ko": "초기 과학자들은 원자를 작은 태양계에 유추하여 설명했다.",
-       "ko_hl_start": 21,
-       "ko_hl_len": 4
+       "answer_start": 46,
+       "ko": "초기 원자 물리학자들은 원자를 작은 태양계에 빗대어 설명했다.",
+       "ko_hl_start": 25,
+       "ko_hl_len": 3
       },
       {
        "id": "analogy:comparison:d69e90e005",
        "en": "Some critics argue that the analogy between brains and computers is misleading.",
        "answer": "analogy",
        "answer_start": 28,
-       "ko": "일부 비평가들은 뇌와 컴퓨터 사이의 유비가 오해를 낳는다고 주장한다.",
+       "ko": "일부 비평가들은 뇌와 컴퓨터 사이의 비유가 오해를 낳는다고 주장한다.",
        "ko_hl_start": 20,
        "ko_hl_len": 2
       },
@@ -46265,11 +46265,11 @@
        "ko_hl_len": 2
       },
       {
-       "id": "vein:mineral-layer:8939ded29c",
-       "en": "Once the coal vein was exhausted, the mine closed for good.",
+       "id": "vein:mineral-layer:f7214287c2",
+       "en": "Once the tin vein was exhausted, the mine closed for good.",
        "answer": "vein",
-       "answer_start": 14,
-       "ko": "석탄 광맥이 바닥나자 그 광산은 영영 문을 닫았다.",
+       "answer_start": 13,
+       "ko": "주석 광맥이 바닥나자 그 광산은 영영 문을 닫았다.",
        "ko_hl_start": 3,
        "ko_hl_len": 2
       },
@@ -46304,12 +46304,12 @@
      "gloss": "public disagreement about something many people have strong opinions on",
      "examples": [
       {
-       "id": "controversy:dispute:d35463dfed",
-       "en": "The new theory caused considerable controversy among biologists.",
+       "id": "controversy:dispute:90779481b8",
+       "en": "When it was first published, the theory caused considerable controversy among biologists.",
        "answer": "controversy",
-       "answer_start": 35,
-       "ko": "그 새로운 이론은 생물학자들 사이에 상당한 논란을 일으켰다.",
-       "ko_hl_start": 24,
+       "answer_start": 60,
+       "ko": "그 이론은 처음 발표되었을 때 생물학자들 사이에 상당한 논란을 일으켰다.",
+       "ko_hl_start": 31,
        "ko_hl_len": 2
       },
       {
@@ -46349,12 +46349,12 @@
        "ko_hl_len": 3
       },
       {
-       "id": "controversy:dispute:9e43c6b45e",
-       "en": "The student council tried to avoid controversy by holding an open vote.",
+       "id": "controversy:dispute:2698cdec97",
+       "en": "To avoid controversy, the student council held an open vote.",
        "answer": "controversy",
-       "answer_start": 35,
-       "ko": "학생회는 공개 투표를 열어 논란을 피하려고 했다.",
-       "ko_hl_start": 15,
+       "answer_start": 9,
+       "ko": "학생회는 논란을 피하려고 공개 투표를 실시했다.",
+       "ko_hl_start": 5,
        "ko_hl_len": 2
       }
      ]
@@ -46403,7 +46403,7 @@
        "answer_start": 17,
        "ko": "늦여름이면 황금빛 밀밭이 평원 위로 펼쳐졌다.",
        "ko_hl_start": 10,
-       "ko_hl_len": 2
+       "ko_hl_len": 1
       },
       {
        "id": "wheat:grain:32d8e21e4f",
@@ -46693,8 +46693,8 @@
        "en": "Chess rewards strategic thinking more than quick reactions.",
        "answer": "strategic",
        "answer_start": 14,
-       "ko": "체스는 빠른 반응보다 전략적인 사고에 더 큰 보상을 준다.",
-       "ko_hl_start": 12,
+       "ko": "체스에서는 빠른 반응보다 전략적인 사고가 더 큰 힘을 발휘한다.",
+       "ko_hl_start": 14,
        "ko_hl_len": 4
       },
       {
@@ -46707,13 +46707,13 @@
        "ko_hl_len": 2
       },
       {
-       "id": "strategic:planned:84560a62db",
-       "en": "Wolves hunt in a strategic way, surrounding their prey from several sides.",
+       "id": "strategic:planned:ea7b638b19",
+       "en": "During the break, the coach made two strategic changes to the team's defense.",
        "answer": "strategic",
-       "answer_start": 17,
-       "ko": "늑대는 여러 방향에서 먹잇감을 에워싸며 전략적으로 사냥한다.",
+       "answer_start": 37,
+       "ko": "휴식 시간에 감독은 팀 수비에 두 가지 전략적 변화를 주었다.",
        "ko_hl_start": 22,
-       "ko_hl_len": 5
+       "ko_hl_len": 3
       },
       {
        "id": "strategic:planned:00e5b7adb9",
@@ -46967,8 +46967,8 @@
        "en": "The artist made several quick sketches before starting the final painting.",
        "answer": "sketches",
        "answer_start": 30,
-       "ko": "그 화가는 최종 그림을 시작하기 전에 빠른 밑그림을 여러 장 그렸다.",
-       "ko_hl_start": 24,
+       "ko": "그 화가는 최종 그림을 시작하기 전에 간단한 밑그림을 여러 장 재빨리 그렸다.",
+       "ko_hl_start": 25,
        "ko_hl_len": 3
       },
       {
@@ -47044,11 +47044,11 @@
        "ko_hl_len": 5
       },
       {
-       "id": "sketch:outline:fbec6b9834",
-       "en": "Her biography begins with a short sketch of the author's childhood.",
+       "id": "sketch:outline:5f82963195",
+       "en": "This biography begins with a short sketch of the author's childhood.",
        "answer": "sketch",
-       "answer_start": 34,
-       "ko": "그 전기는 작가의 어린 시절을 짧게 묘사하는 대목으로 시작한다.",
+       "answer_start": 35,
+       "ko": "이 전기는 작가의 어린 시절을 짧게 묘사하는 대목으로 시작한다.",
        "ko_hl_start": 20,
        "ko_hl_len": 4
       },
@@ -47114,18 +47114,18 @@
        "en": "The committee asked for a written justification of the extra spending.",
        "answer": "justification",
        "answer_start": 34,
-       "ko": "위원회는 추가 지출에 대한 서면 해명을 요구했다.",
-       "ko_hl_start": 18,
-       "ko_hl_len": 2
+       "ko": "위원회는 추가 지출의 타당한 이유를 서면으로 제출하라고 요구했다.",
+       "ko_hl_start": 12,
+       "ko_hl_len": 6
       },
       {
        "id": "justification:reason:237977b9c2",
        "en": "Hunger is sometimes offered as a justification for stealing bread.",
        "answer": "justification",
        "answer_start": 33,
-       "ko": "굶주림은 때때로 빵을 훔친 것에 대한 정당화의 이유로 제시된다.",
-       "ko_hl_start": 21,
-       "ko_hl_len": 3
+       "ko": "굶주림은 때때로 빵을 훔친 행위를 정당화하는 이유로 제시된다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 8
       },
       {
        "id": "justification:reason:0e70f69f14",
@@ -47150,9 +47150,9 @@
        "en": "Researchers must provide a clear justification for using animals in experiments.",
        "answer": "justification",
        "answer_start": 33,
-       "ko": "연구자들은 실험에 동물을 사용하는 데 대한 명확한 타당성을 제시해야 한다.",
+       "ko": "연구자들은 실험에 동물을 사용하는 데 대한 명확한 근거를 제시해야 한다.",
        "ko_hl_start": 28,
-       "ko_hl_len": 3
+       "ko_hl_len": 2
       }
      ]
     }
@@ -47276,7 +47276,7 @@
        "answer_start": 2,
        "ko": "쌍성계는 서로의 주위를 도는 두 별로 이루어져 있다.",
        "ko_hl_start": 0,
-       "ko_hl_len": 3
+       "ko_hl_len": 2
       },
       {
        "id": "binary:two-part:6c017a530b",
@@ -47303,7 +47303,7 @@
        "answer_start": 33,
        "ko": "회로의 각 스위치는 켜짐 아니면 꺼짐이라는 두 가지 상태만 가진다.",
        "ko_hl_start": 24,
-       "ko_hl_len": 7
+       "ko_hl_len": 4
       }
      ]
     }
@@ -47439,13 +47439,13 @@
        "ko_hl_len": 2
       },
       {
-       "id": "contour:outline:fa86e37be4",
-       "en": "A contour line on a map connects points of equal height.",
-       "answer": "contour",
-       "answer_start": 2,
-       "ko": "지도의 등고선은 높이가 같은 지점들을 잇는다.",
-       "ko_hl_start": 4,
-       "ko_hl_len": 3
+       "id": "contour:outline:3be80c7b02",
+       "en": "Makeup artists use dark powder to emphasize the contours of the face.",
+       "answer": "contours",
+       "answer_start": 48,
+       "ko": "분장사는 어두운 파우더로 얼굴의 윤곽을 강조한다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 2
       },
       {
        "id": "contour:outline:8a5644a40b",
@@ -47568,12 +47568,12 @@
        "ko_hl_len": 5
       },
       {
-       "id": "execution:killing:b5d60b2158",
-       "en": "Many historical novels describe the execution of queens during that era.",
+       "id": "execution:killing:807e8517da",
+       "en": "A famous painting depicts the execution of Lady Jane Grey in 1554.",
        "answer": "execution",
-       "answer_start": 36,
-       "ko": "많은 역사 소설이 그 시대 왕비들의 처형 장면을 묘사한다.",
-       "ko_hl_start": 20,
+       "answer_start": 30,
+       "ko": "한 유명한 그림은 1554년 제인 그레이의 처형 장면을 묘사한다.",
+       "ko_hl_start": 24,
        "ko_hl_len": 2
       },
       {
@@ -47643,11 +47643,11 @@
        "ko_hl_len": 2
       },
       {
-       "id": "rhythm:beat:37c45866cd",
-       "en": "West African rhythms had a strong influence on later forms of jazz.",
+       "id": "rhythm:beat:a99598953b",
+       "en": "West African rhythms had a strong influence on the development of jazz.",
        "answer": "rhythms",
        "answer_start": 13,
-       "ko": "서아프리카의 리듬은 후대의 재즈 형식에 강한 영향을 미쳤다.",
+       "ko": "서아프리카의 리듬은 재즈의 발전에 큰 영향을 미쳤다.",
        "ko_hl_start": 7,
        "ko_hl_len": 2
       },
@@ -47683,8 +47683,8 @@
        "en": "The body's daily rhythm controls when we feel sleepy.",
        "answer": "rhythm",
        "answer_start": 17,
-       "ko": "몸의 하루 주기가 우리가 언제 졸음을 느끼는지를 조절한다.",
-       "ko_hl_start": 6,
+       "ko": "우리가 언제 졸음을 느끼는지는 몸의 하루 주기가 조절한다.",
+       "ko_hl_start": 23,
        "ko_hl_len": 2
       },
       {
@@ -47710,17 +47710,17 @@
        "en": "Working at night can disrupt the natural rhythms of the body.",
        "answer": "rhythms",
        "answer_start": 41,
-       "ko": "밤에 일하면 몸의 자연스러운 생체 리듬이 깨질 수 있다.",
+       "ko": "밤에 일하면 몸의 자연스러운 리듬이 깨질 수 있다.",
        "ko_hl_start": 16,
-       "ko_hl_len": 5
+       "ko_hl_len": 2
       },
       {
        "id": "rhythm:cycle:b344e05c64",
        "en": "After the holidays, the campus slowly returned to its usual rhythm.",
        "answer": "rhythm",
        "answer_start": 60,
-       "ko": "방학이 끝나자 캠퍼스는 서서히 평소의 일상적인 흐름으로 돌아갔다.",
-       "ko_hl_start": 26,
+       "ko": "방학이 끝나자 캠퍼스는 서서히 평소의 리듬으로 돌아갔다.",
+       "ko_hl_start": 21,
        "ko_hl_len": 2
       },
       {
@@ -47781,11 +47781,11 @@
        "ko_hl_len": 4
       },
       {
-       "id": "ultimate:final:06c262b89a",
-       "en": "Most rivers in this region find their ultimate destination in the Atlantic.",
+       "id": "ultimate:final:7a8ce31c2d",
+       "en": "For most rivers in this region, the ultimate destination is the Atlantic.",
        "answer": "ultimate",
-       "answer_start": 38,
-       "ko": "이 지역 강들은 대부분 최종 목적지인 대서양으로 흘러든다.",
+       "answer_start": 36,
+       "ko": "이 지역 강들은 대부분 최종 목적지가 대서양이다.",
        "ko_hl_start": 13,
        "ko_hl_len": 2
       },
@@ -47796,7 +47796,7 @@
        "answer_start": 44,
        "ko": "등반가들은 최종 목표인 정상에 오르기 직전에 포기했다.",
        "ko_hl_start": 6,
-       "ko_hl_len": 5
+       "ko_hl_len": 2
       },
       {
        "id": "ultimate:final:af227175da",
@@ -47839,9 +47839,9 @@
        "en": "Running a marathon in the desert is seen as the ultimate test of endurance.",
        "answer": "ultimate",
        "answer_start": 48,
-       "ko": "사막에서 마라톤을 하는 것은 지구력의 최고 시험으로 여겨진다.",
-       "ko_hl_start": 21,
-       "ko_hl_len": 2
+       "ko": "사막에서 마라톤을 하는 것은 지구력을 가늠하는 최고의 시험으로 여겨진다.",
+       "ko_hl_start": 26,
+       "ko_hl_len": 3
       },
       {
        "id": "ultimate:fundamental:b5f21b6175",
@@ -47868,7 +47868,7 @@
        "answer_start": 33,
        "ko": "그 문화에서는 마을 분쟁에 대해 원로들이 최고 권한을 가졌다.",
        "ko_hl_start": 23,
-       "ko_hl_len": 5
+       "ko_hl_len": 2
       }
      ]
     }
@@ -47901,12 +47901,12 @@
        "ko_hl_len": 2
       },
       {
-       "id": "dictionary:word-book:d97c85d842",
-       "en": "The first major English dictionary took its author nine years to complete.",
+       "id": "dictionary:word-book:154559ef67",
+       "en": "Samuel Johnson spent about nine years completing his famous English dictionary of 1755.",
        "answer": "dictionary",
-       "answer_start": 24,
-       "ko": "최초의 주요 영어 사전은 저자가 완성하는 데 9년이 걸렸다.",
-       "ko_hl_start": 10,
+       "answer_start": 68,
+       "ko": "새뮤얼 존슨은 1755년에 나온 유명한 영어 사전을 완성하는 데 약 9년을 들였다.",
+       "ko_hl_start": 25,
        "ko_hl_len": 2
       },
       {
@@ -47914,9 +47914,9 @@
        "en": "Most students now use online dictionaries instead of printed ones.",
        "answer": "dictionaries",
        "answer_start": 29,
-       "ko": "이제 대부분의 학생은 종이 사전 대신 온라인 사전을 쓴다.",
-       "ko_hl_start": 21,
-       "ko_hl_len": 6
+       "ko": "이제 대부분의 학생은 종이책 대신 온라인 사전을 쓴다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 2
       },
       {
        "id": "dictionary:word-book:08feaae4e2",
@@ -47928,13 +47928,13 @@
        "ko_hl_len": 2
       },
       {
-       "id": "dictionary:word-book:c01b9c667c",
-       "en": "A medical dictionary explains terms that ordinary dictionaries leave out.",
-       "answer": "dictionaries",
-       "answer_start": 50,
-       "ko": "의학 사전은 일반 사전에서 빠진 용어를 설명해 준다.",
-       "ko_hl_start": 7,
-       "ko_hl_len": 5
+       "id": "dictionary:word-book:60e53c079a",
+       "en": "A medical dictionary explains terms that most people never use in daily life.",
+       "answer": "dictionary",
+       "answer_start": 10,
+       "ko": "의학 사전은 대다수 사람이 일상에서 전혀 쓰지 않는 용어를 설명해 준다.",
+       "ko_hl_start": 3,
+       "ko_hl_len": 2
       },
       {
        "id": "dictionary:word-book:1b93601d6a",
@@ -48026,7 +48026,7 @@
      "id": "constitution:physical-health",
      "key": "physical-health",
      "lemma": "constitution",
-     "ko": "체질, 체격",
+     "ko": "체질, 체력",
      "gloss": "the general health and strength of a person's body",
      "examples": [
       {
@@ -48070,8 +48070,8 @@
        "en": "Long sea voyages tested even the strongest constitutions.",
        "answer": "constitutions",
        "answer_start": 43,
-       "ko": "긴 항해는 가장 강한 체력을 지닌 사람들마저 시험에 들게 했다.",
-       "ko_hl_start": 12,
+       "ko": "긴 항해는 아무리 강한 체력을 지닌 사람에게도 시련이었다.",
+       "ko_hl_start": 13,
        "ko_hl_len": 2
       },
       {
@@ -48109,7 +48109,7 @@
        "en": "The acceleration of the car pressed the passengers back into their seats.",
        "answer": "acceleration",
        "answer_start": 4,
-       "ko": "차가 가속하자 승객들의 몸이 좌석 뒤로 밀렸다.",
+       "ko": "차가 가속하자 승객들의 몸이 등받이 쪽으로 밀렸다.",
        "ko_hl_start": 3,
        "ko_hl_len": 4
       },
@@ -48138,7 +48138,7 @@
        "answer_start": 40,
        "ko": "스포츠카는 흔히 시속 0에서 100킬로미터까지의 가속 성능으로 비교된다.",
        "ko_hl_start": 27,
-       "ko_hl_len": 5
+       "ko_hl_len": 2
       },
       {
        "id": "acceleration:speeding-up:202f3abf7b",
@@ -48157,6 +48157,1383 @@
        "ko": "우주 비행사들은 로켓 발사 때의 강한 가속을 재현하는 기계에서 훈련한다.",
        "ko_hl_start": 21,
        "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "undermine",
+   "pos": "verb",
+   "rank": 471,
+   "band": 10,
+   "forms": [
+    "undermine",
+    "undermines",
+    "undermined",
+    "undermining"
+   ],
+   "senses": [
+    {
+     "id": "undermine:weaken",
+     "key": "weaken",
+     "lemma": "undermine",
+     "ko": "(기반·신뢰·권위 등을) 약화시키다, 훼손하다",
+     "gloss": "to make something such as confidence, authority, or a plan gradually weaker",
+     "examples": [
+      {
+       "id": "undermine:weaken:84ec27566f",
+       "en": "Repeated errors in the data undermined public confidence in the survey.",
+       "answer": "undermined",
+       "answer_start": 28,
+       "ko": "자료에서 오류가 거듭 발견되면서 설문 조사에 대한 대중의 신뢰가 훼손되었다.",
+       "ko_hl_start": 36,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "undermine:weaken:38f3bd7d6f",
+       "en": "Constant criticism from a coach can undermine a young athlete's self-esteem.",
+       "answer": "undermine",
+       "answer_start": 36,
+       "ko": "코치가 끊임없이 비판하면 어린 선수의 자존감이 떨어질 수 있다.",
+       "ko_hl_start": 26,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "undermine:weaken:5ee4003a45",
+       "en": "Corruption among local officials gradually undermined the emperor's authority in the provinces.",
+       "answer": "undermined",
+       "answer_start": 43,
+       "ko": "지방 관리들의 부패는 속주에서 황제의 권위를 서서히 약화시켰다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "undermine:weaken:ccbb22089e",
+       "en": "Lack of sleep undermines the body's ability to fight off infection.",
+       "answer": "undermines",
+       "answer_start": 14,
+       "ko": "수면 부족은 감염과 싸우는 신체의 능력을 떨어뜨린다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "undermine:weaken:c0f955e9f8",
+       "en": "By ignoring contrary evidence, the author ends up undermining his own argument.",
+       "answer": "undermining",
+       "answer_start": 50,
+       "ko": "저자는 반대 증거를 무시함으로써 결국 자신의 주장을 스스로 약화시키고 만다.",
+       "ko_hl_start": 33,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "undermine:weaken:3850eafd7d",
+       "en": "Cheap imports threatened to undermine the village's traditional weaving industry.",
+       "answer": "undermine",
+       "answer_start": 28,
+       "ko": "값싼 수입품이 그 마을의 전통 직조 산업을 무너뜨릴 위험이 있었다.",
+       "ko_hl_start": 24,
+       "ko_hl_len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "disadvantage",
+   "pos": "noun",
+   "rank": 472,
+   "band": 10,
+   "forms": [
+    "disadvantage",
+    "disadvantages",
+    "disadvantaged",
+    "disadvantaging"
+   ],
+   "senses": [
+    {
+     "id": "disadvantage:drawback",
+     "key": "drawback",
+     "lemma": "disadvantage",
+     "ko": "불리한 점, 단점, 약점",
+     "gloss": "something that causes problems or makes success less likely",
+     "examples": [
+      {
+       "id": "disadvantage:drawback:c9c226fec4",
+       "en": "One disadvantage of solar power is that panels produce nothing at night.",
+       "answer": "disadvantage",
+       "answer_start": 4,
+       "ko": "태양광 발전의 한 가지 단점은 밤에는 패널이 전기를 전혀 생산하지 못한다는 것이다.",
+       "ko_hl_start": 13,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "disadvantage:drawback:3f3eded41b",
+       "en": "Students without internet access at home are at a serious disadvantage in online courses.",
+       "answer": "disadvantage",
+       "answer_start": 58,
+       "ko": "집에서 인터넷을 쓸 수 없는 학생은 온라인 강좌에서 매우 불리하다.",
+       "ko_hl_start": 32,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "disadvantage:drawback:c0ad7e3b6b",
+       "en": "Being short is usually considered a disadvantage in professional basketball.",
+       "answer": "disadvantage",
+       "answer_start": 36,
+       "ko": "프로 농구에서 작은 키는 대체로 약점으로 여겨진다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "disadvantage:drawback:620df3bab2",
+       "en": "Before signing the lease, list the advantages and disadvantages of living off campus.",
+       "answer": "disadvantages",
+       "answer_start": 50,
+       "ko": "임대 계약서에 서명하기 전에 학교 밖에서 사는 것의 장점과 단점을 적어 보라.",
+       "ko_hl_start": 33,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "disadvantage:drawback:876cba5b51",
+       "en": "Bright feathers attract mates but have the disadvantage of making birds visible to predators.",
+       "answer": "disadvantage",
+       "answer_start": 43,
+       "ko": "화려한 깃털은 짝을 끌어들이지만 새가 포식자의 눈에 잘 띄게 한다는 단점이 있다.",
+       "ko_hl_start": 38,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "disadvantage:drawback:c1ede314fc",
+       "en": "Landlocked countries face a trade disadvantage because they must ship goods through neighboring states.",
+       "answer": "disadvantage",
+       "answer_start": 34,
+       "ko": "내륙국은 이웃 나라를 거쳐 상품을 운송해야 하므로 무역에서 불리한 점을 안고 있다.",
+       "ko_hl_start": 33,
+       "ko_hl_len": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "myth",
+   "pos": "noun",
+   "rank": 473,
+   "band": 10,
+   "forms": [
+    "myth",
+    "myths"
+   ],
+   "senses": [
+    {
+     "id": "myth:legend",
+     "key": "legend",
+     "lemma": "myth",
+     "ko": "신화",
+     "gloss": "an ancient story about gods, heroes, or the origins of the world",
+     "examples": [
+      {
+       "id": "myth:legend:6ee4596697",
+       "en": "In a Greek myth, Persephone's return from the underworld brings the spring.",
+       "answer": "myth",
+       "answer_start": 11,
+       "ko": "그리스 신화에서는 페르세포네가 지하 세계에서 돌아오면 봄이 온다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:legend:187e6701dc",
+       "en": "Many cultures have a creation myth describing how the first humans were made.",
+       "answer": "myth",
+       "answer_start": 30,
+       "ko": "많은 문화권에는 최초의 인간이 어떻게 만들어졌는지를 설명하는 창조 신화가 있다.",
+       "ko_hl_start": 37,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:legend:4dc3d82a9d",
+       "en": "Renaissance painters often borrowed scenes of gods and heroes from classical myths.",
+       "answer": "myths",
+       "answer_start": 77,
+       "ko": "르네상스 화가들은 고전 신화에서 신과 영웅이 나오는 장면을 자주 빌려 왔다.",
+       "ko_hl_start": 13,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:legend:53317b1232",
+       "en": "Norse myths tell of Thor, a god who fights giants with his hammer.",
+       "answer": "myths",
+       "answer_start": 6,
+       "ko": "북유럽 신화에는 망치로 거인과 싸우는 신 토르가 나온다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:legend:3c351743fc",
+       "en": "Anthropologists collected the tribe's myths about the sun god and the first harvest.",
+       "answer": "myths",
+       "answer_start": 38,
+       "ko": "인류학자들은 태양신과 첫 수확에 관한 그 부족의 신화를 수집했다.",
+       "ko_hl_start": 27,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:legend:42e0473b7a",
+       "en": "Several constellations, including Orion, are named after figures from ancient myth.",
+       "answer": "myth",
+       "answer_start": 78,
+       "ko": "오리온자리를 비롯한 여러 별자리의 이름은 고대 신화 속 인물에서 따온 것이다.",
+       "ko_hl_start": 26,
+       "ko_hl_len": 2
+      }
+     ]
+    },
+    {
+     "id": "myth:false-belief",
+     "key": "false-belief",
+     "lemma": "myth",
+     "ko": "(사실이 아닌) 통념, 근거 없는 믿음",
+     "gloss": "an idea that many people believe but that is not true",
+     "examples": [
+      {
+       "id": "myth:false-belief:b42dc15ce7",
+       "en": "It is a myth that humans use only ten percent of their brains.",
+       "answer": "myth",
+       "answer_start": 8,
+       "ko": "인간이 뇌의 10퍼센트만 사용한다는 것은 근거 없는 믿음이다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 8
+      },
+      {
+       "id": "myth:false-belief:79a1d2b6ef",
+       "en": "Careful experiments have disproved the myth that sugar makes children hyperactive.",
+       "answer": "myth",
+       "answer_start": 39,
+       "ko": "설탕이 아이들을 과잉 행동하게 만든다는 통념은 정밀한 실험을 통해 반박되었다.",
+       "ko_hl_start": 22,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:false-belief:0e5eecdef4",
+       "en": "Contrary to popular myth, bats are not blind and many see quite well.",
+       "answer": "myth",
+       "answer_start": 20,
+       "ko": "통념과 달리 박쥐는 눈이 멀지 않았으며 상당수는 시력이 꽤 좋다.",
+       "ko_hl_start": 0,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:false-belief:980f695561",
+       "en": "Her article challenges the myth of the lone genius who invents without any help.",
+       "answer": "myth",
+       "answer_start": 27,
+       "ko": "그녀의 글은 아무 도움 없이 발명을 해내는 고독한 천재라는 통념에 이의를 제기한다.",
+       "ko_hl_start": 33,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:false-belief:2158b1a18c",
+       "en": "One common myth about investing is that only wealthy people can do it.",
+       "answer": "myth",
+       "answer_start": 11,
+       "ko": "투자에 관한 흔한 오해 중 하나는 부유한 사람만 할 수 있다는 것이다.",
+       "ko_hl_start": 10,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "myth:false-belief:cdf0119467",
+       "en": "Nutritionists spend much of their time correcting myths about miracle diets.",
+       "answer": "myths",
+       "answer_start": 50,
+       "ko": "영양사들은 기적의 다이어트에 관한 잘못된 믿음을 바로잡는 데 많은 시간을 쓴다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "strand",
+   "pos": "noun",
+   "rank": 474,
+   "band": 10,
+   "forms": [
+    "strand",
+    "strands",
+    "stranded",
+    "stranding"
+   ],
+   "senses": [
+    {
+     "id": "strand:thread",
+     "key": "thread",
+     "lemma": "strand",
+     "ko": "(실·머리카락 등의) 가닥, 올",
+     "gloss": "a single thin piece of thread, wire, hair, or similar material",
+     "examples": [
+      {
+       "id": "strand:thread:97a7c51a03",
+       "en": "Investigators found a single strand of hair on the victim's coat.",
+       "answer": "strand",
+       "answer_start": 29,
+       "ko": "수사관들은 피해자의 외투에서 머리카락 한 올을 발견했다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 1
+      },
+      {
+       "id": "strand:thread:2788b5a032",
+       "en": "DNA consists of two long strands twisted around each other.",
+       "answer": "strands",
+       "answer_start": 25,
+       "ko": "DNA는 서로 꼬여 있는 긴 가닥 두 개로 이루어져 있다.",
+       "ko_hl_start": 16,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:thread:bc7f28d2c0",
+       "en": "Twisting several weak strands together produces a surprisingly strong rope.",
+       "answer": "strands",
+       "answer_start": 22,
+       "ko": "약한 가닥 여러 개를 함께 꼬면 놀랄 만큼 튼튼한 밧줄이 된다.",
+       "ko_hl_start": 3,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:thread:413f277f40",
+       "en": "An orb-weaving spider detects its prey through vibrations in the strands of its web.",
+       "answer": "strands",
+       "answer_start": 65,
+       "ko": "둥근 그물을 치는 거미는 거미줄 가닥의 진동으로 먹이를 감지한다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:thread:4e73546f08",
+       "en": "Each cable contains dozens of thin copper strands wrapped in plastic.",
+       "answer": "strands",
+       "answer_start": 42,
+       "ko": "각 케이블에는 플라스틱으로 감싼 가느다란 구리선 수십 가닥이 들어 있다.",
+       "ko_hl_start": 30,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:thread:c71997679c",
+       "en": "She tucked a loose strand of hair behind her ear and kept reading.",
+       "answer": "strand",
+       "answer_start": 19,
+       "ko": "그녀는 흘러내린 머리카락 한 가닥을 귀 뒤로 넘기고 계속 책을 읽었다.",
+       "ko_hl_start": 16,
+       "ko_hl_len": 2
+      }
+     ]
+    },
+    {
+     "id": "strand:element",
+     "key": "element",
+     "lemma": "strand",
+     "ko": "(이야기·사상 등을 이루는) 갈래, 요소, 줄기",
+     "gloss": "one of the parts that together form a story, argument, or line of thought",
+     "examples": [
+      {
+       "id": "strand:element:1dcc4b0382",
+       "en": "The novel weaves together three narrative strands set in different centuries.",
+       "answer": "strands",
+       "answer_start": 42,
+       "ko": "그 소설은 서로 다른 세기를 배경으로 한 세 갈래의 이야기를 하나로 엮는다.",
+       "ko_hl_start": 25,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:element:9373bd0f85",
+       "en": "Two main strands of research have shaped our understanding of memory.",
+       "answer": "strands",
+       "answer_start": 9,
+       "ko": "크게 두 갈래의 연구가 기억에 대한 우리의 이해를 형성해 왔다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:element:5e5512869e",
+       "en": "In the final chapter, the historian draws the various strands of her argument together.",
+       "answer": "strands",
+       "answer_start": 54,
+       "ko": "마지막 장에서 그 역사가는 자기 논증의 여러 줄기를 하나로 모은다.",
+       "ko_hl_start": 25,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:element:f61c5bcda3",
+       "en": "Jazz emerged when several strands of African American music blended in New Orleans.",
+       "answer": "strands",
+       "answer_start": 26,
+       "ko": "재즈는 뉴올리언스에서 아프리카계 미국인 음악의 여러 갈래가 섞이면서 탄생했다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:element:27341cf1cb",
+       "en": "One strand of feminist thought focuses on unpaid work in the home.",
+       "answer": "strand",
+       "answer_start": 4,
+       "ko": "여성주의 사상의 한 갈래는 가정 내 무급 노동에 초점을 맞춘다.",
+       "ko_hl_start": 11,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "strand:element:2a5e2d626b",
+       "en": "Critics often overlook the comic strand that runs through the tragedy.",
+       "answer": "strand",
+       "answer_start": 33,
+       "ko": "비평가들은 그 비극 전반에 흐르는 희극적 요소를 흔히 간과한다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "unify",
+   "pos": "verb",
+   "rank": 475,
+   "band": 10,
+   "forms": [
+    "unify",
+    "unifies",
+    "unified",
+    "unifying"
+   ],
+   "senses": [
+    {
+     "id": "unify:unite",
+     "key": "unite",
+     "lemma": "unify",
+     "ko": "통일하다, 통합하다",
+     "gloss": "to bring separate parts, people, or ideas together into one",
+     "examples": [
+      {
+       "id": "unify:unite:83b9861504",
+       "en": "Qin Shi Huang unified China's warring states in 221 BCE.",
+       "answer": "unified",
+       "answer_start": 14,
+       "ko": "진시황은 기원전 221년에 전쟁을 벌이던 중국의 여러 나라를 통일했다.",
+       "ko_hl_start": 34,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "unify:unite:cd41a110ae",
+       "en": "Physicists hope to find a single theory that unifies gravity and quantum mechanics.",
+       "answer": "unifies",
+       "answer_start": 45,
+       "ko": "물리학자들은 중력과 양자 역학을 통합하는 단일한 이론을 찾기를 바란다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "unify:unite:6235427250",
+       "en": "Italy was a patchwork of small states before it was unified in the nineteenth century.",
+       "answer": "unified",
+       "answer_start": 52,
+       "ko": "이탈리아는 19세기에 통일되기 전까지 작은 나라들이 조각보처럼 모인 곳이었다.",
+       "ko_hl_start": 12,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "unify:unite:2eec026a61",
+       "en": "A common language helped to unify settlers who had come from many regions.",
+       "answer": "unify",
+       "answer_start": 28,
+       "ko": "공통 언어는 여러 지역에서 온 정착민들을 하나로 묶는 데 도움이 되었다.",
+       "ko_hl_start": 23,
+       "ko_hl_len": 6
+      },
+      {
+       "id": "unify:unite:1971aad6ed",
+       "en": "Repeated use of the color blue unifies the otherwise unrelated paintings in the series.",
+       "answer": "unifies",
+       "answer_start": 31,
+       "ko": "반복해서 쓰인 파란색은 달리 연관성이 없는 연작 그림들에 통일감을 준다.",
+       "ko_hl_start": 32,
+       "ko_hl_len": 7
+      },
+      {
+       "id": "unify:unite:aff5a3ca44",
+       "en": "After the merger, engineers spent a year unifying the two companies' computer systems.",
+       "answer": "unifying",
+       "answer_start": 41,
+       "ko": "합병 후 엔지니어들은 두 회사의 컴퓨터 시스템을 통합하는 데 1년을 보냈다.",
+       "ko_hl_start": 27,
+       "ko_hl_len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "randomly",
+   "pos": "adverb",
+   "rank": 476,
+   "band": 10,
+   "forms": [
+    "randomly"
+   ],
+   "senses": [
+    {
+     "id": "randomly:by-chance",
+     "key": "by-chance",
+     "lemma": "randomly",
+     "ko": "무작위로, 임의로",
+     "gloss": "in a way that happens or is chosen by chance, without a pattern",
+     "examples": [
+      {
+       "id": "randomly:by-chance:919fa05129",
+       "en": "Volunteers were randomly assigned to receive either the drug or a placebo.",
+       "answer": "randomly",
+       "answer_start": 16,
+       "ko": "지원자들은 신약군 또는 위약군에 무작위로 배정되었다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "randomly:by-chance:6aead5e292",
+       "en": "Each morning, inspectors open ten randomly chosen boxes to check for damaged goods.",
+       "answer": "randomly",
+       "answer_start": 34,
+       "ko": "매일 아침 검사관들은 임의로 고른 상자 열 개를 열어 파손된 제품이 있는지 확인한다.",
+       "ko_hl_start": 12,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "randomly:by-chance:ab67a8f3c2",
+       "en": "Genetic mutations occur randomly, but natural selection does not.",
+       "answer": "randomly",
+       "answer_start": 24,
+       "ko": "유전자 돌연변이는 무작위로 일어나지만 자연 선택은 그렇지 않다.",
+       "ko_hl_start": 10,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "randomly:by-chance:b2497b6314",
+       "en": "Gas molecules move randomly in all directions and constantly collide with one another.",
+       "answer": "randomly",
+       "answer_start": 19,
+       "ko": "기체 분자는 모든 방향으로 무작위로 움직이며 끊임없이 서로 충돌한다.",
+       "ko_hl_start": 15,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "randomly:by-chance:2ac20825f2",
+       "en": "Pollsters called two thousand randomly selected households before the vote.",
+       "answer": "randomly",
+       "answer_start": 30,
+       "ko": "여론 조사원들은 투표를 앞두고 무작위로 뽑은 2천 가구에 전화를 걸었다.",
+       "ko_hl_start": 17,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "randomly:by-chance:ce28f6df28",
+       "en": "The program randomly shuffles the quiz questions so that no two students see the same order.",
+       "answer": "randomly",
+       "answer_start": 12,
+       "ko": "그 프로그램은 어떤 학생도 같은 순서를 보지 않도록 퀴즈 문항을 무작위로 섞는다.",
+       "ko_hl_start": 36,
+       "ko_hl_len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "philosopher",
+   "pos": "noun",
+   "rank": 477,
+   "band": 10,
+   "forms": [
+    "philosopher",
+    "philosophers"
+   ],
+   "senses": [
+    {
+     "id": "philosopher:thinker",
+     "key": "thinker",
+     "lemma": "philosopher",
+     "ko": "철학자",
+     "gloss": "a person who studies or writes about ideas such as existence, knowledge, and morality",
+     "examples": [
+      {
+       "id": "philosopher:thinker:6febbdf1d9",
+       "en": "The Greek philosopher Socrates taught by asking questions rather than giving lectures.",
+       "answer": "philosopher",
+       "answer_start": 10,
+       "ko": "그리스의 철학자 소크라테스는 강의를 하는 대신 질문을 던지며 가르쳤다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "philosopher:thinker:abb51f9b6e",
+       "en": "For centuries, philosophers have debated whether humans truly have free will.",
+       "answer": "philosophers",
+       "answer_start": 15,
+       "ko": "수 세기 동안 철학자들은 인간에게 정말로 자유 의지가 있는지를 두고 논쟁해 왔다.",
+       "ko_hl_start": 8,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "philosopher:thinker:59fb7e45fd",
+       "en": "Aristotle was not only a philosopher but also a careful observer of animals.",
+       "answer": "philosopher",
+       "answer_start": 25,
+       "ko": "아리스토텔레스는 철학자였을 뿐 아니라 동물을 세심하게 관찰한 사람이기도 했다.",
+       "ko_hl_start": 9,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "philosopher:thinker:5415a8c4eb",
+       "en": "A moral philosopher joined the hospital's ethics committee to advise on difficult cases.",
+       "answer": "philosopher",
+       "answer_start": 8,
+       "ko": "한 도덕 철학자가 어려운 사례에 조언하기 위해 병원 윤리 위원회에 합류했다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "philosopher:thinker:6443b5bac4",
+       "en": "Confucius, a Chinese philosopher, stressed respect for parents and proper conduct.",
+       "answer": "philosopher",
+       "answer_start": 21,
+       "ko": "중국의 철학자 공자는 부모에 대한 공경과 올바른 행실을 강조했다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "philosopher:thinker:324af3bb97",
+       "en": "Enlightenment philosophers argued that governments should rest on reason and consent.",
+       "answer": "philosophers",
+       "answer_start": 14,
+       "ko": "계몽주의 철학자들은 정부가 이성과 동의에 기초해야 한다고 주장했다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "pronounce",
+   "pos": "verb",
+   "rank": 478,
+   "band": 10,
+   "forms": [
+    "pronounce",
+    "pronounces",
+    "pronounced",
+    "pronouncing"
+   ],
+   "senses": [
+    {
+     "id": "pronounce:say-sound",
+     "key": "say-sound",
+     "lemma": "pronounce",
+     "ko": "발음하다",
+     "gloss": "to make the sound of a word or letter in a particular way",
+     "examples": [
+      {
+       "id": "pronounce:say-sound:4d07bd2b4d",
+       "en": "Many English learners find it hard to pronounce the \"th\" sound.",
+       "answer": "pronounce",
+       "answer_start": 38,
+       "ko": "많은 영어 학습자는 'th' 소리를 발음하기 어려워한다.",
+       "ko_hl_start": 20,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:say-sound:a21a65ef82",
+       "en": "The \"k\" in \"knight\" was once pronounced, but it is silent today.",
+       "answer": "pronounced",
+       "answer_start": 29,
+       "ko": "'knight'의 'k'는 한때 발음되었지만 오늘날에는 소리가 나지 않는다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 6
+      },
+      {
+       "id": "pronounce:say-sound:24f3ba0919",
+       "en": "On the first day, the professor asked each student how to pronounce their name.",
+       "answer": "pronounce",
+       "answer_start": 58,
+       "ko": "첫날 교수는 학생 한 명 한 명에게 이름을 어떻게 발음하는지 물었다.",
+       "ko_hl_start": 28,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "pronounce:say-sound:3d4a37d50d",
+       "en": "Speakers in Boston often pronounce \"car\" without a clear final \"r.\"",
+       "answer": "pronounce",
+       "answer_start": 25,
+       "ko": "보스턴 사람들은 흔히 'car'를 끝의 'r' 소리를 분명히 내지 않고 발음한다.",
+       "ko_hl_start": 40,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:say-sound:c41219310e",
+       "en": "Actors practiced pronouncing each line as it would have sounded in Shakespeare's time.",
+       "answer": "pronouncing",
+       "answer_start": 17,
+       "ko": "배우들은 대사 하나하나를 셰익스피어 시대의 소리대로 발음하는 연습을 했다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:say-sound:bfe9507a67",
+       "en": "Text-to-speech software sometimes pronounces unusual place names incorrectly.",
+       "answer": "pronounces",
+       "answer_start": 34,
+       "ko": "음성 합성 소프트웨어는 때때로 낯선 지명을 잘못 발음한다.",
+       "ko_hl_start": 27,
+       "ko_hl_len": 4
+      }
+     ]
+    },
+    {
+     "id": "pronounce:declare",
+     "key": "declare",
+     "lemma": "pronounce",
+     "ko": "선언하다, 선고하다, 공표하다",
+     "gloss": "to state something officially or formally",
+     "examples": [
+      {
+       "id": "pronounce:declare:e07ac2ea2e",
+       "en": "Doctors pronounced the patient dead shortly after midnight.",
+       "answer": "pronounced",
+       "answer_start": 8,
+       "ko": "의사들은 자정 직후 그 환자의 사망을 선고했다.",
+       "ko_hl_start": 21,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:declare:ef6692af1e",
+       "en": "After a two-hour inspection, the engineer pronounced the bridge safe for traffic.",
+       "answer": "pronounced",
+       "answer_start": 42,
+       "ko": "두 시간의 점검 끝에 그 기술자는 다리가 통행에 안전하다고 공표했다.",
+       "ko_hl_start": 33,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:declare:7a592b33cd",
+       "en": "At the end of the ceremony, the official pronounced them husband and wife.",
+       "answer": "pronounced",
+       "answer_start": 41,
+       "ko": "식이 끝날 무렵 주례는 두 사람이 부부가 되었음을 선언했다.",
+       "ko_hl_start": 28,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:declare:dfc4f332ac",
+       "en": "Critics pronounced the symphony a failure after its first performance.",
+       "answer": "pronounced",
+       "answer_start": 8,
+       "ko": "비평가들은 초연이 끝난 뒤 그 교향곡을 실패작이라고 단언했다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "pronounce:declare:c2b1ac56d8",
+       "en": "Only a court has the power to pronounce a sentence on a convicted criminal.",
+       "answer": "pronounce",
+       "answer_start": 30,
+       "ko": "유죄 판결을 받은 범죄자에게 형을 선고할 권한은 법원에만 있다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "pronounce:declare:588700821c",
+       "en": "Inspectors must pronounce a building fit for use before tenants can move in.",
+       "answer": "pronounce",
+       "answer_start": 16,
+       "ko": "세입자가 입주하려면 먼저 검사관이 그 건물을 사용하기에 적합하다고 판정해야 한다.",
+       "ko_hl_start": 37,
+       "ko_hl_len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "workshop",
+   "pos": "noun",
+   "rank": 479,
+   "band": 10,
+   "forms": [
+    "workshop",
+    "workshops"
+   ],
+   "senses": [
+    {
+     "id": "workshop:training-session",
+     "key": "training-session",
+     "lemma": "workshop",
+     "ko": "워크숍, 연수회",
+     "gloss": "a meeting where people learn and practice skills through discussion and activities",
+     "examples": [
+      {
+       "id": "workshop:training-session:da3d2858c7",
+       "en": "The library offers a free workshop on how to cite sources correctly.",
+       "answer": "workshop",
+       "answer_start": 26,
+       "ko": "도서관은 출처를 올바르게 인용하는 방법에 관한 무료 워크숍을 연다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:training-session:7e9ed4b4d5",
+       "en": "At the poetry workshop, participants read and discussed one another's drafts.",
+       "answer": "workshop",
+       "answer_start": 14,
+       "ko": "시 창작 워크숍에서 참가자들은 서로의 초고를 읽고 토론했다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:training-session:8d2d941781",
+       "en": "Teachers attended a two-day workshop to practice new classroom techniques.",
+       "answer": "workshop",
+       "answer_start": 28,
+       "ko": "교사들은 새로운 수업 기법을 연습하기 위해 이틀간의 연수회에 참석했다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:training-session:49cb49da0f",
+       "en": "Career services runs workshops where students can rehearse for job interviews.",
+       "answer": "workshops",
+       "answer_start": 21,
+       "ko": "취업 지원실은 학생들이 취업 면접을 연습할 수 있는 워크숍을 운영한다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:training-session:a39daef30e",
+       "en": "Farmers learned how to conserve soil at a workshop organized by the university.",
+       "answer": "workshop",
+       "answer_start": 42,
+       "ko": "농민들은 대학이 주최한 워크숍에서 토양을 보전하는 방법을 배웠다.",
+       "ko_hl_start": 13,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:training-session:bdccb2a3c5",
+       "en": "Space in the photography workshop is limited to twelve people, so register early.",
+       "answer": "workshop",
+       "answer_start": 25,
+       "ko": "사진 워크숍의 정원은 열두 명이니 일찍 등록해야 한다.",
+       "ko_hl_start": 3,
+       "ko_hl_len": 3
+      }
+     ]
+    },
+    {
+     "id": "workshop:work-place",
+     "key": "work-place",
+     "lemma": "workshop",
+     "ko": "작업장, 공방",
+     "gloss": "a room or building where things are made or repaired with tools",
+     "examples": [
+      {
+       "id": "workshop:work-place:5d4922d664",
+       "en": "Medieval apprentices often lived above the workshop where they learned their trade.",
+       "answer": "workshop",
+       "answer_start": 43,
+       "ko": "중세의 견습생들은 흔히 기술을 배우는 작업장 위층에서 살았다.",
+       "ko_hl_start": 21,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:work-place:2a4583448f",
+       "en": "Rembrandt ran a busy workshop in which assistants copied his paintings.",
+       "answer": "workshop",
+       "answer_start": 21,
+       "ko": "렘브란트는 조수들이 자신의 그림을 모사하는 분주한 공방을 운영했다.",
+       "ko_hl_start": 28,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "workshop:work-place:9c690bf589",
+       "en": "Archaeologists uncovered a pottery workshop with its kiln still intact.",
+       "answer": "workshop",
+       "answer_start": 35,
+       "ko": "고고학자들은 가마가 온전히 남아 있는 도자기 공방을 발굴했다.",
+       "ko_hl_start": 25,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "workshop:work-place:3a9eb5bdb0",
+       "en": "Her grandfather repaired clocks in a small workshop behind the house.",
+       "answer": "workshop",
+       "answer_start": 43,
+       "ko": "그녀의 할아버지는 집 뒤편의 작은 작업장에서 시계를 고쳤다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "workshop:work-place:fa8cfb20a0",
+       "en": "Before factories spread, most furniture was made by hand in family workshops.",
+       "answer": "workshops",
+       "answer_start": 67,
+       "ko": "공장이 널리 퍼지기 전에는 가구가 대부분 가족이 운영하는 공방에서 수작업으로 만들어졌다.",
+       "ko_hl_start": 32,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "workshop:work-place:d24f8dc514",
+       "en": "Sawdust covered the floor of the carpenter's workshop.",
+       "answer": "workshop",
+       "answer_start": 45,
+       "ko": "목수의 작업장 바닥은 톱밥으로 덮여 있었다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "objection",
+   "pos": "noun",
+   "rank": 480,
+   "band": 10,
+   "forms": [
+    "objection",
+    "objections"
+   ],
+   "senses": [
+    {
+     "id": "objection:opposition",
+     "key": "opposition",
+     "lemma": "objection",
+     "ko": "반대, 이의",
+     "gloss": "a reason for or expression of disagreeing with or opposing something",
+     "examples": [
+      {
+       "id": "objection:opposition:fd4e02c885",
+       "en": "Residents raised strong objections to the plan for a new airport runway.",
+       "answer": "objections",
+       "answer_start": 24,
+       "ko": "주민들은 새 공항 활주로 건설 계획에 강한 이의를 제기했다.",
+       "ko_hl_start": 24,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "objection:opposition:5a976ee0d1",
+       "en": "If nobody has any objection, we will move the seminar to Thursday.",
+       "answer": "objection",
+       "answer_start": 18,
+       "ko": "아무도 반대하지 않는다면 세미나를 목요일로 옮기겠다.",
+       "ko_hl_start": 4,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "objection:opposition:c03f4b5494",
+       "en": "A good essay anticipates possible objections and answers them with evidence.",
+       "answer": "objections",
+       "answer_start": 34,
+       "ko": "좋은 글은 예상되는 반론을 미리 헤아려 근거를 들어 답한다.",
+       "ko_hl_start": 11,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "objection:opposition:54e6c75a60",
+       "en": "Her main objection to the theory is that it cannot be tested.",
+       "answer": "objection",
+       "answer_start": 9,
+       "ko": "그녀가 그 이론에 반대하는 주된 이유는 검증할 수 없다는 것이다.",
+       "ko_hl_start": 10,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "objection:opposition:1d99409584",
+       "en": "Despite his family's objections, he left law school to become a painter.",
+       "answer": "objections",
+       "answer_start": 21,
+       "ko": "그는 가족의 반대를 무릅쓰고 화가가 되려고 법학 대학원을 그만두었다.",
+       "ko_hl_start": 7,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "objection:opposition:d157b818c3",
+       "en": "The judge overruled the lawyer's objection and allowed the witness to continue.",
+       "answer": "objection",
+       "answer_start": 33,
+       "ko": "판사는 변호사의 이의를 기각하고 증인에게 계속 진술하게 했다.",
+       "ko_hl_start": 9,
+       "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "meaningful",
+   "pos": "adjective",
+   "rank": 481,
+   "band": 10,
+   "forms": [
+    "meaningful"
+   ],
+   "senses": [
+    {
+     "id": "meaningful:significant",
+     "key": "significant",
+     "lemma": "meaningful",
+     "ko": "의미 있는, 유의미한, 중요한",
+     "gloss": "serious, important, or useful in a way that matters",
+     "examples": [
+      {
+       "id": "meaningful:significant:1305c82675",
+       "en": "With only five participants, the study could not produce statistically meaningful results.",
+       "answer": "meaningful",
+       "answer_start": 71,
+       "ko": "참가자가 다섯 명뿐이어서 그 연구는 통계적으로 유의미한 결과를 낼 수 없었다.",
+       "ko_hl_start": 26,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "meaningful:significant:d73e8797aa",
+       "en": "Employees who find their work meaningful are less likely to quit.",
+       "answer": "meaningful",
+       "answer_start": 30,
+       "ko": "자기 일이 의미 있다고 느끼는 직원은 그만둘 가능성이 낮다.",
+       "ko_hl_start": 6,
+       "ko_hl_len": 6
+      },
+      {
+       "id": "meaningful:significant:29a36bcde9",
+       "en": "Volunteering at the shelter gave her a meaningful way to spend the summer.",
+       "answer": "meaningful",
+       "answer_start": 39,
+       "ko": "보호소 봉사 활동 덕분에 그녀는 여름을 뜻깊게 보낼 수 있었다.",
+       "ko_hl_start": 22,
+       "ko_hl_len": 3
+      },
+      {
+       "id": "meaningful:significant:a63d472792",
+       "en": "For a meaningful comparison, both samples must be measured at the same temperature.",
+       "answer": "meaningful",
+       "answer_start": 6,
+       "ko": "의미 있는 비교를 하려면 두 표본을 같은 온도에서 측정해야 한다.",
+       "ko_hl_start": 0,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "meaningful:significant:8d9754dd57",
+       "en": "Small talk can grow into meaningful conversation once people trust each other.",
+       "answer": "meaningful",
+       "answer_start": 25,
+       "ko": "서로 신뢰가 생기면 가벼운 잡담도 의미 있는 대화로 발전할 수 있다.",
+       "ko_hl_start": 19,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "meaningful:significant:f042fc7e98",
+       "en": "Students remember vocabulary better when they meet it in a meaningful context.",
+       "answer": "meaningful",
+       "answer_start": 59,
+       "ko": "학생들은 의미 있는 문맥에서 어휘를 접할 때 더 잘 기억한다.",
+       "ko_hl_start": 5,
+       "ko_hl_len": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "wavelength",
+   "pos": "noun",
+   "rank": 482,
+   "band": 10,
+   "forms": [
+    "wavelength",
+    "wavelengths"
+   ],
+   "senses": [
+    {
+     "id": "wavelength:wave-distance",
+     "key": "wave-distance",
+     "lemma": "wavelength",
+     "ko": "파장",
+     "gloss": "the distance between one peak of a wave and the next",
+     "examples": [
+      {
+       "id": "wavelength:wave-distance:6f75e66db1",
+       "en": "Red light has a longer wavelength than blue light.",
+       "answer": "wavelength",
+       "answer_start": 23,
+       "ko": "빨간빛은 파란빛보다 파장이 길다.",
+       "ko_hl_start": 11,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "wavelength:wave-distance:88d2389869",
+       "en": "As the frequency of a sound increases, its wavelength becomes shorter.",
+       "answer": "wavelength",
+       "answer_start": 43,
+       "ko": "소리의 진동수가 커질수록 파장은 짧아진다.",
+       "ko_hl_start": 14,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "wavelength:wave-distance:4a31b8a812",
+       "en": "Bees can see ultraviolet wavelengths that are invisible to the human eye.",
+       "answer": "wavelengths",
+       "answer_start": 25,
+       "ko": "벌은 사람 눈에 보이지 않는 자외선 파장을 볼 수 있다.",
+       "ko_hl_start": 20,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "wavelength:wave-distance:46f398054a",
+       "en": "Astronomers observe the galaxy at several wavelengths, from radio waves to X-rays.",
+       "answer": "wavelengths",
+       "answer_start": 42,
+       "ko": "천문학자들은 전파에서 엑스선에 이르는 여러 파장으로 그 은하를 관측한다.",
+       "ko_hl_start": 24,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "wavelength:wave-distance:df566c056b",
+       "en": "Chlorophyll absorbs mainly red and blue light and reflects green wavelengths.",
+       "answer": "wavelengths",
+       "answer_start": 65,
+       "ko": "엽록소는 주로 빨간빛과 파란빛을 흡수하고 초록색 파장은 반사한다.",
+       "ko_hl_start": 27,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "wavelength:wave-distance:1cbcf7b444",
+       "en": "In the open ocean, a tsunami may have a wavelength of over a hundred kilometers.",
+       "answer": "wavelength",
+       "answer_start": 40,
+       "ko": "먼바다에서 쓰나미의 파장은 100킬로미터가 넘기도 한다.",
+       "ko_hl_start": 11,
+       "ko_hl_len": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "diagnose",
+   "pos": "verb",
+   "rank": 483,
+   "band": 10,
+   "forms": [
+    "diagnose",
+    "diagnoses",
+    "diagnosed",
+    "diagnosing"
+   ],
+   "senses": [
+    {
+     "id": "diagnose:identify-illness",
+     "key": "identify-illness",
+     "lemma": "diagnose",
+     "ko": "(질병·문제를) 진단하다",
+     "gloss": "to find out what illness or problem someone or something has",
+     "examples": [
+      {
+       "id": "diagnose:identify-illness:5a64d05a71",
+       "en": "Doctors diagnosed her with asthma when she was six years old.",
+       "answer": "diagnosed",
+       "answer_start": 8,
+       "ko": "의사들은 그녀가 여섯 살 때 천식이라고 진단했다.",
+       "ko_hl_start": 22,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "diagnose:identify-illness:1d93bb6959",
+       "en": "If skin cancer is diagnosed early, it can usually be treated successfully.",
+       "answer": "diagnosed",
+       "answer_start": 18,
+       "ko": "피부암은 조기에 진단되면 대개 성공적으로 치료할 수 있다.",
+       "ko_hl_start": 9,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "diagnose:identify-illness:3f6a95fe72",
+       "en": "Mechanics now use computers to diagnose engine problems in minutes.",
+       "answer": "diagnose",
+       "answer_start": 31,
+       "ko": "이제 정비사들은 컴퓨터를 이용해 몇 분 만에 엔진 문제를 진단한다.",
+       "ko_hl_start": 32,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "diagnose:identify-illness:67398633be",
+       "en": "Before blood tests existed, physicians diagnosed diabetes by tasting a patient's urine.",
+       "answer": "diagnosed",
+       "answer_start": 39,
+       "ko": "혈액 검사가 없던 시절 의사들은 환자의 소변을 맛보고 당뇨병을 진단했다.",
+       "ko_hl_start": 35,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "diagnose:identify-illness:a0ccd053b1",
+       "en": "Rare diseases are difficult to diagnose because few doctors have ever seen them.",
+       "answer": "diagnose",
+       "answer_start": 31,
+       "ko": "희귀병은 직접 본 의사가 거의 없어서 진단하기 어렵다.",
+       "ko_hl_start": 21,
+       "ko_hl_len": 4
+      },
+      {
+       "id": "diagnose:identify-illness:a52d9b241f",
+       "en": "A reading specialist can diagnose dyslexia and suggest suitable teaching methods.",
+       "answer": "diagnose",
+       "answer_start": 25,
+       "ko": "읽기 전문가는 난독증을 진단하고 알맞은 지도 방법을 제안할 수 있다.",
+       "ko_hl_start": 13,
+       "ko_hl_len": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lemma": "accent",
+   "pos": "noun",
+   "rank": 484,
+   "band": 10,
+   "forms": [
+    "accent",
+    "accents",
+    "accented",
+    "accenting"
+   ],
+   "senses": [
+    {
+     "id": "accent:speech-style",
+     "key": "speech-style",
+     "lemma": "accent",
+     "ko": "말씨, 억양, 악센트",
+     "gloss": "a way of pronouncing words that shows where a person comes from",
+     "examples": [
+      {
+       "id": "accent:speech-style:c5cd5cd2da",
+       "en": "Although he has lived in London for decades, he still speaks with a Scottish accent.",
+       "answer": "accent",
+       "answer_start": 77,
+       "ko": "그는 런던에서 수십 년을 살았지만 여전히 스코틀랜드 억양으로 말한다.",
+       "ko_hl_start": 29,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:speech-style:137459549f",
+       "en": "Adults who learn a second language rarely lose their foreign accent completely.",
+       "answer": "accent",
+       "answer_start": 61,
+       "ko": "성인이 되어 제2 언어를 배운 사람이 외국인 말투를 완전히 벗는 일은 드물다.",
+       "ko_hl_start": 25,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:speech-style:7c1462ccaa",
+       "en": "The actress worked with a coach to master a convincing Irish accent.",
+       "answer": "accent",
+       "answer_start": 61,
+       "ko": "그 배우는 그럴듯한 아일랜드 억양을 익히려고 코치와 함께 연습했다.",
+       "ko_hl_start": 16,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:speech-style:917c97c086",
+       "en": "Listeners often judge a speaker's education by accent alone, which is unfair.",
+       "answer": "accent",
+       "answer_start": 47,
+       "ko": "듣는 사람은 흔히 말씨만으로 화자의 교육 수준을 판단하는데, 이는 부당하다.",
+       "ko_hl_start": 10,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:speech-style:4a01b5d0a5",
+       "en": "Voice recognition systems may struggle with regional accents missing from their training data.",
+       "answer": "accents",
+       "answer_start": 53,
+       "ko": "음성 인식 시스템은 훈련 자료에 없는 지역 억양을 잘 알아듣지 못할 수 있다.",
+       "ko_hl_start": 24,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:speech-style:d970d3d936",
+       "en": "Within a few months, the child had picked up the local accent from her classmates.",
+       "answer": "accent",
+       "answer_start": 55,
+       "ko": "몇 달 만에 그 아이는 반 친구들에게서 그 지역 말씨를 익혔다.",
+       "ko_hl_start": 27,
+       "ko_hl_len": 2
+      }
+     ]
+    },
+    {
+     "id": "accent:stress-mark",
+     "key": "stress-mark",
+     "lemma": "accent",
+     "ko": "강세, 강세 부호",
+     "gloss": "emphasis on part of a word, or a written mark above a letter",
+     "examples": [
+      {
+       "id": "accent:stress-mark:1784352fe2",
+       "en": "In the word \"banana,\" the accent falls on the second syllable.",
+       "answer": "accent",
+       "answer_start": 26,
+       "ko": "'banana'라는 단어에서는 강세가 두 번째 음절에 온다.",
+       "ko_hl_start": 17,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:stress-mark:36746b009c",
+       "en": "The French word \"café\" is written with an accent over the final letter.",
+       "answer": "accent",
+       "answer_start": 42,
+       "ko": "프랑스어 단어 'café'는 마지막 글자 위에 강세 부호를 붙여 쓴다.",
+       "ko_hl_start": 26,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "accent:stress-mark:b7a1c7fd05",
+       "en": "Spanish uses a written accent to distinguish \"sí,\" meaning yes, from \"si,\" meaning if.",
+       "answer": "accent",
+       "answer_start": 23,
+       "ko": "스페인어는 '예'를 뜻하는 'sí'와 '만약'을 뜻하는 'si'를 강세 부호로 구별한다.",
+       "ko_hl_start": 37,
+       "ko_hl_len": 5
+      },
+      {
+       "id": "accent:stress-mark:3de4dd0558",
+       "en": "When \"record\" is a verb, its accent shifts to the second syllable.",
+       "answer": "accent",
+       "answer_start": 29,
+       "ko": "'record'가 동사로 쓰이면 강세가 두 번째 음절로 옮겨 간다.",
+       "ko_hl_start": 18,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:stress-mark:c92acf81ac",
+       "en": "Polish words nearly always carry the accent on the next-to-last syllable.",
+       "answer": "accent",
+       "answer_start": 37,
+       "ko": "폴란드어 단어는 거의 항상 끝에서 두 번째 음절에 강세가 있다.",
+       "ko_hl_start": 28,
+       "ko_hl_len": 2
+      },
+      {
+       "id": "accent:stress-mark:52b932b8f6",
+       "en": "Leaving out an accent in a Spanish exam can cost you a point.",
+       "answer": "accent",
+       "answer_start": 15,
+       "ko": "스페인어 시험에서 강세 부호를 빠뜨리면 점수가 깎일 수 있다.",
+       "ko_hl_start": 10,
+       "ko_hl_len": 5
       }
      ]
     }
@@ -48541,7 +49918,7 @@
      "id": "displacement:forced-move",
      "key": "forced-move",
      "lemma": "displacement",
-     "ko": "(사람들의) 강제 이주, 이재",
+     "ko": "(사람들의) 강제 이주, 터전을 잃음",
      "gloss": "the forced movement of people away from their homes",
      "examples": [
       {
@@ -48585,18 +49962,18 @@
        "en": "The novel describes a family's displacement after a volcanic eruption.",
        "answer": "displacement",
        "answer_start": 31,
-       "ko": "그 소설은 화산 폭발 후 한 가족이 삶터를 잃고 떠도는 과정을 그린다.",
-       "ko_hl_start": 20,
-       "ko_hl_len": 10
+       "ko": "그 소설은 화산 폭발로 삶터를 잃은 한 가족의 이야기를 그린다.",
+       "ko_hl_start": 13,
+       "ko_hl_len": 6
       },
       {
        "id": "displacement:forced-move:43c1774919",
        "en": "Aid groups try to reduce the hardship caused by sudden displacement.",
        "answer": "displacement",
        "answer_start": 55,
-       "ko": "구호 단체들은 갑작스러운 이재로 생기는 고통을 덜어 주려 한다.",
+       "ko": "구호 단체들은 갑작스러운 강제 이주로 생기는 고통을 덜어 주려 한다.",
        "ko_hl_start": 14,
-       "ko_hl_len": 2
+       "ko_hl_len": 5
       }
      ]
     },
@@ -48605,7 +49982,7 @@
      "key": "physics",
      "lemma": "displacement",
      "ko": "(물리) 변위, 배수량",
-     "gloss": "the distance an object moves from its starting point, or the volume of fluid it pushes aside",
+     "gloss": "the distance and direction from an object's starting point to its end point, or the amount of fluid it pushes aside",
      "examples": [
       {
        "id": "displacement:physics:b1082de61f",
@@ -48630,7 +50007,7 @@
        "en": "Displacement measures the straight-line distance from start to finish.",
        "answer": "Displacement",
        "answer_start": 0,
-       "ko": "변위는 출발점에서 도착점까지의 직선거리를 잰다.",
+       "ko": "변위는 출발점에서 도착점까지의 직선거리를 나타낸다.",
        "ko_hl_start": 0,
        "ko_hl_len": 2
       },
@@ -48648,17 +50025,17 @@
        "en": "Archimedes reportedly used water displacement to measure the volume of a crown.",
        "answer": "displacement",
        "answer_start": 33,
-       "ko": "아르키메데스는 물이 넘치는 양으로 왕관의 부피를 쟀다고 전해진다.",
+       "ko": "아르키메데스는 밀려난 물의 양으로 왕관의 부피를 쟀다고 전해진다.",
        "ko_hl_start": 8,
-       "ko_hl_len": 8
+       "ko_hl_len": 3
       },
       {
        "id": "displacement:physics:aa272b9c3f",
        "en": "Sensors recorded the tiny displacement of the bridge as trucks crossed it.",
        "answer": "displacement",
        "answer_start": 26,
-       "ko": "센서는 트럭이 지나갈 때 다리가 미세하게 움직인 변위를 기록했다.",
-       "ko_hl_start": 27,
+       "ko": "센서는 트럭이 지나갈 때 생기는 다리의 미세한 변위를 기록했다.",
+       "ko_hl_start": 26,
        "ko_hl_len": 2
       }
      ]
@@ -48872,16 +50249,16 @@
        "answer": "civilizations",
        "answer_start": 56,
        "ko": "일부 과학자들은 먼 외계 문명이 보내는 신호를 찾아 하늘을 탐색한다.",
-       "ko_hl_start": 11,
-       "ko_hl_len": 5
+       "ko_hl_start": 14,
+       "ko_hl_len": 2
       },
       {
        "id": "civilization:society:986cdde212",
        "en": "The course traces the rise and fall of civilization in the Indus Valley.",
        "answer": "civilization",
        "answer_start": 39,
-       "ko": "그 강좌는 인더스 계곡 문명의 흥망을 추적한다.",
-       "ko_hl_start": 13,
+       "ko": "그 강좌는 인더스강 유역 문명의 흥망을 추적한다.",
+       "ko_hl_start": 14,
        "ko_hl_len": 2
       },
       {
@@ -49019,7 +50396,7 @@
        "answer_start": 17,
        "ko": "그래프가 양의 기울기를 보여 광고와 함께 판매가 늘었음을 나타낸다.",
        "ko_hl_start": 5,
-       "ko_hl_len": 6
+       "ko_hl_len": 2
       },
       {
        "id": "positively:math-sign:1266e281e3",
