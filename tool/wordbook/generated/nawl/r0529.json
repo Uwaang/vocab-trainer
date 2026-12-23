@@ -481,16 +481,16 @@
         "gloss": "a narrow line of light or other energy",
         "examples": [
           {
-            "en": "A ray of sunlight came through a gap in the curtains.",
+            "en": "Through a gap in the curtains, a ray of sunlight reached the desk.",
             "answer": "ray",
-            "ko": "커튼 틈으로 한 줄기 햇빛이 들어왔다.",
+            "ko": "커튼 틈으로 들어온 햇빛 한 줄기가 책상에 닿았다.",
             "ko_hl": "한 줄기"
           },
           {
-            "en": "Ultraviolet rays from the sun can damage unprotected skin.",
-            "answer": "rays",
-            "ko": "태양의 자외선은 보호되지 않은 피부를 손상시킬 수 있다.",
-            "ko_hl": "자외선"
+            "en": "The lighthouse sent a single ray of light across the dark harbor.",
+            "answer": "ray",
+            "ko": "등대는 어두운 항구를 가로질러 한 줄기 빛을 비추었다.",
+            "ko_hl": "빛"
           },
           {
             "en": "When rays of white light pass through a prism, they separate into colors.",

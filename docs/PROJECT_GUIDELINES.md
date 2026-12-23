@@ -178,7 +178,7 @@ A batch file is a JSON array of word entries:
 - Write each batch to `tool/wordbook/generated/nawl/<id>.json`, then run `python3 tool/wordbook.py check <file>` and fix every `ERROR`; review `WARN` lines (usually an irregular form missing from the NAWL list).
 - Before committing a batch, a second reviewer (not its writer) confirms that every example uses the stated sense and that the translation and highlight read naturally.
 - `python3 tool/wordbook.py build` validates all batches and rewrites the asset; commit the batch files together with the rebuilt asset.
-- While later bands are still being written, `build --max-band N` ships only bands 1–N (every batch is still validated). The current asset is built with `--max-band 10`; band 10 is partial until its remaining batches are written.
+- The asset ships all 19 bands, so build it without `--max-band`. The option `build --max-band N` ships only bands 1–N (every batch is still validated); use it only while part of a wordbook is still being written.
 
 ## Code Generation
 - The repo uses `freezed`, `json_serializable`, `riverpod_generator`, `auto_route_generator`, and FlutterGen.

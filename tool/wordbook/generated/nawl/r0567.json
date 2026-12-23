@@ -9,10 +9,10 @@
         "gloss": "relating to the North or South Pole or the areas around them",
         "examples": [
           {
-            "en": "Polar bears depend on sea ice as a platform for hunting seals.",
-            "answer": "Polar",
-            "ko": "북극곰은 바다 얼음을 발판 삼아 물범을 사냥한다.",
-            "ko_hl": "북극"
+            "en": "A thick layer of fat protects polar animals such as seals from the cold.",
+            "answer": "polar",
+            "ko": "물범 같은 극지방 동물은 두꺼운 지방층 덕분에 추위를 견딘다.",
+            "ko_hl": "극지방"
           },
           {
             "en": "During the polar night, some Arctic towns go weeks without seeing the sun.",
@@ -2069,9 +2069,9 @@
         "gloss": "an opinion or attitude about an issue, especially one stated publicly",
         "examples": [
           {
-            "en": "State your stance clearly in the first paragraph of the essay.",
+            "en": "The museum has taken no official stance on who painted the disputed portrait.",
             "answer": "stance",
-            "ko": "에세이의 첫 문단에서 자신의 입장을 분명히 밝혀라.",
+            "ko": "미술관은 논란이 된 초상화를 누가 그렸는지에 대해 공식 입장을 내놓지 않았다.",
             "ko_hl": "입장"
           },
           {
@@ -2743,10 +2743,10 @@
             "ko_hl": "상승"
           },
           {
-            "en": "Education has long been seen as a path to upward social mobility.",
+            "en": "A steep upward path led the hikers from the valley to an old temple.",
             "answer": "upward",
-            "ko": "교육은 오랫동안 사회적 지위를 높이는 길로 여겨져 왔다.",
-            "ko_hl": "높이는"
+            "ko": "가파른 오르막길을 따라 등산객들은 골짜기에서 오래된 절까지 올라갔다.",
+            "ko_hl": "오르막"
           },
           {
             "en": "Water exerts an upward force on any object placed in it.",
