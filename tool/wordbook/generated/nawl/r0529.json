@@ -54,7 +54,7 @@
     "senses": [
       {
         "key": "disease",
-        "ko": "(병원체) 보균자, 매개체",
+        "ko": "(질병의) 보균자, 매개체, 보인자",
         "gloss": "a person or animal that carries and can pass on a disease",
         "examples": [
           {
@@ -70,9 +70,9 @@
             "ko_hl": "보균자"
           },
           {
-            "en": "Rats were long blamed as carriers of the fleas that spread plague.",
+            "en": "Rats were long blamed as the main carriers of plague in medieval cities.",
             "answer": "carriers",
-            "ko": "쥐는 오랫동안 흑사병을 퍼뜨리는 벼룩의 매개체로 지목되었다.",
+            "ko": "쥐는 오랫동안 중세 도시에서 흑사병을 옮긴 주요 매개체로 지목되어 왔다.",
             "ko_hl": "매개체"
           },
           {
@@ -97,7 +97,7 @@
       },
       {
         "key": "transport",
-        "ko": "운송 회사, 운반하는 것",
+        "ko": "운송 회사, 항공사, 운반선",
         "gloss": "a company or vehicle that transports people or goods",
         "examples": [
           {
@@ -110,13 +110,13 @@
             "en": "Freight carriers raised their prices when fuel costs climbed sharply.",
             "answer": "carriers",
             "ko": "연료비가 급등하자 화물 운송 회사들은 요금을 올렸다.",
-            "ko_hl": "화물 운송 회사들"
+            "ko_hl": "운송 회사들"
           },
           {
-            "en": "The package was lost somewhere between the seller and the shipping carrier.",
+            "en": "The package was lost after the seller handed it to the carrier.",
             "answer": "carrier",
-            "ko": "그 소포는 판매자와 배송 업체 사이 어딘가에서 분실되었다.",
-            "ko_hl": "배송 업체"
+            "ko": "그 소포는 판매자가 운송 업체에 넘긴 뒤에 분실되었다.",
+            "ko_hl": "운송 업체"
           },
           {
             "en": "Small regional carriers connect remote towns to major airports.",
@@ -125,15 +125,15 @@
             "ko_hl": "항공사들"
           },
           {
-            "en": "Students compared several moving carriers before shipping their belongings home.",
-            "answer": "carriers",
-            "ko": "학생들은 짐을 집으로 부치기 전에 여러 이삿짐 운송 업체를 비교했다.",
+            "en": "To cut costs, the store switched to a cheaper carrier for rural deliveries.",
+            "answer": "carrier",
+            "ko": "그 상점은 비용을 줄이려고 농촌 지역 배송을 더 저렴한 운송 업체로 바꾸었다.",
             "ko_hl": "운송 업체"
           },
           {
-            "en": "Oil tankers are bulk carriers designed to move huge amounts of liquid cargo.",
-            "answer": "carriers",
-            "ko": "유조선은 막대한 양의 액체 화물을 옮기도록 설계된 대형 운반선이다.",
+            "en": "This gas carrier keeps its liquid cargo extremely cold throughout the voyage.",
+            "answer": "carrier",
+            "ko": "이 가스 운반선은 항해 내내 액체 화물을 극저온으로 유지한다.",
             "ko_hl": "운반선"
           }
         ]
@@ -146,7 +146,7 @@
     "senses": [
       {
         "key": "surgery",
-        "ko": "외과의, 수술의",
+        "ko": "수술의, 외과적인",
         "gloss": "relating to or used in medical operations",
         "examples": [
           {
@@ -274,7 +274,7 @@
           {
             "en": "Video games may sharpen the coordination between what players see and how they move.",
             "answer": "coordination",
-            "ko": "비디오 게임은 플레이어가 보는 것과 움직이는 방식 사이의 협응을 날카롭게 할 수 있다.",
+            "ko": "비디오 게임은 플레이어의 시각과 움직임 사이의 협응을 향상시킬 수 있다.",
             "ko_hl": "협응"
           }
         ]
@@ -330,13 +330,13 @@
       },
       {
         "key": "flow",
-        "ko": "(공기·물이) 난기류의, 거센",
+        "ko": "(공기·물이) 거센, 요동치는, 난류의",
         "gloss": "moving in an irregular, violent way, used of air or water",
         "examples": [
           {
             "en": "Salmon must swim through turbulent rivers to reach their spawning grounds.",
             "answer": "turbulent",
-            "ko": "연어는 산란지에 도달하려고 거센 강물을 헤엄쳐 지나가야 한다.",
+            "ko": "연어는 산란지에 도달하려면 거센 강물을 헤엄쳐 지나가야 한다.",
             "ko_hl": "거센"
           },
           {
@@ -366,7 +366,7 @@
           {
             "en": "The kayakers carefully scouted the turbulent rapids before paddling through them.",
             "answer": "turbulent",
-            "ko": "카약 선수들은 거센 급류를 건너기 전에 그곳을 신중히 살폈다.",
+            "ko": "카약을 타는 사람들은 거센 급류를 통과하기 전에 그곳을 신중히 살폈다.",
             "ko_hl": "거센"
           }
         ]
@@ -401,9 +401,9 @@
             "ko_hl": "양자"
           },
           {
-            "en": "The physics lecture explained why energy can only change in fixed quanta.",
+            "en": "The physics lecture explained why an atom gains or loses energy only in fixed quanta.",
             "answer": "quanta",
-            "ko": "물리학 강의는 왜 에너지가 정해진 양자 단위로만 변할 수 있는지 설명했다.",
+            "ko": "물리학 강의는 원자가 왜 정해진 양자 단위로만 에너지를 얻거나 잃는지 설명했다.",
             "ko_hl": "양자"
           },
           {
@@ -493,15 +493,15 @@
             "ko_hl": "자외선"
           },
           {
-            "en": "A prism bends rays of white light and separates them into colors.",
+            "en": "When rays of white light pass through a prism, they separate into colors.",
             "answer": "rays",
-            "ko": "프리즘은 백색광의 광선을 굴절시켜 여러 색으로 나눈다.",
+            "ko": "백색 광선이 프리즘을 통과하면 여러 색으로 나뉜다.",
             "ko_hl": "광선"
           },
           {
             "en": "A magnifying glass can focus the sun's rays onto a single bright point.",
             "answer": "rays",
-            "ko": "돋보기는 햇빛의 광선을 밝은 한 점으로 모을 수 있다.",
+            "ko": "돋보기는 태양 광선을 밝은 한 점으로 모을 수 있다.",
             "ko_hl": "광선"
           },
           {
@@ -532,8 +532,8 @@
           {
             "en": "After weeks of failed experiments, the first positive result was a welcome ray of light.",
             "answer": "ray",
-            "ko": "몇 주간 실험이 실패한 뒤 처음 나온 긍정적 결과는 반가운 희망의 빛이었다.",
-            "ko_hl": "희망의 빛"
+            "ko": "몇 주간 실험이 실패한 뒤 처음 나온 긍정적 결과는 반가운 한 줄기 빛이었다.",
+            "ko_hl": "한 줄기"
           },
           {
             "en": "The novel ends on a ray of optimism despite its tragic events.",
@@ -551,7 +551,7 @@
             "en": "Her kind note was the only ray of comfort during a stressful exam week.",
             "answer": "ray",
             "ko": "그녀의 다정한 쪽지는 스트레스 많은 시험 주간에 유일한 위안의 빛이었다.",
-            "ko_hl": "위안의 빛"
+            "ko_hl": "빛"
           },
           {
             "en": "Survivors clung to every ray of hope as rescuers searched the rubble.",
@@ -593,7 +593,7 @@
           {
             "en": "Museums use special lighting to conserve fragile paintings and fabrics.",
             "answer": "conserve",
-            "ko": "박물관은 깨지기 쉬운 그림과 직물을 보존하려고 특수 조명을 사용한다.",
+            "ko": "박물관은 손상되기 쉬운 그림과 직물을 보존하려고 특수 조명을 사용한다.",
             "ko_hl": "보존하려고"
           },
           {
@@ -622,9 +622,9 @@
             "ko_hl": "아끼는"
           },
           {
-            "en": "Desert plants conserve water by opening their pores only at night.",
+            "en": "Many desert plants conserve water by opening their pores only at night.",
             "answer": "conserve",
-            "ko": "사막 식물은 밤에만 기공을 열어 물을 아껴 쓴다.",
+            "ko": "많은 사막 식물은 밤에만 기공을 열어 물을 아껴 쓴다.",
             "ko_hl": "아껴 쓴다"
           },
           {
@@ -677,10 +677,10 @@
             "ko_hl": "입문서"
           },
           {
-            "en": "Early schoolchildren learned to read from simple primers with pictures.",
+            "en": "In earlier centuries, children learned to read from simple primers with pictures.",
             "answer": "primers",
-            "ko": "옛날 어린 학생들은 그림이 들어간 간단한 기초 독본으로 읽기를 배웠다.",
-            "ko_hl": "기초 독본"
+            "ko": "옛날 아이들은 그림이 들어간 간단한 독본으로 읽기를 배웠다.",
+            "ko_hl": "독본"
           },
           {
             "en": "The website offers a free primer for beginners who want to learn coding.",
@@ -769,10 +769,10 @@
             "ko_hl": "꽉 쥔다"
           },
           {
-            "en": "Monkeys use their tails to grasp branches while they feed.",
+            "en": "Chimpanzees can grasp branches with their feet as well as their hands.",
             "answer": "grasp",
-            "ko": "원숭이는 먹이를 먹는 동안 꼬리로 나뭇가지를 움켜잡는다.",
-            "ko_hl": "움켜잡는다"
+            "ko": "침팬지는 손뿐만 아니라 발로도 나뭇가지를 움켜잡을 수 있다.",
+            "ko_hl": "움켜잡을"
           },
           {
             "en": "He grasped the railing to steady himself on the icy stairs.",
@@ -832,8 +832,8 @@
           {
             "en": "The glossary at the back explains the sailing terminology used in the novel.",
             "answer": "terminology",
-            "ko": "책 뒤의 용어집은 소설에 쓰인 항해 용어를 설명한다.",
-            "ko_hl": "항해 용어"
+            "ko": "책 뒤의 어휘 풀이는 소설에 쓰인 항해 용어를 설명한다.",
+            "ko_hl": "용어"
           },
           {
             "en": "Students should learn the correct terminology before writing their lab reports.",
@@ -1014,9 +1014,9 @@
             "ko_hl": "실행할"
           },
           {
-            "en": "The computer executes millions of instructions every second.",
-            "answer": "executes",
-            "ko": "컴퓨터는 매초 수백만 개의 명령을 실행한다.",
+            "en": "Modern processors execute billions of instructions every second.",
+            "answer": "execute",
+            "ko": "최신 프로세서는 매초 수십억 개의 명령을 실행한다.",
             "ko_hl": "실행한다"
           },
           {
@@ -1034,8 +1034,8 @@
           {
             "en": "The student council planned the event well but executed it poorly.",
             "answer": "executed",
-            "ko": "학생회는 행사를 잘 계획했지만 실행은 서툴렀다.",
-            "ko_hl": "실행은"
+            "ko": "학생회는 행사를 잘 계획했지만 제대로 실행하지는 못했다.",
+            "ko_hl": "실행하지는"
           }
         ]
       },
@@ -1047,7 +1047,7 @@
           {
             "en": "In medieval Europe, people could be executed for crimes such as theft.",
             "answer": "executed",
-            "ko": "중세 유럽에서는 절도 같은 범죄로 처형될 수 있었다.",
+            "ko": "중세 유럽에서는 절도 같은 범죄로도 처형될 수 있었다.",
             "ko_hl": "처형될"
           },
           {
@@ -1112,10 +1112,10 @@
             "ko_hl": "집중적인"
           },
           {
-            "en": "Intensive farming produces high yields but can exhaust the soil.",
-            "answer": "Intensive",
-            "ko": "집약적 농업은 수확량이 많지만 토양을 고갈시킬 수 있다.",
-            "ko_hl": "집약적"
+            "en": "Two hours of intensive discussion finally produced a plan both sides could accept.",
+            "answer": "intensive",
+            "ko": "두 시간의 집중적인 논의 끝에 마침내 양측이 받아들일 수 있는 계획이 나왔다.",
+            "ko_hl": "집중적인"
           },
           {
             "en": "After weeks of intensive training, the rescue dogs were ready for real searches.",
@@ -1126,8 +1126,51 @@
           {
             "en": "The research involves intensive study of a small number of families.",
             "answer": "intensive",
-            "ko": "그 연구는 소수 가족에 대한 집중적인 조사를 포함한다.",
-            "ko_hl": "집중적인"
+            "ko": "그 연구에서는 소수의 가족을 집중적으로 조사한다.",
+            "ko_hl": "집중적으로"
+          }
+        ]
+      },
+      {
+        "key": "high-input",
+        "ko": "(농업·산업이) 집약적인",
+        "gloss": "using large amounts of labor, money, energy, or materials in production",
+        "examples": [
+          {
+            "en": "Intensive farming produces high yields but can exhaust the soil.",
+            "answer": "Intensive",
+            "ko": "집약적 농업은 수확량이 많지만 토양을 고갈시킬 수 있다.",
+            "ko_hl": "집약적"
+          },
+          {
+            "en": "Rice growing was so labor-intensive that whole villages worked together at planting time.",
+            "answer": "intensive",
+            "ko": "벼농사는 매우 노동 집약적이어서 모내기 철에는 온 마을이 함께 일했다.",
+            "ko_hl": "집약적"
+          },
+          {
+            "en": "Making aluminum is an energy-intensive process that requires huge amounts of electricity.",
+            "answer": "intensive",
+            "ko": "알루미늄 생산은 막대한 전기가 필요한 에너지 집약적 공정이다.",
+            "ko_hl": "집약적"
+          },
+          {
+            "en": "Critics of intensive livestock production point to the serious water pollution it causes.",
+            "answer": "intensive",
+            "ko": "집약적 축산을 비판하는 사람들은 그로 인한 심각한 수질 오염을 지적한다.",
+            "ko_hl": "집약적"
+          },
+          {
+            "en": "As land became scarce, villagers turned to more intensive use of each field.",
+            "answer": "intensive",
+            "ko": "토지가 부족해지자 마을 사람들은 밭 하나하나를 더 집약적으로 이용하게 되었다.",
+            "ko_hl": "집약적으로"
+          },
+          {
+            "en": "Semiconductor manufacturing is highly capital-intensive, so few new firms can enter it.",
+            "answer": "intensive",
+            "ko": "반도체 제조는 매우 자본 집약적이어서 새로 진입할 수 있는 기업이 거의 없다.",
+            "ko_hl": "집약적"
           }
         ]
       }
@@ -1265,10 +1308,10 @@
             "ko_hl": "대체로"
           },
           {
-            "en": "The term is used broadly to describe any tool made from stone.",
+            "en": "Both maps are broadly accurate, although a few small villages are missing.",
             "answer": "broadly",
-            "ko": "그 용어는 돌로 만든 모든 도구를 가리키는 데 폭넓게 쓰인다.",
-            "ko_hl": "폭넓게"
+            "ko": "두 지도 모두 작은 마을 몇 개가 빠져 있지만 대체로 정확하다.",
+            "ko_hl": "대체로"
           }
         ]
       }
@@ -1284,9 +1327,9 @@
         "gloss": "the chemical processes by which a living thing turns food into energy",
         "examples": [
           {
-            "en": "Regular exercise can speed up your metabolism.",
+            "en": "Regular exercise can speed up your metabolism, even while you are resting.",
             "answer": "metabolism",
-            "ko": "규칙적인 운동은 신진대사를 촉진할 수 있다.",
+            "ko": "규칙적인 운동은 쉬고 있을 때의 신진대사까지 촉진할 수 있다.",
             "ko_hl": "신진대사"
           },
           {
@@ -1382,9 +1425,9 @@
             "ko_hl": "혁명"
           },
           {
-            "en": "Revolutionary leaders in the eighteenth century often wrote long pamphlets.",
+            "en": "Revolutionary leaders in the eighteenth century often spread their ideas through printed pamphlets.",
             "answer": "Revolutionary",
-            "ko": "18세기의 혁명 지도자들은 종종 긴 소책자를 썼다.",
+            "ko": "18세기의 혁명 지도자들은 인쇄된 소책자로 자신의 사상을 퍼뜨리는 경우가 많았다.",
             "ko_hl": "혁명"
           },
           {
@@ -1396,13 +1439,13 @@
           {
             "en": "Many revolutionary songs from that period are still sung at festivals today.",
             "answer": "revolutionary",
-            "ko": "그 시기의 많은 혁명가는 오늘날에도 축제에서 불린다.",
-            "ko_hl": "혁명가는"
+            "ko": "그 시기의 많은 혁명 노래는 오늘날에도 축제에서 불린다.",
+            "ko_hl": "혁명"
           },
           {
-            "en": "The historian studies how revolutionary groups organized secret meetings.",
+            "en": "In secret meetings, revolutionary groups planned how to overthrow the king.",
             "answer": "revolutionary",
-            "ko": "그 역사가는 혁명 단체들이 비밀 모임을 어떻게 조직했는지 연구한다.",
+            "ko": "혁명 단체들은 비밀 모임에서 왕을 타도할 방법을 계획했다.",
             "ko_hl": "혁명"
           },
           {
@@ -1480,13 +1523,13 @@
             "ko_hl": "딜레마"
           },
           {
-            "en": "The novel's hero faces a moral dilemma between loyalty and honesty.",
+            "en": "The novel's hero is torn by a moral dilemma between loyalty and honesty.",
             "answer": "dilemma",
-            "ko": "그 소설의 주인공은 충성과 정직 사이의 도덕적 딜레마에 부딪힌다.",
+            "ko": "그 소설의 주인공은 충성과 정직 사이의 도덕적 딜레마로 괴로워한다.",
             "ko_hl": "딜레마"
           },
           {
-            "en": "Farmers in the region face the dilemma of saving water or growing more crops.",
+            "en": "Farmers in the region face the dilemma of whether to save water or grow more crops.",
             "answer": "dilemma",
             "ko": "그 지역 농민들은 물을 아낄지 작물을 더 키울지의 딜레마에 놓여 있다.",
             "ko_hl": "딜레마"
@@ -1504,9 +1547,9 @@
             "ko_hl": "딜레마"
           },
           {
-            "en": "Conservationists face a dilemma when an invasive species becomes food for native birds.",
+            "en": "Removing an invasive plant poses a dilemma when native birds depend on its berries.",
             "answer": "dilemma",
-            "ko": "침입종이 토종 새의 먹이가 되면 보전론자들은 딜레마에 빠진다.",
+            "ko": "토종 새가 그 열매에 의존하는 침입 식물을 제거하는 일은 딜레마를 낳는다.",
             "ko_hl": "딜레마"
           }
         ]

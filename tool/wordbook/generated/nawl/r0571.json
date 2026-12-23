@@ -54,14 +54,14 @@
           {
             "en": "The patient was tired but still communicative, answering every question the nurse asked.",
             "answer": "communicative",
-            "ko": "환자는 피곤했지만 여전히 말을 잘해서 간호사의 모든 질문에 대답했다.",
-            "ko_hl": "말을 잘해서"
+            "ko": "환자는 피곤했지만 여전히 스스럼없이 말하며 간호사의 모든 질문에 대답했다.",
+            "ko_hl": "스스럼없이 말하며"
           },
           {
             "en": "My roommate is not very communicative in the morning before his first coffee.",
             "answer": "communicative",
-            "ko": "내 룸메이트는 아침에 첫 커피를 마시기 전에는 말수가 그리 많지 않다.",
-            "ko_hl": "말수가 그리 많지"
+            "ko": "내 룸메이트는 아침에 첫 커피를 마시기 전에는 그리 말수가 많지 않다.",
+            "ko_hl": "말수가 많지"
           },
           {
             "en": "A communicative manager keeps the whole team informed about upcoming changes.",
@@ -72,8 +72,8 @@
           {
             "en": "The usually shy student became more communicative after joining the debate club.",
             "answer": "communicative",
-            "ko": "평소 수줍던 그 학생은 토론 동아리에 들어간 뒤 말이 더 많아졌다.",
-            "ko_hl": "말이 더 많아졌다"
+            "ko": "평소 수줍던 그 학생은 토론 동아리에 들어간 뒤 더 말이 많아졌다.",
+            "ko_hl": "말이 많아졌다"
           },
           {
             "en": "Witnesses were less communicative once they realized their answers would be recorded.",
@@ -103,7 +103,7 @@
           {
             "en": "Farm work in the nineteenth century was physically exhausting for entire families.",
             "answer": "physically",
-            "ko": "19세기의 농사일은 온 가족에게 육체적으로 고된 일이었다.",
+            "ko": "19세기에 농사일은 온 가족에게 육체적으로 고된 일이었다.",
             "ko_hl": "육체적으로"
           },
           {
@@ -121,8 +121,8 @@
           {
             "en": "The dancer was physically strong but struggled with the emotional demands of the role.",
             "answer": "physically",
-            "ko": "그 무용수는 몸은 튼튼했지만 배역의 정서적 요구에는 힘겨워했다.",
-            "ko_hl": "몸은"
+            "ko": "그 무용수는 신체적으로 강했지만 배역의 정서적 요구에는 힘겨워했다.",
+            "ko_hl": "신체적으로"
           },
           {
             "en": "Some birds are physically unable to fly because their wings are too small.",
@@ -133,8 +133,8 @@
           {
             "en": "Children who are physically active tend to sleep better at night.",
             "answer": "physically",
-            "ko": "신체 활동을 많이 하는 아이들은 밤에 잠을 더 잘 자는 경향이 있다.",
-            "ko_hl": "신체 활동을"
+            "ko": "신체적으로 활발한 아이들은 밤에 잠을 더 잘 자는 경향이 있다.",
+            "ko_hl": "신체적으로"
           }
         ]
       },
@@ -174,9 +174,9 @@
             "ko_hl": "직접"
           },
           {
-            "en": "The river physically divides the city into an older northern half and a newer south.",
+            "en": "The river physically divides the city into an older northern half and a newer southern half.",
             "answer": "physically",
-            "ko": "그 강은 도시를 오래된 북쪽 절반과 더 새로운 남쪽으로 물리적으로 나눈다.",
+            "ko": "그 강은 도시를 더 오래된 북부와 더 새로운 남부로 물리적으로 나눈다.",
             "ko_hl": "물리적으로"
           }
         ]
@@ -193,21 +193,21 @@
         "gloss": "the amount of rain that falls in an area during a period",
         "examples": [
           {
-            "en": "Annual rainfall in the desert is often less than twenty-five centimeters.",
+            "en": "Annual rainfall in a desert is usually less than twenty-five centimeters.",
             "answer": "rainfall",
-            "ko": "그 사막의 연간 강우량은 흔히 25센티미터에도 미치지 못한다.",
+            "ko": "사막의 연간 강우량은 보통 25센티미터에도 미치지 못한다.",
             "ko_hl": "강우량"
           },
           {
             "en": "Heavy rainfall in the spring caused the river to overflow its banks.",
             "answer": "rainfall",
-            "ko": "봄철의 많은 강우로 강물이 둑을 넘쳐흘렀다.",
-            "ko_hl": "강우"
+            "ko": "봄철에 내린 많은 비로 강물이 둑을 넘쳐흘렀다.",
+            "ko_hl": "비"
           },
           {
             "en": "Rice farmers depend on reliable seasonal rainfall to flood their fields.",
             "answer": "rainfall",
-            "ko": "벼농사 농부들은 논에 물을 대기 위해 안정적인 계절성 강우에 의존한다.",
+            "ko": "벼농사를 짓는 농부들은 논에 물을 대기 위해 안정적인 계절성 강우에 의존한다.",
             "ko_hl": "강우"
           },
           {
@@ -219,8 +219,8 @@
           {
             "en": "Rainforests receive high rainfall throughout the year, which supports dense plant growth.",
             "answer": "rainfall",
-            "ko": "열대우림은 일 년 내내 많은 비가 내려 빽빽한 식물 성장을 뒷받침한다.",
-            "ko_hl": "비가 내려"
+            "ko": "열대우림은 일 년 내내 강우량이 많아 식물이 빽빽하게 자란다.",
+            "ko_hl": "강우량"
           },
           {
             "en": "The festival was moved indoors after forecasters predicted record rainfall for the weekend.",
@@ -395,7 +395,7 @@
             "ko_hl": "불가피하게"
           },
           {
-            "en": "When the semester ends, the library inevitably fills with students preparing for exams.",
+            "en": "Near the end of each semester, the library inevitably fills with students preparing for exams.",
             "answer": "inevitably",
             "ko": "학기 말이 되면 도서관은 어김없이 시험을 준비하는 학생들로 가득 찬다.",
             "ko_hl": "어김없이"
@@ -484,7 +484,7 @@
             "en": "The museum hired a conservator with expertise in restoring old oil paintings.",
             "answer": "expertise",
             "ko": "박물관은 오래된 유화 복원에 전문 지식이 있는 보존 전문가를 고용했다.",
-            "ko_hl": "전문 지식이"
+            "ko_hl": "전문 지식"
           },
           {
             "en": "Building the telescope required expertise from engineers, physicists and software designers.",

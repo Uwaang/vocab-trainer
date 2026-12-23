@@ -1,529 +1,529 @@
 [
- {
-  "lemma": "incline",
-  "pos": "verb",
-  "senses": [
-   {
-    "key": "tend",
-    "ko": "(be inclined to) ~하는 경향이 있다, ~하고 싶어 하다",
-    "gloss": "to tend or be disposed to think or act in a certain way",
-    "examples": [
-     {
-      "en": "Many students are inclined to postpone difficult assignments until the night before.",
-      "answer": "inclined",
-      "ko": "많은 학생은 어려운 과제를 전날 밤까지 미루는 경향이 있다.",
-      "ko_hl": "경향이 있다"
-     },
-     {
-      "en": "After reading the new data, the researchers were inclined to revise their hypothesis.",
-      "answer": "inclined",
-      "ko": "새 자료를 읽은 뒤 연구자들은 가설을 수정하고 싶어졌다.",
-      "ko_hl": "싶어졌다"
-     },
-     {
-      "en": "People who sleep poorly are more inclined to snack on sugary foods.",
-      "answer": "inclined",
-      "ko": "잠을 잘 못 자는 사람은 단 음식을 간식으로 먹는 경향이 더 강하다.",
-      "ko_hl": "경향이 더 강하다"
-     },
-     {
-      "en": "Historians incline to the view that the city declined slowly rather than suddenly.",
-      "answer": "incline",
-      "ko": "역사가들은 그 도시가 갑자기가 아니라 서서히 쇠퇴했다는 견해에 기운다.",
-      "ko_hl": "기운다"
-     },
-     {
-      "en": "Critics were not inclined to praise the novel, despite its popularity with readers.",
-      "answer": "inclined",
-      "ko": "그 소설이 독자에게 인기가 있었지만 비평가들은 칭찬할 마음이 없었다.",
-      "ko_hl": "마음이 없었다"
-     },
-     {
-      "en": "Animals raised by humans may be inclined to approach strangers without fear.",
-      "answer": "inclined",
-      "ko": "사람이 기른 동물은 낯선 사람에게 두려움 없이 다가가는 경향이 있을 수 있다.",
-      "ko_hl": "경향이"
-     }
+  {
+    "lemma": "incline",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "tend",
+        "ko": "(be inclined to) ~하는 경향이 있다, ~하고 싶어 하다",
+        "gloss": "to tend or be disposed to think or act in a certain way",
+        "examples": [
+          {
+            "en": "Many students are inclined to postpone difficult assignments until the night before.",
+            "answer": "inclined",
+            "ko": "많은 학생은 어려운 과제를 전날 밤까지 미루는 경향이 있다.",
+            "ko_hl": "경향이 있다"
+          },
+          {
+            "en": "After reading the new data, the researchers were inclined to revise their hypothesis.",
+            "answer": "inclined",
+            "ko": "새 자료를 읽은 뒤 연구자들은 가설을 수정하고 싶어졌다.",
+            "ko_hl": "싶어졌다"
+          },
+          {
+            "en": "People who sleep poorly are more inclined to snack on sugary foods.",
+            "answer": "inclined",
+            "ko": "잠을 잘 못 자는 사람은 단 음식을 간식으로 먹는 경향이 더 강하다.",
+            "ko_hl": "경향이 더 강하다"
+          },
+          {
+            "en": "Historians incline to the view that the city declined slowly rather than suddenly.",
+            "answer": "incline",
+            "ko": "역사가들은 그 도시가 갑자기가 아니라 서서히 쇠퇴했다는 견해에 기운다.",
+            "ko_hl": "기운다"
+          },
+          {
+            "en": "Critics were not inclined to praise the novel, despite its popularity with readers.",
+            "answer": "inclined",
+            "ko": "그 소설이 독자에게 인기가 있었지만 비평가들은 칭찬할 마음이 없었다.",
+            "ko_hl": "마음이 없었다"
+          },
+          {
+            "en": "Animals raised by humans may be inclined to approach strangers without fear.",
+            "answer": "inclined",
+            "ko": "사람이 기른 동물은 낯선 사람에게 두려움 없이 다가가는 경향이 있을 수 있다.",
+            "ko_hl": "경향이"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "leisure",
-  "pos": "noun",
-  "senses": [
-   {
-    "key": "free-time",
-    "ko": "여가, 자유 시간",
-    "gloss": "time free from work or duties, used for rest or enjoyment",
-    "examples": [
-     {
-      "en": "Industrial workers in the nineteenth century had very little leisure.",
-      "answer": "leisure",
-      "ko": "19세기 산업 노동자들에게는 여가가 거의 없었다.",
-      "ko_hl": "여가"
-     },
-     {
-      "en": "The survey asked residents how they spend their leisure on weekends.",
-      "answer": "leisure",
-      "ko": "그 설문은 주민들에게 주말 여가를 어떻게 보내는지 물었다.",
-      "ko_hl": "여가"
-     },
-     {
-      "en": "Reading for leisure has been linked to better vocabulary in children.",
-      "answer": "leisure",
-      "ko": "취미로 하는 독서는 아이들의 어휘력 향상과 관련이 있다.",
-      "ko_hl": "취미로"
-     },
-     {
-      "en": "Public parks were designed to give city dwellers space for leisure and exercise.",
-      "answer": "leisure",
-      "ko": "공공 공원은 도시 주민에게 여가와 운동을 위한 공간을 주도록 설계되었다.",
-      "ko_hl": "여가"
-     },
-     {
-      "en": "Retirement gives many people the leisure to learn a new instrument.",
-      "answer": "leisure",
-      "ko": "은퇴하면 많은 사람이 새 악기를 배울 여유를 얻는다.",
-      "ko_hl": "여유"
-     },
-     {
-      "en": "The growth of leisure activities created new industries such as tourism.",
-      "answer": "leisure",
-      "ko": "여가 활동이 늘어나면서 관광 같은 새로운 산업이 생겨났다.",
-      "ko_hl": "여가"
-     }
+  },
+  {
+    "lemma": "leisure",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "free-time",
+        "ko": "여가, 자유 시간",
+        "gloss": "time free from work or duties, used for rest or enjoyment",
+        "examples": [
+          {
+            "en": "Industrial workers in the nineteenth century had very little leisure.",
+            "answer": "leisure",
+            "ko": "19세기 산업 노동자들에게는 여가가 거의 없었다.",
+            "ko_hl": "여가"
+          },
+          {
+            "en": "The survey asked residents how they spend their leisure time on weekends.",
+            "answer": "leisure",
+            "ko": "그 설문은 주민들에게 주말 여가 시간을 어떻게 보내는지 물었다.",
+            "ko_hl": "여가"
+          },
+          {
+            "en": "Reading for leisure has been linked to better vocabulary in children.",
+            "answer": "leisure",
+            "ko": "취미로 하는 독서는 아이들의 어휘력 향상과 관련이 있다.",
+            "ko_hl": "취미로"
+          },
+          {
+            "en": "Public parks were designed to give city dwellers space for leisure and exercise.",
+            "answer": "leisure",
+            "ko": "공원은 도시 주민에게 여가와 운동을 위한 공간을 주도록 설계되었다.",
+            "ko_hl": "여가"
+          },
+          {
+            "en": "Retirement gives many people the leisure to learn a new instrument.",
+            "answer": "leisure",
+            "ko": "은퇴하면 많은 사람이 새 악기를 배울 여유를 얻는다.",
+            "ko_hl": "여유"
+          },
+          {
+            "en": "The growth of leisure activities created new industries such as tourism.",
+            "answer": "leisure",
+            "ko": "여가 활동이 늘어나면서 관광 같은 새로운 산업이 생겨났다.",
+            "ko_hl": "여가"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "enforcement",
-  "pos": "noun",
-  "senses": [
-   {
-    "key": "applying-rules",
-    "ko": "(법·규칙의) 시행, 집행",
-    "gloss": "the act of making sure that laws or rules are obeyed",
-    "examples": [
-     {
-      "en": "Strict enforcement of the speed limit reduced accidents on the highway.",
-      "answer": "enforcement",
-      "ko": "속도 제한을 엄격히 시행하자 고속도로 사고가 줄었다.",
-      "ko_hl": "시행하자"
-     },
-     {
-      "en": "The library's quiet rule is useless without consistent enforcement.",
-      "answer": "enforcement",
-      "ko": "도서관의 정숙 규칙은 일관된 집행 없이는 쓸모가 없다.",
-      "ko_hl": "집행"
-     },
-     {
-      "en": "Weak enforcement allowed illegal fishing to continue in the protected area.",
-      "answer": "enforcement",
-      "ko": "단속이 약해서 보호 구역에서 불법 어업이 계속되었다.",
-      "ko_hl": "단속"
-     },
-     {
-      "en": "Environmental laws depend on enforcement by trained inspectors.",
-      "answer": "enforcement",
-      "ko": "환경법은 훈련된 조사관의 집행에 달려 있다.",
-      "ko_hl": "집행"
-     },
-     {
-      "en": "Medieval towns relied on local guards for the enforcement of curfews.",
-      "answer": "enforcement",
-      "ko": "중세 도시는 통행금지를 시행하기 위해 지역 경비병에게 의존했다.",
-      "ko_hl": "시행하기"
-     },
-     {
-      "en": "The study compared how copyright enforcement differs across online platforms.",
-      "answer": "enforcement",
-      "ko": "그 연구는 저작권 집행이 온라인 플랫폼마다 어떻게 다른지 비교했다.",
-      "ko_hl": "집행"
-     }
+  },
+  {
+    "lemma": "enforcement",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "applying-rules",
+        "ko": "(법·규칙의) 시행, 집행",
+        "gloss": "the act of making sure that laws or rules are obeyed",
+        "examples": [
+          {
+            "en": "Strict enforcement of the speed limit reduced accidents on the highway.",
+            "answer": "enforcement",
+            "ko": "속도 제한을 엄격히 시행하자 고속도로 사고가 줄었다.",
+            "ko_hl": "시행하자"
+          },
+          {
+            "en": "The library's quiet rule is useless without consistent enforcement.",
+            "answer": "enforcement",
+            "ko": "도서관의 정숙 규칙은 일관된 집행 없이는 쓸모가 없다.",
+            "ko_hl": "집행"
+          },
+          {
+            "en": "Weak enforcement allowed illegal fishing to continue in the protected area.",
+            "answer": "enforcement",
+            "ko": "단속이 약해서 보호 구역에서 불법 어업이 계속되었다.",
+            "ko_hl": "단속"
+          },
+          {
+            "en": "Environmental laws depend on enforcement by trained inspectors.",
+            "answer": "enforcement",
+            "ko": "환경법이 지켜지려면 훈련된 조사관의 집행이 필요하다.",
+            "ko_hl": "집행"
+          },
+          {
+            "en": "Medieval towns relied on local guards for the enforcement of curfews.",
+            "answer": "enforcement",
+            "ko": "중세 도시는 통행금지를 시행하기 위해 지역 경비병에게 의존했다.",
+            "ko_hl": "시행하기"
+          },
+          {
+            "en": "The study compared how copyright enforcement differs across online platforms.",
+            "answer": "enforcement",
+            "ko": "그 연구는 저작권 집행이 온라인 플랫폼마다 어떻게 다른지 비교했다.",
+            "ko_hl": "집행"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "prey",
-  "pos": "noun",
-  "senses": [
-   {
-    "key": "hunted-animal",
-    "ko": "먹이, 사냥감",
-    "gloss": "an animal that is hunted and eaten by another animal",
-    "examples": [
-     {
-      "en": "Owls locate their prey in the dark mainly by sound.",
-      "answer": "prey",
-      "ko": "올빼미는 주로 소리로 어둠 속의 먹이를 찾아낸다.",
-      "ko_hl": "먹이"
-     },
-     {
-      "en": "Many insects use camouflage to avoid becoming prey for birds.",
-      "answer": "prey",
-      "ko": "많은 곤충은 새의 먹잇감이 되지 않으려고 위장을 한다.",
-      "ko_hl": "먹잇감"
-     },
-     {
-      "en": "Wolves often target weak or injured prey to save energy.",
-      "answer": "prey",
-      "ko": "늑대는 힘을 아끼려고 약하거나 다친 사냥감을 노리는 일이 많다.",
-      "ko_hl": "사냥감"
-     },
-     {
-      "en": "When prey becomes scarce, predator populations usually decline as well.",
-      "answer": "prey",
-      "ko": "먹이 동물이 부족해지면 포식자 개체 수도 대개 줄어든다.",
-      "ko_hl": "먹이 동물"
-     },
-     {
-      "en": "Spiders wrap their prey in silk before feeding on it.",
-      "answer": "prey",
-      "ko": "거미는 먹이를 먹기 전에 거미줄로 감싼다.",
-      "ko_hl": "먹이"
-     },
-     {
-      "en": "Cave paintings often show hunters chasing large prey such as bison.",
-      "answer": "prey",
-      "ko": "동굴 벽화에는 사냥꾼이 들소 같은 큰 사냥감을 쫓는 모습이 자주 나온다.",
-      "ko_hl": "사냥감"
-     }
+  },
+  {
+    "lemma": "prey",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "hunted-animal",
+        "ko": "먹이, 사냥감",
+        "gloss": "an animal that is hunted and eaten by another animal",
+        "examples": [
+          {
+            "en": "Owls locate their prey in the dark mainly by sound.",
+            "answer": "prey",
+            "ko": "올빼미는 주로 소리로 어둠 속의 먹이를 찾아낸다.",
+            "ko_hl": "먹이"
+          },
+          {
+            "en": "Many insects use camouflage to avoid becoming prey for birds.",
+            "answer": "prey",
+            "ko": "많은 곤충은 새의 먹잇감이 되지 않으려고 위장을 한다.",
+            "ko_hl": "먹잇감"
+          },
+          {
+            "en": "Wolves often target weak or injured prey to save energy.",
+            "answer": "prey",
+            "ko": "늑대는 힘을 아끼려고 약하거나 다친 사냥감을 노리는 일이 많다.",
+            "ko_hl": "사냥감"
+          },
+          {
+            "en": "When prey becomes scarce, predator populations usually decline as well.",
+            "answer": "prey",
+            "ko": "먹이 동물이 부족해지면 포식자 개체 수도 대개 줄어든다.",
+            "ko_hl": "먹이 동물"
+          },
+          {
+            "en": "Spiders wrap their prey in silk before feeding on it.",
+            "answer": "prey",
+            "ko": "거미는 먹이를 먹기 전에 거미줄로 감싼다.",
+            "ko_hl": "먹이"
+          },
+          {
+            "en": "Cave paintings often show hunters chasing large prey such as bison.",
+            "answer": "prey",
+            "ko": "동굴 벽화에는 사냥꾼이 들소 같은 큰 사냥감을 쫓는 모습이 자주 나온다.",
+            "ko_hl": "사냥감"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "cyclic",
-  "pos": "adjective",
-  "senses": [
-   {
-    "key": "repeating",
-    "ko": "순환하는, 주기적인",
-    "gloss": "happening again and again in a regular repeated pattern",
-    "examples": [
-     {
-      "en": "The seasons follow a cyclic pattern driven by the tilt of the Earth.",
-      "answer": "cyclic",
-      "ko": "계절은 지구의 기울기에 따라 순환하는 패턴을 따른다.",
-      "ko_hl": "순환하는"
-     },
-     {
-      "en": "Some ancient cultures viewed history as cyclic rather than linear.",
-      "answer": "cyclic",
-      "ko": "일부 고대 문화는 역사를 직선적이 아니라 순환적인 것으로 보았다.",
-      "ko_hl": "순환적인"
-     },
-     {
-      "en": "Retail sales show cyclic peaks around the end of each year.",
-      "answer": "cyclic",
-      "ko": "소매 판매는 매년 연말 무렵 주기적인 정점을 보인다.",
-      "ko_hl": "주기적인"
-     },
-     {
-      "en": "The cyclic rise and fall of tides is caused largely by the Moon.",
-      "answer": "cyclic",
-      "ko": "조수가 주기적으로 오르내리는 것은 주로 달 때문이다.",
-      "ko_hl": "주기적으로"
-     },
-     {
-      "en": "Engineers tested the bridge under cyclic loads to measure metal fatigue.",
-      "answer": "cyclic",
-      "ko": "기술자들은 금속 피로를 측정하려고 다리에 반복 하중을 가해 시험했다.",
-      "ko_hl": "반복"
-     },
-     {
-      "en": "The poem's cyclic structure ends with the same line that opens it.",
-      "answer": "cyclic",
-      "ko": "그 시의 순환 구조는 첫 행과 같은 행으로 끝난다.",
-      "ko_hl": "순환"
-     }
+  },
+  {
+    "lemma": "cyclic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "repeating",
+        "ko": "순환하는, 주기적인",
+        "gloss": "happening again and again in a regular repeated pattern",
+        "examples": [
+          {
+            "en": "The seasons follow a cyclic pattern driven by the tilt of the Earth.",
+            "answer": "cyclic",
+            "ko": "계절은 지구의 기울기 때문에 순환하는 패턴을 따른다.",
+            "ko_hl": "순환하는"
+          },
+          {
+            "en": "Some ancient cultures viewed history as cyclic rather than linear.",
+            "answer": "cyclic",
+            "ko": "일부 고대 문화는 역사를 직선적이 아니라 순환적인 것으로 보았다.",
+            "ko_hl": "순환적인"
+          },
+          {
+            "en": "Retail sales show cyclic peaks around the end of each year.",
+            "answer": "cyclic",
+            "ko": "소매 판매는 매년 연말 무렵 주기적인 정점을 보인다.",
+            "ko_hl": "주기적인"
+          },
+          {
+            "en": "The cyclic rise and fall of tides is caused largely by the Moon.",
+            "answer": "cyclic",
+            "ko": "조수가 주기적으로 오르내리는 것은 주로 달 때문이다.",
+            "ko_hl": "주기적으로"
+          },
+          {
+            "en": "Engineers tested the bridge under cyclic loads to measure metal fatigue.",
+            "answer": "cyclic",
+            "ko": "기술자들은 금속 피로를 측정하려고 다리에 반복 하중을 가해 시험했다.",
+            "ko_hl": "반복"
+          },
+          {
+            "en": "The poem's cyclic structure ends with the same line that opens it.",
+            "answer": "cyclic",
+            "ko": "그 시의 순환 구조는 첫 행과 같은 행으로 끝난다.",
+            "ko_hl": "순환"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "clue",
-  "pos": "noun",
-  "senses": [
-   {
-    "key": "hint",
-    "ko": "단서, 실마리",
-    "gloss": "a piece of information that helps solve a problem or mystery",
-    "examples": [
-     {
-      "en": "Fossil pollen provides clues about the climate thousands of years ago.",
-      "answer": "clues",
-      "ko": "화석 꽃가루는 수천 년 전 기후에 대한 단서를 준다.",
-      "ko_hl": "단서"
-     },
-     {
-      "en": "The detective found an important clue hidden under the carpet.",
-      "answer": "clue",
-      "ko": "형사는 카펫 밑에 숨겨진 중요한 단서를 발견했다.",
-      "ko_hl": "단서"
-     },
-     {
-      "en": "Context clues can help readers guess the meaning of unfamiliar words.",
-      "answer": "clues",
-      "ko": "문맥 단서는 독자가 낯선 단어의 뜻을 짐작하는 데 도움이 된다.",
-      "ko_hl": "단서"
-     },
-     {
-      "en": "Tool marks on the bones offered a clue to how early humans ate.",
-      "answer": "clue",
-      "ko": "뼈에 남은 도구 자국은 초기 인류가 어떻게 먹었는지에 대한 실마리를 주었다.",
-      "ko_hl": "실마리"
-     },
-     {
-      "en": "A sudden drop in sales was the first clue that customers were unhappy.",
-      "answer": "clue",
-      "ko": "갑작스러운 매출 감소가 고객이 불만스러워한다는 첫 신호였다.",
-      "ko_hl": "신호"
-     },
-     {
-      "en": "The ancient letter gives few clues about the author's identity.",
-      "answer": "clues",
-      "ko": "그 고대 편지는 저자의 정체에 대한 단서를 거의 주지 않는다.",
-      "ko_hl": "단서"
-     }
+  },
+  {
+    "lemma": "clue",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "hint",
+        "ko": "단서, 실마리",
+        "gloss": "a piece of information that helps solve a problem or mystery",
+        "examples": [
+          {
+            "en": "Fossil pollen provides clues about the climate thousands of years ago.",
+            "answer": "clues",
+            "ko": "화석 꽃가루는 수천 년 전 기후에 대한 단서를 준다.",
+            "ko_hl": "단서"
+          },
+          {
+            "en": "The detective found an important clue hidden under the carpet.",
+            "answer": "clue",
+            "ko": "형사는 카펫 밑에 숨겨진 중요한 단서를 발견했다.",
+            "ko_hl": "단서"
+          },
+          {
+            "en": "Context clues can help readers guess the meaning of unfamiliar words.",
+            "answer": "clues",
+            "ko": "문맥 단서는 독자가 낯선 단어의 뜻을 짐작하는 데 도움이 된다.",
+            "ko_hl": "단서"
+          },
+          {
+            "en": "Tool marks on the bones offered a clue to how early humans ate.",
+            "answer": "clue",
+            "ko": "뼈에 남은 도구 자국은 초기 인류가 어떻게 먹었는지에 대한 실마리를 주었다.",
+            "ko_hl": "실마리"
+          },
+          {
+            "en": "A sudden drop in sales was the first clue that customers were unhappy.",
+            "answer": "clue",
+            "ko": "갑작스러운 매출 감소가 고객이 불만스러워한다는 첫 신호였다.",
+            "ko_hl": "신호"
+          },
+          {
+            "en": "The ancient letter gives few clues about the author's identity.",
+            "answer": "clues",
+            "ko": "그 고대 편지는 저자의 정체에 대한 단서를 거의 주지 않는다.",
+            "ko_hl": "단서"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "friction",
-  "pos": "noun",
-  "senses": [
-   {
-    "key": "rubbing-force",
-    "ko": "마찰, 마찰력",
-    "gloss": "the force that resists motion when one surface rubs against another",
-    "examples": [
-     {
-      "en": "Friction between the tires and the road allows a car to stop.",
-      "answer": "Friction",
-      "ko": "타이어와 도로 사이의 마찰 덕분에 자동차가 멈출 수 있다.",
-      "ko_hl": "마찰"
-     },
-     {
-      "en": "Oil reduces friction between the moving parts of an engine.",
-      "answer": "friction",
-      "ko": "기름은 엔진의 움직이는 부품 사이의 마찰을 줄인다.",
-      "ko_hl": "마찰"
-     },
-     {
-      "en": "Early humans made fire by using friction to heat dry wood.",
-      "answer": "friction",
-      "ko": "초기 인류는 마찰을 이용해 마른 나무를 가열하여 불을 피웠다.",
-      "ko_hl": "마찰"
-     },
-     {
-      "en": "Without friction, a ball rolling on flat ground would never slow down.",
-      "answer": "friction",
-      "ko": "마찰력이 없다면 평평한 땅에서 구르는 공은 결코 느려지지 않을 것이다.",
-      "ko_hl": "마찰력"
-     },
-     {
-      "en": "Meteors glow brightly because of friction with the upper atmosphere.",
-      "answer": "friction",
-      "ko": "유성은 상층 대기와의 마찰 때문에 밝게 빛난다.",
-      "ko_hl": "마찰"
-     },
-     {
-      "en": "Rubbing your hands together creates friction that quickly warms your skin.",
-      "answer": "friction",
-      "ko": "두 손을 비비면 마찰이 생겨 피부가 금세 따뜻해진다.",
-      "ko_hl": "마찰"
-     }
+  },
+  {
+    "lemma": "friction",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "rubbing-force",
+        "ko": "마찰, 마찰력",
+        "gloss": "the force that resists motion when one surface rubs against another",
+        "examples": [
+          {
+            "en": "Friction between the tires and the road allows a car to stop.",
+            "answer": "Friction",
+            "ko": "타이어와 도로 사이의 마찰 덕분에 자동차가 멈출 수 있다.",
+            "ko_hl": "마찰"
+          },
+          {
+            "en": "Oil reduces friction between the moving parts of an engine.",
+            "answer": "friction",
+            "ko": "기름은 엔진의 움직이는 부품 사이의 마찰을 줄인다.",
+            "ko_hl": "마찰"
+          },
+          {
+            "en": "Early humans made fire by using friction to heat dry wood.",
+            "answer": "friction",
+            "ko": "초기 인류는 마찰을 이용해 마른 나무를 가열하여 불을 피웠다.",
+            "ko_hl": "마찰"
+          },
+          {
+            "en": "Without friction, a ball rolling on flat ground would never slow down.",
+            "answer": "friction",
+            "ko": "마찰력이 없다면 평평한 땅에서 구르는 공은 결코 느려지지 않을 것이다.",
+            "ko_hl": "마찰력"
+          },
+          {
+            "en": "Rock climbers wear rubber-soled shoes to increase friction on smooth stone.",
+            "answer": "friction",
+            "ko": "암벽 등반가는 매끄러운 바위에서 마찰력을 높이려고 고무창 신발을 신는다.",
+            "ko_hl": "마찰력"
+          },
+          {
+            "en": "Rubbing your hands together creates friction that quickly warms your skin.",
+            "answer": "friction",
+            "ko": "두 손을 비비면 마찰이 생겨 피부가 금세 따뜻해진다.",
+            "ko_hl": "마찰"
+          }
+        ]
+      },
+      {
+        "key": "conflict",
+        "ko": "(의견) 충돌, 불화",
+        "gloss": "disagreement or tension between people or groups",
+        "examples": [
+          {
+            "en": "Sharing a small dorm room can cause friction between roommates.",
+            "answer": "friction",
+            "ko": "작은 기숙사 방을 함께 쓰면 룸메이트 사이에 불화가 생길 수 있다.",
+            "ko_hl": "불화"
+          },
+          {
+            "en": "Unclear roles often lead to friction within research teams.",
+            "answer": "friction",
+            "ko": "역할이 불분명하면 연구팀 안에서 갈등이 생기기 쉽다.",
+            "ko_hl": "갈등"
+          },
+          {
+            "en": "There was some friction between the two departments over the shared budget.",
+            "answer": "friction",
+            "ko": "공동 예산을 두고 두 학과 사이에 약간의 마찰이 있었다.",
+            "ko_hl": "마찰"
+          },
+          {
+            "en": "The novel explores the friction between a strict father and his artistic son.",
+            "answer": "friction",
+            "ko": "그 소설은 엄격한 아버지와 예술가 기질의 아들 사이의 갈등을 다룬다.",
+            "ko_hl": "갈등"
+          },
+          {
+            "en": "Newcomers and long-time residents experienced friction as the village grew.",
+            "answer": "friction",
+            "ko": "마을이 커지면서 새로 온 사람과 오랜 주민 사이에 충돌이 생겼다.",
+            "ko_hl": "충돌"
+          },
+          {
+            "en": "Clear house rules helped the family avoid friction over chores.",
+            "answer": "friction",
+            "ko": "분명한 집안 규칙 덕분에 가족은 집안일을 두고 다투지 않을 수 있었다.",
+            "ko_hl": "다투지"
+          }
+        ]
+      }
     ]
-   },
-   {
-    "key": "conflict",
-    "ko": "(의견) 충돌, 불화",
-    "gloss": "disagreement or tension between people or groups",
-    "examples": [
-     {
-      "en": "Sharing a small dorm room can cause friction between roommates.",
-      "answer": "friction",
-      "ko": "작은 기숙사 방을 함께 쓰면 룸메이트 사이에 불화가 생길 수 있다.",
-      "ko_hl": "불화"
-     },
-     {
-      "en": "Unclear roles often lead to friction within research teams.",
-      "answer": "friction",
-      "ko": "역할이 불분명하면 연구팀 안에서 갈등이 생기기 쉽다.",
-      "ko_hl": "갈등"
-     },
-     {
-      "en": "There was some friction between the two departments over the shared budget.",
-      "answer": "friction",
-      "ko": "공동 예산을 두고 두 학과 사이에 약간의 마찰이 있었다.",
-      "ko_hl": "마찰"
-     },
-     {
-      "en": "The novel explores the friction between a strict father and his artistic son.",
-      "answer": "friction",
-      "ko": "그 소설은 엄격한 아버지와 예술가 기질의 아들 사이의 갈등을 다룬다.",
-      "ko_hl": "갈등"
-     },
-     {
-      "en": "Newcomers and long-time residents experienced friction as the village grew.",
-      "answer": "friction",
-      "ko": "마을이 커지면서 새로 온 사람과 오랜 주민 사이에 충돌이 생겼다.",
-      "ko_hl": "충돌"
-     },
-     {
-      "en": "Clear house rules helped the family avoid friction over chores.",
-      "answer": "friction",
-      "ko": "분명한 집안 규칙 덕분에 가족은 집안일을 두고 다투지 않을 수 있었다.",
-      "ko_hl": "다투지"
-     }
+  },
+  {
+    "lemma": "parenthesis",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "bracket",
+        "ko": "괄호, 소괄호",
+        "gloss": "either of the curved marks ( ) used to enclose extra information",
+        "examples": [
+          {
+            "en": "The author's birth year is given in parentheses after the name.",
+            "answer": "parentheses",
+            "ko": "저자의 출생 연도는 이름 뒤 괄호 안에 표기되어 있다.",
+            "ko_hl": "괄호"
+          },
+          {
+            "en": "In this formula, the operation inside the parentheses must be done first.",
+            "answer": "parentheses",
+            "ko": "이 공식에서는 괄호 안의 연산을 먼저 해야 한다.",
+            "ko_hl": "괄호"
+          },
+          {
+            "en": "The program crashed because a closing parenthesis was missing from the code.",
+            "answer": "parenthesis",
+            "ko": "코드에서 닫는 괄호가 빠져서 프로그램이 멈췄다.",
+            "ko_hl": "괄호"
+          },
+          {
+            "en": "Translations of foreign terms appear in parentheses throughout the textbook.",
+            "answer": "parentheses",
+            "ko": "그 교과서 곳곳에서 외국어 용어의 번역이 괄호 안에 나온다.",
+            "ko_hl": "괄호"
+          },
+          {
+            "en": "Put the abbreviation in parentheses the first time you use the full term.",
+            "answer": "parentheses",
+            "ko": "전체 용어를 처음 쓸 때 약어를 괄호 안에 넣어라.",
+            "ko_hl": "괄호"
+          },
+          {
+            "en": "Each opening parenthesis in the equation needs a matching closing one.",
+            "answer": "parenthesis",
+            "ko": "방정식에서 여는 괄호는 모두 짝을 맞춰 닫아야 한다.",
+            "ko_hl": "괄호"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "parenthesis",
-  "pos": "noun",
-  "senses": [
-   {
-    "key": "bracket",
-    "ko": "괄호, 소괄호",
-    "gloss": "either of the curved marks ( ) used to enclose extra information",
-    "examples": [
-     {
-      "en": "The author's birth year is given in parentheses after the name.",
-      "answer": "parentheses",
-      "ko": "저자의 출생 연도는 이름 뒤 괄호 안에 표기되어 있다.",
-      "ko_hl": "괄호"
-     },
-     {
-      "en": "In this formula, the operation inside the parentheses must be done first.",
-      "answer": "parentheses",
-      "ko": "이 공식에서는 괄호 안의 연산을 먼저 해야 한다.",
-      "ko_hl": "괄호"
-     },
-     {
-      "en": "The program crashed because a closing parenthesis was missing from the code.",
-      "answer": "parenthesis",
-      "ko": "코드에서 닫는 괄호가 빠져서 프로그램이 멈췄다.",
-      "ko_hl": "괄호"
-     },
-     {
-      "en": "Translations of foreign terms appear in parentheses throughout the textbook.",
-      "answer": "parentheses",
-      "ko": "그 교과서 곳곳에서 외국어 용어의 번역이 괄호 안에 나온다.",
-      "ko_hl": "괄호"
-     },
-     {
-      "en": "Put the abbreviation in parentheses the first time you use the full term.",
-      "answer": "parentheses",
-      "ko": "전체 용어를 처음 쓸 때 약어를 괄호 안에 넣어라.",
-      "ko_hl": "괄호"
-     },
-     {
-      "en": "Each opening parenthesis in the equation needs a matching closing one.",
-      "answer": "parenthesis",
-      "ko": "방정식의 모든 여는 괄호에는 짝이 맞는 닫는 것이 있어야 한다.",
-      "ko_hl": "괄호"
-     }
+  },
+  {
+    "lemma": "noble",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "admirable",
+        "ko": "고귀한, 숭고한",
+        "gloss": "having or showing fine moral qualities",
+        "examples": [
+          {
+            "en": "Volunteering to teach refugee children is a noble way to spend a summer.",
+            "answer": "noble",
+            "ko": "난민 아이들을 가르치는 자원봉사는 여름을 보내는 고귀한 방법이다.",
+            "ko_hl": "고귀한"
+          },
+          {
+            "en": "The hero of the epic makes a noble sacrifice to save his village.",
+            "answer": "noble",
+            "ko": "그 서사시의 영웅은 마을을 구하려고 숭고한 희생을 한다.",
+            "ko_hl": "숭고한"
+          },
+          {
+            "en": "Ending hunger is a noble goal, but it requires practical planning.",
+            "answer": "noble",
+            "ko": "굶주림을 없애는 것은 숭고한 목표이지만 현실적인 계획이 필요하다.",
+            "ko_hl": "숭고한"
+          },
+          {
+            "en": "Ancient philosophers argued that a noble character comes from practicing virtue.",
+            "answer": "noble",
+            "ko": "고대 철학자들은 고결한 성품이 덕을 실천하는 데서 나온다고 주장했다.",
+            "ko_hl": "고결한"
+          },
+          {
+            "en": "Despite their noble intentions, the reformers made the problem worse.",
+            "answer": "noble",
+            "ko": "선한 의도에도 불구하고 개혁가들은 문제를 더 악화시켰다.",
+            "ko_hl": "선한"
+          },
+          {
+            "en": "Returning the lost wallet with all the cash inside was a noble act.",
+            "answer": "noble",
+            "ko": "잃어버린 지갑을 안에 든 현금까지 그대로 돌려준 것은 고귀한 행동이었다.",
+            "ko_hl": "고귀한"
+          }
+        ]
+      },
+      {
+        "key": "aristocratic",
+        "ko": "귀족의, 귀족 출신의",
+        "gloss": "belonging to the highest social class by birth",
+        "examples": [
+          {
+            "en": "In medieval Europe, noble families controlled most of the farmland.",
+            "answer": "noble",
+            "ko": "중세 유럽에서는 귀족 가문이 농지 대부분을 지배했다.",
+            "ko_hl": "귀족"
+          },
+          {
+            "en": "The castle was built for a noble household and its many servants.",
+            "answer": "noble",
+            "ko": "그 성은 한 귀족 가문과 많은 하인들을 위해 지어졌다.",
+            "ko_hl": "귀족"
+          },
+          {
+            "en": "Only sons of noble birth could become officers in the old army.",
+            "answer": "noble",
+            "ko": "옛 군대에서는 귀족 출신의 아들만 장교가 될 수 있었다.",
+            "ko_hl": "귀족 출신의"
+          },
+          {
+            "en": "Portraits of noble ladies often show expensive silk and jewelry.",
+            "answer": "noble",
+            "ko": "귀족 부인의 초상화에는 비싼 비단과 보석이 자주 등장한다.",
+            "ko_hl": "귀족"
+          },
+          {
+            "en": "The play mocks a noble lord who cannot manage his own estate.",
+            "answer": "noble",
+            "ko": "그 희곡은 자기 영지도 관리하지 못하는 귀족 영주를 조롱한다.",
+            "ko_hl": "귀족"
+          },
+          {
+            "en": "Many noble titles were passed from father to eldest son.",
+            "answer": "noble",
+            "ko": "많은 귀족 작위가 아버지에게서 장남에게로 전해졌다.",
+            "ko_hl": "귀족"
+          }
+        ]
+      }
     ]
-   }
-  ]
- },
- {
-  "lemma": "noble",
-  "pos": "adjective",
-  "senses": [
-   {
-    "key": "admirable",
-    "ko": "고귀한, 숭고한",
-    "gloss": "having or showing fine moral qualities",
-    "examples": [
-     {
-      "en": "Volunteering to teach refugee children is a noble way to spend a summer.",
-      "answer": "noble",
-      "ko": "난민 아이들을 가르치는 자원봉사는 여름을 보내는 고귀한 방법이다.",
-      "ko_hl": "고귀한"
-     },
-     {
-      "en": "The hero of the epic makes a noble sacrifice to save his village.",
-      "answer": "noble",
-      "ko": "그 서사시의 영웅은 마을을 구하려고 숭고한 희생을 한다.",
-      "ko_hl": "숭고한"
-     },
-     {
-      "en": "Ending hunger is a noble goal, but it requires practical planning.",
-      "answer": "noble",
-      "ko": "굶주림을 없애는 것은 숭고한 목표이지만 현실적인 계획이 필요하다.",
-      "ko_hl": "숭고한"
-     },
-     {
-      "en": "Ancient philosophers argued that a noble character comes from practicing virtue.",
-      "answer": "noble",
-      "ko": "고대 철학자들은 고결한 성품이 덕을 실천하는 데서 나온다고 주장했다.",
-      "ko_hl": "고결한"
-     },
-     {
-      "en": "Despite their noble intentions, the reformers made the problem worse.",
-      "answer": "noble",
-      "ko": "선한 의도에도 불구하고 개혁가들은 문제를 더 악화시켰다.",
-      "ko_hl": "선한"
-     },
-     {
-      "en": "Returning the lost wallet with all the cash inside was a noble act.",
-      "answer": "noble",
-      "ko": "현금이 그대로 든 잃어버린 지갑을 돌려준 것은 고귀한 행동이었다.",
-      "ko_hl": "고귀한"
-     }
-    ]
-   },
-   {
-    "key": "aristocratic",
-    "ko": "귀족의, 귀족 출신의",
-    "gloss": "belonging to the highest social class by birth",
-    "examples": [
-     {
-      "en": "In medieval Europe, noble families controlled most of the farmland.",
-      "answer": "noble",
-      "ko": "중세 유럽에서는 귀족 가문이 농지 대부분을 지배했다.",
-      "ko_hl": "귀족"
-     },
-     {
-      "en": "The castle was built for a noble household and its many servants.",
-      "answer": "noble",
-      "ko": "그 성은 한 귀족 가문과 많은 하인들을 위해 지어졌다.",
-      "ko_hl": "귀족"
-     },
-     {
-      "en": "Only sons of noble birth could become officers in the old army.",
-      "answer": "noble",
-      "ko": "옛 군대에서는 귀족 출신의 아들만 장교가 될 수 있었다.",
-      "ko_hl": "귀족 출신의"
-     },
-     {
-      "en": "Portraits of noble ladies often show expensive silk and jewelry.",
-      "answer": "noble",
-      "ko": "귀족 부인의 초상화에는 비싼 비단과 보석이 자주 등장한다.",
-      "ko_hl": "귀족"
-     },
-     {
-      "en": "The play mocks a noble lord who cannot manage his own estate.",
-      "answer": "noble",
-      "ko": "그 희곡은 자기 영지도 관리하지 못하는 귀족 영주를 조롱한다.",
-      "ko_hl": "귀족"
-     },
-     {
-      "en": "Many noble titles were passed from father to eldest son.",
-      "answer": "noble",
-      "ko": "많은 귀족 작위가 아버지에게서 장남에게로 전해졌다.",
-      "ko_hl": "귀족"
-     }
-    ]
-   }
-  ]
- }
+  }
 ]
