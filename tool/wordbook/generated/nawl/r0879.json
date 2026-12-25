@@ -2005,7 +2005,7 @@
   },
   {
     "lemma": "whoever",
-    "pos": "conjunction",
+    "pos": "pronoun",
     "senses": [
       {
         "key": "any-person",
@@ -2054,7 +2054,7 @@
   },
   {
     "lemma": "whichever",
-    "pos": "conjunction",
+    "pos": "pronoun",
     "senses": [
       {
         "key": "any-one-of",

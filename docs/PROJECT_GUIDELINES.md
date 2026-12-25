@@ -146,7 +146,7 @@ A batch file is a JSON array of word entries:
 ]
 ```
 
-- `lemma`: the NAWL headword exactly as in the source list. `pos`: `noun`, `verb`, `adjective`, `adverb`, `preposition` or `conjunction`.
+- `lemma`: the NAWL headword exactly as in the source list. `pos`: `noun`, `verb`, `adjective`, `adverb`, `preposition`, `conjunction` or `pronoun`.
 - `skip`: instead of `pos` and `senses`, a reason for leaving the word out of the wordbook.
 - `senses[].key`: 1 to 3 lowercase English words joined by `-` (`majority`, `large-quantity`), unique within the word. It names the sense permanently: the app stores learning progress under the sense id `<lemma>:<key>`, so never rename or reuse a key once it is committed.
 - `senses[].ko`: short Korean meaning; `senses[].gloss`: short English definition in your own words.

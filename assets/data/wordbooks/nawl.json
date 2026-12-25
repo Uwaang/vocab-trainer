@@ -51270,7 +51270,7 @@
      "id": "sophisticate:refine",
      "key": "refine",
      "lemma": "sophisticate",
-     "ko": "정교한, 고도로 발달한, 세련된",
+     "ko": "(sophisticated) 정교한, 고도로 발달한, 세련된",
      "gloss": "(in the form sophisticated) complex and advanced in design, or showing refined taste and experience",
      "examples": [
       {
@@ -91996,7 +91996,7 @@
   },
   {
    "lemma": "whoever",
-   "pos": "conjunction",
+   "pos": "pronoun",
    "rank": 912,
    "band": 19,
    "forms": [
@@ -92071,7 +92071,7 @@
   },
   {
    "lemma": "whichever",
-   "pos": "conjunction",
+   "pos": "pronoun",
    "rank": 913,
    "band": 19,
    "forms": [
