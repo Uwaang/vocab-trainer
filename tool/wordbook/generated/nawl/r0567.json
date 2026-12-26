@@ -1,0 +1,2865 @@
+[
+  {
+    "lemma": "polar",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "pole-region",
+        "ko": "극지방의, 북극·남극의",
+        "gloss": "relating to the North or South Pole or the areas around them",
+        "examples": [
+          {
+            "en": "A thick layer of fat protects polar animals such as seals from the cold.",
+            "answer": "polar",
+            "ko": "물범 같은 극지방 동물은 두꺼운 지방층 덕분에 추위를 견딘다.",
+            "ko_hl": "극지방"
+          },
+          {
+            "en": "During the polar night, some Arctic towns go weeks without seeing the sun.",
+            "answer": "polar",
+            "ko": "극지방의 밤이 이어지는 동안 북극권의 일부 마을에서는 몇 주씩 해를 보지 못한다.",
+            "ko_hl": "극지방의"
+          },
+          {
+            "en": "Melting polar ice exposes darker water, which absorbs more sunlight.",
+            "answer": "polar",
+            "ko": "극지방 얼음이 녹으면 더 어두운 바닷물이 드러나 햇빛을 더 많이 흡수한다.",
+            "ko_hl": "극지방"
+          },
+          {
+            "en": "Early polar explorers often relied on dogs to pull their heavy sleds.",
+            "answer": "polar",
+            "ko": "초기 극지 탐험가들은 무거운 썰매를 끄는 일을 흔히 개에게 맡겼다.",
+            "ko_hl": "극지"
+          },
+          {
+            "en": "Mars has polar caps made of frozen water and carbon dioxide.",
+            "answer": "polar",
+            "ko": "화성에는 언 물과 이산화탄소로 이루어진 극관이 있다.",
+            "ko_hl": "극"
+          },
+          {
+            "en": "Few plants can survive the dry, freezing winds of the polar deserts.",
+            "answer": "polar",
+            "ko": "극지 사막의 건조하고 얼어붙을 듯한 바람을 견디는 식물은 드물다.",
+            "ko_hl": "극지"
+          }
+        ]
+      },
+      {
+        "key": "charged-ends",
+        "ko": "(분자가) 극성의",
+        "gloss": "having a positive electrical charge at one end and a negative charge at the other",
+        "examples": [
+          {
+            "en": "Water is a polar molecule, so it dissolves salt easily.",
+            "answer": "polar",
+            "ko": "물은 극성 분자여서 소금을 쉽게 녹인다.",
+            "ko_hl": "극성"
+          },
+          {
+            "en": "Oil does not mix with water because its molecules are not polar.",
+            "answer": "polar",
+            "ko": "기름은 분자가 극성을 띠지 않기 때문에 물과 섞이지 않는다.",
+            "ko_hl": "극성을 띠지"
+          },
+          {
+            "en": "In a polar bond, electrons are pulled closer to one of the two atoms.",
+            "answer": "polar",
+            "ko": "극성 결합에서는 전자가 두 원자 중 한쪽으로 더 끌려간다.",
+            "ko_hl": "극성"
+          },
+          {
+            "en": "Chemists chose a more polar solvent to dissolve the sugar completely.",
+            "answer": "polar",
+            "ko": "화학자들은 당을 완전히 녹이려고 극성이 더 큰 용매를 골랐다.",
+            "ko_hl": "극성이 더 큰"
+          },
+          {
+            "en": "Cell membranes block many polar substances but let small oily ones pass through.",
+            "answer": "polar",
+            "ko": "세포막은 많은 극성 물질을 막지만 기름과 잘 섞이는 작은 물질은 통과시킨다.",
+            "ko_hl": "극성"
+          },
+          {
+            "en": "Ammonia is strongly polar, with a slight negative charge on its nitrogen atom.",
+            "answer": "polar",
+            "ko": "암모니아는 질소 원자가 약한 음전하를 띠는, 극성이 강한 물질이다.",
+            "ko_hl": "극성이"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "backward",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "behind",
+        "ko": "뒤로, 뒤쪽으로",
+        "gloss": "in the direction behind you",
+        "examples": [
+          {
+            "en": "Startled by the snake, the hiker stumbled backward and dropped her map.",
+            "answer": "backward",
+            "ko": "뱀을 보고 놀란 등산객은 뒤로 비틀거리다가 지도를 떨어뜨렸다.",
+            "ko_hl": "뒤로"
+          },
+          {
+            "en": "Crayfish escape danger by flicking their tails and shooting backward through the water.",
+            "answer": "backward",
+            "ko": "가재는 꼬리를 튕겨 물속에서 뒤로 쏜살같이 움직이며 위험을 피한다.",
+            "ko_hl": "뒤로"
+          },
+          {
+            "en": "He leaned backward in his chair until it nearly tipped over.",
+            "answer": "backward",
+            "ko": "그는 의자가 넘어갈 뻔할 때까지 몸을 뒤로 젖혔다.",
+            "ko_hl": "뒤로"
+          },
+          {
+            "en": "A rocket moves forward because it pushes hot gas backward at high speed.",
+            "answer": "backward",
+            "ko": "로켓은 뜨거운 가스를 빠른 속도로 뒤로 밀어내기 때문에 앞으로 나아간다.",
+            "ko_hl": "뒤로"
+          },
+          {
+            "en": "Rowers face the stern, so they travel backward toward the finish line.",
+            "answer": "backward",
+            "ko": "조정 선수들은 배의 뒤쪽을 보고 앉으므로 결승선을 향해 뒤로 나아가는 셈이다.",
+            "ko_hl": "뒤로"
+          },
+          {
+            "en": "Hummingbirds are unusual among birds because they can fly backward.",
+            "answer": "backward",
+            "ko": "벌새는 뒤로 날 수 있다는 점에서 새 가운데 특이하다.",
+            "ko_hl": "뒤로"
+          }
+        ]
+      },
+      {
+        "key": "reverse-order",
+        "ko": "거꾸로, 역순으로; (시간을) 거슬러",
+        "gloss": "in the opposite order to usual, or toward an earlier time",
+        "examples": [
+          {
+            "en": "Patients were asked to count backward from one hundred by sevens.",
+            "answer": "backward",
+            "ko": "환자들은 100에서 7씩 빼며 거꾸로 세어 보라는 요청을 받았다.",
+            "ko_hl": "거꾸로"
+          },
+          {
+            "en": "Leonardo wrote many of his notes backward, so they are easiest to read in a mirror.",
+            "answer": "backward",
+            "ko": "레오나르도는 메모의 상당수를 거꾸로 써서, 거울에 비추어 보면 가장 읽기 쉽다.",
+            "ko_hl": "거꾸로"
+          },
+          {
+            "en": "The detective worked backward from the crime scene to reconstruct the evening.",
+            "answer": "backward",
+            "ko": "형사는 범죄 현장에서부터 거꾸로 추적해 그날 저녁의 일을 재구성했다.",
+            "ko_hl": "거꾸로"
+          },
+          {
+            "en": "Played backward, the recording sounded like an unknown language.",
+            "answer": "backward",
+            "ko": "그 녹음은 거꾸로 틀자 알 수 없는 언어처럼 들렸다.",
+            "ko_hl": "거꾸로"
+          },
+          {
+            "en": "By tracing the galaxies' motion backward in time, astronomers estimate the universe's age.",
+            "answer": "backward",
+            "ko": "천문학자들은 은하의 움직임을 시간을 거슬러 추적해 우주의 나이를 추정한다.",
+            "ko_hl": "거슬러"
+          },
+          {
+            "en": "Some planners start with the exam date and schedule their study sessions backward.",
+            "answer": "backward",
+            "ko": "시험 날짜를 먼저 정해 놓고 역순으로 공부 일정을 짜는 사람들도 있다.",
+            "ko_hl": "역순으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "multiply",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "math",
+        "ko": "곱하다",
+        "gloss": "to add a number to itself a particular number of times",
+        "examples": [
+          {
+            "en": "Multiply the length by the width to find the area of the room.",
+            "answer": "Multiply",
+            "ko": "방의 넓이를 구하려면 가로에 세로를 곱하라.",
+            "ko_hl": "곱하라"
+          },
+          {
+            "en": "If you multiply any number by zero, the result is always zero.",
+            "answer": "multiply",
+            "ko": "어떤 수든 0을 곱하면 결과는 언제나 0이다.",
+            "ko_hl": "곱하면"
+          },
+          {
+            "en": "Force is calculated by multiplying mass by acceleration.",
+            "answer": "multiplying",
+            "ko": "힘은 질량에 가속도를 곱해 계산한다.",
+            "ko_hl": "곱해"
+          },
+          {
+            "en": "The cashier multiplied the ticket price by six and forgot the group discount.",
+            "answer": "multiplied",
+            "ko": "계산원은 표 값에 6을 곱하고는 단체 할인을 깜빡했다.",
+            "ko_hl": "곱하고는"
+          },
+          {
+            "en": "Two negative numbers multiplied together always produce a positive one.",
+            "answer": "multiplied",
+            "ko": "음수 두 개를 서로 곱하면 항상 양수가 나온다.",
+            "ko_hl": "곱하면"
+          },
+          {
+            "en": "Ancient Egyptians multiplied large numbers through a series of repeated doublings.",
+            "answer": "multiplied",
+            "ko": "고대 이집트인들은 두 배로 늘리기를 되풀이하는 방식으로 큰 수를 곱했다.",
+            "ko_hl": "곱했다"
+          }
+        ]
+      },
+      {
+        "key": "increase",
+        "ko": "크게 늘다, 증식하다",
+        "gloss": "to increase greatly in number or amount, or to reproduce",
+        "examples": [
+          {
+            "en": "Bacteria multiply rapidly in food left at room temperature.",
+            "answer": "multiply",
+            "ko": "실온에 둔 음식에서는 세균이 빠르게 증식한다.",
+            "ko_hl": "증식한다"
+          },
+          {
+            "en": "Without natural predators, the rabbits multiplied until they had stripped the island of grass.",
+            "answer": "multiplied",
+            "ko": "천적이 없던 토끼들은 섬의 풀을 모조리 먹어 치울 정도로 불어났다.",
+            "ko_hl": "불어났다"
+          },
+          {
+            "en": "Complaints multiplied after the airline began charging for carry-on bags.",
+            "answer": "multiplied",
+            "ko": "항공사가 기내 수하물에 요금을 매기기 시작하자 불만이 급증했다.",
+            "ko_hl": "급증했다"
+          },
+          {
+            "en": "Printing shops multiplied across Europe in the late fifteenth century.",
+            "answer": "multiplied",
+            "ko": "15세기 말 유럽 곳곳에서 인쇄소가 크게 늘어났다.",
+            "ko_hl": "크게 늘어났다"
+          },
+          {
+            "en": "Cancer cells keep multiplying when normal cells would stop dividing.",
+            "answer": "multiplying",
+            "ko": "암세포는 정상 세포라면 분열을 멈출 상황에서도 계속 증식한다.",
+            "ko_hl": "증식한다"
+          },
+          {
+            "en": "Delays multiply the cost of a construction project faster than most owners expect.",
+            "answer": "multiply",
+            "ko": "공사가 늦어지면 대부분의 건축주가 예상하는 것보다 빠르게 비용이 불어난다.",
+            "ko_hl": "불어난다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "morality",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "right-wrong",
+        "ko": "도덕, 도덕성",
+        "gloss": "beliefs or principles about what is right and wrong behavior",
+        "examples": [
+          {
+            "en": "Philosophers have long asked whether morality depends on religion.",
+            "answer": "morality",
+            "ko": "철학자들은 도덕이 종교에 기대는 것인지 오래전부터 물어 왔다.",
+            "ko_hl": "도덕"
+          },
+          {
+            "en": "Children's sense of morality grows more flexible as they learn to consider intentions.",
+            "answer": "morality",
+            "ko": "아이들의 도덕관념은 의도를 헤아리는 법을 배우면서 더 유연해진다.",
+            "ko_hl": "도덕"
+          },
+          {
+            "en": "Many Victorian novels taught morality by punishing selfish characters in the final chapters.",
+            "answer": "morality",
+            "ko": "빅토리아 시대의 많은 소설은 마지막 장에서 이기적인 인물을 벌함으로써 도덕을 가르쳤다.",
+            "ko_hl": "도덕"
+          },
+          {
+            "en": "Students debated the morality of using animals in medical experiments.",
+            "answer": "morality",
+            "ko": "학생들은 의학 실험에 동물을 쓰는 일이 도덕적으로 옳은지 토론했다.",
+            "ko_hl": "도덕적으로 옳은지"
+          },
+          {
+            "en": "Law and morality overlap, but not every selfish act is illegal.",
+            "answer": "morality",
+            "ko": "법과 도덕은 겹치는 부분이 있지만, 이기적인 행동이 모두 불법은 아니다.",
+            "ko_hl": "도덕"
+          },
+          {
+            "en": "Some biologists trace the roots of human morality to cooperation among early primates.",
+            "answer": "morality",
+            "ko": "일부 생물학자는 인간 도덕성의 뿌리를 초기 영장류의 협력에서 찾는다.",
+            "ko_hl": "도덕성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "inferior",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "lower-quality",
+        "ko": "(질·지위가) 떨어지는, 열등한",
+        "gloss": "lower in quality, ability, or rank than someone or something else",
+        "examples": [
+          {
+            "en": "Builders who used inferior concrete were blamed when the bridge cracked.",
+            "answer": "inferior",
+            "ko": "다리에 금이 가자 질 낮은 콘크리트를 쓴 시공업자들이 비난을 받았다.",
+            "ko_hl": "질 낮은"
+          },
+          {
+            "en": "Early digital cameras produced images far inferior to those captured on film.",
+            "answer": "inferior",
+            "ko": "초기 디지털카메라의 사진은 필름으로 찍은 것보다 화질이 훨씬 떨어졌다.",
+            "ko_hl": "떨어졌다"
+          },
+          {
+            "en": "No language is inferior to another in its capacity to express complex ideas.",
+            "answer": "inferior",
+            "ko": "복잡한 생각을 표현하는 능력에서 다른 언어보다 열등한 언어는 없다.",
+            "ko_hl": "열등한"
+          },
+          {
+            "en": "Though outnumbered and equipped with inferior weapons, the defenders held the fortress for months.",
+            "answer": "inferior",
+            "ko": "수비대는 수도 적고 무기도 뒤떨어졌지만 몇 달 동안 요새를 지켜 냈다.",
+            "ko_hl": "뒤떨어졌지만"
+          },
+          {
+            "en": "Constant comparison with a talented sibling made him feel inferior.",
+            "answer": "inferior",
+            "ko": "재능 있는 형제와 늘 비교당하다 보니 그는 자신이 못났다고 느꼈다.",
+            "ko_hl": "못났다고"
+          },
+          {
+            "en": "Women's crafts were once dismissed as inferior to painting and sculpture.",
+            "answer": "inferior",
+            "ko": "여성의 공예는 한때 회화나 조각보다 수준이 낮은 것으로 무시당했다.",
+            "ko_hl": "수준이 낮은"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "actively",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "with-effort",
+        "ko": "적극적으로, 활발히",
+        "gloss": "in a way that involves real effort, action, or participation",
+        "examples": [
+          {
+            "en": "Students remember more when they actively take part in class discussions.",
+            "answer": "actively",
+            "ko": "학생들은 수업 토론에 적극적으로 참여할 때 더 많이 기억한다.",
+            "ko_hl": "적극적으로"
+          },
+          {
+            "en": "Our university actively recruits applicants from rural high schools.",
+            "answer": "actively",
+            "ko": "우리 대학은 농촌 고등학교 출신 지원자를 적극적으로 모집한다.",
+            "ko_hl": "적극적으로"
+          },
+          {
+            "en": "Cells use energy to pump sodium ions actively across their membranes.",
+            "answer": "actively",
+            "ko": "세포는 에너지를 써서 나트륨 이온을 막 너머로 능동적으로 퍼낸다.",
+            "ko_hl": "능동적으로"
+          },
+          {
+            "en": "Rather than waiting for vacancies, she actively contacted companies she admired.",
+            "answer": "actively",
+            "ko": "그녀는 빈자리가 나기를 기다리는 대신 마음에 드는 회사에 적극적으로 연락했다.",
+            "ko_hl": "적극적으로"
+          },
+          {
+            "en": "Volcanologists closely monitor mountains that are actively releasing gas.",
+            "answer": "actively",
+            "ko": "화산학자들은 가스를 활발히 내뿜는 산을 면밀히 관찰한다.",
+            "ko_hl": "활발히"
+          },
+          {
+            "en": "Several museums are actively seeking the original owners of stolen paintings.",
+            "answer": "actively",
+            "ko": "여러 미술관이 도난당한 그림의 원래 주인을 적극적으로 찾고 있다.",
+            "ko_hl": "적극적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "quotation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "quoted-words",
+        "ko": "인용문, 인용구, 인용",
+        "gloss": "words taken from a book, speech, or other source and repeated by someone else",
+        "examples": [
+          {
+            "en": "Every direct quotation in your essay must be followed by a page number.",
+            "answer": "quotation",
+            "ko": "에세이에 쓴 직접 인용문 뒤에는 반드시 쪽수를 적어야 한다.",
+            "ko_hl": "인용문"
+          },
+          {
+            "en": "She opened her graduation speech with a quotation from an ancient Greek poet.",
+            "answer": "quotation",
+            "ko": "그녀는 고대 그리스 시인의 말을 인용하며 졸업 연설을 시작했다.",
+            "ko_hl": "인용"
+          },
+          {
+            "en": "Taken out of context, the quotation seemed to support the opposite view.",
+            "answer": "quotation",
+            "ko": "앞뒤 맥락을 잘라 내자 그 인용문은 정반대의 견해를 지지하는 것처럼 보였다.",
+            "ko_hl": "인용문"
+          },
+          {
+            "en": "Many famous quotations are credited to people who never said them.",
+            "answer": "quotations",
+            "ko": "유명한 인용구 중에는 실제로는 그런 말을 한 적이 없는 사람의 것으로 알려진 것이 많다.",
+            "ko_hl": "인용구"
+          },
+          {
+            "en": "Avoid stringing together long quotations; explain the author's point in your own words.",
+            "answer": "quotations",
+            "ko": "긴 인용문을 줄줄이 늘어놓지 말고 저자의 요점을 자신의 말로 설명하라.",
+            "ko_hl": "인용문"
+          },
+          {
+            "en": "Lost works of early philosophers survive only as quotations in later books.",
+            "answer": "quotations",
+            "ko": "초기 철학자들의 사라진 저작은 후대의 책에 실린 인용문으로만 남아 있다.",
+            "ko_hl": "인용문"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "composite",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "material",
+        "ko": "복합 재료, 복합 소재",
+        "gloss": "a material made by combining two or more different substances",
+        "examples": [
+          {
+            "en": "Modern aircraft wings are often built from a lightweight carbon-fiber composite.",
+            "answer": "composite",
+            "ko": "오늘날의 항공기 날개는 가벼운 탄소 섬유 복합 소재로 만드는 경우가 많다.",
+            "ko_hl": "복합 소재"
+          },
+          {
+            "en": "Mud mixed with straw is a very old composite still used in building.",
+            "answer": "composite",
+            "ko": "짚을 섞은 진흙은 아주 오래되었지만 지금도 건축에 쓰이는 복합 재료다.",
+            "ko_hl": "복합 재료"
+          },
+          {
+            "en": "Bone is a natural composite of flexible protein and hard minerals.",
+            "answer": "composite",
+            "ko": "뼈는 유연한 단백질과 단단한 무기질로 이루어진 천연 복합 재료다.",
+            "ko_hl": "복합 재료"
+          },
+          {
+            "en": "Dentists now fill most small cavities with a tooth-colored composite.",
+            "answer": "composite",
+            "ko": "요즘 치과 의사들은 작은 충치를 대부분 치아 색 복합 재료로 메운다.",
+            "ko_hl": "복합 재료"
+          },
+          {
+            "en": "Because the composite resists corrosion, it suits boats that stay in seawater.",
+            "answer": "composite",
+            "ko": "그 복합 소재는 부식에 강해서 바닷물에 떠 있는 배에 알맞다.",
+            "ko_hl": "복합 소재"
+          },
+          {
+            "en": "Engineers tested whether the new composite would crack under repeated bending.",
+            "answer": "composite",
+            "ko": "기술자들은 새 복합 소재가 반복해서 구부려도 금이 가지 않는지 시험했다.",
+            "ko_hl": "복합 소재"
+          }
+        ]
+      },
+      {
+        "key": "combination",
+        "ko": "(여러 요소의) 합성물, 복합체",
+        "gloss": "something made up of several different parts or elements",
+        "examples": [
+          {
+            "en": "The novel's hero is a composite of three sailors the author once knew.",
+            "answer": "composite",
+            "ko": "그 소설의 주인공은 작가가 예전에 알던 선원 세 사람을 합쳐 놓은 인물이다.",
+            "ko_hl": "합쳐 놓은 인물"
+          },
+          {
+            "en": "This satellite picture is a composite of images taken over ten cloudless days.",
+            "answer": "composite",
+            "ko": "이 위성 사진은 구름 없는 열흘 동안 찍은 사진들을 합성한 것이다.",
+            "ko_hl": "합성한 것"
+          },
+          {
+            "en": "Each university's score is a composite of research, teaching, and student surveys.",
+            "answer": "composite",
+            "ko": "각 대학의 점수는 연구, 교육, 학생 설문 결과를 종합한 것이다.",
+            "ko_hl": "종합한 것"
+          },
+          {
+            "en": "What looks like one flower on a daisy is actually a composite of many tiny ones.",
+            "answer": "composite",
+            "ko": "데이지에서 꽃 한 송이처럼 보이는 것은 사실 아주 작은 꽃이 여럿 모인 복합체다.",
+            "ko_hl": "복합체"
+          },
+          {
+            "en": "Scholars believe the ancient poem is a composite assembled from older songs.",
+            "answer": "composite",
+            "ko": "학자들은 그 고대 시가 더 오래된 노래들을 모아 엮은 합성물이라고 본다.",
+            "ko_hl": "합성물"
+          },
+          {
+            "en": "Police released a composite based on descriptions from four witnesses.",
+            "answer": "composite",
+            "ko": "경찰은 목격자 네 명의 진술을 바탕으로 만든 몽타주를 공개했다.",
+            "ko_hl": "몽타주"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "historically",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "in-history",
+        "ko": "역사적으로, 예로부터",
+        "gloss": "in the past, or in relation to history",
+        "examples": [
+          {
+            "en": "Historically, most cities grew up beside rivers or natural harbors.",
+            "answer": "Historically",
+            "ko": "역사적으로 대부분의 도시는 강이나 천연 항구 곁에서 성장했다.",
+            "ko_hl": "역사적으로"
+          },
+          {
+            "en": "Nursing has historically been seen as women's work and paid accordingly.",
+            "answer": "historically",
+            "ko": "간호는 예로부터 여성의 일로 여겨졌고 보수도 그에 맞춰 낮았다.",
+            "ko_hl": "예로부터"
+          },
+          {
+            "en": "The film is entertaining but not historically accurate.",
+            "answer": "historically",
+            "ko": "그 영화는 재미있지만 역사적으로 정확하지는 않다.",
+            "ko_hl": "역사적으로"
+          },
+          {
+            "en": "Interest rates remained historically low for more than a decade.",
+            "answer": "historically",
+            "ko": "금리는 10년 넘게 역사적으로 낮은 수준에 머물렀다.",
+            "ko_hl": "역사적으로"
+          },
+          {
+            "en": "Residents fought to protect a historically important theater from demolition.",
+            "answer": "historically",
+            "ko": "주민들은 역사적으로 중요한 극장이 헐리지 않도록 맞서 싸웠다.",
+            "ko_hl": "역사적으로"
+          },
+          {
+            "en": "Salt was historically valued because it kept meat from spoiling.",
+            "answer": "historically",
+            "ko": "소금은 고기가 상하지 않게 해 주어 역사적으로 귀하게 여겨졌다.",
+            "ko_hl": "역사적으로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "textbook",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "course-book",
+        "ko": "교과서, 교재",
+        "gloss": "a book that teaches a particular subject, used especially in schools and colleges",
+        "examples": [
+          {
+            "en": "Used textbooks sell out quickly during the first week of the semester.",
+            "answer": "textbooks",
+            "ko": "학기 첫 주에는 중고 교재가 금세 다 팔린다.",
+            "ko_hl": "교재"
+          },
+          {
+            "en": "Our chemistry textbook includes practice problems at the end of each chapter.",
+            "answer": "textbook",
+            "ko": "우리 화학 교과서에는 장마다 끝에 연습 문제가 실려 있다.",
+            "ko_hl": "교과서"
+          },
+          {
+            "en": "Several studies found that history textbooks rarely mentioned ordinary workers.",
+            "answer": "textbooks",
+            "ko": "여러 연구에 따르면 역사 교과서는 평범한 노동자를 거의 언급하지 않았다.",
+            "ko_hl": "교과서"
+          },
+          {
+            "en": "Instead of assigning a textbook, the professor posted recent journal articles online.",
+            "answer": "textbook",
+            "ko": "교수는 교재를 지정하는 대신 최근 학술 논문을 온라인에 올렸다.",
+            "ko_hl": "교재"
+          },
+          {
+            "en": "New discoveries about early humans quickly made the biology textbook outdated.",
+            "answer": "textbook",
+            "ko": "초기 인류에 관한 새로운 발견이 나오면서 그 생물 교과서는 금세 시대에 뒤떨어지게 되었다.",
+            "ko_hl": "교과서"
+          },
+          {
+            "en": "He highlighted so much of his textbook that nothing stood out anymore.",
+            "answer": "textbook",
+            "ko": "그는 교과서에 형광펜을 너무 많이 칠해서 무엇이 중요한지 더는 눈에 띄지 않았다.",
+            "ko_hl": "교과서"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "bundle",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "tied-group",
+        "ko": "묶음, 다발, 꾸러미",
+        "gloss": "a group of things fastened, wrapped, or grouped together",
+        "examples": [
+          {
+            "en": "Villagers carried bundles of firewood down the mountain before the first snow.",
+            "answer": "bundles",
+            "ko": "마을 사람들은 첫눈이 오기 전에 장작 묶음을 산 아래로 날랐다.",
+            "ko_hl": "묶음"
+          },
+          {
+            "en": "A nerve is a bundle of fibers that carries signals through the body.",
+            "answer": "bundle",
+            "ko": "신경은 몸 곳곳으로 신호를 전달하는 섬유 다발이다.",
+            "ko_hl": "다발"
+          },
+          {
+            "en": "Archivists found a bundle of letters tied with a faded ribbon.",
+            "answer": "bundle",
+            "ko": "기록 보관 담당자들은 빛바랜 리본으로 묶인 편지 한 뭉치를 발견했다.",
+            "ko_hl": "뭉치"
+          },
+          {
+            "en": "Farmers once tied harvested wheat into bundles and left them to dry in the field.",
+            "answer": "bundles",
+            "ko": "옛날 농부들은 거둔 밀을 단으로 묶어 밭에서 말렸다.",
+            "ko_hl": "단"
+          },
+          {
+            "en": "Buying the software as a bundle costs less than purchasing each program separately.",
+            "answer": "bundle",
+            "ko": "소프트웨어를 묶음으로 사면 프로그램을 하나씩 살 때보다 돈이 덜 든다.",
+            "ko_hl": "묶음"
+          },
+          {
+            "en": "The traveler set down a small bundle of clothes wrapped in a blanket.",
+            "answer": "bundle",
+            "ko": "나그네는 담요로 싼 작은 옷 보따리를 내려놓았다.",
+            "ko_hl": "보따리"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "elementary",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "school",
+        "ko": "초등학교의, 초등의",
+        "gloss": "relating to the first years of a child's formal education",
+        "examples": [
+          {
+            "en": "Most elementary schools in the district now teach coding.",
+            "answer": "elementary",
+            "ko": "그 지역의 초등학교 대부분은 이제 코딩을 가르친다.",
+            "ko_hl": "초등"
+          },
+          {
+            "en": "She teaches elementary students how to grow vegetables behind the gym.",
+            "answer": "elementary",
+            "ko": "그녀는 초등학교 학생들에게 체육관 뒤에서 채소 기르는 법을 가르친다.",
+            "ko_hl": "초등학교"
+          },
+          {
+            "en": "Small classes matter most during the elementary grades, according to one long-term study.",
+            "answer": "elementary",
+            "ko": "한 장기 연구에 따르면 소규모 학급은 초등학교 시기에 가장 중요하다.",
+            "ko_hl": "초등학교"
+          },
+          {
+            "en": "Free elementary education spread through much of Europe during the nineteenth century.",
+            "answer": "elementary",
+            "ko": "19세기에 유럽 여러 지역으로 무상 초등 교육이 퍼져 나갔다.",
+            "ko_hl": "초등"
+          },
+          {
+            "en": "Many elementary teachers cover every subject from reading to science.",
+            "answer": "elementary",
+            "ko": "많은 초등학교 교사가 읽기부터 과학까지 모든 과목을 가르친다.",
+            "ko_hl": "초등학교"
+          },
+          {
+            "en": "At the elementary level, children learn fractions by folding paper and slicing fruit.",
+            "answer": "elementary",
+            "ko": "초등 단계에서 아이들은 종이를 접고 과일을 자르며 분수를 배운다.",
+            "ko_hl": "초등"
+          }
+        ]
+      },
+      {
+        "key": "basic",
+        "ko": "기초적인, 기본적인",
+        "gloss": "simple and basic; involving the first or easiest parts of a subject",
+        "examples": [
+          {
+            "en": "With only an elementary knowledge of Italian, he struggled to follow the opera.",
+            "answer": "elementary",
+            "ko": "그는 이탈리아어를 기초적인 수준만 알아서 오페라를 따라가기 힘들었다.",
+            "ko_hl": "기초적인"
+          },
+          {
+            "en": "Forgetting to label the samples was an elementary mistake for a trained chemist.",
+            "answer": "elementary",
+            "ko": "시료에 이름표를 붙이지 않은 것은 숙련된 화학자로서는 초보적인 실수였다.",
+            "ko_hl": "초보적인"
+          },
+          {
+            "en": "The puzzle requires nothing beyond elementary arithmetic and some patience.",
+            "answer": "elementary",
+            "ko": "그 퍼즐을 푸는 데는 기초적인 산수와 약간의 인내심만 있으면 된다.",
+            "ko_hl": "기초적인"
+          },
+          {
+            "en": "Workers received elementary training in first aid before entering the mine.",
+            "answer": "elementary",
+            "ko": "광부들은 갱도에 들어가기 전에 기초적인 응급 처치 교육을 받았다.",
+            "ko_hl": "기초적인"
+          },
+          {
+            "en": "An elementary principle of economics is that scarce goods tend to cost more.",
+            "answer": "elementary",
+            "ko": "희소한 재화일수록 비싼 경향이 있다는 것은 경제학의 기본적인 원리다.",
+            "ko_hl": "기본적인"
+          },
+          {
+            "en": "Even elementary safety rules, such as wearing goggles, were ignored in the workshop.",
+            "answer": "elementary",
+            "ko": "그 작업장에서는 보안경 착용 같은 기본적인 안전 수칙마저 무시되었다.",
+            "ko_hl": "기본적인"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "capitalist",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "economic-system",
+        "ko": "자본주의의, 자본주의적인",
+        "gloss": "based on or supporting an economic system in which businesses are privately owned and run for profit",
+        "examples": [
+          {
+            "en": "In capitalist economies, prices are set largely by supply and demand.",
+            "answer": "capitalist",
+            "ko": "자본주의 경제에서 가격은 주로 수요와 공급에 따라 정해진다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "The historian describes how capitalist farming replaced shared village fields.",
+            "answer": "capitalist",
+            "ko": "그 역사가는 자본주의적 농업이 마을의 공동 경작지를 대체한 과정을 서술한다.",
+            "ko_hl": "자본주의적"
+          },
+          {
+            "en": "Private ownership of factories is a central feature of the capitalist system.",
+            "answer": "capitalist",
+            "ko": "공장의 사적 소유는 자본주의 체제의 핵심적인 특징이다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "Some sociologists argue that capitalist societies measure personal worth by income.",
+            "answer": "capitalist",
+            "ko": "일부 사회학자는 자본주의 사회가 사람의 가치를 소득으로 잰다고 주장한다.",
+            "ko_hl": "자본주의"
+          },
+          {
+            "en": "Merchants in medieval Italian cities developed early capitalist practices such as profit-sharing partnerships.",
+            "answer": "capitalist",
+            "ko": "중세 이탈리아 도시의 상인들은 이익을 나누는 동업 같은 초기 자본주의적 관행을 발전시켰다.",
+            "ko_hl": "자본주의적"
+          },
+          {
+            "en": "Her early paintings mocked the capitalist pursuit of endless profit.",
+            "answer": "capitalist",
+            "ko": "그녀의 초기 그림은 끝없이 이윤을 좇는 자본주의적 행태를 조롱했다.",
+            "ko_hl": "자본주의적"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "flexibility",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "adaptability",
+        "ko": "융통성, 유연성",
+        "gloss": "the ability to change or adapt easily to new situations or needs",
+        "examples": [
+          {
+            "en": "Online courses give working parents greater flexibility in planning their week.",
+            "answer": "flexibility",
+            "ko": "온라인 강의 덕분에 일하는 부모는 한 주 계획을 더 융통성 있게 짤 수 있다.",
+            "ko_hl": "융통성"
+          },
+          {
+            "en": "Small firms often have the flexibility to change products quickly.",
+            "answer": "flexibility",
+            "ko": "작은 회사는 제품을 빠르게 바꿀 수 있는 유연성을 갖춘 경우가 많다.",
+            "ko_hl": "유연성"
+          },
+          {
+            "en": "Crows show remarkable mental flexibility when a familiar trick stops working.",
+            "answer": "flexibility",
+            "ko": "까마귀는 익숙한 방법이 통하지 않을 때 놀라운 사고의 유연성을 보인다.",
+            "ko_hl": "유연성"
+          },
+          {
+            "en": "The contract leaves little flexibility over when the rent must be paid.",
+            "answer": "flexibility",
+            "ko": "그 계약서에는 집세 납부 시기를 조정할 여지가 거의 없다.",
+            "ko_hl": "여지"
+          },
+          {
+            "en": "Because of the flexibility of Latin word order, Roman poets could shift emphasis within a line.",
+            "answer": "flexibility",
+            "ko": "라틴어 어순의 유연성 덕분에 로마 시인들은 한 행 안에서 강조점을 옮길 수 있었다.",
+            "ko_hl": "유연성"
+          },
+          {
+            "en": "Travelers who book early save money but lose the flexibility to change plans.",
+            "answer": "flexibility",
+            "ko": "일찍 예약하는 여행자는 돈을 아끼는 대신 계획을 자유롭게 바꿀 수 없게 된다.",
+            "ko_hl": "자유롭게"
+          }
+        ]
+      },
+      {
+        "key": "bending",
+        "ko": "(몸·물체의) 유연성, 신축성",
+        "gloss": "the ability to bend or stretch easily without breaking or being injured",
+        "examples": [
+          {
+            "en": "Regular stretching improves flexibility in the hips and lower back.",
+            "answer": "flexibility",
+            "ko": "꾸준히 스트레칭을 하면 고관절과 허리의 유연성이 좋아진다.",
+            "ko_hl": "유연성"
+          },
+          {
+            "en": "Bamboo's flexibility helps it survive winds that snap stiffer trees.",
+            "answer": "flexibility",
+            "ko": "대나무는 잘 휘어지는 성질 덕분에 더 뻣뻣한 나무를 부러뜨리는 바람에도 견딘다.",
+            "ko_hl": "잘 휘어지는 성질"
+          },
+          {
+            "en": "Rubber loses its flexibility at very low temperatures and may crack.",
+            "answer": "flexibility",
+            "ko": "고무는 아주 낮은 온도에서 탄력을 잃고 갈라질 수 있다.",
+            "ko_hl": "탄력"
+          },
+          {
+            "en": "Gymnasts train for years to develop both strength and flexibility.",
+            "answer": "flexibility",
+            "ko": "체조 선수들은 근력과 유연성을 함께 기르려고 몇 년씩 훈련한다.",
+            "ko_hl": "유연성"
+          },
+          {
+            "en": "A cat's spine has enough flexibility to twist its body in midair.",
+            "answer": "flexibility",
+            "ko": "고양이의 척추는 공중에서 몸을 비틀 수 있을 만큼 유연하다.",
+            "ko_hl": "유연하다"
+          },
+          {
+            "en": "Glass fibers owe their surprising flexibility to their extreme thinness.",
+            "answer": "flexibility",
+            "ko": "유리 섬유가 의외로 잘 구부러지는 것은 극도로 가늘기 때문이다.",
+            "ko_hl": "잘 구부러지는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "cord",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "string",
+        "ko": "끈, 줄",
+        "gloss": "a strong, thick string or thin rope",
+        "examples": [
+          {
+            "en": "Hikers hung their food from a branch with a nylon cord.",
+            "answer": "cord",
+            "ko": "등산객들은 나일론 끈으로 음식을 나뭇가지에 매달았다.",
+            "ko_hl": "끈"
+          },
+          {
+            "en": "The curtain is opened by pulling a silk cord on the left.",
+            "answer": "cord",
+            "ko": "그 커튼은 왼쪽에 있는 비단 줄을 당기면 열린다.",
+            "ko_hl": "줄"
+          },
+          {
+            "en": "Inca officials recorded numbers by tying knots in colored cords.",
+            "answer": "cords",
+            "ko": "잉카의 관리들은 색색의 끈에 매듭을 지어 숫자를 기록했다.",
+            "ko_hl": "끈"
+          },
+          {
+            "en": "Tie the package tightly with cord so that the lid stays closed.",
+            "answer": "cord",
+            "ko": "뚜껑이 열리지 않도록 상자를 끈으로 단단히 묶어라.",
+            "ko_hl": "끈"
+          },
+          {
+            "en": "Prehistoric potters pressed twisted cord into wet clay to decorate their jars.",
+            "answer": "cord",
+            "ko": "선사 시대의 도공들은 꼰 끈을 젖은 점토에 눌러 항아리를 장식했다.",
+            "ko_hl": "끈"
+          },
+          {
+            "en": "A whistle hung from a cord around the coach's neck.",
+            "answer": "cord",
+            "ko": "코치의 목에는 끈에 매단 호루라기가 걸려 있었다.",
+            "ko_hl": "끈"
+          }
+        ]
+      },
+      {
+        "key": "electric",
+        "ko": "전선, 코드",
+        "gloss": "a covered wire that connects electrical equipment to a power supply",
+        "examples": [
+          {
+            "en": "Unplug the lamp by holding the plug, not the cord.",
+            "answer": "cord",
+            "ko": "전등 플러그를 뽑을 때는 전선이 아니라 플러그를 잡아라.",
+            "ko_hl": "전선"
+          },
+          {
+            "en": "Someone tripped over the projector's power cord and ended the lecture early.",
+            "answer": "cord",
+            "ko": "누군가 프로젝터의 전원 코드에 걸려 넘어지는 바람에 강의가 일찍 끝났다.",
+            "ko_hl": "코드"
+          },
+          {
+            "en": "We needed an extension cord because the only outlet was across the room.",
+            "answer": "cord",
+            "ko": "콘센트가 방 건너편에 하나뿐이어서 연장 코드가 필요했다.",
+            "ko_hl": "코드"
+          },
+          {
+            "en": "Rabbits kept indoors may chew through an electrical cord.",
+            "answer": "cord",
+            "ko": "집 안에서 기르는 토끼는 전기 코드를 갉아 끊을 수 있다.",
+            "ko_hl": "코드"
+          },
+          {
+            "en": "Replace the toaster if its cord is cracked or frayed.",
+            "answer": "cord",
+            "ko": "토스터의 전선이 갈라지거나 해졌다면 새것으로 바꿔라.",
+            "ko_hl": "전선"
+          },
+          {
+            "en": "Battery-powered drills became popular because workers disliked dragging a cord around.",
+            "answer": "cord",
+            "ko": "작업자들이 전선을 끌고 다니기 싫어했기 때문에 배터리식 드릴이 인기를 끌었다.",
+            "ko_hl": "전선"
+          }
+        ]
+      },
+      {
+        "key": "body-part",
+        "ko": "(척수·탯줄·성대 등) 끈 모양의 신체 조직",
+        "gloss": "a long, thin part of the body that resembles a string or rope",
+        "examples": [
+          {
+            "en": "Signals from the brain travel down the spinal cord to the muscles.",
+            "answer": "cord",
+            "ko": "뇌에서 나온 신호는 척수를 따라 내려가 근육에 전달된다.",
+            "ko_hl": "척수"
+          },
+          {
+            "en": "Nutrients pass from mother to baby through the umbilical cord.",
+            "answer": "cord",
+            "ko": "영양분은 탯줄을 통해 엄마에게서 아기로 전달된다.",
+            "ko_hl": "탯줄"
+          },
+          {
+            "en": "When you speak, air from the lungs makes your vocal cords vibrate.",
+            "answer": "cords",
+            "ko": "말을 할 때는 폐에서 나온 공기가 성대를 진동시킨다.",
+            "ko_hl": "성대"
+          },
+          {
+            "en": "Damage to the spinal cord can leave a person unable to walk.",
+            "answer": "cord",
+            "ko": "척수가 손상되면 걷지 못하게 될 수도 있다.",
+            "ko_hl": "척수"
+          },
+          {
+            "en": "Singers rest their vocal cords for a day before an important concert.",
+            "answer": "cords",
+            "ko": "가수들은 중요한 공연을 앞두고 하루 동안 성대를 쉬게 한다.",
+            "ko_hl": "성대"
+          },
+          {
+            "en": "Bones of the spine form a tunnel that protects the delicate spinal cord.",
+            "answer": "cord",
+            "ko": "척추뼈는 연약한 척수를 보호하는 통로를 이룬다.",
+            "ko_hl": "척수"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "realistic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "practical",
+        "ko": "현실적인",
+        "gloss": "based on what is actually possible rather than on hopes",
+        "examples": [
+          {
+            "en": "Set a realistic goal, such as learning ten new words a day.",
+            "answer": "realistic",
+            "ko": "하루에 새 단어 열 개 외우기처럼 현실적인 목표를 세워라.",
+            "ko_hl": "현실적인"
+          },
+          {
+            "en": "It is not realistic to expect a full recovery within a week.",
+            "answer": "realistic",
+            "ko": "일주일 안에 완전히 회복하기를 기대하는 것은 현실적이지 않다.",
+            "ko_hl": "현실적이지"
+          },
+          {
+            "en": "Contractors gave the school a more realistic estimate of the repair costs.",
+            "answer": "realistic",
+            "ko": "시공업체들은 학교에 더 현실적인 수리비 견적을 내놓았다.",
+            "ko_hl": "현실적인"
+          },
+          {
+            "en": "She was realistic about her chances of becoming a professional dancer.",
+            "answer": "realistic",
+            "ko": "그녀는 자신이 전문 무용수가 될 가능성을 현실적으로 보고 있었다.",
+            "ko_hl": "현실적으로"
+          },
+          {
+            "en": "Solar power is now a realistic alternative to diesel generators in remote villages.",
+            "answer": "realistic",
+            "ko": "태양광 발전은 이제 외딴 마을에서 디젤 발전기를 대신할 현실적인 대안이다.",
+            "ko_hl": "현실적인"
+          },
+          {
+            "en": "A realistic schedule leaves time for illness, bad weather, and other delays.",
+            "answer": "realistic",
+            "ko": "현실적인 일정이라면 질병이나 악천후 등으로 늦어질 때를 대비한 여유가 있다.",
+            "ko_hl": "현실적인"
+          }
+        ]
+      },
+      {
+        "key": "lifelike",
+        "ko": "사실적인, 실물 같은",
+        "gloss": "showing people and things as they are in real life",
+        "examples": [
+          {
+            "en": "Roman sculptors carved realistic portraits that included wrinkles and scars.",
+            "answer": "realistic",
+            "ko": "로마의 조각가들은 주름과 흉터까지 담은 사실적인 초상을 새겼다.",
+            "ko_hl": "사실적인"
+          },
+          {
+            "en": "Pilots practice emergency landings in highly realistic flight simulators.",
+            "answer": "realistic",
+            "ko": "조종사들은 실제와 매우 흡사한 비행 시뮬레이터에서 비상 착륙을 연습한다.",
+            "ko_hl": "실제와 매우 흡사한"
+          },
+          {
+            "en": "The wax fruit looked so realistic that a child tried to bite it.",
+            "answer": "realistic",
+            "ko": "밀랍 과일이 어찌나 진짜 같던지 한 아이가 깨물어 보려고 했다.",
+            "ko_hl": "진짜 같던지"
+          },
+          {
+            "en": "Readers praised the novel for its realistic dialogue between factory workers.",
+            "answer": "realistic",
+            "ko": "독자들은 그 소설에 나오는 공장 노동자들의 사실적인 대화를 칭찬했다.",
+            "ko_hl": "사실적인"
+          },
+          {
+            "en": "Shadows and perspective helped Renaissance painters create more realistic scenes.",
+            "answer": "realistic",
+            "ko": "르네상스 화가들은 명암과 원근법을 이용해 장면을 더 사실적으로 그려 냈다.",
+            "ko_hl": "사실적으로"
+          },
+          {
+            "en": "Museum designers built a realistic model of a mammoth using yak hair.",
+            "answer": "realistic",
+            "ko": "박물관 디자이너들은 야크 털로 실물 같은 매머드 모형을 만들었다.",
+            "ko_hl": "실물 같은"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "initiation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "beginning",
+        "ko": "시작, 개시",
+        "gloss": "the act of starting something",
+        "examples": [
+          {
+            "en": "Early initiation of treatment greatly improves a patient's chance of survival.",
+            "answer": "initiation",
+            "ko": "치료를 일찍 시작하면 환자의 생존 가능성이 크게 높아진다.",
+            "ko_hl": "시작"
+          },
+          {
+            "en": "Six months passed between the initiation of the project and its first results.",
+            "answer": "initiation",
+            "ko": "프로젝트 착수부터 첫 결과가 나오기까지 여섯 달이 걸렸다.",
+            "ko_hl": "착수"
+          },
+          {
+            "en": "Shorter days trigger the initiation of flowering in chrysanthemums.",
+            "answer": "initiation",
+            "ko": "낮이 짧아지면 국화에서 꽃눈 형성이 시작된다.",
+            "ko_hl": "시작"
+          },
+          {
+            "en": "Either party may request the initiation of formal talks.",
+            "answer": "initiation",
+            "ko": "양측 중 어느 쪽이든 공식 회담의 개시를 요청할 수 있다.",
+            "ko_hl": "개시"
+          },
+          {
+            "en": "Doctors recommend the initiation of breastfeeding within an hour of birth.",
+            "answer": "initiation",
+            "ko": "의사들은 출생 후 한 시간 안에 모유 수유를 시작하라고 권한다.",
+            "ko_hl": "시작"
+          },
+          {
+            "en": "Since the initiation of the recycling program, campus waste has fallen by a third.",
+            "answer": "initiation",
+            "ko": "재활용 프로그램이 시작된 뒤로 교내 쓰레기가 3분의 1 줄었다.",
+            "ko_hl": "시작"
+          }
+        ]
+      },
+      {
+        "key": "admission-ceremony",
+        "ko": "입회식, 입문 의식, 성인식",
+        "gloss": "a ceremony or process by which someone becomes a member of a group or an adult in a community",
+        "examples": [
+          {
+            "en": "Boys in the village underwent an initiation that marked their passage to adulthood.",
+            "answer": "initiation",
+            "ko": "그 마을의 소년들은 어른이 되었음을 알리는 성인식을 치렀다.",
+            "ko_hl": "성인식"
+          },
+          {
+            "en": "New members of the secret society swore silence during their initiation.",
+            "answer": "initiation",
+            "ko": "그 비밀 결사의 새 회원들은 입회식에서 침묵을 맹세했다.",
+            "ko_hl": "입회식"
+          },
+          {
+            "en": "Anthropologists compared initiation rites in twelve farming communities.",
+            "answer": "initiation",
+            "ko": "인류학자들은 농경 공동체 열두 곳의 입문 의례를 비교했다.",
+            "ko_hl": "입문"
+          },
+          {
+            "en": "Masks worn at the initiation represented the spirits of the forest.",
+            "answer": "initiation",
+            "ko": "입문식에서 쓴 가면은 숲의 정령을 나타냈다.",
+            "ko_hl": "입문식"
+          },
+          {
+            "en": "Our choir's initiation simply involves singing a silly song in front of everyone.",
+            "answer": "initiation",
+            "ko": "우리 합창단의 신고식은 모두 앞에서 우스꽝스러운 노래를 부르는 것이 전부다.",
+            "ko_hl": "신고식"
+          },
+          {
+            "en": "After his initiation into the guild, the young mason could work anywhere in the city.",
+            "answer": "initiation",
+            "ko": "젊은 석공은 길드 입회식을 치른 뒤 도시 어디서나 일할 수 있었다.",
+            "ko_hl": "입회식"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "horizon",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "skyline",
+        "ko": "지평선, 수평선",
+        "gloss": "the line in the distance where the land or sea seems to meet the sky",
+        "examples": [
+          {
+            "en": "Just before dawn, a thin orange line appeared along the horizon.",
+            "answer": "horizon",
+            "ko": "동트기 직전 지평선을 따라 가느다란 주황색 선이 나타났다.",
+            "ko_hl": "지평선"
+          },
+          {
+            "en": "Sailors noticed that a departing ship's hull vanished below the horizon before its mast.",
+            "answer": "horizon",
+            "ko": "뱃사람들은 떠나는 배의 선체가 돛대보다 먼저 수평선 아래로 사라진다는 것을 알아챘다.",
+            "ko_hl": "수평선"
+          },
+          {
+            "en": "Near the poles in summer, the sun may never sink below the horizon.",
+            "answer": "horizon",
+            "ko": "여름철 극지방 부근에서는 해가 지평선 아래로 전혀 지지 않기도 한다.",
+            "ko_hl": "지평선"
+          },
+          {
+            "en": "Dark clouds gathered on the horizon, and the fishermen turned back.",
+            "answer": "horizon",
+            "ko": "수평선에 먹구름이 몰려오자 어부들은 뱃머리를 돌렸다.",
+            "ko_hl": "수평선"
+          },
+          {
+            "en": "From a tall lighthouse, the horizon lies farther away than it does from the beach.",
+            "answer": "horizon",
+            "ko": "높은 등대에서 보면 해변에서 볼 때보다 수평선이 더 멀리 있다.",
+            "ko_hl": "수평선"
+          },
+          {
+            "en": "Landscape painters often place the horizon low to emphasize a dramatic sky.",
+            "answer": "horizon",
+            "ko": "풍경화가들은 극적인 하늘을 강조하려고 흔히 지평선을 낮게 잡는다.",
+            "ko_hl": "지평선"
+          }
+        ]
+      },
+      {
+        "key": "range-knowledge",
+        "ko": "(주로 복수) 시야, (경험·지식의) 폭",
+        "gloss": "the limit of a person's knowledge, experience, or interests",
+        "examples": [
+          {
+            "en": "Studying abroad broadened her horizons and changed her career plans.",
+            "answer": "horizons",
+            "ko": "유학은 그녀의 시야를 넓혔고 진로 계획도 바꾸어 놓았다.",
+            "ko_hl": "시야"
+          },
+          {
+            "en": "Reading fiction from other cultures can expand a student's horizons.",
+            "answer": "horizons",
+            "ko": "다른 문화권의 소설을 읽으면 학생의 시야가 넓어질 수 있다.",
+            "ko_hl": "시야"
+          },
+          {
+            "en": "He joined the debate club to widen his intellectual horizons.",
+            "answer": "horizons",
+            "ko": "그는 지적 시야를 넓히려고 토론 동아리에 들어갔다.",
+            "ko_hl": "시야"
+          },
+          {
+            "en": "Railways opened new horizons for villagers who had never traveled beyond the next town.",
+            "answer": "horizons",
+            "ko": "철도는 이웃 마을 너머로 가 본 적 없던 시골 사람들에게 새로운 세계를 열어 주었다.",
+            "ko_hl": "세계"
+          },
+          {
+            "en": "A good elective course should stretch your horizons beyond your major.",
+            "answer": "horizons",
+            "ko": "좋은 선택 과목은 전공 밖으로 시야를 넓혀 주어야 한다.",
+            "ko_hl": "시야"
+          },
+          {
+            "en": "Travel stories enlarged the mental horizons of readers who could not leave home.",
+            "answer": "horizons",
+            "ko": "여행기는 집을 떠날 수 없는 독자들의 정신적 시야를 넓혀 주었다.",
+            "ko_hl": "시야"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "consultation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "discussion-advice",
+        "ko": "상담, 협의, 자문",
+        "gloss": "a meeting or discussion to get advice or exchange opinions before deciding",
+        "examples": [
+          {
+            "en": "Your first consultation with the academic adviser usually lasts thirty minutes.",
+            "answer": "consultation",
+            "ko": "지도 교수와의 첫 상담은 보통 30분 정도 걸린다.",
+            "ko_hl": "상담"
+          },
+          {
+            "en": "Architects changed the library plan after consultation with local residents.",
+            "answer": "consultation",
+            "ko": "건축가들은 지역 주민들과 협의한 끝에 도서관 설계를 바꾸었다.",
+            "ko_hl": "협의"
+          },
+          {
+            "en": "Patients in remote areas can now receive a medical consultation by video.",
+            "answer": "consultation",
+            "ko": "이제 외딴 지역의 환자도 영상으로 의료 상담을 받을 수 있다.",
+            "ko_hl": "상담"
+          },
+          {
+            "en": "Teachers complained that the timetable had been altered without any consultation.",
+            "answer": "consultation",
+            "ko": "교사들은 아무런 협의 없이 시간표가 바뀌었다고 항의했다.",
+            "ko_hl": "협의"
+          },
+          {
+            "en": "The lawyer offers a free consultation before accepting a case.",
+            "answer": "consultation",
+            "ko": "그 변호사는 사건을 맡기 전에 무료 상담을 해 준다.",
+            "ko_hl": "상담"
+          },
+          {
+            "en": "In close consultation with fishermen, biologists drew the boundaries of the marine reserve.",
+            "answer": "consultation",
+            "ko": "생물학자들은 어민들과 긴밀히 협의하며 해양 보호 구역의 경계를 정했다.",
+            "ko_hl": "협의"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ruler",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "leader",
+        "ko": "통치자, 지배자",
+        "gloss": "a person, such as a king or queen, who governs a country or territory",
+        "examples": [
+          {
+            "en": "The young ruler taxed foreign merchants to pay for a new palace.",
+            "answer": "ruler",
+            "ko": "젊은 통치자는 새 궁전을 지을 돈을 마련하려고 외국 상인에게 세금을 물렸다.",
+            "ko_hl": "통치자"
+          },
+          {
+            "en": "Maya rulers recorded their victories on tall carved stones.",
+            "answer": "rulers",
+            "ko": "마야의 통치자들은 높이 세운 돌에 승리의 기록을 새겼다.",
+            "ko_hl": "통치자들"
+          },
+          {
+            "en": "Many ancient rulers claimed to be descended from the gods.",
+            "answer": "rulers",
+            "ko": "고대의 많은 지배자가 신의 후손을 자처했다.",
+            "ko_hl": "지배자"
+          },
+          {
+            "en": "Coins bearing the ruler's face reminded distant subjects who governed them.",
+            "answer": "ruler",
+            "ko": "통치자의 얼굴이 새겨진 동전은 먼 곳의 백성에게 누가 자신들을 다스리는지 일깨워 주었다.",
+            "ko_hl": "통치자"
+          },
+          {
+            "en": "When the ruler died without an heir, rival families fought for the throne.",
+            "answer": "ruler",
+            "ko": "군주가 후계자 없이 죽자 경쟁하던 가문들이 왕좌를 두고 싸웠다.",
+            "ko_hl": "군주"
+          },
+          {
+            "en": "Hatshepsut, a female ruler of Egypt, sent a trading expedition to Punt.",
+            "answer": "ruler",
+            "ko": "이집트의 여성 통치자 하트셉수트는 푼트로 교역 원정대를 보냈다.",
+            "ko_hl": "통치자"
+          }
+        ]
+      },
+      {
+        "key": "measuring-tool",
+        "ko": "자",
+        "gloss": "a straight, flat tool used for measuring lengths and drawing straight lines",
+        "examples": [
+          {
+            "en": "Use a ruler to draw the axes of your graph.",
+            "answer": "ruler",
+            "ko": "그래프의 축은 자를 대고 그려라.",
+            "ko_hl": "자"
+          },
+          {
+            "en": "Each seedling was measured with a ruler every morning for two weeks.",
+            "answer": "ruler",
+            "ko": "2주 동안 매일 아침 자로 모종의 키를 하나하나 쟀다.",
+            "ko_hl": "자"
+          },
+          {
+            "en": "Place a ruler beside the fossil before photographing it to show its size.",
+            "answer": "ruler",
+            "ko": "화석을 촬영하기 전에 크기를 알 수 있도록 옆에 자를 놓아라.",
+            "ko_hl": "자"
+          },
+          {
+            "en": "My wooden ruler is marked in both inches and centimeters.",
+            "answer": "ruler",
+            "ko": "내 나무 자에는 인치와 센티미터 눈금이 모두 있다.",
+            "ko_hl": "자"
+          },
+          {
+            "en": "Without a ruler, she estimated the leaf's length using her thumb.",
+            "answer": "ruler",
+            "ko": "자가 없어서 그녀는 엄지손가락으로 잎의 길이를 어림했다.",
+            "ko_hl": "자"
+          },
+          {
+            "en": "The pupils slid coins off a ruler to test how objects fall.",
+            "answer": "ruler",
+            "ko": "학생들은 물체가 어떻게 떨어지는지 알아보려고 자 위에서 동전을 밀어 떨어뜨렸다.",
+            "ko_hl": "자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "freely",
+    "pos": "adverb",
+    "senses": [
+      {
+        "key": "without-limits",
+        "ko": "자유롭게, 마음대로",
+        "gloss": "without being controlled, restricted, or blocked",
+        "examples": [
+          {
+            "en": "Inside the reserve, elephants roam freely across thousands of hectares.",
+            "answer": "freely",
+            "ko": "보호 구역 안에서 코끼리들은 수천 헥타르를 자유롭게 돌아다닌다.",
+            "ko_hl": "자유롭게"
+          },
+          {
+            "en": "Participants spoke more freely when their supervisors were not in the room.",
+            "answer": "freely",
+            "ko": "참가자들은 상사가 방에 없을 때 더 자유롭게 말했다.",
+            "ko_hl": "자유롭게"
+          },
+          {
+            "en": "In metals, some electrons move freely from one atom to another.",
+            "answer": "freely",
+            "ko": "금속에서는 일부 전자가 한 원자에서 다른 원자로 자유롭게 이동한다.",
+            "ko_hl": "자유롭게"
+          },
+          {
+            "en": "Oil keeps the wheels turning freely even in cold weather.",
+            "answer": "freely",
+            "ko": "기름을 치면 추운 날씨에도 바퀴가 걸림 없이 돌아간다.",
+            "ko_hl": "걸림 없이"
+          },
+          {
+            "en": "Library archives are freely available to anyone with an internet connection.",
+            "answer": "freely",
+            "ko": "도서관의 기록 자료는 인터넷만 연결되면 누구나 자유롭게 이용할 수 있다.",
+            "ko_hl": "자유롭게"
+          },
+          {
+            "en": "The playwright borrowed freely from folk tales and old ballads.",
+            "answer": "freely",
+            "ko": "그 극작가는 민담과 옛 노래에서 소재를 마음껏 빌려 왔다.",
+            "ko_hl": "마음껏"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "rotate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "turn-around",
+        "ko": "회전하다, 돌다, 돌리다",
+        "gloss": "to turn around a central point or axis, or to make something do this",
+        "examples": [
+          {
+            "en": "Earth rotates on its axis once about every twenty-four hours.",
+            "answer": "rotates",
+            "ko": "지구는 약 24시간마다 한 번씩 축을 중심으로 자전한다.",
+            "ko_hl": "자전한다"
+          },
+          {
+            "en": "Venus rotates so slowly that its day is longer than its year.",
+            "answer": "rotates",
+            "ko": "금성은 아주 느리게 자전해서 하루가 1년보다 길다.",
+            "ko_hl": "자전해서"
+          },
+          {
+            "en": "An owl can rotate its head far enough to look directly behind itself.",
+            "answer": "rotate",
+            "ko": "올빼미는 바로 뒤를 볼 수 있을 만큼 머리를 돌릴 수 있다.",
+            "ko_hl": "돌릴"
+          },
+          {
+            "en": "Rotate the image ninety degrees so that the text reads from left to right.",
+            "answer": "Rotate",
+            "ko": "글자가 왼쪽에서 오른쪽으로 읽히도록 이미지를 90도 돌려라.",
+            "ko_hl": "돌려라"
+          },
+          {
+            "en": "Wind makes the turbine blades rotate, and a generator turns that motion into electricity.",
+            "answer": "rotate",
+            "ko": "바람이 터빈 날개를 회전시키면 발전기가 그 움직임을 전기로 바꾼다.",
+            "ko_hl": "회전시키면"
+          },
+          {
+            "en": "The restaurant floor rotated slowly, giving diners a view of the entire city.",
+            "answer": "rotated",
+            "ko": "식당 바닥이 천천히 돌아서 손님들은 도시 전체를 내려다볼 수 있었다.",
+            "ko_hl": "돌아서"
+          }
+        ]
+      },
+      {
+        "key": "take-turns",
+        "ko": "교대하다, 번갈아 하다, 돌려짓다",
+        "gloss": "to regularly change in a fixed order, such as people doing a job or crops in a field",
+        "examples": [
+          {
+            "en": "Farmers rotate corn with beans to keep the soil fertile.",
+            "answer": "rotate",
+            "ko": "농부들은 땅을 기름지게 유지하려고 옥수수와 콩을 번갈아 심는다.",
+            "ko_hl": "번갈아 심는다"
+          },
+          {
+            "en": "Medical students rotate through several hospital departments during their training.",
+            "answer": "rotate",
+            "ko": "의대생들은 실습 기간에 병원의 여러 과를 차례로 돈다.",
+            "ko_hl": "차례로 돈다"
+          },
+          {
+            "en": "The role of chairperson rotates among the members every six months.",
+            "answer": "rotates",
+            "ko": "의장직은 6개월마다 위원들이 돌아가며 맡는다.",
+            "ko_hl": "돌아가며 맡는다"
+          },
+          {
+            "en": "Our lab group rotates cleaning duties so that nobody gets stuck with them.",
+            "answer": "rotates",
+            "ko": "우리 실험 조는 한 사람만 도맡지 않도록 청소 당번을 돌아가며 한다.",
+            "ko_hl": "돌아가며 한다"
+          },
+          {
+            "en": "Curators rotate the fragile drawings to limit their exposure to light.",
+            "answer": "rotate",
+            "ko": "큐레이터들은 손상되기 쉬운 소묘가 빛에 덜 노출되도록 작품을 번갈아 전시한다.",
+            "ko_hl": "번갈아 전시한다"
+          },
+          {
+            "en": "Nurses who rotate between day and night shifts often sleep poorly.",
+            "answer": "rotate",
+            "ko": "낮 근무와 밤 근무를 번갈아 하는 간호사는 잠을 잘 못 자는 경우가 많다.",
+            "ko_hl": "번갈아 하는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "commodity",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "traded-good",
+        "ko": "상품, 원자재, 물자",
+        "gloss": "a product or raw material that is bought and sold",
+        "examples": [
+          {
+            "en": "Coffee is a commodity whose price can swing sharply after a single frost.",
+            "answer": "commodity",
+            "ko": "커피는 서리 한 번에도 가격이 크게 출렁일 수 있는 상품이다.",
+            "ko_hl": "상품"
+          },
+          {
+            "en": "Countries that depend on one commodity, such as copper, suffer when its price falls.",
+            "answer": "commodity",
+            "ko": "구리처럼 한 가지 원자재에 의존하는 나라는 그 가격이 떨어지면 타격을 입는다.",
+            "ko_hl": "원자재"
+          },
+          {
+            "en": "Silk was the most famous commodity carried along the trade routes to Rome.",
+            "answer": "commodity",
+            "ko": "비단은 로마로 가는 교역로를 따라 운반된 가장 유명한 상품이었다.",
+            "ko_hl": "상품"
+          },
+          {
+            "en": "During the siege, clean water became a precious commodity.",
+            "answer": "commodity",
+            "ko": "포위가 이어지는 동안 깨끗한 물은 귀한 물자가 되었다.",
+            "ko_hl": "물자"
+          },
+          {
+            "en": "Oil, wheat, and other commodities are traded on international exchanges.",
+            "answer": "commodities",
+            "ko": "석유와 밀을 비롯한 원자재는 국제 거래소에서 거래된다.",
+            "ko_hl": "원자재"
+          },
+          {
+            "en": "Critics complain that education is being treated as a commodity for sale.",
+            "answer": "commodity",
+            "ko": "비판자들은 교육이 사고파는 상품처럼 취급되고 있다고 불평한다.",
+            "ko_hl": "상품"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "elevation",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "height",
+        "ko": "해발 고도, 높이",
+        "gloss": "the height of a place above sea level",
+        "examples": [
+          {
+            "en": "At high elevations, water boils at a lower temperature.",
+            "answer": "elevations",
+            "ko": "고도가 높은 곳에서는 물이 더 낮은 온도에서 끓는다.",
+            "ko_hl": "고도"
+          },
+          {
+            "en": "La Paz sits at an elevation of more than 3,500 meters.",
+            "answer": "elevation",
+            "ko": "라파스는 해발 고도 3,500미터가 넘는 곳에 자리 잡고 있다.",
+            "ko_hl": "해발 고도"
+          },
+          {
+            "en": "Forest gives way to grassland as the elevation increases.",
+            "answer": "elevation",
+            "ko": "고도가 높아지면서 숲은 초원으로 바뀐다.",
+            "ko_hl": "고도"
+          },
+          {
+            "en": "Tea grown at higher elevations matures slowly and develops a richer flavor.",
+            "answer": "elevations",
+            "ko": "더 높은 고도에서 자란 차는 천천히 자라며 풍미가 깊어진다.",
+            "ko_hl": "고도"
+          },
+          {
+            "en": "Contour lines on a map connect points of equal elevation.",
+            "answer": "elevation",
+            "ko": "지도의 등고선은 해발 고도가 같은 지점을 이은 선이다.",
+            "ko_hl": "해발 고도"
+          },
+          {
+            "en": "Runners who live at sea level need days to adjust to this elevation.",
+            "answer": "elevation",
+            "ko": "해수면 높이에 사는 달리기 선수가 이 고도에 적응하려면 며칠이 필요하다.",
+            "ko_hl": "고도"
+          }
+        ]
+      },
+      {
+        "key": "rise",
+        "ko": "상승, 높아짐; 승격",
+        "gloss": "an increase in level, or the act of raising someone or something to a higher position",
+        "examples": [
+          {
+            "en": "Stress can cause a temporary elevation in blood pressure.",
+            "answer": "elevation",
+            "ko": "스트레스는 혈압을 일시적으로 상승시킬 수 있다.",
+            "ko_hl": "상승"
+          },
+          {
+            "en": "Researchers noted an elevation of sugar levels after the sweetened drink.",
+            "answer": "elevation",
+            "ko": "연구자들은 단 음료를 마신 뒤 혈당이 상승한 것을 확인했다.",
+            "ko_hl": "상승"
+          },
+          {
+            "en": "His elevation to the rank of general surprised the older officers.",
+            "answer": "elevation",
+            "ko": "그가 장군으로 승진하자 나이 많은 장교들은 놀랐다.",
+            "ko_hl": "승진"
+          },
+          {
+            "en": "Rest, ice, and elevation of the injured ankle help reduce swelling.",
+            "answer": "elevation",
+            "ko": "다친 발목은 쉬게 하고 얼음찜질을 하며 높이 올려 두면 부기가 가라앉는다.",
+            "ko_hl": "높이 올려 두면"
+          },
+          {
+            "en": "Critics credit her with the elevation of quilting from household craft to fine art.",
+            "answer": "elevation",
+            "ko": "평론가들은 퀼트를 가정 수공예에서 순수 예술로 격상시킨 공을 그녀에게 돌린다.",
+            "ko_hl": "격상"
+          },
+          {
+            "en": "Even a slight elevation in ocean temperature can cause corals to lose their color.",
+            "answer": "elevation",
+            "ko": "바닷물 온도가 조금만 상승해도 산호는 색을 잃을 수 있다.",
+            "ko_hl": "상승"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "intervene",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "step-in",
+        "ko": "개입하다, 끼어들다",
+        "gloss": "to become involved in a situation in order to change or stop it",
+        "examples": [
+          {
+            "en": "Teachers should intervene early when a child falls behind in reading.",
+            "answer": "intervene",
+            "ko": "아이가 읽기에서 뒤처지면 교사가 일찍 개입해야 한다.",
+            "ko_hl": "개입해야"
+          },
+          {
+            "en": "The central bank intervened to stop the currency from losing more value.",
+            "answer": "intervened",
+            "ko": "중앙은행은 통화 가치가 더 떨어지는 것을 막으려고 개입했다.",
+            "ko_hl": "개입했다"
+          },
+          {
+            "en": "Wildlife photographers rarely intervene when a predator attacks its prey.",
+            "answer": "intervene",
+            "ko": "야생 동물 사진가들은 포식자가 먹이를 공격해도 좀처럼 끼어들지 않는다.",
+            "ko_hl": "끼어들지"
+          },
+          {
+            "en": "Two strangers intervened before the argument at the bus stop turned violent.",
+            "answer": "intervened",
+            "ko": "버스 정류장의 말다툼이 폭력으로 번지기 전에 낯선 사람 둘이 말리고 나섰다.",
+            "ko_hl": "말리고 나섰다"
+          },
+          {
+            "en": "Studies suggest that bystanders are less likely to intervene when others are present.",
+            "answer": "intervene",
+            "ko": "연구에 따르면 목격자는 주변에 다른 사람이 있을 때 나설 가능성이 더 낮다.",
+            "ko_hl": "나설"
+          },
+          {
+            "en": "In Greek epics, the gods constantly intervene in human battles.",
+            "answer": "intervene",
+            "ko": "그리스 서사시에서 신들은 인간의 전투에 끊임없이 개입한다.",
+            "ko_hl": "개입한다"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "compensate",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "make-up-for",
+        "ko": "보완하다, 상쇄하다, 메우다",
+        "gloss": "to reduce or balance the bad effect of something",
+        "examples": [
+          {
+            "en": "Bats compensate for poor light by navigating with echoes.",
+            "answer": "compensate",
+            "ko": "박쥐는 메아리로 길을 찾아 부족한 빛을 보완한다.",
+            "ko_hl": "보완한다"
+          },
+          {
+            "en": "Her enthusiasm more than compensated for her lack of experience.",
+            "answer": "compensated",
+            "ko": "그녀의 열정은 부족한 경험을 메우고도 남았다.",
+            "ko_hl": "메우고도"
+          },
+          {
+            "en": "When one kidney fails, the other often grows larger to compensate.",
+            "answer": "compensate",
+            "ko": "한쪽 신장이 제 기능을 못 하면 다른 쪽이 커져 그 기능을 보완하는 경우가 많다.",
+            "ko_hl": "보완하는"
+          },
+          {
+            "en": "Extra sleep on weekends cannot fully compensate for a week of late nights.",
+            "answer": "compensate",
+            "ko": "주말에 더 잔다고 해서 일주일 내내 늦게 잔 것이 완전히 만회되지는 않는다.",
+            "ko_hl": "만회되지는"
+          },
+          {
+            "en": "Pendulum clocks used special metals to compensate for changes in temperature.",
+            "answer": "compensate",
+            "ko": "추시계는 온도 변화의 영향을 상쇄하려고 특수한 금속을 사용했다.",
+            "ko_hl": "상쇄하려고"
+          },
+          {
+            "en": "Lower rent helps compensate for the apartment's distance from campus.",
+            "answer": "compensate",
+            "ko": "집세가 싸다는 점이 캠퍼스에서 먼 아파트의 단점을 어느 정도 상쇄해 준다.",
+            "ko_hl": "상쇄해 준다"
+          }
+        ]
+      },
+      {
+        "key": "pay",
+        "ko": "보상하다, 배상하다",
+        "gloss": "to give someone money because of loss, injury, or work done",
+        "examples": [
+          {
+            "en": "Airlines must compensate passengers whose bags are lost.",
+            "answer": "compensate",
+            "ko": "항공사는 가방을 잃어버린 승객에게 배상해야 한다.",
+            "ko_hl": "배상해야"
+          },
+          {
+            "en": "Farmers were compensated for crops destroyed by the new reservoir.",
+            "answer": "compensated",
+            "ko": "농민들은 새 저수지 때문에 잃은 작물에 대해 보상받았다.",
+            "ko_hl": "보상받았다"
+          },
+          {
+            "en": "Volunteers in the sleep study will be compensated for their time.",
+            "answer": "compensated",
+            "ko": "수면 연구에 참여하는 지원자는 시간을 내준 데 대한 사례를 받는다.",
+            "ko_hl": "사례를 받는다"
+          },
+          {
+            "en": "The factory agreed to compensate workers injured in the explosion.",
+            "answer": "compensate",
+            "ko": "공장 측은 폭발 사고로 다친 노동자들에게 보상하기로 합의했다.",
+            "ko_hl": "보상하기로"
+          },
+          {
+            "en": "Many interns feel they are not fairly compensated for long hours.",
+            "answer": "compensated",
+            "ko": "많은 인턴이 오랜 시간 일하고도 정당한 대가를 받지 못한다고 느낀다.",
+            "ko_hl": "대가를 받지"
+          },
+          {
+            "en": "Medieval law sometimes required a thief to compensate the victim with livestock.",
+            "answer": "compensate",
+            "ko": "중세의 법은 도둑이 피해자에게 가축으로 배상하도록 정하기도 했다.",
+            "ko_hl": "배상하도록"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "atomic",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "of-atoms",
+        "ko": "원자의",
+        "gloss": "relating to atoms",
+        "examples": [
+          {
+            "en": "An element's atomic number tells how many protons its nucleus contains.",
+            "answer": "atomic",
+            "ko": "원소의 원자 번호는 핵에 든 양성자의 수를 나타낸다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Diamond and graphite differ only in their atomic arrangement.",
+            "answer": "atomic",
+            "ko": "다이아몬드와 흑연은 원자 배열만 다르다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Special microscopes reveal the surface of a crystal at the atomic level.",
+            "answer": "atomic",
+            "ko": "특수 현미경은 결정의 표면을 원자 수준에서 보여 준다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Early atomic theory pictured matter as tiny particles that could not be divided.",
+            "answer": "atomic",
+            "ko": "초기 원자론은 물질을 더 쪼갤 수 없는 작은 입자로 그렸다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Hydrogen has the lowest atomic mass of all the elements.",
+            "answer": "atomic",
+            "ko": "수소는 모든 원소 가운데 원자 질량이 가장 작다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "Navigation satellites carry atomic clocks that lose less than a second in thousands of years.",
+            "answer": "atomic",
+            "ko": "항법 위성에는 수천 년에 1초도 늦지 않는 원자시계가 실려 있다.",
+            "ko_hl": "원자"
+          }
+        ]
+      },
+      {
+        "key": "nuclear-energy",
+        "ko": "원자력의, 핵의",
+        "gloss": "using or relating to the energy released when atoms are split or joined",
+        "examples": [
+          {
+            "en": "Physicists warned that an atomic bomb could destroy an entire city.",
+            "answer": "atomic",
+            "ko": "물리학자들은 원자폭탄 하나로 도시 전체가 파괴될 수 있다고 경고했다.",
+            "ko_hl": "원자"
+          },
+          {
+            "en": "In the 1950s, magazines promised that atomic energy would make electricity almost free.",
+            "answer": "atomic",
+            "ko": "1950년대 잡지들은 원자력 덕분에 전기가 거의 공짜가 될 것이라고 장담했다.",
+            "ko_hl": "원자력"
+          },
+          {
+            "en": "Submarines with atomic engines can stay underwater for months.",
+            "answer": "atomic",
+            "ko": "원자력 엔진을 단 잠수함은 몇 달 동안 물속에 머물 수 있다.",
+            "ko_hl": "원자력"
+          },
+          {
+            "en": "Films about giant monsters reflected public fear of atomic weapons.",
+            "answer": "atomic",
+            "ko": "거대 괴물 영화에는 핵무기에 대한 대중의 공포가 담겨 있었다.",
+            "ko_hl": "핵"
+          },
+          {
+            "en": "Desert towns near the atomic test site later reported higher rates of cancer.",
+            "answer": "atomic",
+            "ko": "핵 실험장 인근의 사막 마을에서는 훗날 암 발생률이 더 높게 보고되었다.",
+            "ko_hl": "핵"
+          },
+          {
+            "en": "Historians call the decades after 1945 the atomic age.",
+            "answer": "atomic",
+            "ko": "역사가들은 1945년 이후 수십 년을 원자력 시대라고 부른다.",
+            "ko_hl": "원자력"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "trivial",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "unimportant",
+        "ko": "사소한, 하찮은",
+        "gloss": "having little importance, value, or difficulty",
+        "examples": [
+          {
+            "en": "Roommates often argue over trivial matters, such as whose turn it is to sweep.",
+            "answer": "trivial",
+            "ko": "룸메이트들은 누가 바닥을 쓸 차례인지 같은 사소한 문제로 자주 다툰다.",
+            "ko_hl": "사소한"
+          },
+          {
+            "en": "A trivial error in the code caused the spacecraft to miss its target.",
+            "answer": "trivial",
+            "ko": "코드의 사소한 오류 하나 때문에 우주선은 목표 지점을 벗어났다.",
+            "ko_hl": "사소한"
+          },
+          {
+            "en": "The fine was trivial compared with the profits the factory had made.",
+            "answer": "trivial",
+            "ko": "그 벌금은 공장이 벌어들인 이익에 비하면 하찮은 수준이었다.",
+            "ko_hl": "하찮은"
+          },
+          {
+            "en": "Diaries record seemingly trivial details that later prove valuable to historians.",
+            "answer": "trivial",
+            "ko": "일기에는 겉보기에는 하찮지만 훗날 역사가에게 귀중한 자료가 되는 세부 사항이 담긴다.",
+            "ko_hl": "하찮지만"
+          },
+          {
+            "en": "Moving a piano up four floors is no trivial task.",
+            "answer": "trivial",
+            "ko": "피아노를 4층까지 옮기는 것은 결코 만만한 일이 아니다.",
+            "ko_hl": "만만한"
+          },
+          {
+            "en": "Do not dismiss the side effects as trivial without asking a doctor.",
+            "answer": "trivial",
+            "ko": "의사에게 물어보지도 않고 부작용을 대수롭지 않게 여기지 마라.",
+            "ko_hl": "대수롭지 않게"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "stance",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "attitude",
+        "ko": "입장, 태도",
+        "gloss": "an opinion or attitude about an issue, especially one stated publicly",
+        "examples": [
+          {
+            "en": "The museum has taken no official stance on who painted the disputed portrait.",
+            "answer": "stance",
+            "ko": "미술관은 논란이 된 초상화를 누가 그렸는지에 대해 공식 입장을 내놓지 않았다.",
+            "ko_hl": "입장"
+          },
+          {
+            "en": "The university took a firm stance against cheating in online exams.",
+            "answer": "stance",
+            "ko": "그 대학은 온라인 시험 부정행위에 단호한 태도를 취했다.",
+            "ko_hl": "태도"
+          },
+          {
+            "en": "Over time, the economist softened his stance on import taxes.",
+            "answer": "stance",
+            "ko": "그 경제학자는 시간이 지나면서 수입 관세에 대한 입장을 누그러뜨렸다.",
+            "ko_hl": "입장"
+          },
+          {
+            "en": "Reporters are expected to adopt a neutral stance when covering a trial.",
+            "answer": "stance",
+            "ko": "기자는 재판을 보도할 때 중립적인 태도를 취해야 한다.",
+            "ko_hl": "태도"
+          },
+          {
+            "en": "Her critical stance toward modern architecture surprised the design students.",
+            "answer": "stance",
+            "ko": "현대 건축에 대한 그녀의 비판적인 태도에 디자인 전공 학생들은 놀랐다.",
+            "ko_hl": "태도"
+          },
+          {
+            "en": "Neither side in the labor dispute was willing to change its stance.",
+            "answer": "stance",
+            "ko": "노사 분쟁에서 어느 쪽도 입장을 바꾸려 하지 않았다.",
+            "ko_hl": "입장"
+          }
+        ]
+      },
+      {
+        "key": "standing-position",
+        "ko": "(서 있는) 자세",
+        "gloss": "the way a person or animal stands",
+        "examples": [
+          {
+            "en": "A wide stance helps wrestlers keep their balance.",
+            "answer": "stance",
+            "ko": "다리를 넓게 벌린 자세는 레슬링 선수가 균형을 잡는 데 도움이 된다.",
+            "ko_hl": "자세"
+          },
+          {
+            "en": "The golfer adjusted her stance before swinging at the ball.",
+            "answer": "stance",
+            "ko": "골프 선수는 공을 치기 전에 선 자세를 고쳤다.",
+            "ko_hl": "선 자세"
+          },
+          {
+            "en": "Fossil hips show that dinosaurs had an upright stance, unlike modern lizards.",
+            "answer": "stance",
+            "ko": "엉덩이뼈 화석을 보면 공룡은 오늘날의 도마뱀과 달리 다리를 곧게 편 자세로 섰다.",
+            "ko_hl": "자세"
+          },
+          {
+            "en": "Cats arch their backs in a defensive stance when they feel threatened.",
+            "answer": "stance",
+            "ko": "고양이는 위협을 느끼면 등을 둥글게 세우며 방어 자세를 취한다.",
+            "ko_hl": "자세"
+          },
+          {
+            "en": "Bend your knees slightly and return to a relaxed stance between exercises.",
+            "answer": "stance",
+            "ko": "운동 사이사이에는 무릎을 살짝 굽히고 편안한 자세로 돌아가라.",
+            "ko_hl": "자세"
+          },
+          {
+            "en": "From the statue's confident stance, scholars guessed that it represented an athlete.",
+            "answer": "stance",
+            "ko": "학자들은 조각상의 당당한 자세를 보고 운동선수를 나타낸 것이라고 짐작했다.",
+            "ko_hl": "자세"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "stabilize",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "make-steady",
+        "ko": "안정시키다, 안정되다",
+        "gloss": "to become or make something steady and unlikely to change, move, or fail",
+        "examples": [
+          {
+            "en": "Tree roots stabilize steep slopes and reduce the risk of landslides.",
+            "answer": "stabilize",
+            "ko": "나무뿌리는 가파른 비탈을 안정시켜 산사태 위험을 줄인다.",
+            "ko_hl": "안정시켜"
+          },
+          {
+            "en": "Food prices finally stabilized after two good harvests.",
+            "answer": "stabilized",
+            "ko": "두 해 연달아 풍년이 든 뒤에야 식품 가격이 안정되었다.",
+            "ko_hl": "안정되었다"
+          },
+          {
+            "en": "Paramedics stabilized the patient before the long drive to the hospital.",
+            "answer": "stabilized",
+            "ko": "구급대원들은 병원까지 먼 길을 가기 전에 환자의 상태를 안정시켰다.",
+            "ko_hl": "안정시켰다"
+          },
+          {
+            "en": "Engineers injected concrete beneath the tower to stabilize its foundation.",
+            "answer": "stabilize",
+            "ko": "기술자들은 탑의 기초를 안정시키려고 그 아래에 콘크리트를 주입했다.",
+            "ko_hl": "안정시키려고"
+          },
+          {
+            "en": "The wolf population stabilized once hunting was banned.",
+            "answer": "stabilized",
+            "ko": "사냥이 금지되자 늑대의 개체 수가 안정되었다.",
+            "ko_hl": "안정되었다"
+          },
+          {
+            "en": "Long tails help kangaroos stabilize their bodies while hopping.",
+            "answer": "stabilize",
+            "ko": "캥거루는 긴 꼬리 덕분에 뛰는 동안 몸의 균형을 잡을 수 있다.",
+            "ko_hl": "균형을 잡을"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "profound",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "very-great",
+        "ko": "(영향·변화·감정이) 깊은, 엄청난",
+        "gloss": "very great or strongly felt",
+        "examples": [
+          {
+            "en": "Movable type had a profound effect on the spread of knowledge in Europe.",
+            "answer": "profound",
+            "ko": "활자는 유럽에서 지식이 퍼지는 데 지대한 영향을 미쳤다.",
+            "ko_hl": "지대한"
+          },
+          {
+            "en": "Moving from farm to factory brought profound changes in family life.",
+            "answer": "profound",
+            "ko": "농장에서 공장으로 일터가 바뀌면서 가정생활에도 엄청난 변화가 생겼다.",
+            "ko_hl": "엄청난"
+          },
+          {
+            "en": "Losing a parent at an early age left him with a profound sense of loneliness.",
+            "answer": "profound",
+            "ko": "어린 나이에 부모를 여읜 그는 깊은 외로움을 안고 살았다.",
+            "ko_hl": "깊은"
+          },
+          {
+            "en": "There is a profound difference between memorizing a formula and understanding it.",
+            "answer": "profound",
+            "ko": "공식을 외우는 것과 이해하는 것 사이에는 엄청난 차이가 있다.",
+            "ko_hl": "엄청난"
+          },
+          {
+            "en": "Climate has a profound influence on how people design their homes.",
+            "answer": "profound",
+            "ko": "기후는 사람들이 집을 설계하는 방식에 지대한 영향을 준다.",
+            "ko_hl": "지대한"
+          },
+          {
+            "en": "After the final note, a profound silence filled the concert hall.",
+            "answer": "profound",
+            "ko": "마지막 음이 끝나자 깊은 정적이 공연장을 채웠다.",
+            "ko_hl": "깊은"
+          }
+        ]
+      },
+      {
+        "key": "deep-thought",
+        "ko": "심오한, 깊이 있는",
+        "gloss": "showing or needing great knowledge and deep thinking",
+        "examples": [
+          {
+            "en": "Children sometimes ask profound questions about time and death.",
+            "answer": "profound",
+            "ko": "아이들은 때때로 시간과 죽음에 대해 심오한 질문을 던진다.",
+            "ko_hl": "심오한"
+          },
+          {
+            "en": "Behind its simple language, the poem offers a profound reflection on aging.",
+            "answer": "profound",
+            "ko": "그 시는 쉬운 말 속에 나이 듦에 대한 깊이 있는 성찰을 담고 있다.",
+            "ko_hl": "깊이 있는"
+          },
+          {
+            "en": "Her lecture contained one profound insight that students discussed for weeks.",
+            "answer": "profound",
+            "ko": "그녀의 강의에는 학생들이 몇 주 동안이나 이야기할 만큼 깊이 있는 통찰이 하나 있었다.",
+            "ko_hl": "깊이 있는"
+          },
+          {
+            "en": "What sounded profound at midnight seemed rather silly the next morning.",
+            "answer": "profound",
+            "ko": "한밤중에는 심오하게 들리던 말이 다음 날 아침에는 꽤 우스워 보였다.",
+            "ko_hl": "심오하게"
+          },
+          {
+            "en": "Ancient thinkers left short but profound sayings about how to live well.",
+            "answer": "profound",
+            "ko": "고대 사상가들은 잘 사는 법에 대해 짧지만 심오한 격언을 남겼다.",
+            "ko_hl": "심오한"
+          },
+          {
+            "en": "Few comedies manage to be both hilarious and profound.",
+            "answer": "profound",
+            "ko": "배꼽 빠지게 웃기면서도 깊이 있는 희극은 드물다.",
+            "ko_hl": "깊이 있는"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "whereby",
+    "pos": "conjunction",
+    "senses": [
+      {
+        "key": "by-which",
+        "ko": "그에 따라, (~하는 방식·제도 등) 그것을 통해",
+        "gloss": "by which; according to which method, system, or arrangement",
+        "examples": [
+          {
+            "en": "Photosynthesis is the process whereby plants turn light into chemical energy.",
+            "answer": "whereby",
+            "ko": "광합성은 식물이 이를 통해 빛을 화학 에너지로 바꾸는 과정이다.",
+            "ko_hl": "이를 통해"
+          },
+          {
+            "en": "The two colleges have an agreement whereby students can take courses at either campus.",
+            "answer": "whereby",
+            "ko": "두 대학은 협정을 맺고 있으며, 이에 따라 학생들은 어느 캠퍼스에서든 수업을 들을 수 있다.",
+            "ko_hl": "이에 따라"
+          },
+          {
+            "en": "Villagers created a system whereby each family received water on a different day.",
+            "answer": "whereby",
+            "ko": "마을 사람들은 제도를 하나 만들었고, 그에 따라 집집마다 다른 날에 물을 받았다.",
+            "ko_hl": "그에 따라"
+          },
+          {
+            "en": "Natural selection is the mechanism whereby helpful traits become more common.",
+            "answer": "whereby",
+            "ko": "자연 선택은 이로운 형질이 이를 통해 더 흔해지는 메커니즘이다.",
+            "ko_hl": "이를 통해"
+          },
+          {
+            "en": "Some firms offer a plan whereby employees work four longer days each week.",
+            "answer": "whereby",
+            "ko": "어떤 회사들은 한 가지 제도를 운영하는데, 이에 따라 직원은 하루 근무 시간을 늘리는 대신 일주일에 나흘만 일한다.",
+            "ko_hl": "이에 따라"
+          },
+          {
+            "en": "Museums rely on arrangements whereby valuable works are loaned for special exhibitions.",
+            "answer": "whereby",
+            "ko": "미술관들은 협약에 의지하는데, 그에 따라 귀중한 작품이 특별전을 위해 대여된다.",
+            "ko_hl": "그에 따라"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "ancestor",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "forebear",
+        "ko": "조상, 선조",
+        "gloss": "a person, animal, or plant from which later ones are descended",
+        "examples": [
+          {
+            "en": "Despite their very different shapes, whales share a common ancestor with hippos.",
+            "answer": "ancestor",
+            "ko": "고래와 하마는 생김새가 전혀 다르지만 조상이 같다.",
+            "ko_hl": "조상"
+          },
+          {
+            "en": "Her ancestors left Ireland during the famine of the 1840s.",
+            "answer": "ancestors",
+            "ko": "그녀의 선조는 1840년대 대기근 때 아일랜드를 떠났다.",
+            "ko_hl": "선조"
+          },
+          {
+            "en": "Families in many cultures honor their ancestors with food and prayer.",
+            "answer": "ancestors",
+            "ko": "여러 문화권의 가정에서는 음식을 차리고 기도를 올리며 조상을 기린다.",
+            "ko_hl": "조상"
+          },
+          {
+            "en": "A wild grass called teosinte is the ancestor of modern corn.",
+            "answer": "ancestor",
+            "ko": "테오신테라는 야생 풀은 오늘날 옥수수의 조상이다.",
+            "ko_hl": "조상"
+          },
+          {
+            "en": "Modern humans inherited some genes from Neanderthal ancestors.",
+            "answer": "ancestors",
+            "ko": "현생 인류는 일부 유전자를 네안데르탈인 조상에게서 물려받았다.",
+            "ko_hl": "조상"
+          },
+          {
+            "en": "He searched church records for the name of a distant ancestor.",
+            "answer": "ancestor",
+            "ko": "그는 먼 조상의 이름을 찾으려고 교회 기록을 뒤졌다.",
+            "ko_hl": "조상"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "genetics",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "study-of-genes",
+        "ko": "유전학; 유전적 특성",
+        "gloss": "the study of how qualities are passed on through genes, or the genetic makeup of a living thing",
+        "examples": [
+          {
+            "en": "Mendel's experiments with peas laid the foundation for modern genetics.",
+            "answer": "genetics",
+            "ko": "멘델의 완두콩 실험은 현대 유전학의 토대를 놓았다.",
+            "ko_hl": "유전학"
+          },
+          {
+            "en": "Advances in genetics allow doctors to predict some inherited diseases.",
+            "answer": "genetics",
+            "ko": "유전학이 발전하면서 의사들은 일부 유전병을 예측할 수 있게 되었다.",
+            "ko_hl": "유전학"
+          },
+          {
+            "en": "Fruit flies are widely used in genetics because they reproduce so quickly.",
+            "answer": "genetics",
+            "ko": "초파리는 번식이 매우 빨라서 유전학에서 널리 쓰인다.",
+            "ko_hl": "유전학"
+          },
+          {
+            "en": "Both genetics and diet influence how tall a child will grow.",
+            "answer": "genetics",
+            "ko": "아이의 키가 얼마나 클지는 유전과 식습관 모두의 영향을 받는다.",
+            "ko_hl": "유전"
+          },
+          {
+            "en": "Students taking genetics this term will extract DNA from strawberries.",
+            "answer": "genetics",
+            "ko": "이번 학기에 유전학을 듣는 학생들은 딸기에서 DNA를 추출할 것이다.",
+            "ko_hl": "유전학"
+          },
+          {
+            "en": "Plant breeders study the genetics of wild wheat to find resistance to disease.",
+            "answer": "genetics",
+            "ko": "식물 육종가들은 병에 강한 성질을 찾으려고 야생 밀의 유전적 특성을 연구한다.",
+            "ko_hl": "유전적 특성"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "proton",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "positive-particle",
+        "ko": "양성자",
+        "gloss": "a particle with a positive electrical charge found in the nucleus of an atom",
+        "examples": [
+          {
+            "en": "A proton carries a positive charge equal in size to an electron's negative one.",
+            "answer": "proton",
+            "ko": "양성자는 전자의 음전하와 크기가 같은 양전하를 띤다.",
+            "ko_hl": "양성자"
+          },
+          {
+            "en": "Every carbon atom has exactly six protons in its nucleus.",
+            "answer": "protons",
+            "ko": "모든 탄소 원자는 핵 안에 정확히 여섯 개의 양성자가 있다.",
+            "ko_hl": "양성자"
+          },
+          {
+            "en": "Adding one proton to a nucleus changes it into a different element.",
+            "answer": "proton",
+            "ko": "핵에 양성자를 하나 더하면 다른 원소가 된다.",
+            "ko_hl": "양성자"
+          },
+          {
+            "en": "In the sun's core, protons collide and fuse to form helium.",
+            "answer": "protons",
+            "ko": "태양의 중심부에서는 양성자들이 충돌하고 융합해 헬륨을 만든다.",
+            "ko_hl": "양성자들"
+          },
+          {
+            "en": "Hospitals can aim a beam of protons at a tumor deep in the body.",
+            "answer": "protons",
+            "ko": "병원에서는 몸속 깊은 곳의 종양에 양성자 빔을 쏠 수 있다.",
+            "ko_hl": "양성자"
+          },
+          {
+            "en": "Unlike a neutron, a proton is pushed away by a positively charged object.",
+            "answer": "proton",
+            "ko": "중성자와 달리 양성자는 양전하를 띤 물체에 밀려난다.",
+            "ko_hl": "양성자"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "phosphate",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "phosphorus-salt",
+        "ko": "인산염",
+        "gloss": "a chemical compound containing phosphorus and oxygen, often used in fertilizers",
+        "examples": [
+          {
+            "en": "Farmers spread phosphate on poor soil to help roots develop.",
+            "answer": "phosphate",
+            "ko": "농부들은 뿌리가 잘 자라도록 메마른 땅에 인산염을 뿌린다.",
+            "ko_hl": "인산염"
+          },
+          {
+            "en": "When phosphates wash into a lake, algae can grow out of control.",
+            "answer": "phosphates",
+            "ko": "인산염이 호수로 흘러들면 조류가 걷잡을 수 없이 늘어날 수 있다.",
+            "ko_hl": "인산염"
+          },
+          {
+            "en": "Bones get much of their hardness from calcium phosphate.",
+            "answer": "phosphate",
+            "ko": "뼈가 단단한 것은 상당 부분 인산칼슘 덕분이다.",
+            "ko_hl": "인산"
+          },
+          {
+            "en": "Alternating sugar and phosphate units form the backbone of DNA.",
+            "answer": "phosphate",
+            "ko": "DNA의 뼈대는 당과 인산 단위가 번갈아 이어져 이루어진다.",
+            "ko_hl": "인산"
+          },
+          {
+            "en": "Many laundry detergents no longer contain phosphates because of water pollution.",
+            "answer": "phosphates",
+            "ko": "수질 오염 때문에 이제 많은 세탁 세제에는 인산염이 들어 있지 않다.",
+            "ko_hl": "인산염"
+          },
+          {
+            "en": "The Pacific island of Nauru once grew rich by mining phosphate.",
+            "answer": "phosphate",
+            "ko": "태평양의 섬 나우루는 한때 인산염을 캐서 부유해졌다.",
+            "ko_hl": "인산염"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "interfere",
+    "pos": "verb",
+    "senses": [
+      {
+        "key": "hinder",
+        "ko": "(interfere with) 방해하다, 지장을 주다",
+        "gloss": "to prevent something from working or happening as it should",
+        "examples": [
+          {
+            "en": "Caffeine late in the day can interfere with sleep.",
+            "answer": "interfere",
+            "ko": "늦은 시간에 섭취한 카페인은 수면을 방해할 수 있다.",
+            "ko_hl": "방해할"
+          },
+          {
+            "en": "City lights interfere with astronomers' view of faint stars.",
+            "answer": "interfere",
+            "ko": "도시의 불빛은 천문학자들이 희미한 별을 관측하는 데 방해가 된다.",
+            "ko_hl": "방해가 된다"
+          },
+          {
+            "en": "Noise from passing ships interferes with communication among whales.",
+            "answer": "interferes",
+            "ko": "지나가는 배의 소음은 고래들의 의사소통을 방해한다.",
+            "ko_hl": "방해한다"
+          },
+          {
+            "en": "Do not let your part-time job interfere with your studies.",
+            "answer": "interfere",
+            "ko": "아르바이트가 학업에 지장을 주지 않게 하라.",
+            "ko_hl": "지장을 주지"
+          },
+          {
+            "en": "Some antibiotics work by interfering with the way bacteria build their cell walls.",
+            "answer": "interfering",
+            "ko": "일부 항생제는 세균이 세포벽을 만드는 과정을 방해하는 방식으로 작용한다.",
+            "ko_hl": "방해하는"
+          },
+          {
+            "en": "Heavy rain interfered with the satellite signal during the broadcast.",
+            "answer": "interfered",
+            "ko": "폭우가 방송 중에 위성 신호를 방해했다.",
+            "ko_hl": "방해했다"
+          }
+        ]
+      },
+      {
+        "key": "meddle",
+        "ko": "(interfere in) 간섭하다, 참견하다",
+        "gloss": "to get involved in a matter where you are not wanted or needed",
+        "examples": [
+          {
+            "en": "Parents who interfere in every quarrel may keep children from learning to compromise.",
+            "answer": "interfere",
+            "ko": "다툼마다 간섭하는 부모는 아이가 타협을 배울 기회를 빼앗을 수 있다.",
+            "ko_hl": "간섭하는"
+          },
+          {
+            "en": "The editor promised not to interfere in the novelist's choice of ending.",
+            "answer": "interfere",
+            "ko": "편집자는 소설가가 결말을 정하는 일에 간섭하지 않겠다고 약속했다.",
+            "ko_hl": "간섭하지"
+          },
+          {
+            "en": "Neighboring kings repeatedly interfered in the small country's affairs.",
+            "answer": "interfered",
+            "ko": "이웃 나라 왕들은 그 작은 나라의 일에 거듭 간섭했다.",
+            "ko_hl": "간섭했다"
+          },
+          {
+            "en": "My aunt means well, but she is always interfering in our wedding plans.",
+            "answer": "interfering",
+            "ko": "이모는 좋은 뜻으로 그러시지만 늘 우리 결혼 준비에 참견하신다.",
+            "ko_hl": "참견하신다"
+          },
+          {
+            "en": "Judges must decide cases without officials interfering in their work.",
+            "answer": "interfering",
+            "ko": "판사는 공직자의 간섭을 받지 않고 사건을 판결해야 한다.",
+            "ko_hl": "간섭을 받지"
+          },
+          {
+            "en": "He refused to interfere in his coworkers' private lives.",
+            "answer": "interfere",
+            "ko": "그는 동료들의 사생활에 참견하기를 거부했다.",
+            "ko_hl": "참견하기를"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "trauma",
+    "pos": "noun",
+    "senses": [
+      {
+        "key": "emotional-shock",
+        "ko": "정신적 외상, 트라우마",
+        "gloss": "lasting emotional harm caused by a very upsetting or frightening experience",
+        "examples": [
+          {
+            "en": "Many soldiers returned home carrying the trauma of battle.",
+            "answer": "trauma",
+            "ko": "많은 군인이 전투의 트라우마를 안고 집으로 돌아왔다.",
+            "ko_hl": "트라우마"
+          },
+          {
+            "en": "Talking with a counselor can help survivors recover from trauma.",
+            "answer": "trauma",
+            "ko": "상담사와 대화하면 생존자가 정신적 외상에서 회복하는 데 도움이 될 수 있다.",
+            "ko_hl": "정신적 외상"
+          },
+          {
+            "en": "Childhood trauma may affect how adults respond to stress.",
+            "answer": "trauma",
+            "ko": "어린 시절의 트라우마는 어른이 되어 스트레스에 반응하는 방식에 영향을 줄 수 있다.",
+            "ko_hl": "트라우마"
+          },
+          {
+            "en": "Her memoir describes the trauma of being separated from her family during the war.",
+            "answer": "trauma",
+            "ko": "그녀의 회고록은 전쟁 중 가족과 헤어지며 겪은 정신적 충격을 그린다.",
+            "ko_hl": "정신적 충격"
+          },
+          {
+            "en": "Rescue workers themselves often suffer trauma after a major earthquake.",
+            "answer": "trauma",
+            "ko": "큰 지진이 난 뒤에는 구조대원들도 트라우마에 시달리는 경우가 많다.",
+            "ko_hl": "트라우마"
+          },
+          {
+            "en": "Art therapy lets children express trauma that they cannot put into words.",
+            "answer": "trauma",
+            "ko": "미술 치료는 아이들이 말로 옮기지 못하는 마음의 상처를 표현하게 해 준다.",
+            "ko_hl": "마음의 상처"
+          }
+        ]
+      },
+      {
+        "key": "physical-injury",
+        "ko": "(신체적) 외상, 부상",
+        "gloss": "serious physical injury to the body",
+        "examples": [
+          {
+            "en": "Helmets reduce the risk of head trauma in bicycle accidents.",
+            "answer": "trauma",
+            "ko": "헬멧은 자전거 사고에서 머리 외상의 위험을 줄여 준다.",
+            "ko_hl": "외상"
+          },
+          {
+            "en": "The skeleton shows signs of trauma caused by a sharp weapon.",
+            "answer": "trauma",
+            "ko": "그 유골에는 날카로운 무기에 의한 외상의 흔적이 있다.",
+            "ko_hl": "외상"
+          },
+          {
+            "en": "Surgeons in the trauma unit treat victims of car crashes every night.",
+            "answer": "trauma",
+            "ko": "외상 병동의 외과 의사들은 매일 밤 교통사고 환자를 치료한다.",
+            "ko_hl": "외상"
+          },
+          {
+            "en": "Severe trauma to the chest can make breathing difficult.",
+            "answer": "trauma",
+            "ko": "가슴에 심한 외상을 입으면 숨쉬기가 어려워질 수 있다.",
+            "ko_hl": "외상"
+          },
+          {
+            "en": "Woodpeckers have skulls that withstand repeated pecking without obvious trauma.",
+            "answer": "trauma",
+            "ko": "딱따구리의 두개골은 쉴 새 없이 나무를 쪼아도 뚜렷한 손상 없이 버틴다.",
+            "ko_hl": "손상"
+          },
+          {
+            "en": "X-rays revealed no trauma to the bone, only a bruised muscle.",
+            "answer": "trauma",
+            "ko": "엑스레이 결과 뼈에는 부상이 없었고 근육에 멍만 들어 있었다.",
+            "ko_hl": "부상"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "upward",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "rising",
+        "ko": "위쪽으로 향하는, 상승하는",
+        "gloss": "moving or directed toward a higher place, level, or position",
+        "examples": [
+          {
+            "en": "Hawks save energy by riding upward currents of warm air.",
+            "answer": "upward",
+            "ko": "매는 따뜻한 상승 기류를 타고 날며 힘을 아낀다.",
+            "ko_hl": "상승"
+          },
+          {
+            "en": "Global temperatures have shown a clear upward trend since the 1970s.",
+            "answer": "upward",
+            "ko": "지구 기온은 1970년대 이후 뚜렷한 상승 추세를 보여 왔다.",
+            "ko_hl": "상승"
+          },
+          {
+            "en": "A steep upward path led the hikers from the valley to an old temple.",
+            "answer": "upward",
+            "ko": "가파른 오르막길을 따라 등산객들은 골짜기에서 오래된 절까지 올라갔다.",
+            "ko_hl": "오르막"
+          },
+          {
+            "en": "Water exerts an upward force on any object placed in it.",
+            "answer": "upward",
+            "ko": "물은 그 안에 놓인 모든 물체에 위로 향하는 힘을 가한다.",
+            "ko_hl": "위로 향하는"
+          },
+          {
+            "en": "Shortages of housing put upward pressure on rents near the university.",
+            "answer": "upward",
+            "ko": "주택이 부족해지면서 대학 근처 집세에 상승 압력이 가해진다.",
+            "ko_hl": "상승"
+          },
+          {
+            "en": "With one upward stroke of the brush, the artist completed the bird's wing.",
+            "answer": "upward",
+            "ko": "화가는 붓을 한 번 위로 그어 새의 날개를 완성했다.",
+            "ko_hl": "위로"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "lemma": "gross",
+    "pos": "adjective",
+    "senses": [
+      {
+        "key": "total",
+        "ko": "총, 전체의",
+        "gloss": "being the total amount before anything is taken away",
+        "examples": [
+          {
+            "en": "Her gross salary is much higher than the amount she takes home.",
+            "answer": "gross",
+            "ko": "그녀의 세전 급여는 실제로 손에 쥐는 금액보다 훨씬 많다.",
+            "ko_hl": "세전"
+          },
+          {
+            "en": "Gross domestic product measures the value of goods and services produced in a country.",
+            "answer": "Gross",
+            "ko": "국내총생산은 한 나라에서 생산된 재화와 서비스의 가치를 나타낸다.",
+            "ko_hl": "총"
+          },
+          {
+            "en": "After subtracting expenses from gross income, the bakery made only a small profit.",
+            "answer": "gross",
+            "ko": "총수입에서 비용을 빼고 나니 그 빵집의 이익은 얼마 되지 않았다.",
+            "ko_hl": "총"
+          },
+          {
+            "en": "The truck's gross weight includes both the vehicle and its cargo.",
+            "answer": "gross",
+            "ko": "트럭의 총중량에는 차량과 화물의 무게가 모두 포함된다.",
+            "ko_hl": "총"
+          },
+          {
+            "en": "Theaters kept half of the film's gross earnings during the first month.",
+            "answer": "gross",
+            "ko": "극장들은 개봉 첫 달에 영화 총수익의 절반을 가져갔다.",
+            "ko_hl": "총"
+          },
+          {
+            "en": "Ecologists distinguish gross production from the energy left after plants respire.",
+            "answer": "gross",
+            "ko": "생태학자들은 총생산량을 식물이 호흡하고 남은 에너지와 구별한다.",
+            "ko_hl": "총"
+          }
+        ]
+      },
+      {
+        "key": "extreme",
+        "ko": "(잘못·부당함이) 심한, 중대한",
+        "gloss": "(of something wrong or bad) very obvious and serious",
+        "examples": [
+          {
+            "en": "Leaving the medicine unlocked was an act of gross negligence.",
+            "answer": "gross",
+            "ko": "약을 잠그지 않고 방치한 것은 중대한 과실이었다.",
+            "ko_hl": "중대한"
+          },
+          {
+            "en": "The report accused the prison of gross violations of human rights.",
+            "answer": "gross",
+            "ko": "그 보고서는 교도소가 인권을 심각하게 침해했다고 비난했다.",
+            "ko_hl": "심각하게"
+          },
+          {
+            "en": "Calling the medieval period an age of ignorance is a gross oversimplification.",
+            "answer": "gross",
+            "ko": "중세를 무지의 시대라고 부르는 것은 지나친 단순화다.",
+            "ko_hl": "지나친"
+          },
+          {
+            "en": "Early maps contained gross errors in the size of the southern continents.",
+            "answer": "gross",
+            "ko": "초기 지도에는 남반구 대륙의 크기에 터무니없는 오류가 있었다.",
+            "ko_hl": "터무니없는"
+          },
+          {
+            "en": "Reformers exposed the gross inequality between city and village schools.",
+            "answer": "gross",
+            "ko": "개혁가들은 도시 학교와 시골 학교 사이의 극심한 불평등을 폭로했다.",
+            "ko_hl": "극심한"
+          },
+          {
+            "en": "He was dismissed for gross misconduct after copying a colleague's research.",
+            "answer": "gross",
+            "ko": "그는 동료의 연구를 베낀 뒤 중대한 비위로 해고되었다.",
+            "ko_hl": "중대한"
+          }
+        ]
+      }
+    ]
+  }
+]

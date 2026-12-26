@@ -244,7 +244,7 @@
     "senses": [
       {
         "key": "forced-move",
-        "ko": "(사람들의) 강제 이주, 이재",
+        "ko": "(사람들의) 강제 이주, 터전을 잃음",
         "gloss": "the forced movement of people away from their homes",
         "examples": [
           {
@@ -274,21 +274,21 @@
           {
             "en": "The novel describes a family's displacement after a volcanic eruption.",
             "answer": "displacement",
-            "ko": "그 소설은 화산 폭발 후 한 가족이 삶터를 잃고 떠도는 과정을 그린다.",
-            "ko_hl": "삶터를 잃고 떠도는"
+            "ko": "그 소설은 화산 폭발로 삶터를 잃은 한 가족의 이야기를 그린다.",
+            "ko_hl": "삶터를 잃은"
           },
           {
             "en": "Aid groups try to reduce the hardship caused by sudden displacement.",
             "answer": "displacement",
-            "ko": "구호 단체들은 갑작스러운 이재로 생기는 고통을 덜어 주려 한다.",
-            "ko_hl": "이재"
+            "ko": "구호 단체들은 갑작스러운 강제 이주로 생기는 고통을 덜어 주려 한다.",
+            "ko_hl": "강제 이주"
           }
         ]
       },
       {
         "key": "physics",
         "ko": "(물리) 변위, 배수량",
-        "gloss": "the distance an object moves from its starting point, or the volume of fluid it pushes aside",
+        "gloss": "the distance and direction from an object's starting point to its end point, or the amount of fluid it pushes aside",
         "examples": [
           {
             "en": "A ship's displacement equals the weight of the water it pushes aside.",
@@ -305,7 +305,7 @@
           {
             "en": "Displacement measures the straight-line distance from start to finish.",
             "answer": "Displacement",
-            "ko": "변위는 출발점에서 도착점까지의 직선거리를 잰다.",
+            "ko": "변위는 출발점에서 도착점까지의 직선거리를 나타낸다.",
             "ko_hl": "변위"
           },
           {
@@ -317,13 +317,13 @@
           {
             "en": "Archimedes reportedly used water displacement to measure the volume of a crown.",
             "answer": "displacement",
-            "ko": "아르키메데스는 물이 넘치는 양으로 왕관의 부피를 쟀다고 전해진다.",
-            "ko_hl": "물이 넘치는 양"
+            "ko": "아르키메데스는 밀려난 물의 양으로 왕관의 부피를 쟀다고 전해진다.",
+            "ko_hl": "밀려난"
           },
           {
             "en": "Sensors recorded the tiny displacement of the bridge as trucks crossed it.",
             "answer": "displacement",
-            "ko": "센서는 트럭이 지나갈 때 다리가 미세하게 움직인 변위를 기록했다.",
+            "ko": "센서는 트럭이 지나갈 때 생기는 다리의 미세한 변위를 기록했다.",
             "ko_hl": "변위"
           }
         ]
@@ -459,12 +459,12 @@
             "en": "Some scientists search the sky for signals from distant civilizations.",
             "answer": "civilizations",
             "ko": "일부 과학자들은 먼 외계 문명이 보내는 신호를 찾아 하늘을 탐색한다.",
-            "ko_hl": "외계 문명"
+            "ko_hl": "문명"
           },
           {
             "en": "The course traces the rise and fall of civilization in the Indus Valley.",
             "answer": "civilization",
-            "ko": "그 강좌는 인더스 계곡 문명의 흥망을 추적한다.",
+            "ko": "그 강좌는 인더스강 유역 문명의 흥망을 추적한다.",
             "ko_hl": "문명"
           },
           {
@@ -557,7 +557,7 @@
             "en": "The graph slopes positively, showing that sales rose with advertising.",
             "answer": "positively",
             "ko": "그래프가 양의 기울기를 보여 광고와 함께 판매가 늘었음을 나타낸다.",
-            "ko_hl": "양의 기울기"
+            "ko_hl": "양의"
           },
           {
             "en": "A positively skewed distribution has a long tail on the right side.",
@@ -761,18 +761,18 @@
   },
   {
     "lemma": "sophisticate",
-    "pos": "verb",
+    "pos": "adjective",
     "senses": [
       {
         "key": "refine",
-        "ko": "세련되게 하다, 정교하게 만들다",
-        "gloss": "to make something more refined, complex or advanced; often used as sophisticated",
+        "ko": "(sophisticated) 정교한, 고도로 발달한, 세련된",
+        "gloss": "(in the form sophisticated) complex and advanced in design, or showing refined taste and experience",
         "examples": [
           {
-            "en": "Over centuries, potters sophisticated their glazing techniques.",
+            "en": "Over many centuries, potters developed sophisticated glazing techniques for fine ceramics.",
             "answer": "sophisticated",
-            "ko": "수 세기에 걸쳐 도공들은 유약 기법을 정교하게 다듬었다.",
-            "ko_hl": "정교하게 다듬었다"
+            "ko": "수 세기에 걸쳐 도공들은 고급 도자기를 위한 정교한 유약 기법을 발전시켰다.",
+            "ko_hl": "정교한"
           },
           {
             "en": "Bees use a sophisticated dance to tell others where food is.",
@@ -838,7 +838,7 @@
           {
             "en": "Objects accelerate toward the ground at the same rate if air resistance is ignored.",
             "answer": "accelerate",
-            "ko": "공기 저항을 무시하면 물체들은 같은 비율로 땅을 향해 가속한다.",
+            "ko": "공기 저항을 무시하면 물체들은 땅을 향해 모두 똑같이 가속한다.",
             "ko_hl": "가속한다"
           },
           {
@@ -930,7 +930,7 @@
           {
             "en": "The species was formally described by scientists only in 1998.",
             "answer": "formally",
-            "ko": "그 종은 1998년에야 과학자들에 의해 정식으로 기재되었다.",
+            "ko": "그 종은 1998년에야 학계에 정식으로 기재되었다.",
             "ko_hl": "정식으로"
           },
           {
@@ -940,9 +940,9 @@
             "ko_hl": "정식으로"
           },
           {
-            "en": "The two towns were formally united into a single city in 1890.",
+            "en": "In 1890, the two towns were formally united into a single city.",
             "answer": "formally",
-            "ko": "두 마을은 1890년에 공식적으로 하나의 시로 합쳐졌다.",
+            "ko": "1890년에 두 마을은 공식적으로 하나의 시로 합쳐졌다.",
             "ko_hl": "공식적으로"
           },
           {
@@ -997,8 +997,8 @@
           {
             "en": "Researchers measured how socially active elderly people were each week.",
             "answer": "socially",
-            "ko": "연구자들은 노인들이 매주 얼마나 사회 활동을 활발히 하는지 측정했다.",
-            "ko_hl": "사회 활동을"
+            "ko": "연구자들은 노인들이 매주 사회 활동을 얼마나 활발히 하는지 측정했다.",
+            "ko_hl": "사회 활동"
           }
         ]
       }
@@ -1020,15 +1020,15 @@
             "ko_hl": "정확하게"
           },
           {
-            "en": "Ancient astronomers accurately predicted the timing of eclipses.",
+            "en": "Modern astronomers can accurately predict eclipses hundreds of years in advance.",
             "answer": "accurately",
-            "ko": "고대 천문학자들은 일식과 월식의 시기를 정확하게 예측했다.",
+            "ko": "현대 천문학자들은 수백 년 뒤의 일식과 월식까지 정확하게 예측할 수 있다.",
             "ko_hl": "정확하게"
           },
           {
-            "en": "It is hard to accurately date rocks that contain no fossils.",
+            "en": "Radiocarbon methods cannot accurately date objects older than about fifty thousand years.",
             "answer": "accurately",
-            "ko": "화석이 없는 암석의 연대를 정확히 측정하기는 어렵다.",
+            "ko": "방사성 탄소 측정법으로는 약 5만 년보다 오래된 물건의 연대를 정확히 측정할 수 없다.",
             "ko_hl": "정확히"
           },
           {
@@ -1090,12 +1090,12 @@
             "en": "The study became highly influential in the field of child psychology.",
             "answer": "influential",
             "ko": "그 연구는 아동 심리학 분야에서 매우 큰 영향력을 갖게 되었다.",
-            "ko_hl": "영향력을"
+            "ko_hl": "영향력"
           },
           {
-            "en": "Medieval monasteries were influential centers of learning.",
+            "en": "Medieval monasteries were influential centers of learning and book production.",
             "answer": "influential",
-            "ko": "중세 수도원은 영향력 있는 학문의 중심지였다.",
+            "ko": "중세 수도원은 학문과 서적 제작의 영향력 있는 중심지였다.",
             "ko_hl": "영향력 있는"
           }
         ]
@@ -1121,7 +1121,7 @@
             "en": "The exhibition shows the progression of the artist's style from realism to abstraction.",
             "answer": "progression",
             "ko": "그 전시회는 작가의 화풍이 사실주의에서 추상으로 발전해 간 과정을 보여 준다.",
-            "ko_hl": "발전해 간 과정"
+            "ko_hl": "발전해 간"
           },
           {
             "en": "Regular exercise can slow the progression of age-related muscle loss.",
@@ -1132,14 +1132,14 @@
           {
             "en": "The course follows a logical progression from basic to advanced topics.",
             "answer": "progression",
-            "ko": "그 강좌는 기초 주제에서 심화 주제로 논리적인 순서에 따라 나아간다.",
-            "ko_hl": "순서에 따라 나아간다"
+            "ko": "그 강좌는 기초 주제에서 심화 주제로 논리적으로 이어진다.",
+            "ko_hl": "이어진다"
           },
           {
             "en": "Each level of the game offers a natural progression in difficulty.",
             "answer": "progression",
-            "ko": "그 게임의 각 단계는 난이도가 자연스럽게 높아지도록 구성된다.",
-            "ko_hl": "높아지도록"
+            "ko": "그 게임은 단계마다 난이도가 자연스럽게 높아진다.",
+            "ko_hl": "높아진다"
           },
           {
             "en": "Geologists studied the progression of erosion along the riverbank.",
@@ -1218,13 +1218,13 @@
           {
             "en": "Divers carry cylinders of compressed air on their backs.",
             "answer": "cylinders",
-            "ko": "잠수부들은 압축 공기가 든 원통을 등에 메고 다닌다.",
-            "ko_hl": "원통"
+            "ko": "잠수부들은 압축 공기가 든 원통형 용기를 등에 메고 다닌다.",
+            "ko_hl": "원통형 용기"
           },
           {
             "en": "Ancient seals were often carved cylinders rolled across wet clay.",
             "answer": "cylinders",
-            "ko": "고대의 인장은 흔히 젖은 점토 위에 굴리는 조각된 원통이었다.",
+            "ko": "고대의 인장은 흔히 무늬를 새긴 원통으로, 젖은 점토 위에 굴려 찍었다.",
             "ko_hl": "원통"
           },
           {
@@ -1236,13 +1236,13 @@
           {
             "en": "The artist rolled a sheet of paper into a cylinder to make a lantern.",
             "answer": "cylinder",
-            "ko": "그 미술가는 종이를 둥글게 말아 원통을 만들어 등을 만들었다.",
+            "ko": "그 미술가는 종이 한 장을 원통 모양으로 말아 등을 만들었다.",
             "ko_hl": "원통"
           },
           {
             "en": "Tree trunks are roughly shaped like a tall cylinder.",
             "answer": "cylinder",
-            "ko": "나무줄기는 대략 높은 원기둥 모양이다.",
+            "ko": "나무줄기는 대체로 기다란 원기둥 모양이다.",
             "ko_hl": "원기둥"
           }
         ]
@@ -1283,9 +1283,9 @@
             "ko_hl": "장학금"
           },
           {
-            "en": "Many athletes attend college on sports scholarships.",
+            "en": "Many athletes attend college on sports scholarships that cover their tuition.",
             "answer": "scholarships",
-            "ko": "많은 운동선수가 체육 특기 장학금을 받고 대학에 다닌다.",
+            "ko": "많은 운동선수가 등록금을 지원하는 체육 특기 장학금을 받고 대학에 다닌다.",
             "ko_hl": "장학금"
           },
           {
@@ -1316,8 +1316,8 @@
           {
             "en": "Good scholarship requires careful reading of original sources.",
             "answer": "scholarship",
-            "ko": "훌륭한 학문은 원전을 꼼꼼히 읽는 것을 요구한다.",
-            "ko_hl": "학문"
+            "ko": "훌륭한 학술 연구를 하려면 원전을 꼼꼼히 읽어야 한다.",
+            "ko_hl": "학술 연구"
           },
           {
             "en": "The journal publishes new scholarship on ancient languages.",
@@ -1328,8 +1328,8 @@
           {
             "en": "Feminist scholarship brought attention to women writers who had been forgotten.",
             "answer": "scholarship",
-            "ko": "여성주의 학계의 연구는 잊혔던 여성 작가들에게 관심을 불러일으켰다.",
-            "ko_hl": "학계의 연구"
+            "ko": "여성주의 연구는 잊혔던 여성 작가들에게 관심을 불러일으켰다.",
+            "ko_hl": "연구"
           },
           {
             "en": "The library supports scholarship by giving researchers access to rare manuscripts.",
@@ -1418,15 +1418,15 @@
             "ko_hl": "주로"
           },
           {
-            "en": "The course attracts predominantly first-year students.",
+            "en": "Held every September, the workshop attracts predominantly first-year students.",
             "answer": "predominantly",
-            "ko": "그 강좌에는 주로 1학년 학생들이 몰린다.",
+            "ko": "매년 9월에 열리는 그 워크숍에는 주로 1학년 학생들이 몰린다.",
             "ko_hl": "주로"
           },
           {
-            "en": "Desert plants are predominantly active at night when it is cooler.",
+            "en": "Desert rodents are predominantly active at night when it is cooler.",
             "answer": "predominantly",
-            "ko": "사막 식물은 주로 더 서늘한 밤에 활동한다.",
+            "ko": "사막의 설치류는 주로 더 서늘한 밤에 활동한다.",
             "ko_hl": "주로"
           },
           {
@@ -1451,8 +1451,8 @@
           {
             "en": "Each oscillation of the pendulum takes exactly two seconds.",
             "answer": "oscillation",
-            "ko": "그 진자의 한 번 진동에는 정확히 2초가 걸린다.",
-            "ko_hl": "진동"
+            "ko": "그 진자가 한 번 진동하는 데는 정확히 2초가 걸린다.",
+            "ko_hl": "진동하는"
           },
           {
             "en": "The bridge was closed after engineers noticed dangerous oscillations in high wind.",
@@ -1469,7 +1469,7 @@
           {
             "en": "A quartz crystal's steady oscillation keeps a watch accurate.",
             "answer": "oscillation",
-            "ko": "수정 결정의 일정한 진동이 시계를 정확하게 유지한다.",
+            "ko": "수정 결정의 일정한 진동 덕분에 시계가 정확하게 간다.",
             "ko_hl": "진동"
           },
           {
@@ -1519,7 +1519,7 @@
             "en": "Stores place candy near the register to encourage impulse purchases.",
             "answer": "impulse",
             "ko": "상점은 충동구매를 부추기려고 계산대 근처에 사탕을 둔다.",
-            "ko_hl": "충동구매"
+            "ko_hl": "충동"
           },
           {
             "en": "Acting on impulse, the travelers took a detour to the coast.",
@@ -1541,16 +1541,16 @@
         "gloss": "a short electrical signal, especially one sent along a nerve",
         "examples": [
           {
-            "en": "Nerve impulses travel from the brain to the muscles in milliseconds.",
+            "en": "Nerve impulses travel from the brain to the muscles in a fraction of a second.",
             "answer": "impulses",
-            "ko": "신경 자극은 뇌에서 근육까지 수 밀리초 만에 전달된다.",
-            "ko_hl": "신경 자극"
+            "ko": "신경 자극은 뇌에서 근육까지 1초도 안 되는 사이에 전달된다.",
+            "ko_hl": "자극"
           },
           {
             "en": "The heart beats when an electrical impulse spreads through its walls.",
             "answer": "impulse",
             "ko": "전기 자극이 심장 벽을 따라 퍼질 때 심장이 뛴다.",
-            "ko_hl": "전기 자극"
+            "ko_hl": "자극"
           },
           {
             "en": "Damaged nerves may fail to carry impulses to the hand.",
@@ -1562,7 +1562,7 @@
             "en": "The sensor converts light into electrical impulses for the computer.",
             "answer": "impulses",
             "ko": "그 센서는 빛을 컴퓨터용 전기 신호로 바꾼다.",
-            "ko_hl": "전기 신호"
+            "ko_hl": "신호"
           },
           {
             "en": "Pain is felt only after the impulse reaches the brain.",
@@ -1574,7 +1574,7 @@
             "en": "Some fish detect prey by sensing tiny electrical impulses in the water.",
             "answer": "impulses",
             "ko": "어떤 물고기는 물속의 미세한 전기 신호를 감지해 먹이를 찾는다.",
-            "ko_hl": "전기 신호"
+            "ko_hl": "신호"
           }
         ]
       }
@@ -1608,7 +1608,7 @@
             "ko_hl": "이론가"
           },
           {
-            "en": "The course compares the views of several leading learning theorists.",
+            "en": "The course compares the views of several leading theorists of learning.",
             "answer": "theorists",
             "ko": "그 강좌는 주요 학습 이론가 몇 명의 견해를 비교한다.",
             "ko_hl": "이론가"
@@ -1616,14 +1616,14 @@
           {
             "en": "Unlike experimental physicists, a theorist may work mainly with equations.",
             "answer": "theorist",
-            "ko": "실험 물리학자와 달리 이론가는 주로 방정식을 다룰 수 있다.",
+            "ko": "실험 물리학자와 달리 이론가는 주로 방정식을 다루며 일하기도 한다.",
             "ko_hl": "이론가"
           },
           {
             "en": "Film theorists have long debated whether cinema is closer to painting or theater.",
             "answer": "theorists",
             "ko": "영화 이론가들은 영화가 회화와 연극 중 어느 쪽에 더 가까운지 오랫동안 논쟁해 왔다.",
-            "ko_hl": "영화 이론가들"
+            "ko_hl": "이론가들"
           }
         ]
       }
@@ -1743,10 +1743,10 @@
             "ko_hl": "연합체"
           },
           {
-            "en": "Some ant species form alliances with plants that give them shelter.",
-            "answer": "alliances",
-            "ko": "일부 개미 종은 자신에게 보금자리를 주는 식물과 공생 관계를 맺는다.",
-            "ko_hl": "공생 관계"
+            "en": "Rival airlines sometimes form an alliance so passengers can connect between their flights.",
+            "answer": "alliance",
+            "ko": "경쟁 항공사들은 승객이 서로의 항공편으로 갈아탈 수 있도록 제휴를 맺기도 한다.",
+            "ko_hl": "제휴"
           },
           {
             "en": "The alliance between farmers and city merchants shaped the town's growth.",
@@ -1786,9 +1786,9 @@
             "ko_hl": "결정"
           },
           {
-            "en": "Every snowflake is made of ice crystals with six sides.",
+            "en": "Most snowflakes are made of ice crystals with six sides.",
             "answer": "crystals",
-            "ko": "모든 눈송이는 육각형의 얼음 결정으로 이루어져 있다.",
+            "ko": "눈송이는 대부분 육각형의 얼음 결정으로 이루어져 있다.",
             "ko_hl": "결정"
           },
           {
@@ -1810,10 +1810,10 @@
             "ko_hl": "결정"
           },
           {
-            "en": "The old radio used a quartz crystal to tune into stations.",
+            "en": "A thin quartz crystal vibrates at a steady rate inside many watches.",
             "answer": "crystal",
-            "ko": "그 옛날 라디오는 방송국 주파수를 맞추는 데 수정을 사용했다.",
-            "ko_hl": "수정"
+            "ko": "많은 시계 안에서는 얇은 석영 결정이 일정한 속도로 진동한다.",
+            "ko_hl": "결정"
           }
         ]
       }

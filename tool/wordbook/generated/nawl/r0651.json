@@ -11,7 +11,7 @@
           {
             "en": "The judge ruled that the new evidence was irrelevant to the case.",
             "answer": "irrelevant",
-            "ko": "판사는 새 증거가 그 사건과 무관하다고 판결했다.",
+            "ko": "판사는 새 증거가 그 사건과 무관하다고 판단했다.",
             "ko_hl": "무관하다고"
           },
           {
@@ -39,10 +39,10 @@
             "ko_hl": "무관하다"
           },
           {
-            "en": "Old skills can quickly become irrelevant when a new technology replaces them.",
+            "en": "During the debate, he kept raising irrelevant points about his own travels.",
             "answer": "irrelevant",
-            "ko": "새로운 기술이 대체하면 옛 기술은 금세 쓸모없는 것이 될 수 있다.",
-            "ko_hl": "쓸모없는 것이 될"
+            "ko": "토론 중에 그는 자기 여행에 관한 엉뚱한 이야기를 계속 꺼냈다.",
+            "ko_hl": "엉뚱한"
           }
         ]
       }
@@ -61,13 +61,13 @@
             "en": "The mechanic found a leak in the car's cooling system.",
             "answer": "mechanic",
             "ko": "정비공은 자동차 냉각 장치에서 새는 곳을 찾아냈다.",
-            "ko_hl": "정비공은"
+            "ko_hl": "정비공"
           },
           {
             "en": "Aircraft mechanics must inspect every engine carefully before each flight.",
             "answer": "mechanics",
             "ko": "항공기 정비사들은 매 비행 전에 모든 엔진을 꼼꼼히 점검해야 한다.",
-            "ko_hl": "정비사들은"
+            "ko_hl": "정비사들"
           },
           {
             "en": "My uncle trained as a mechanic before opening his own small garage.",
@@ -79,19 +79,19 @@
             "en": "Early railways depended on skilled mechanics to keep steam engines running.",
             "answer": "mechanics",
             "ko": "초기 철도는 증기 기관을 계속 돌아가게 하려고 숙련된 기계공에게 의존했다.",
-            "ko_hl": "기계공에게"
+            "ko_hl": "기계공"
           },
           {
             "en": "A good mechanic can often identify a problem just by listening to the engine.",
             "answer": "mechanic",
             "ko": "훌륭한 정비공은 엔진 소리를 듣는 것만으로도 문제를 알아낼 때가 많다.",
-            "ko_hl": "정비공은"
+            "ko_hl": "정비공"
           },
           {
             "en": "The farm hired a mechanic to repair its broken tractor during harvest season.",
             "answer": "mechanic",
             "ko": "그 농장은 수확기에 고장 난 트랙터를 고치려고 기계공을 고용했다.",
-            "ko_hl": "기계공을"
+            "ko_hl": "기계공"
           }
         ]
       }
@@ -110,7 +110,7 @@
             "en": "Epidemiology helps public health officials understand where an outbreak began.",
             "answer": "Epidemiology",
             "ko": "역학은 보건 당국이 집단 발병이 어디서 시작되었는지 이해하도록 돕는다.",
-            "ko_hl": "역학은"
+            "ko_hl": "역학"
           },
           {
             "en": "She earned a master's degree in epidemiology before joining the health department.",
@@ -122,25 +122,25 @@
             "en": "Modern epidemiology relies heavily on large data sets and statistical models.",
             "answer": "epidemiology",
             "ko": "현대 역학은 대규모 데이터와 통계 모형에 크게 의존한다.",
-            "ko_hl": "역학은"
+            "ko_hl": "역학"
           },
           {
             "en": "A famous early study in epidemiology traced cholera cases to a single water pump.",
             "answer": "epidemiology",
-            "ko": "역학 분야의 유명한 초기 연구는 콜레라 환자들의 원인을 한 개의 물 펌프로 추적했다.",
+            "ko": "역학 분야의 유명한 초기 연구는 콜레라 발병의 원인을 추적해 물 펌프 하나를 찾아냈다.",
             "ko_hl": "역학"
           },
           {
             "en": "The course introduces the basic methods of epidemiology, such as cohort studies.",
             "answer": "epidemiology",
             "ko": "이 강좌는 코호트 연구 같은 역학의 기본 방법을 소개한다.",
-            "ko_hl": "역학의"
+            "ko_hl": "역학"
           },
           {
             "en": "The epidemiology of heart disease shows clear links to diet and exercise.",
             "answer": "epidemiology",
-            "ko": "심장병에 대한 역학 조사는 식단 및 운동과의 뚜렷한 관련성을 보여 준다.",
-            "ko_hl": "역학 조사는"
+            "ko": "심장병의 역학은 식단 및 운동과의 뚜렷한 관련성을 보여 준다.",
+            "ko_hl": "역학"
           }
         ]
       }
@@ -186,9 +186,9 @@
             "ko_hl": "녹지"
           },
           {
-            "en": "In the lab, students measured how much salt could dissolve in one liter.",
+            "en": "In the lab, students measured how much salt could dissolve in one liter of water.",
             "answer": "dissolve",
-            "ko": "실험실에서 학생들은 1리터에 소금이 얼마나 용해될 수 있는지 측정했다.",
+            "ko": "실험실에서 학생들은 물 1리터에 소금이 얼마나 용해될 수 있는지 측정했다.",
             "ko_hl": "용해될"
           }
         ]
@@ -199,7 +199,7 @@
         "gloss": "to officially end an organization, partnership, or agreement",
         "examples": [
           {
-            "en": "The two partners decided to dissolve their business after ten years.",
+            "en": "After ten years, the two partners decided to dissolve their business.",
             "answer": "dissolve",
             "ko": "두 동업자는 10년 만에 사업을 정리하기로 했다.",
             "ko_hl": "정리하기로"
@@ -217,16 +217,16 @@
             "ko_hl": "해산했다"
           },
           {
-            "en": "The research committee will be dissolved once its final report is submitted.",
+            "en": "Once its final report is submitted, the research committee will be dissolved.",
             "answer": "dissolved",
-            "ko": "연구 위원회는 최종 보고서가 제출되면 해산될 것이다.",
+            "ko": "최종 보고서가 제출되면 연구 위원회는 해산될 것이다.",
             "ko_hl": "해산될"
           },
           {
-            "en": "The band chose to dissolve the group and pursue separate musical careers.",
+            "en": "In the seventeenth century, an English king could dissolve parliament when it opposed him.",
             "answer": "dissolve",
-            "ko": "그 밴드는 그룹을 해체하고 각자의 음악 활동을 하기로 했다.",
-            "ko_hl": "해체하고"
+            "ko": "17세기 영국 왕은 의회가 자신에게 반대하면 의회를 해산할 수 있었다.",
+            "ko_hl": "해산할"
           },
           {
             "en": "A court may dissolve a marriage when both partners formally request it.",
@@ -251,7 +251,7 @@
             "en": "Long hours of driving can cause fatigue and slow a driver's reactions.",
             "answer": "fatigue",
             "ko": "장시간 운전은 피로를 일으키고 운전자의 반응을 느리게 할 수 있다.",
-            "ko_hl": "피로를"
+            "ko_hl": "피로"
           },
           {
             "en": "The marathon runners showed signs of fatigue after the twentieth kilometer.",
@@ -262,14 +262,14 @@
           {
             "en": "Iron deficiency is a common cause of constant fatigue in young adults.",
             "answer": "fatigue",
-            "ko": "철분 결핍은 젊은 성인에게 나타나는 만성 피로의 흔한 원인이다.",
-            "ko_hl": "피로의"
+            "ko": "철분 결핍은 젊은 성인에게 나타나는 지속적인 피로의 흔한 원인이다.",
+            "ko_hl": "피로"
           },
           {
             "en": "Students often report mental fatigue during the final week of exams.",
             "answer": "fatigue",
             "ko": "학생들은 기말고사 마지막 주에 정신적 피로를 자주 호소한다.",
-            "ko_hl": "피로를"
+            "ko_hl": "피로"
           },
           {
             "en": "Despite her fatigue, the nurse stayed to help with one more patient.",
@@ -281,7 +281,7 @@
             "en": "Pilots must rest between flights to prevent fatigue from affecting their judgment.",
             "answer": "fatigue",
             "ko": "조종사는 피로가 판단력에 영향을 주지 않도록 비행 사이에 쉬어야 한다.",
-            "ko_hl": "피로가"
+            "ko_hl": "피로"
           }
         ]
       }

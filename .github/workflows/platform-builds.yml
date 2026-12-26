@@ -70,8 +70,8 @@ jobs:
           - target: macos
             os: macos-15
           - target: ios
-            # device_info_plus >= 12.4 uses NSProcessInfo.iOSAppOnVision (Xcode 26 SDK).
-            os: macos-26
+            # macos-26 runners are often not acquired (GitHub capacity), which cancels the job.
+            os: macos-15
     runs-on: ${{ matrix.os }}
     defaults:
       run:
@@ -111,6 +111,15 @@ jobs:
           for f in /sys/fs/cgroup/memory.max /sys/fs/cgroup/memory.events; do
             if [ -r "$f" ]; then echo "=== $f ==="; cat "$f"; fi
           done
+      - name: Select Xcode 26 for iOS
+        if: matrix.target == 'ios'
+        run: |
+          # device_info_plus >= 12.4 uses NSProcessInfo.iOSAppOnVision (Xcode 26 SDK);
+          # macos-15 defaults to Xcode 16.
+          set -euo pipefail
+          xcode="$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
       - name: Apple synthetic configuration
         if: matrix.target == 'macos' || matrix.target == 'ios'
         run: python3 tool/prepare_native_ci.py apple

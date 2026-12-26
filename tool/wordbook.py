@@ -23,7 +23,7 @@ ASSET_PATH = ROOT / 'assets/data/wordbooks/nawl.json'
 EXAMPLES_PER_SENSE = 6
 MAX_SENSES = 3
 KEY_RE = re.compile(r'^[a-z]+(-[a-z]+){0,2}$')
-POS = {'noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction'}
+POS = {'noun', 'verb', 'adjective', 'adverb', 'preposition', 'conjunction', 'pronoun'}
 
 META = {
     'id': 'nawl',
